@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta http-equiv="Content-Security-Policy"
+  content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: gap:;
+           style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+           font-src 'self' https://fonts.gstatic.com;
+           img-src 'self' data:">
+<title>Tibyaan NL</title>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold:#c8972a; --gold-light:#e8c46a; --gold-pale:#f5e4a8;
+    --ink:#1a1208; --parchment:#fdf6e3; --mekka:#8b3a1e;
+    --medina:#1e4a6b; --text:#2d1f0a; --shadow:rgba(26,18,8,0.15);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--parchment);color:var(--text);min-height:100vh;overflow-x:hidden;}
+  header{text-align:center;padding:2.4rem 2rem 1.4rem;border-bottom:2px solid var(--gold);background:linear-gradient(to bottom,rgba(200,151,42,0.09),transparent);}
+  .bismillah{font-family:'Scheherazade New',serif;font-size:2.6rem;color:var(--gold);direction:rtl;margin-bottom:0.3rem;}
+  header h1{font-size:2rem;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink);}
+  header p{font-style:italic;font-size:0.95rem;color:var(--gold);margin-top:0.2rem;}
+  .controls{position:sticky;top:0;z-index:100;background:rgba(253,246,227,0.97);border-bottom:1px solid var(--gold-light);padding:0.6rem 1.2rem;display:flex;align-items:center;gap:0.7rem;flex-wrap:wrap;backdrop-filter:blur(6px);}
+  .search-box{flex:1;min-width:160px;padding:0.4rem 0.8rem;border:1px solid var(--gold-light);background:white;font-family:inherit;font-size:0.9rem;color:var(--text);outline:none;transition:border-color .2s;}
+  .search-box:focus{border-color:var(--gold);}
+  .filter-btns{display:flex;gap:0.35rem;}
+  .filter-btn{padding:0.35rem 0.75rem;border:1px solid var(--gold);background:transparent;font-family:inherit;font-size:0.78rem;cursor:pointer;letter-spacing:0.05em;transition:all .2s;}
+  .filter-btn.active,.filter-btn:hover{background:var(--gold);color:white;}
+  .filter-btn.mekka-btn{border-color:var(--mekka);}
+  .filter-btn.mekka-btn.active{background:var(--mekka);color:white;}
+  .filter-btn.medina-btn{border-color:var(--medina);}
+  .filter-btn.medina-btn.active{background:var(--medina);color:white;}
+  .order-toggle{display:flex;border:1px solid var(--gold);overflow:hidden;flex-shrink:0;}
+  .order-btn{padding:0.35rem 0.7rem;border:none;background:transparent;font-family:inherit;font-size:0.78rem;cursor:pointer;color:var(--gold);transition:all .2s;white-space:nowrap;}
+  .order-btn.active{background:var(--gold);color:white;}
+  .count-display{margin-left:auto;font-size:0.8rem;color:var(--gold);font-style:italic;}
+  .container{max-width:900px;margin:0 auto;padding:1.5rem 1.2rem 4rem;}
+  .era-divider{text-align:center;margin:1.8rem 0 0.8rem;position:relative;}
+  .era-divider::before{content:'';position:absolute;top:50%;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent);}
+  .era-label{display:inline-block;position:relative;background:var(--parchment);padding:0.2rem 1rem;font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-light);}
+  .surah-card{margin-bottom:0.9rem;border:1px solid var(--gold-light);background:rgba(255,255,255,0.55);transition:box-shadow .25s,border-color .25s;animation:fadeUp .35s ease both;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  .surah-card:hover{box-shadow:0 3px 16px var(--shadow);border-color:var(--gold);}
+  .surah-header{display:flex;align-items:center;gap:0.8rem;padding:0.8rem 1rem;cursor:pointer;user-select:none;}
+  .num-badge{font-size:0.68rem;font-weight:700;color:white;background:var(--gold);width:32px;height:32px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .surah-card.mekka .num-badge{background:var(--mekka);}
+  .surah-card.medina .num-badge{background:var(--medina);}
+  .surah-info{flex:1;min-width:0;}
+  .surah-title{font-size:1.05rem;font-weight:600;color:var(--ink);}
+  .surah-meta{font-size:0.76rem;color:#999;font-style:italic;margin-top:0.03rem;}
+  .arabic-name{font-family:'Scheherazade New',serif;font-size:1.4rem;color:var(--gold);direction:rtl;flex-shrink:0;}
+  .badge{font-size:0.62rem;padding:0.15rem 0.5rem;letter-spacing:0.07em;text-transform:uppercase;border:1px solid;flex-shrink:0;}
+  .badge.mekka{color:var(--mekka);border-color:var(--mekka);}
+  .badge.medina{color:var(--medina);border-color:var(--medina);}
+  .fav-btn{background:none;border:none;cursor:pointer;font-size:1.1rem;padding:0.15rem 0.25rem;transition:transform .2s;flex-shrink:0;opacity:0.35;}
+  .fav-btn:hover{transform:scale(1.25);opacity:1;}
+  .fav-btn.liked{opacity:1;}
+  .expand-icon{font-size:0.75rem;color:var(--gold);transition:transform .3s;flex-shrink:0;}
+  .surah-card.open .expand-icon{transform:rotate(180deg);}
+  .surah-body{display:none;padding:0 1.2rem 1.2rem;border-top:1px solid var(--gold-pale);}
+  .surah-card.open .surah-body{display:block;}
+  .context-box{font-size:0.88rem;line-height:1.7;color:#5a3d1a;padding:0.65rem 0.85rem;background:rgba(200,151,42,0.06);border-left:3px solid var(--gold);margin-bottom:1rem;font-style:italic;}
+  .tab-bar{display:flex;gap:0;margin-bottom:0.9rem;border-bottom:2px solid var(--gold-pale);}
+  .tab-btn{padding:0.4rem 1rem;border:none;background:transparent;font-family:inherit;font-size:0.83rem;color:#aaa;cursor:pointer;letter-spacing:0.05em;border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .2s;}
+  .tab-btn.active{color:var(--gold);border-bottom-color:var(--gold);font-weight:600;}
+  .tab-pane{display:none;}
+  .tab-pane.active{display:block;}
+  .loading-msg{text-align:center;padding:1.5rem;color:#bbb;font-style:italic;font-size:0.88rem;}
+  .error-msg{color:#c0392b;font-style:italic;font-size:0.85rem;text-align:center;padding:1rem;}
+  .retry-btn{display:block;margin:0.7rem auto 0;padding:0.45rem 1.3rem;background:transparent;border:1px solid var(--gold);color:var(--gold);font-family:inherit;font-size:0.85rem;cursor:pointer;transition:all .2s;}
+  .retry-btn:hover{background:var(--gold);color:white;}
+  .ayah{margin-bottom:1.2rem;padding-bottom:1.2rem;border-bottom:1px dotted var(--gold-pale);}
+  .ayah:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+  .ayah-arabic{font-family:'Scheherazade New',serif;font-size:1.7rem;line-height:2.2;direction:rtl;text-align:right;color:var(--ink);margin-bottom:0.45rem;}
+  .ayah-nl{font-size:0.93rem;line-height:1.75;color:#3a2a12;}
+  .ayah-num{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border:1px solid var(--gold);border-radius:50%;font-size:0.65rem;color:var(--gold);margin-right:0.35rem;flex-shrink:0;vertical-align:middle;}
+  .uitleg-content{font-size:0.93rem;line-height:1.85;color:var(--text);}
+  .uitleg-content h4{font-size:0.95rem;font-weight:600;color:var(--mekka);margin:0.9rem 0 0.25rem;letter-spacing:0.04em;}
+  .surah-card.medina .uitleg-content h4{color:var(--medina);}
+  .uitleg-content p{margin-bottom:0.75rem;}
+  /* Favorieten balk */
+  .favorites-bar{background:rgba(253,246,227,0.98);border-bottom:2px solid var(--gold-light);padding:0.55rem 1.2rem;}
+  .favorites-bar-inner{max-width:900px;margin:0 auto;}
+  .fav-label{font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;font-style:italic;}
+  .fav-chips{display:flex;flex-wrap:wrap;gap:0.35rem;}
+  .fav-chip{display:inline-flex;align-items:center;gap:0.3rem;padding:0.25rem 0.65rem;border:1px solid var(--gold);background:white;cursor:pointer;font-family:inherit;font-size:0.78rem;color:var(--ink);transition:all .2s;white-space:nowrap;}
+  .fav-chip:hover{background:var(--gold);color:white;}
+  .fav-chip .chip-arabic{font-family:'Scheherazade New',serif;font-size:0.95rem;color:var(--gold);}
+  .fav-chip:hover .chip-arabic{color:white;}
+  .fav-chip .chip-remove{color:#ccc;font-size:0.72rem;}
+  .fav-chip:hover .chip-remove{color:rgba(255,255,255,0.7);}
+  footer{text-align:center;padding:1.8rem;border-top:1px solid var(--gold-light);font-size:0.76rem;color:#bbb;font-style:italic;}
+  @media(max-width:600px){
+    header h1{font-size:1.4rem;} .bismillah{font-size:2rem;}
+    .controls{padding:0.5rem 0.8rem;} .container{padding:0.9rem 0.6rem 3rem;}
+    .surah-header{gap:0.5rem;padding:0.65rem 0.75rem;} .arabic-name{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+  <h1>De Edele Koran</h1>
+  <p>Volledige offline vertaling &amp; uitleg in het Nederlands</p>
+</header>
+
+<div class="favorites-bar" id="favBar" style="display:none">
+  <div class="favorites-bar-inner">
+    <div class="fav-label">❤️ Mijn favorieten</div>
+    <div class="fav-chips" id="favChips"></div>
+  </div>
+</div>
+
+<div class="controls">
+  <input class="search-box" type="text" placeholder="Zoek op naam, betekenis of nummer…" id="searchBox">
+  <div class="filter-btns">
+    <button class="filter-btn active" data-filter="all">Alle</button>
+    <button class="filter-btn mekka-btn" data-filter="mekka">Mekkaans</button>
+    <button class="filter-btn medina-btn" data-filter="medina">Medinaans</button>
+  </div>
+  <div class="order-toggle">
+    <button class="order-btn active" id="ordQuran" onclick="setOrder('quran')">📖 Koran</button>
+    <button class="order-btn" id="ordChron" onclick="setOrder('chron')">📅 Openbaring</button>
+  </div>
+  <span class="count-display" id="countDisplay">114 soera's</span>
+</div>
+
+<div class="container" id="surahList"></div>
+<footer>Volledig offline · Vertaling in klassiek Nederlands · Uitleg op basis van klassieke tafsir</footer>
+
+<script>
+// ── Index van alle 114 soera's (metadata, geen vertaaldata) ──
+const SURAHS = [
+  {q:1,  c:5,  name:"Al-Fatiha",      ar:"الفاتحة",   meaning:"De Opening",              type:"mekka",  ayahs:7,   period:"Vroeg Mekkaans"},
+  {q:2,  c:87, name:"Al-Baqara",      ar:"البقرة",    meaning:"De Koe",                  type:"medina", ayahs:286, period:"Vroeg Medinaans"},
+  {q:3,  c:89, name:"Al-'Imran",      ar:"آل عمران",  meaning:"De Familie van Imran",    type:"medina", ayahs:200, period:"Vroeg Medinaans"},
+  {q:4,  c:92, name:"An-Nisa",        ar:"النساء",    meaning:"De Vrouwen",              type:"medina", ayahs:176, period:"Medinaans"},
+  {q:5,  c:112,name:"Al-Ma'ida",      ar:"المائدة",   meaning:"De Gedekte Tafel",        type:"medina", ayahs:120, period:"Laat Medinaans"},
+  {q:6,  c:55, name:"Al-An'am",       ar:"الأنعام",   meaning:"Het Vee",                 type:"mekka",  ayahs:165, period:"Midden Mekkaans"},
+  {q:7,  c:39, name:"Al-A'raf",       ar:"الأعراف",   meaning:"De Hoge Wallen",          type:"mekka",  ayahs:206, period:"Midden Mekkaans"},
+  {q:8,  c:88, name:"Al-Anfal",       ar:"الأنفال",   meaning:"De Oorlogsbuit",          type:"medina", ayahs:75,  period:"Vroeg Medinaans"},
+  {q:9,  c:113,name:"At-Tawba",       ar:"التوبة",    meaning:"Het Berouw",              type:"medina", ayahs:129, period:"Laat Medinaans"},
+  {q:10, c:51, name:"Yunus",          ar:"يونس",      meaning:"Yunus",                   type:"mekka",  ayahs:109, period:"Midden Mekkaans"},
+  {q:11, c:52, name:"Hud",            ar:"هود",       meaning:"Hud",                     type:"mekka",  ayahs:123, period:"Midden Mekkaans"},
+  {q:12, c:53, name:"Yusuf",          ar:"يوسف",      meaning:"Jozef",                   type:"mekka",  ayahs:111, period:"Midden Mekkaans"},
+  {q:13, c:96, name:"Ar-Ra'd",        ar:"الرعد",     meaning:"De Donder",               type:"medina", ayahs:43,  period:"Medinaans"},
+  {q:14, c:72, name:"Ibrahim",        ar:"إبراهيم",   meaning:"Ibrahim",                 type:"mekka",  ayahs:52,  period:"Laat Mekkaans"},
+  {q:15, c:54, name:"Al-Hijr",        ar:"الحجر",     meaning:"Al-Hijr",                 type:"mekka",  ayahs:99,  period:"Midden Mekkaans"},
+  {q:16, c:70, name:"An-Nahl",        ar:"النحل",     meaning:"De Bij",                  type:"mekka",  ayahs:128, period:"Laat Mekkaans"},
+  {q:17, c:50, name:"Al-Isra",        ar:"الإسراء",   meaning:"De Nachtelijke Reis",     type:"mekka",  ayahs:111, period:"Midden Mekkaans"},
+  {q:18, c:69, name:"Al-Kahf",        ar:"الكهف",     meaning:"De Grot",                 type:"mekka",  ayahs:110, period:"Midden Mekkaans"},
+  {q:19, c:44, name:"Maryam",         ar:"مريم",      meaning:"Maria",                   type:"mekka",  ayahs:98,  period:"Midden Mekkaans"},
+  {q:20, c:45, name:"Ta Ha",          ar:"طه",        meaning:"Ta Ha",                   type:"mekka",  ayahs:135, period:"Midden Mekkaans"},
+  {q:21, c:73, name:"Al-Anbiya",      ar:"الأنبياء",  meaning:"De Profeten",             type:"mekka",  ayahs:112, period:"Laat Mekkaans"},
+  {q:22, c:103,name:"Al-Hajj",        ar:"الحج",      meaning:"De Hadj",                 type:"medina", ayahs:78,  period:"Medinaans"},
+  {q:23, c:74, name:"Al-Mu'minun",    ar:"المؤمنون",  meaning:"De Gelovigen",            type:"mekka",  ayahs:118, period:"Laat Mekkaans"},
+  {q:24, c:102,name:"An-Nur",         ar:"النور",     meaning:"Het Licht",               type:"medina", ayahs:64,  period:"Medinaans"},
+  {q:25, c:42, name:"Al-Furqan",      ar:"الفرقان",   meaning:"De Onderscheider",        type:"mekka",  ayahs:77,  period:"Midden Mekkaans"},
+  {q:26, c:47, name:"Ash-Shu'ara",    ar:"الشعراء",   meaning:"De Dichters",             type:"mekka",  ayahs:227, period:"Midden Mekkaans"},
+  {q:27, c:48, name:"An-Naml",        ar:"النمل",     meaning:"De Mieren",               type:"mekka",  ayahs:93,  period:"Midden Mekkaans"},
+  {q:28, c:49, name:"Al-Qasas",       ar:"القصص",     meaning:"De Verhalen",             type:"mekka",  ayahs:88,  period:"Midden Mekkaans"},
+  {q:29, c:85, name:"Al-'Ankabut",    ar:"العنكبوت",  meaning:"De Spin",                 type:"mekka",  ayahs:69,  period:"Laat Mekkaans"},
+  {q:30, c:84, name:"Ar-Rum",         ar:"الروم",     meaning:"De Byzantijnen",          type:"mekka",  ayahs:60,  period:"Laat Mekkaans"},
+  {q:31, c:57, name:"Luqman",         ar:"لقمان",     meaning:"Luqman",                  type:"mekka",  ayahs:34,  period:"Midden Mekkaans"},
+  {q:32, c:75, name:"As-Sajda",       ar:"السجدة",    meaning:"De Neerknieling",         type:"mekka",  ayahs:30,  period:"Laat Mekkaans"},
+  {q:33, c:90, name:"Al-Ahzab",       ar:"الأحزاب",   meaning:"De Groeperingen",         type:"medina", ayahs:73,  period:"Medinaans"},
+  {q:34, c:58, name:"Saba",           ar:"سبأ",       meaning:"Saba",                    type:"mekka",  ayahs:54,  period:"Midden Mekkaans"},
+  {q:35, c:43, name:"Fatir",          ar:"فاطر",      meaning:"De Schepper",             type:"mekka",  ayahs:45,  period:"Midden Mekkaans"},
+  {q:36, c:41, name:"Ya-Sin",         ar:"يس",        meaning:"Ya Sin",                  type:"mekka",  ayahs:83,  period:"Midden Mekkaans"},
+  {q:37, c:56, name:"As-Saffat",      ar:"الصافات",   meaning:"De Rijen",                type:"mekka",  ayahs:182, period:"Midden Mekkaans"},
+  {q:38, c:38, name:"Sad",            ar:"ص",         meaning:"Sad",                     type:"mekka",  ayahs:88,  period:"Midden Mekkaans"},
+  {q:39, c:59, name:"Az-Zumar",       ar:"الزمر",     meaning:"De Groepen",              type:"mekka",  ayahs:75,  period:"Midden Mekkaans"},
+  {q:40, c:60, name:"Ghafir",         ar:"غافر",      meaning:"De Vergever",             type:"mekka",  ayahs:85,  period:"Midden Mekkaans"},
+  {q:41, c:61, name:"Fussilat",       ar:"فصلت",      meaning:"Uitvoerig Uitgelegd",     type:"mekka",  ayahs:54,  period:"Midden Mekkaans"},
+  {q:42, c:62, name:"Ash-Shura",      ar:"الشورى",    meaning:"Het Overleg",             type:"mekka",  ayahs:53,  period:"Midden Mekkaans"},
+  {q:43, c:63, name:"Az-Zukhruf",     ar:"الزخرف",    meaning:"Het Goud",                type:"mekka",  ayahs:89,  period:"Midden Mekkaans"},
+  {q:44, c:64, name:"Ad-Dukhan",      ar:"الدخان",    meaning:"De Rook",                 type:"mekka",  ayahs:59,  period:"Midden Mekkaans"},
+  {q:45, c:65, name:"Al-Jathiya",     ar:"الجاثية",   meaning:"Op de Knieën",            type:"mekka",  ayahs:37,  period:"Midden Mekkaans"},
+  {q:46, c:66, name:"Al-Ahqaf",       ar:"الأحقاف",   meaning:"De Zandduinen",           type:"mekka",  ayahs:35,  period:"Midden Mekkaans"},
+  {q:47, c:95, name:"Muhammad",       ar:"محمد",      meaning:"Muhammad",                type:"medina", ayahs:38,  period:"Medinaans"},
+  {q:48, c:111,name:"Al-Fath",        ar:"الفتح",     meaning:"De Overwinning",          type:"medina", ayahs:29,  period:"Medinaans"},
+  {q:49, c:106,name:"Al-Hujurat",     ar:"الحجرات",   meaning:"De Kamers",               type:"medina", ayahs:18,  period:"Medinaans"},
+  {q:50, c:34, name:"Qaf",            ar:"ق",         meaning:"Qaf",                     type:"mekka",  ayahs:45,  period:"Midden Mekkaans"},
+  {q:51, c:67, name:"Adh-Dhariyat",   ar:"الذاريات",  meaning:"De Uitstrooiende",        type:"mekka",  ayahs:60,  period:"Midden Mekkaans"},
+  {q:52, c:76, name:"At-Tur",         ar:"الطور",     meaning:"De Berg",                 type:"mekka",  ayahs:49,  period:"Laat Mekkaans"},
+  {q:53, c:23, name:"An-Najm",        ar:"النجم",     meaning:"De Ster",                 type:"mekka",  ayahs:62,  period:"Vroeg Mekkaans"},
+  {q:54, c:37, name:"Al-Qamar",       ar:"القمر",     meaning:"De Maan",                 type:"mekka",  ayahs:55,  period:"Midden Mekkaans"},
+  {q:55, c:97, name:"Ar-Rahman",      ar:"الرحمن",    meaning:"De Barmhartige",          type:"medina", ayahs:78,  period:"Medinaans"},
+  {q:56, c:46, name:"Al-Waqi'a",      ar:"الواقعة",   meaning:"De Onvermijdelijke",      type:"mekka",  ayahs:96,  period:"Midden Mekkaans"},
+  {q:57, c:94, name:"Al-Hadid",       ar:"الحديد",    meaning:"Het IJzer",               type:"medina", ayahs:29,  period:"Medinaans"},
+  {q:58, c:105,name:"Al-Mujadila",    ar:"المجادلة",  meaning:"De Betwistende Vrouw",    type:"medina", ayahs:22,  period:"Medinaans"},
+  {q:59, c:101,name:"Al-Hashr",       ar:"الحشر",     meaning:"De Verzameling",          type:"medina", ayahs:24,  period:"Medinaans"},
+  {q:60, c:91, name:"Al-Mumtahana",   ar:"الممتحنة",  meaning:"De Ondervraagde",         type:"medina", ayahs:13,  period:"Medinaans"},
+  {q:61, c:109,name:"As-Saff",        ar:"الصف",      meaning:"De Rij",                  type:"medina", ayahs:14,  period:"Medinaans"},
+  {q:62, c:110,name:"Al-Jumu'a",      ar:"الجمعة",    meaning:"Het Vrijdaggebed",        type:"medina", ayahs:11,  period:"Medinaans"},
+  {q:63, c:104,name:"Al-Munafiqun",   ar:"المنافقون", meaning:"De Huichelaars",          type:"medina", ayahs:11,  period:"Medinaans"},
+  {q:64, c:108,name:"At-Taghabun",    ar:"التغابن",   meaning:"De Wederzijdse Afkeer",   type:"medina", ayahs:18,  period:"Medinaans"},
+  {q:65, c:99, name:"At-Talaq",       ar:"الطلاق",    meaning:"De Scheiding",            type:"medina", ayahs:12,  period:"Medinaans"},
+  {q:66, c:107,name:"At-Tahrim",      ar:"التحريم",   meaning:"Het Verbod",              type:"medina", ayahs:12,  period:"Medinaans"},
+  {q:67, c:77, name:"Al-Mulk",        ar:"الملك",     meaning:"Het Koninkrijk",          type:"mekka",  ayahs:30,  period:"Laat Mekkaans"},
+  {q:68, c:2,  name:"Al-Qalam",       ar:"القلم",     meaning:"De Pen",                  type:"mekka",  ayahs:52,  period:"Vroeg Mekkaans"},
+  {q:69, c:78, name:"Al-Haqqa",       ar:"الحاقة",    meaning:"De Onvermijdelijke",      type:"mekka",  ayahs:52,  period:"Laat Mekkaans"},
+  {q:70, c:79, name:"Al-Ma'arij",     ar:"المعارج",   meaning:"De Trappen",              type:"mekka",  ayahs:44,  period:"Laat Mekkaans"},
+  {q:71, c:71, name:"Nuh",            ar:"نوح",       meaning:"Nuh",                     type:"mekka",  ayahs:28,  period:"Laat Mekkaans"},
+  {q:72, c:40, name:"Al-Jinn",        ar:"الجن",      meaning:"De Djinn",                type:"mekka",  ayahs:28,  period:"Midden Mekkaans"},
+  {q:73, c:3,  name:"Al-Muzzammil",   ar:"المزمل",    meaning:"De Gewikkelde",           type:"mekka",  ayahs:20,  period:"Vroeg Mekkaans"},
+  {q:74, c:4,  name:"Al-Muddaththir", ar:"المدثر",    meaning:"De Bedekte",              type:"mekka",  ayahs:56,  period:"Vroeg Mekkaans"},
+  {q:75, c:31, name:"Al-Qiyama",      ar:"القيامة",   meaning:"De Opstanding",           type:"mekka",  ayahs:40,  period:"Midden Mekkaans"},
+  {q:76, c:98, name:"Al-Insan",       ar:"الإنسان",   meaning:"De Mens",                 type:"medina", ayahs:31,  period:"Medinaans"},
+  {q:77, c:33, name:"Al-Mursalat",    ar:"المرسلات",  meaning:"De Uitgezondenen",        type:"mekka",  ayahs:50,  period:"Midden Mekkaans"},
+  {q:78, c:80, name:"An-Naba",        ar:"النبأ",     meaning:"De Grote Tijding",        type:"mekka",  ayahs:40,  period:"Laat Mekkaans"},
+  {q:79, c:81, name:"An-Nazi'at",     ar:"النازعات",  meaning:"De Uittrekkers",          type:"mekka",  ayahs:46,  period:"Laat Mekkaans"},
+  {q:80, c:24, name:"'Abasa",         ar:"عبس",       meaning:"Hij Fronste",             type:"mekka",  ayahs:42,  period:"Vroeg Mekkaans"},
+  {q:81, c:7,  name:"At-Takwir",      ar:"التكوير",   meaning:"Het Samenvouwen",         type:"mekka",  ayahs:29,  period:"Vroeg Mekkaans"},
+  {q:82, c:82, name:"Al-Infitar",     ar:"الإنفطار",  meaning:"Het Uiteensplijten",      type:"mekka",  ayahs:19,  period:"Laat Mekkaans"},
+  {q:83, c:86, name:"Al-Mutaffifin",  ar:"المطففين",  meaning:"De Bedriegers",           type:"mekka",  ayahs:36,  period:"Laat Mekkaans"},
+  {q:84, c:83, name:"Al-Inshiqaq",    ar:"الانشقاق",  meaning:"Het Opensplijten",        type:"mekka",  ayahs:25,  period:"Laat Mekkaans"},
+  {q:85, c:27, name:"Al-Buruj",       ar:"البروج",    meaning:"De Sterrenbeelden",       type:"mekka",  ayahs:22,  period:"Vroeg Mekkaans"},
+  {q:86, c:36, name:"At-Tariq",       ar:"الطارق",    meaning:"De Nachtbezoeker",        type:"mekka",  ayahs:17,  period:"Midden Mekkaans"},
+  {q:87, c:8,  name:"Al-A'la",        ar:"الأعلى",    meaning:"De Allerhoogste",         type:"mekka",  ayahs:19,  period:"Vroeg Mekkaans"},
+  {q:88, c:68, name:"Al-Ghashiya",    ar:"الغاشية",   meaning:"De Overweldigende",       type:"mekka",  ayahs:26,  period:"Midden Mekkaans"},
+  {q:89, c:10, name:"Al-Fajr",        ar:"الفجر",     meaning:"Het Ochtendgloren",       type:"mekka",  ayahs:30,  period:"Vroeg Mekkaans"},
+  {q:90, c:35, name:"Al-Balad",       ar:"البلد",     meaning:"De Stad",                 type:"mekka",  ayahs:20,  period:"Midden Mekkaans"},
+  {q:91, c:26, name:"Ash-Shams",      ar:"الشمس",     meaning:"De Zon",                  type:"mekka",  ayahs:15,  period:"Vroeg Mekkaans"},
+  {q:92, c:9,  name:"Al-Layl",        ar:"الليل",     meaning:"De Nacht",                type:"mekka",  ayahs:21,  period:"Vroeg Mekkaans"},
+  {q:93, c:11, name:"Ad-Duha",        ar:"الضحى",     meaning:"De Voormiddag",           type:"mekka",  ayahs:11,  period:"Vroeg Mekkaans"},
+  {q:94, c:12, name:"Ash-Sharh",      ar:"الشرح",     meaning:"De Verruiming",           type:"mekka",  ayahs:8,   period:"Vroeg Mekkaans"},
+  {q:95, c:28, name:"At-Tin",         ar:"التين",     meaning:"De Vijg",                 type:"mekka",  ayahs:8,   period:"Vroeg Mekkaans"},
+  {q:96, c:1,  name:"Al-'Alaq",       ar:"العلق",     meaning:"Het Bloedklonter",        type:"mekka",  ayahs:19,  period:"Vroeg Mekkaans"},
+  {q:97, c:25, name:"Al-Qadr",        ar:"القدر",     meaning:"De Nacht van de Macht",   type:"mekka",  ayahs:5,   period:"Vroeg Mekkaans"},
+  {q:98, c:100,name:"Al-Bayyina",     ar:"البينة",    meaning:"Het Duidelijke Bewijs",   type:"medina", ayahs:8,   period:"Medinaans"},
+  {q:99, c:93, name:"Az-Zalzala",     ar:"الزلزلة",   meaning:"De Aardbeving",           type:"medina", ayahs:8,   period:"Medinaans"},
+  {q:100,c:14, name:"Al-'Adiyat",     ar:"العاديات",  meaning:"De Stormlopers",          type:"mekka",  ayahs:11,  period:"Vroeg Mekkaans"},
+  {q:101,c:30, name:"Al-Qari'a",      ar:"القارعة",   meaning:"De Slaande Ramp",         type:"mekka",  ayahs:11,  period:"Midden Mekkaans"},
+  {q:102,c:16, name:"At-Takathur",    ar:"التكاثر",   meaning:"De Wedijver",             type:"mekka",  ayahs:8,   period:"Vroeg Mekkaans"},
+  {q:103,c:13, name:"Al-'Asr",        ar:"العصر",     meaning:"De Tijd",                 type:"mekka",  ayahs:3,   period:"Vroeg Mekkaans"},
+  {q:104,c:32, name:"Al-Humaza",      ar:"الهمزة",    meaning:"De Lasteraar",            type:"mekka",  ayahs:9,   period:"Midden Mekkaans"},
+  {q:105,c:19, name:"Al-Fil",         ar:"الفيل",     meaning:"De Olifant",              type:"mekka",  ayahs:5,   period:"Vroeg Mekkaans"},
+  {q:106,c:29, name:"Quraysh",        ar:"قريش",      meaning:"Quraysh",                 type:"mekka",  ayahs:4,   period:"Vroeg Mekkaans"},
+  {q:107,c:17, name:"Al-Ma'un",       ar:"الماعون",   meaning:"De Kleine Gunsten",       type:"mekka",  ayahs:7,   period:"Vroeg Mekkaans"},
+  {q:108,c:15, name:"Al-Kawthar",     ar:"الكوثر",    meaning:"De Overvloed",            type:"mekka",  ayahs:3,   period:"Vroeg Mekkaans"},
+  {q:109,c:18, name:"Al-Kafirun",     ar:"الكافرون",  meaning:"De Ongelovigen",          type:"mekka",  ayahs:6,   period:"Vroeg Mekkaans"},
+  {q:110,c:114,name:"An-Nasr",        ar:"النصر",     meaning:"De Hulp",                 type:"medina", ayahs:3,   period:"Laat Medinaans"},
+  {q:111,c:6,  name:"Al-Masad",       ar:"المسد",     meaning:"De Palmvezel",            type:"mekka",  ayahs:5,   period:"Vroeg Mekkaans"},
+  {q:112,c:22, name:"Al-Ikhlas",      ar:"الإخلاص",   meaning:"De Oprechtheid",          type:"mekka",  ayahs:4,   period:"Vroeg Mekkaans"},
+  {q:113,c:20, name:"Al-Falaq",       ar:"الفلق",     meaning:"Het Ochtendgloren",       type:"mekka",  ayahs:5,   period:"Vroeg Mekkaans"},
+  {q:114,c:21, name:"An-Nas",         ar:"الناس",     meaning:"De Mensen",               type:"mekka",  ayahs:6,   period:"Vroeg Mekkaans"},
+];
+
+// ── Staat ──
+let currentFilter = 'all', currentSearch = '', currentOrder = 'quran';
+let favorites = new Set(JSON.parse(localStorage.getItem('qfavs') || '[]'));
+const cache = {}; // geladen JSON data
+
+// ── Favorieten ──
+function saveFavs(){ localStorage.setItem('qfavs', JSON.stringify([...favorites])); }
+
+function toggleFav(e, q){
+  e.stopPropagation();
+  favorites.has(q) ? favorites.delete(q) : favorites.add(q);
+  saveFavs(); renderFavBar();
+  const btn = document.querySelector(`#card-${q} .fav-btn`);
+  if(btn) btn.classList.toggle('liked', favorites.has(q));
+}
+
+function removeFav(e, q){
+  e.stopPropagation(); favorites.delete(q); saveFavs(); renderFavBar();
+  const btn = document.querySelector(`#card-${q} .fav-btn`);
+  if(btn) btn.classList.remove('liked');
+}
+
+function jumpTo(q){
+  const s = SURAHS.find(x=>x.q===q); if(!s) return;
+  let card = document.getElementById('card-'+q);
+  if(!card){
+    currentFilter='all'; currentSearch='';
+    document.getElementById('searchBox').value='';
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelector('[data-filter="all"]').classList.add('active');
+    renderList();
+  }
+  setTimeout(()=>{
+    card = document.getElementById('card-'+q);
+    if(card){ card.scrollIntoView({behavior:'smooth',block:'start'}); card.classList.add('open'); card.style.outline='2px solid var(--gold)'; setTimeout(()=>card.style.outline='',1200); }
+  },80);
+}
+
+function renderFavBar(){
+  const bar = document.getElementById('favBar'), chips = document.getElementById('favChips');
+  if(favorites.size===0){ bar.style.display='none'; return; }
+  bar.style.display='block';
+  chips.innerHTML=[...favorites].sort((a,b)=>a-b).map(q=>{
+    const s=SURAHS.find(x=>x.q===q); if(!s) return '';
+    return `<button class="fav-chip" onclick="jumpTo(${q})">
+      <span class="chip-arabic">${s.ar}</span><span>${s.name}</span>
+      <span style="font-size:0.68rem;color:#aaa">·${q}</span>
+      <span class="chip-remove" onclick="removeFav(event,${q})" title="Verwijder">✕</span>
+    </button>`;
+  }).join('');
+}
+
+// ── Volgorde ──
+function setOrder(o){
+  currentOrder=o;
+  document.getElementById('ordQuran').classList.toggle('active',o==='quran');
+  document.getElementById('ordChron').classList.toggle('active',o==='chron');
+  renderList();
+}
+
+// ── Render lijst ──
+function renderList(){
+  const list=document.getElementById('surahList'), countEl=document.getElementById('countDisplay');
+  let data=[...SURAHS].filter(s=>{
+    const okF=currentFilter==='all'||s.type===currentFilter;
+    const q=currentSearch.toLowerCase().trim();
+    const okS=!q||s.name.toLowerCase().includes(q)||s.meaning.toLowerCase().includes(q)||s.ar.includes(q)||String(s.q)===q||String(s.c)===q;
+    return okF&&okS;
+  });
+  if(currentOrder==='chron') data.sort((a,b)=>a.c-b.c);
+  else data.sort((a,b)=>a.q-b.q);
+  countEl.textContent=data.length+" soera's";
+
+  let html='', lastGroup='';
+  data.forEach((s,i)=>{
+    const groupKey = currentOrder==='quran' ? Math.ceil(s.q/19) : s.period;
+    const groupLabel= currentOrder==='quran'
+      ? `Soera's ${(Math.ceil(s.q/19)-1)*19+1}–${Math.min(Math.ceil(s.q/19)*19,114)}`
+      : s.period;
+    if(groupKey!==lastGroup){
+      html+=`<div class="era-divider"><span class="era-label">${groupLabel}</span></div>`;
+      lastGroup=groupKey;
+    }
+    const mainNum = currentOrder==='quran' ? s.q : s.c;
+    const subInfo = currentOrder==='quran' ? `Openbaring #${s.c}` : `Soera ${s.q}`;
+    const delay=Math.min(i*0.015,0.4);
+    html+=`<div class="surah-card ${s.type}" id="card-${s.q}" style="animation-delay:${delay}s">
+      <div class="surah-header" onclick="toggleCard(${s.q})">
+        <div class="num-badge">${mainNum}</div>
+        <div class="surah-info">
+          <div class="surah-title">${s.name} <span style="font-weight:300;font-size:0.78em;color:#bbb">· ${subInfo} · ${s.ayahs} verzen</span></div>
+          <div class="surah-meta">${s.meaning}</div>
+        </div>
+        <div class="arabic-name">${s.ar}</div>
+        <span class="badge ${s.type}">${s.type==='mekka'?'Mekkaans':'Medinaans'}</span>
+        <button class="fav-btn ${favorites.has(s.q)?'liked':''}" onclick="toggleFav(event,${s.q})" title="Favoriet">❤️</button>
+        <span class="expand-icon">▼</span>
+      </div>
+      <div class="surah-body" id="body-${s.q}">
+        <div id="inner-${s.q}"><button class="retry-btn" onclick="loadSurah(${s.q})">📖 Open soera</button></div>
+      </div>
+    </div>`;
+  });
+  list.innerHTML=html||'<p style="text-align:center;padding:3rem;color:#aaa;font-style:italic">Geen resultaten.</p>';
+}
+
+function toggleCard(q){
+  const card=document.getElementById('card-'+q);
+  card.classList.toggle('open');
+  if(card.classList.contains('open')) loadSurah(q);
+}
+
+// ── Laad JSON uit assets/data/ ──
+async function loadSurah(q){
+  if(cache[q]){ renderSurah(q); return; }
+  const inner=document.getElementById('inner-'+q);
+  inner.innerHTML='<div class="loading-msg">📖 Soera laden…</div>';
+  try{
+    const num=String(q).padStart(3,'0');
+    const res=await fetch(`data/${num}.json`);
+    if(!res.ok) throw new Error(`Bestand niet gevonden (${res.status})`);
+    cache[q]=await res.json();
+    renderSurah(q);
+  } catch(err){
+    inner.innerHTML=`<div class="error-msg">⚠️ ${err.message}</div><button class="retry-btn" onclick="delete cache[${q}];loadSurah(${q})">🔄 Opnieuw</button>`;
+  }
+}
+
+function renderSurah(q){
+  const inner=document.getElementById('inner-'+q);
+  const s=SURAHS.find(x=>x.q===q);
+  const d=cache[q];
+  const ayahsHtml=(d.ayahs||[]).map(a=>`
+    <div class="ayah">
+      <div class="ayah-arabic">${a.ar} ﴿${a.n}﴾</div>
+      <div class="ayah-nl"><span class="ayah-num">${a.n}</span>${a.nl}</div>
+    </div>`).join('');
+  const u=d.uitleg||{};
+  const uitlegHtml=`<div class="uitleg-content">
+    ${u.context?`<h4>📜 Historische Context</h4><p>${u.context}</p>`:''}
+    ${u.situatie?`<h4>🕌 Situatie van de Profeet ﷺ</h4><p>${u.situatie}</p>`:''}
+    ${u.boodschap?`<h4>💬 De boodschap</h4><p>${u.boodschap}</p>`:''}
+    ${u.moderne_les?`<h4>🌙 Les voor vandaag</h4><p>${u.moderne_les}</p>`:''}
+  </div>`;
+  inner.innerHTML=`
+    <div class="context-box">${d.desc||''}</div>
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="switchTab(${q},'v',this)">📖 Vertaling (${(d.ayahs||[]).length} verzen)</button>
+      <button class="tab-btn" onclick="switchTab(${q},'u',this)">🔍 Uitleg</button>
+    </div>
+    <div class="tab-pane active" id="tv-${q}">${ayahsHtml}</div>
+    <div class="tab-pane" id="tu-${q}">${uitlegHtml}</div>`;
+}
+
+function switchTab(q,tab,btn){
+  document.querySelectorAll(`#inner-${q} .tab-btn`).forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll(`#inner-${q} .tab-pane`).forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(`t${tab}-${q}`).classList.add('active');
+}
+
+// ── Events ──
+document.getElementById('searchBox').addEventListener('input',e=>{currentSearch=e.target.value;renderList();});
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active'); currentFilter=btn.dataset.filter; renderList();
+  });
+});
+
+document.addEventListener('deviceready', () => {
+  renderList();
+  renderFavBar();
+}, false);
+</script>
+<script src="cordova.js"></script>
+</body>
+</html>
