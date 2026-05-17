@@ -1,7 +1,7 @@
 {
   "q": 65,
   "name": "At-Talaq",
-  "desc": "De Scheiding — gedetailleerde islamitische wetgeving over echtscheiding en de wachttermijn; Allah's belofte van uitweg voor de godvrezende.",
+  "desc": "De Scheiding — gedetailleerde islamitische wetgeving over echtscheiding, de wachttermijn, de woning en het onderhoud; Allah's belofte van uitweg voor de godvrezende.",
   "ayahs": [
     {
       "n": 1,
@@ -10,18 +10,23 @@
     },
     {
       "n": 2,
-      "ar": "فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَأَمْسِكُوهُنَّ بِمَعْرُوفٍ أَوْ فَارِقُوهُنَّ بِمَعْرُوفٍ",
-      "nl": "Wanneer zij hun termijn hebben bereikt, houdt hen dan op een behoorlijke wijze bij u, of scheidt u van hen op een behoorlijke wijze."
-    },
-    {
-      "n": 2,
-      "ar": "وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا",
-      "nl": "En wie Allah vreest — Hij maakt voor hem een uitweg."
+      "ar": "فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَأَمْسِكُوهُنَّ بِمَعْرُوفٍ أَوْ فَارِقُوهُنَّ بِمَعْرُوفٍ وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا",
+      "nl": "Wanneer zij hun termijn hebben bereikt, houdt hen dan op een behoorlijke wijze bij u, of scheidt u van hen op een behoorlijke wijze. En wie Allah vreest — Hij maakt voor hem een uitweg."
     },
     {
       "n": 3,
       "ar": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
       "nl": "En Hij geeft hem levensonderhoud van waar hij het niet verwacht. En wie op Allah vertrouwt — Hij is hem genoeg. Waarlijk, Allah bereikt Zijn zaak. Allah heeft voor alle dingen een bepaalde maat gesteld."
+    },
+    {
+      "n": 4,
+      "ar": "وَاللَّائِي يَئِسْنَ مِنَ الْمَحِيضِ مِن نِّسَائِكُمْ إِنِ ارْتَبْتُمْ فَعِدَّتُهُنَّ ثَلَاثَةُ أَشْهُرٍ وَاللَّائِي لَمْ يَحِضْنَ ۚ وَأُولَاتُ الْأَحْمَالِ أَجَلُهُنَّ أَن يَضَعْنَ حَمْلَهُنَّ ۚ وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مِنْ أَمْرِهِ يُسْرًا",
+      "nl": "En degenen van uw vrouwen die de menstruatie hebben opgegeven — als u twijfelt — hun wachttermijn is drie maanden, evenals degenen die nog niet menstrueren. En voor zwangeren eindigt hun termijn met de bevalling. En wie Allah vreest — Hij maakt zijn zaak voor hem gemakkelijk."
+    },
+    {
+      "n": 6,
+      "ar": "أَسْكِنُوهُنَّ مِنْ حَيْثُ سَكَنتُم مِّن وُجْدِكُمْ وَلَا تُضَارُّوهُنَّ لِتُضَيِّقُوا عَلَيْهِنَّ ۚ وَإِن كُنَّ أُولَاتِ حَمْلٍ فَأَنفِقُوا عَلَيْهِنَّ حَتَّىٰ يَضَعْنَ حَمْلَهُنَّ ۚ فَإِنْ أَرْضَعْنَ لَكُمْ فَآتُوهُنَّ أُجُورَهُنَّ",
+      "nl": "Huisvest hen waar u woont naar uw vermogen en schaadt hen niet om hen te benauwen. En als zij zwanger zijn, geeft dan voor hen uit totdat zij bevallen. En als zij voor u zogen, geeft hen dan hun loon."
     },
     {
       "n": 7,

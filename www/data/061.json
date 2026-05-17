@@ -1,7 +1,7 @@
 {
   "q": 61,
   "name": "As-Saff",
-  "desc": "De Rij — strijd in de rij voor Allah; de profetie van 'Isa over de komst van Ahmad ﷺ; de handel die redt van pijnlijke bestraffing.",
+  "desc": "De Rij — strijd in de rij voor Allah; de profetie van 'Isa over de komst van Ahmad ﷺ; de handel die redt van pijnlijke bestraffing; de overwinning van Allah is nabij.",
   "ayahs": [
     {
       "n": 2,
@@ -12,6 +12,11 @@
       "n": 3,
       "ar": "كَبُرَ مَقْتًا عِندَ اللَّهِ أَن تَقُولُوا مَا لَا تَفْعَلُونَ",
       "nl": "Het is bij Allah zeer gehaat dat u zegt wat u niet doet."
+    },
+    {
+      "n": 4,
+      "ar": "إِنَّ اللَّهَ يُحِبُّ الَّذِينَ يُقَاتِلُونَ فِي سَبِيلِهِ صَفًّا كَأَنَّهُم بُنْيَانٌ مَّرْصُوصٌ",
+      "nl": "Waarlijk, Allah heeft degenen lief die op Zijn weg strijden in een rij, alsof zij een stevig gemetseld gebouw zijn."
     },
     {
       "n": 6,
@@ -27,6 +32,11 @@
       "n": 11,
       "ar": "تُؤْمِنُونَ بِاللَّهِ وَرَسُولِهِ وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ بِأَمْوَالِكُمْ وَأَنفُسِكُمْ ۚ ذَٰلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
       "nl": "U gelooft in Allah en Zijn boodschapper en strijdt op de weg van Allah met uw bezittingen en uzelf. Dat is beter voor u als u het weet."
+    },
+    {
+      "n": 13,
+      "ar": "وَأُخْرَىٰ تُحِبُّونَهَا ۖ نَصْرٌ مِّنَ اللَّهِ وَفَتْحٌ قَرِيبٌ ۗ وَبَشِّرِ الْمُؤْمِنِينَ",
+      "nl": "En nog een andere die u liefhebt: overwinning van Allah en een spoedige verovering. Breng de gelovigen de blijde tijding."
     },
     {
       "n": 14,

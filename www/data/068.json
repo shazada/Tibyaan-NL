@@ -1,7 +1,7 @@
 {
   "q": 68,
   "name": "Al-Qalam",
-  "desc": "De Pen — de tweede openbaring; bevestiging van de grootsheid van de Profeet ﷺ; de gelijkenis van de tuineigenaren die vergaten te danken.",
+  "desc": "De Pen — de vroegste openbaring; bevestiging van de grootsheid van de Profeet ﷺ; de tuineigenaren die de armen vergaten en gestraft werden; Yunus in de walvis.",
   "ayahs": [
     {
       "n": 1,
@@ -24,9 +24,49 @@
       "nl": "En waarlijk, u bezit een grootse zedelijkheid."
     },
     {
+      "n": 17,
+      "ar": "إِنَّا بَلَوْنَاهُمْ كَمَا بَلَوْنَا أَصْحَابَ الْجَنَّةِ إِذْ أَقْسَمُوا لَيَصْرِمُنَّهَا مُصْبِحِينَ",
+      "nl": "Waarlijk, Wij hebben hen beproefd zoals Wij de tuineigenaren beproefden, toen zij zwoeren de tuin bij het aanbreken van de dag zeker te zullen oogsten."
+    },
+    {
+      "n": 18,
+      "ar": "وَلَا يَسْتَثْنُونَ",
+      "nl": "Zonder een uitzondering te maken."
+    },
+    {
+      "n": 19,
+      "ar": "فَطَافَ عَلَيْهَا طَائِفٌ مِّن رَّبِّكَ وَهُمْ نَائِمُونَ",
+      "nl": "Toen omcirkelde een ramp van uw Heer haar terwijl zij sliepen."
+    },
+    {
+      "n": 27,
+      "ar": "بَلْ نَحْنُ مَحْرُومُونَ",
+      "nl": "Neen, wij zijn beroofd."
+    },
+    {
+      "n": 32,
+      "ar": "عَسَىٰ رَبُّنَا أَن يُبْدِلَنَا خَيْرًا مِّنْهَا إِنَّا إِلَىٰ رَبِّنَا رَاغِبُونَ",
+      "nl": "Misschien zal onze Heer ons iets beters ervoor in de plaats geven — waarlijk, wij verlangen naar onze Heer."
+    },
+    {
       "n": 35,
       "ar": "أَفَنَجْعَلُ الْمُسْلِمِينَ كَالْمُجْرِمِينَ",
       "nl": "Zullen Wij de moslims dan gelijkstellen met de misdadigers?"
+    },
+    {
+      "n": 48,
+      "ar": "فَاصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تَكُن كَصَاحِبِ الْحُوتِ إِذْ نَادَىٰ وَهُوَ مَكْظُومٌ",
+      "nl": "Wees dus geduldig voor het oordeel van uw Heer en wees niet als de metgezel van de walvis, toen hij riep terwijl hij door droefenis was overmand."
+    },
+    {
+      "n": 49,
+      "ar": "لَّوْلَا أَن تَدَارَكَهُ نِعْمَةٌ مِّن رَّبِّهِ لَنُبِذَ بِالْعَرَاءِ وَهُوَ مَذْمُومٌ",
+      "nl": "Had de gunst van zijn Heer hem niet bereikt, hij zou zijn uitgestoten op de kale grond terwijl hij in ongenade was."
+    },
+    {
+      "n": 50,
+      "ar": "فَاجْتَبَاهُ رَبُّهُ فَجَعَلَهُ مِنَ الصَّالِحِينَ",
+      "nl": "Maar zijn Heer verkoos hem en maakte hem tot een van de rechtvaardigen."
     },
     {
       "n": 52,

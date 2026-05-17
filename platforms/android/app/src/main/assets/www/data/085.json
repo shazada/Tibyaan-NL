@@ -3,41 +3,28 @@
   "name": "Al-Buruj",
   "desc": "De Sterrenbeelden — de martelaren van de Put die levend verbrand werden; Allah's onbegrensde macht en wraak op vervolgers van gelovigen.",
   "ayahs": [
-    {
-      "n": 1,
-      "ar": "وَالسَّمَاءِ ذَاتِ الْبُرُوجِ",
-      "nl": "Bij de hemel met de sterrenbeelden."
-    },
-    {
-      "n": 4,
-      "ar": "قُتِلَ أَصْحَابُ الْأُخْدُودِ",
-      "nl": "Vervloekt zijn de mensen van de Put."
-    },
-    {
-      "n": 5,
-      "ar": "النَّارِ ذَاتِ الْوَقُودِ",
-      "nl": "Het vuur met brandstof."
-    },
-    {
-      "n": 10,
-      "ar": "إِنَّ الَّذِينَ فَتَنُوا الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ ثُمَّ لَمْ يَتُوبُوا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيقِ",
-      "nl": "Waarlijk, degenen die de gelovige mannen en gelovige vrouwen hebben beproefd en daarna geen berouw toonden — voor hen is de bestraffing van de Hel en voor hen is de bestraffing van het Vuur."
-    },
-    {
-      "n": 11,
-      "ar": "إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَهُمْ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
-      "nl": "Waarlijk, degenen die geloven en goede daden verrichten — voor hen zijn tuinen waaronder rivieren stromen."
-    },
-    {
-      "n": 21,
-      "ar": "بَلْ هُوَ قُرْآنٌ مَّجِيدٌ",
-      "nl": "Neen, het is een glorieuze Koran."
-    },
-    {
-      "n": 22,
-      "ar": "فِي لَوْحٍ مَّحْفُوظٍ",
-      "nl": "Op een bewaarde Plank."
-    }
+    {"n": 1, "ar": "وَالسَّمَاءِ ذَاتِ الْبُرُوجِ", "nl": "Bij de hemel met de sterrenbeelden."},
+    {"n": 2, "ar": "وَالْيَوْمِ الْمَوْعُودِ", "nl": "En bij de beloofde Dag."},
+    {"n": 3, "ar": "وَشَاهِدٍ وَمَشْهُودٍ", "nl": "En bij de getuige en het betuigde."},
+    {"n": 4, "ar": "قُتِلَ أَصْحَابُ الْأُخْدُودِ", "nl": "Vervloekt zijn de mensen van de Put —"},
+    {"n": 5, "ar": "النَّارِ ذَاتِ الْوَقُودِ", "nl": "Het vuur met brandstof."},
+    {"n": 6, "ar": "إِذْ هُمْ عَلَيْهَا قُعُودٌ", "nl": "Toen zij eromheen zaten."},
+    {"n": 7, "ar": "وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِالْمُؤْمِنِينَ شُهُودٌ", "nl": "En zij getuigen waren van wat zij met de gelovigen deden."},
+    {"n": 8, "ar": "وَمَا نَقَمُوا مِنْهُمْ إِلَّا أَن يُؤْمِنُوا بِاللَّهِ الْعَزِيزِ الْحَمِيدِ", "nl": "En zij hadden hen niets te verwijten behalve dat zij geloofden in Allah, de Almachtige, de Geprezen."},
+    {"n": 9, "ar": "الَّذِي لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۚ وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ شَهِيدٌ", "nl": "Die de soevereiniteit heeft over de hemelen en de aarde. En Allah is Getuige van alle dingen."},
+    {"n": 10, "ar": "إِنَّ الَّذِينَ فَتَنُوا الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ ثُمَّ لَمْ يَتُوبُوا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيقِ", "nl": "Waarlijk, degenen die de gelovige mannen en gelovige vrouwen hebben beproefd en daarna geen berouw toonden — voor hen is de bestraffing van de Hel en voor hen is de bestraffing van het Vuur."},
+    {"n": 11, "ar": "إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَهُمْ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ ۚ ذَٰلِكَ الْفَوْزُ الْكَبِيرُ", "nl": "Waarlijk, degenen die geloven en goede daden verrichten — voor hen zijn tuinen waaronder rivieren stromen. Dat is de grote overwinning."},
+    {"n": 12, "ar": "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ", "nl": "Waarlijk, de greep van uw Heer is uitermate streng."},
+    {"n": 13, "ar": "إِنَّهُ هُوَ يُبْدِئُ وَيُعِيدُ", "nl": "Waarlijk, Hij is Degene Die begint en doet terugkeren."},
+    {"n": 14, "ar": "وَهُوَ الْغَفُورُ الْوَدُودُ", "nl": "En Hij is de Vergevingsgezinde, de Liefhebbende."},
+    {"n": 15, "ar": "ذُو الْعَرْشِ الْمَجِيدُ", "nl": "De Bezitter van de Glorieuze Troon."},
+    {"n": 16, "ar": "فَعَّالٌ لِّمَا يُرِيدُ", "nl": "Die uitvoert wat Hij wil."},
+    {"n": 17, "ar": "هَلْ أَتَاكَ حَدِيثُ الْجُنُودِ", "nl": "Is het verhaal van de legers tot u gekomen?"},
+    {"n": 18, "ar": "فِرْعَوْنَ وَثَمُودَ", "nl": "Van de Farao en Thamud?"},
+    {"n": 19, "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ", "nl": "Neen! De ongelovigen zijn bezig met loochening."},
+    {"n": 20, "ar": "وَاللَّهُ مِن وَرَائِهِم مُّحِيطٌ", "nl": "En Allah omringt hen van achter."},
+    {"n": 21, "ar": "بَلْ هُوَ قُرْآنٌ مَّجِيدٌ", "nl": "Neen, het is een glorieuze Koran."},
+    {"n": 22, "ar": "فِي لَوْحٍ مَّحْفُوظٍ", "nl": "Op een Bewaarde Plank."}
   ],
   "uitleg": {
     "context": "Al-Buruj werd geopenbaard in de vroege Mekkaanse periode als directe troost voor moslims die werden vervolgd. Het verhaal van de Put verwijst naar een historische gebeurtenis in Jemen — koning Dhu Nuwas liet gelovigen levend verbranden in een vuurput vanwege hun geloof. Ze stierven maar werden niet gebroken.",

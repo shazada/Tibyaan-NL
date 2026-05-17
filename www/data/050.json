@@ -1,7 +1,7 @@
 {
   "q": 50,
   "name": "Qaf",
-  "desc": "Qaf — de opstanding is zeker; de macht van Allah over de gehele schepping; de twee engelen die elke daad optekenen.",
+  "desc": "Qaf — Mekkaans. De zekerheid van de opstanding; Allah nader dan de halsslagader (16); de twee registrerende engelen (17-18); de roes van de dood (19); de Bazuin en de opstanding (20-22); de belofte voor de godvrezenden (35).",
   "ayahs": [
     {
       "n": 1,
@@ -24,6 +24,26 @@
       "nl": "Geen woord spreekt hij of er is bij hem een bewaker, gereed."
     },
     {
+      "n": 19,
+      "ar": "وَجَاءَتْ سَكْرَةُ الْمَوْتِ بِالْحَقِّ ۖ ذَٰلِكَ مَا كُنتَ مِنْهُ تَحِيدُ",
+      "nl": "En de roes van de dood is gekomen met de waarheid. Dat is wat gij probeerde te ontvluchten."
+    },
+    {
+      "n": 20,
+      "ar": "وَنُفِخَ فِي الصُّورِ ۚ ذَٰلِكَ يَوْمُ الْوَعِيدِ",
+      "nl": "En er wordt in de Bazuin geblazen — dat is de Dag der Dreiging."
+    },
+    {
+      "n": 21,
+      "ar": "وَجَاءَتْ كُلُّ نَفْسٍ مَّعَهَا سَائِقٌ وَشَهِيدٌ",
+      "nl": "En elke ziel is gekomen met een drijver en een getuige."
+    },
+    {
+      "n": 22,
+      "ar": "لَّقَدْ كُنتَ فِي غَفْلَةٍ مِّنْ هَٰذَا فَكَشَفْنَا عَنكَ غِطَاءَكَ فَبَصَرُكَ الْيَوْمَ حَدِيدٌ",
+      "nl": "Gij waart hiervan in onachtzaamheid, maar Wij hebben uw bedekking van u weggenomen — uw blik is heden scherp."
+    },
+    {
       "n": 35,
       "ar": "لَهُم مَّا يَشَاءُونَ فِيهَا وَلَدَيْنَا مَزِيدٌ",
       "nl": "Voor hen is daarin wat zij wensen — en bij Ons is er nog meer."
@@ -31,7 +51,7 @@
     {
       "n": 45,
       "ar": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ ۖ وَمَا أَنتَ عَلَيْهِمْ بِجَبَّارٍ ۖ فَذَكِّرْ بِالْقُرْآنِ مَن يَخَافُ وَعِيدِ",
-      "nl": "Wij weten het beste wat zij zeggen, en u bent geen dwingeland over hen. Vermaan dan met de Koran wie Mijn waarschuwing vreest."
+      "nl": "Wij weten het beste wat zij zeggen, en gij zijt geen dwingeland over hen. Vermaan dan met de Koran wie Mijn waarschuwing vreest."
     }
   ],
   "uitleg": {

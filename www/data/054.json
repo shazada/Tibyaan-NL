@@ -1,7 +1,7 @@
 {
   "q": 54,
   "name": "Al-Qamar",
-  "desc": "De Maan — het splijten van de maan als teken; het lot van vijf volkeren die profeten verwierpen; de Koran als gemakkelijk te onthouden.",
+  "desc": "De Maan — Mekkaans. Het splijten van de maan (1-2); verhalen van Nuh, 'Ad, Thamud, Lut en Farao; de refrain 'Wij maakten de Koran gemakkelijk voor de Vermaning' (17, 22, 32, 40); alles geschapen met een bepaalde maat (49).",
   "ayahs": [
     {
       "n": 1,
@@ -15,6 +15,21 @@
     },
     {
       "n": 17,
+      "ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
+    },
+    {
+      "n": 22,
+      "ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
+    },
+    {
+      "n": 32,
+      "ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
+    },
+    {
+      "n": 40,
       "ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
       "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
     },

@@ -1,7 +1,7 @@
 {
   "q": 57,
   "name": "Al-Hadid",
-  "desc": "Het IJzer — oproep tot bijdragen aan de zaak van Allah; het wereldse leven als vergankelijk spel; het licht van de gelovigen op de Dag des Oordeels.",
+  "desc": "Het IJzer — oproep tot bijdragen aan de zaak van Allah; het licht van de gelovigen op de Dag des Oordeels; het wereldse leven als vergankelijk spel; het neerdalen van het ijzer.",
   "ayahs": [
     {
       "n": 1,
@@ -14,6 +14,16 @@
       "nl": "Hij is de Eerste en de Laatste, de Uiterlijke en de Innerlijke. En Hij heeft kennis van alle dingen."
     },
     {
+      "n": 12,
+      "ar": "يَوْمَ تَرَى الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ يَسْعَىٰ نُورُهُم بَيْنَ أَيْدِيهِمْ وَبِأَيْمَانِهِم بُشْرَاكُمُ الْيَوْمَ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا ۚ ذَٰلِكَ هُوَ الْفَوْزُ الْعَظِيمُ",
+      "nl": "Op de dag dat u de gelovige mannen en gelovige vrouwen ziet met hun licht snel gaand vóór hen en aan hun rechterhand — de blijde tijding voor u vandaag zijn tuinen waardoor rivieren stromen, daarin eeuwig verblijvende. Dat is de geweldige overwinning."
+    },
+    {
+      "n": 13,
+      "ar": "يَوْمَ يَقُولُ الْمُنَافِقُونَ وَالْمُنَافِقَاتُ لِلَّذِينَ آمَنُوا انظُرُونَا نَقْتَبِسْ مِن نُّورِكُمْ ۖ قِيلَ ارْجِعُوا وَرَاءَكُمْ فَالْتَمِسُوا نُورًا ۖ فَضُرِبَ بَيْنَهُم بِسُورٍ لَّهُ بَابٌ بَاطِنُهُ فِيهِ الرَّحْمَةُ وَظَاهِرُهُ مِن قِبَلِهِ الْعَذَابُ",
+      "nl": "Op de dag dat de mannelijke en vrouwelijke huichelaars tot de gelovigen zeggen: 'Wacht op ons zodat wij van uw licht kunnen nemen.' Er wordt gezegd: 'Keert terug achter u en zoekt licht.' Dan wordt er een muur tussen hen geplaatst met een poort — aan de binnenzijde is barmhartigheid en aan de buitenzijde is bestraffing."
+    },
+    {
       "n": 20,
       "ar": "اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ",
       "nl": "Weet dat het wereldse leven slechts spel en vermaak is, en pronk, en wedijver onder u in rijkdom en kinderen."
@@ -21,11 +31,11 @@
     {
       "n": 21,
       "ar": "سَابِقُوا إِلَىٰ مَغْفِرَةٍ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا كَعَرْضِ السَّمَاءِ وَالْأَرْضِ",
-      "nl": "Wedijvert om vergiffenis van uw Heer en een Paradijs waarvan de breedte als de breedte van hemel en aarde is."
+      "nl": "Wedijvert om vergiffenis van uw Heer en een Paradijs waarvan de breedte als de breedte van de hemel en de aarde is."
     },
     {
       "n": 25,
-      "ar": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيْنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ ۖ وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ",
+      "ar": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ ۖ وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ",
       "nl": "Voorzeker, Wij hebben Onze boodschappers met de duidelijke bewijzen gezonden en het Boek en de Weegschaal met hen neergezonden opdat de mensen rechtvaardigheid betrachten. En Wij hebben het ijzer neergezonden, daarin is een hevige kracht en voordelen voor de mensen."
     }
   ],

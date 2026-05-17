@@ -5,38 +5,1003 @@
   "ayahs": [
     {
       "n": 1,
-      "ar": "الم",
-      "nl": "Alif, Lam, Mim."
+      "ar": "الٓمٓ",
+      "nl": "Alif Lam Mim."
     },
     {
       "n": 2,
       "ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
-      "nl": "Allah — er is geen god dan Hij, de Eeuwig Levende, de Albestendigende."
+      "nl": "Allah — er is geen god dan Hij, de Levende, de Albestendigende."
     },
     {
       "n": 3,
       "ar": "نَزَّلَ عَلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ التَّوْرَاةَ وَالْإِنجِيلَ",
-      "nl": "Hij heeft het Boek met de waarheid aan u neergezonden, ter bevestiging van wat daarvóór was. En Hij heeft de Thora en het Evangelie neergezonden."
+      "nl": "Hij heeft u het Boek in waarheid neergezonden, ter bevestiging van hetgeen daarvóór was, en Hij zond de Thora en het Evangelie neer,"
     },
     {
       "n": 4,
       "ar": "مِن قَبْلُ هُدًى لِّلنَّاسِ وَأَنزَلَ الْفُرْقَانَ ۗ إِنَّ الَّذِينَ كَفَرُوا بِآيَاتِ اللَّهِ لَهُمْ عَذَابٌ شَدِيدٌ ۗ وَاللَّهُ عَزِيزٌ ذُو انتِقَامٍ",
-      "nl": "Tevoren als leiding voor de mensen, en Hij heeft de Onderscheider neergezonden. Waarlijk, degenen die de tekenen van Allah verwerpen — voor hen is er een zware bestraffing. En Allah is Almachtig, Heer van de vergelding."
+      "nl": "voordien, als leiding voor de mensen, en Hij zond de Onderscheider neer. Waarlijk, degenen die de tekenen van Allah verwerpen, zullen een zware bestraffing ondergaan. En Allah is de Almachtige, de Heer der vergelding."
+    },
+    {
+      "n": 5,
+      "ar": "إِنَّ اللَّهَ لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+      "nl": "Waarlijk, voor Allah is niets verborgen op aarde noch in de hemel."
+    },
+    {
+      "n": 6,
+      "ar": "هُوَ الَّذِي يُصَوِّرُكُمْ فِي الْأَرْحَامِ كَيْفَ يَشَاءُ ۚ لَا إِلَٰهَ إِلَّا هُوَ الْعَزِيزُ الْحَكِيمُ",
+      "nl": "Hij is het Die u gestalte geeft in de moederschoten, zoals Hij wil. Er is geen god dan Hij, de Almachtige, de Alwijze."
+    },
+    {
+      "n": 7,
+      "ar": "هُوَ الَّذِي أَنزَلَ عَلَيْكَ الْكِتَابَ مِنْهُ آيَاتٌ مُّحْكَمَاتٌ هُنَّ أُمُّ الْكِتَابِ وَأُخَرُ مُتَشَابِهَاتٌ ۖ فَأَمَّا الَّذِينَ فِي قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ ابْتِغَاءَ الْفِتْنَةِ وَابْتِغَاءَ تَأْوِيلِهِ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ ۗ وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ كُلٌّ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّا أُولُو الْأَلْبَابِ",
+      "nl": "Hij is het Die het Boek op u heeft neergezonden; daarin zijn duidelijke verzen — zij vormen de grondslag van het Boek — en andere zijn niet geheel eenduidig. Zij echter in wier harten afwijking is, volgen hetgeen daarin niet geheel eenduidig is, zoekende naar verdeeldheid en zoekende naar de uitleg ervan. Doch niemand kent de uitleg ervan dan Allah; en de in kennis diepgewortelden zeggen: \"Wij geloven erin, het geheel is van onze Heer.\" En slechts mensen van gezond verstand leren er lering uit."
+    },
+    {
+      "n": 8,
+      "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ",
+      "nl": "\"Onze Heer, doe onze harten niet afwijken nadat U ons hebt geleid, en schenk ons uit Uw Tegenwoordigheid barmhartigheid. Waarlijk, U bent de Alschenkende.\""
+    },
+    {
+      "n": 9,
+      "ar": "رَبَّنَا إِنَّكَ جَامِعُ النَّاسِ لِيَوْمٍ لَّا رَيْبَ فِيهِ ۚ إِنَّ اللَّهَ لَا يُخْلِفُ الْمِيعَادَ",
+      "nl": "\"Onze Heer, U zult de mensen bijeenverzamelen op een Dag waarover geen twijfel bestaat.\" Waarlijk, Allah verbreekt Zijn belofte niet."
+    },
+    {
+      "n": 10,
+      "ar": "إِنَّ الَّذِينَ كَفَرُوا لَن تُغْنِيَ عَنْهُمْ أَمْوَالُهُمْ وَلَا أَوْلَادُهُم مِّنَ اللَّهِ شَيْئًا ۖ وَأُولَٰئِكَ هُمْ وَقُودُ النَّارِ",
+      "nl": "Waarlijk, degenen die ongelovig zijn — noch hun bezittingen noch hun kinderen zullen hen iets baten tegenover Allah; en zij zijn het brandstof van het Vuur."
+    },
+    {
+      "n": 11,
+      "ar": "كَدَأْبِ آلِ فِرْعَوْنَ وَالَّذِينَ مِن قَبْلِهِمْ ۚ كَذَّبُوا بِآيَاتِنَا فَأَخَذَهُمُ اللَّهُ بِذُنُوبِهِمْ ۗ وَاللَّهُ شَدِيدُ الْعِقَابِ",
+      "nl": "Zoals het geval was met de volgelingen van Farao en degenen die vóór hen waren: zij verwierpen Onze tekenen, en Allah greep hen aan vanwege hun zonden. En Allah is streng in bestraffing."
+    },
+    {
+      "n": 12,
+      "ar": "قُل لِّلَّذِينَ كَفَرُوا سَتُغْلَبُونَ وَتُحْشَرُونَ إِلَىٰ جَهَنَّمَ ۚ وَبِئْسَ الْمِهَادُ",
+      "nl": "Zeg tot degenen die ongelovig zijn: \"U zult worden overwonnen en naar de Hel worden bijeengedreven.\" En wat een ellendig rustbed!"
+    },
+    {
+      "n": 13,
+      "ar": "قَدْ كَانَ لَكُمْ آيَةٌ فِي فِئَتَيْنِ الْتَقَتَا ۖ فِئَةٌ تُقَاتِلُ فِي سَبِيلِ اللَّهِ وَأُخْرَىٰ كَافِرَةٌ يَرَوْنَهُم مِّثْلَيْهِمْ رَأْيَ الْعَيْنِ ۚ وَاللَّهُ يُؤَيِّدُ بِنَصْرِهِ مَن يَشَاءُ ۗ إِنَّ فِي ذَٰلِكَ لَعِبْرَةً لِّأُولِي الْأَبْصَارِ",
+      "nl": "Er was voor u zeker een teken in de twee groepen die elkaar ontmoetten: de ene groep streed voor de zaak van Allah en de andere was ongelovig; zij zagen hen met hun eigen ogen als tweemaal zoveel. En Allah sterkt met Zijn hulp wie Hij wil. Waarlijk, daarin is een les voor mensen met doorzicht."
+    },
+    {
+      "n": 14,
+      "ar": "زُيِّنَ لِلنَّاسِ حُبُّ الشَّهَوَاتِ مِنَ النِّسَاءِ وَالْبَنِينَ وَالْقَنَاطِيرِ الْمُقَنطَرَةِ مِنَ الذَّهَبِ وَالْفِضَّةِ وَالْخَيْلِ الْمُسَوَّمَةِ وَالْأَنْعَامِ وَالْحَرْثِ ۗ ذَٰلِكَ مَتَاعُ الْحَيَاةِ الدُّنْيَا ۖ وَاللَّهُ عِندَهُ حُسْنُ الْمَآبِ",
+      "nl": "Aan de mensen is de liefde voor begeerlijkheden versierd: vrouwen, kinderen, opgestapelde schatten van goud en zilver, edele paarden, vee en gewassen. Dat is het genot van het wereldse leven, maar bij Allah is de schoonste terugkeer."
+    },
+    {
+      "n": 15,
+      "ar": "قُلْ أَأُنَبِّئُكُم بِخَيْرٍ مِّن ذَٰلِكُمْ ۚ لِلَّذِينَ اتَّقَوْا عِندَ رَبِّهِمْ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا وَأَزْوَاجٌ مُّطَهَّرَةٌ وَرِضْوَانٌ مِّنَ اللَّهِ ۗ وَاللَّهُ بَصِيرٌ بِالْعِبَادِ",
+      "nl": "Zeg: \"Zal ik u verkondigen wat beter is dan dat?\" Voor degenen die godsvrezend zijn, zijn bij hun Heer tuinen waardoor rivieren stromen, waarin zij eeuwig verblijven, en reine echtgenotes en de welbehagen van Allah. En Allah is Alziend aangaande de dienaren."
+    },
+    {
+      "n": 16,
+      "ar": "الَّذِينَ يَقُولُونَ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ",
+      "nl": "Die zeggen: \"Onze Heer, wij geloven waarlijk; vergeef ons dan onze zonden en bescherm ons tegen de bestraffing van het Vuur.\""
+    },
+    {
+      "n": 17,
+      "ar": "الصَّابِرِينَ وَالصَّادِقِينَ وَالْقَانِتِينَ وَالْمُنفِقِينَ وَالْمُسْتَغْفِرِينَ بِالْأَسْحَارِ",
+      "nl": "De geduldigen en de oprechten en de volgzamen en de vrijgevigen en degenen die bij het aanbreken van de dageraad om vergiffenis vragen."
+    },
+    {
+      "n": 18,
+      "ar": "شَهِدَ اللَّهُ أَنَّهُ لَا إِلَٰهَ إِلَّا هُوَ وَالْمَلَائِكَةُ وَأُولُو الْعِلْمِ قَائِمًا بِالْقِسْطِ ۚ لَا إِلَٰهَ إِلَّا هُوَ الْعَزِيزُ الْحَكِيمُ",
+      "nl": "Allah getuigt dat er geen god is dan Hij, en de engelen en de mensen van kennis getuigen dit eveneens — staande in rechtvaardigheid. Er is geen god dan Hij, de Almachtige, de Alwijze."
+    },
+    {
+      "n": 19,
+      "ar": "إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ ۗ وَمَا اخْتَلَفَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَّا مِن بَعْدِ مَا جَاءَهُمُ الْعِلْمُ بَغْيًا بَيْنَهُمْ ۗ وَمَن يَكْفُرْ بِآيَاتِ اللَّهِ فَإِنَّ اللَّهَ سَرِيعُ الْحِسَابِ",
+      "nl": "Waarlijk, de godsdienst bij Allah is de Islam. En degenen aan wie het Boek was gegeven, waren het slechts oneens na de kennis die tot hen was gekomen, uit afgunst onder elkaar. En wie de tekenen van Allah verwerpt — waarlijk, Allah is snel in afrekening."
+    },
+    {
+      "n": 20,
+      "ar": "فَإِنْ حَاجُّوكَ فَقُلْ أَسْلَمْتُ وَجْهِيَ لِلَّهِ وَمَنِ اتَّبَعَنِ ۗ وَقُل لِّلَّذِينَ أُوتُوا الْكِتَابَ وَالْأُمِّيِّينَ أَأَسْلَمْتُمْ ۚ فَإِنْ أَسْلَمُوا فَقَدِ اهْتَدَوا ۖ وَّإِن تَوَلَّوْا فَإِنَّمَا عَلَيْكَ الْبَلَاغُ ۗ وَاللَّهُ بَصِيرٌ بِالْعِبَادِ",
+      "nl": "Indien zij met u twisten, zeg dan: \"Ik heb mijn gelaat overgegeven aan Allah, evenals degenen die mij volgen.\" En zeg tot degenen aan wie het Boek is gegeven en tot de ongeletterden: \"Hebt u zich overgegeven?\" Indien zij zich overgeven, dan zijn zij geleid; en indien zij zich afwenden — dan rust op u slechts de verkondiging. En Allah is Alziend aangaande de dienaren."
+    },
+    {
+      "n": 21,
+      "ar": "إِنَّ الَّذِينَ يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ حَقٍّ وَيَقْتُلُونَ الَّذِينَ يَأْمُرُونَ بِالْقِسْطِ مِنَ النَّاسِ فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ",
+      "nl": "Waarlijk, degenen die de tekenen van Allah verwerpen en de profeten wederrechtelijk doden en degenen doden die onder de mensen gerechtigheid gebieden — breng hun de tijding van een pijnlijke bestraffing."
+    },
+    {
+      "n": 22,
+      "ar": "أُولَٰئِكَ الَّذِينَ حَبِطَتْ أَعْمَالُهُمْ فِي الدُّنْيَا وَالْآخِرَةِ وَمَا لَهُم مِّن نَّاصِرِينَ",
+      "nl": "Zij zijn degenen wier daden te niet zijn gegaan in dit leven en in het Hiernamaals; en zij hebben geen helpers."
+    },
+    {
+      "n": 23,
+      "ar": "أَلَمْ تَرَ إِلَى الَّذِينَ أُوتُوا نَصِيبًا مِّنَ الْكِتَابِ يُدْعَوْنَ إِلَىٰ كِتَابِ اللَّهِ لِيَحْكُمَ بَيْنَهُمْ ثُمَّ يَتَوَلَّىٰ فَرِيقٌ مِّنْهُمْ وَهُم مُّعْرِضُونَ",
+      "nl": "Hebt u niet gezien hoe het gaat met degenen aan wie een deel van het Boek is gegeven? Zij worden uitgenodigd naar het Boek van Allah, opdat het tussen hen oordeelt; maar daarna wendt een groep van hen zich af, en zij keren de rug toe."
+    },
+    {
+      "n": 24,
+      "ar": "ذَٰلِكَ بِأَنَّهُمْ قَالُوا لَن تَمَسَّنَا النَّارُ إِلَّا أَيَّامًا مَّعْدُودَاتٍ ۖ وَغَرَّهُمْ فِي دِينِهِم مَّا كَانُوا يَفْتَرُونَ",
+      "nl": "Dat is omdat zij zeggen: \"Het Vuur zal ons slechts een beperkt aantal dagen treffen.\" En zij werden in hun godsdienst misleid door hetgeen zij plachten te verzinnen."
+    },
+    {
+      "n": 25,
+      "ar": "فَكَيْفَ إِذَا جَمَعْنَاهُمْ لِيَوْمٍ لَّا رَيْبَ فِيهِ وَوُفِّيَتْ كُلُّ نَفْسٍ مَّا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ",
+      "nl": "Hoe zal het dan zijn wanneer Wij hen bijeenverzamelen op een Dag waarover geen twijfel bestaat, en aan iedere ziel volledig vergelding wordt gegeven voor hetgeen zij heeft verdiend, en zij geen onrecht wordt aangedaan?"
     },
     {
       "n": 26,
       "ar": "قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ وَتَنزِعُ الْمُلْكَ مِمَّن تَشَاءُ وَتُعِزُّ مَن تَشَاءُ وَتُذِلُّ مَن تَشَاءُ ۖ بِيَدِكَ الْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
-      "nl": "Zeg: 'O Allah, Meester van alle heerschappij, U geeft heerschappij aan wie U wil en U ontneemt heerschappij aan wie U wil. U verheft wie U wil en U vernedert wie U wil. In Uw hand is het goede. Waarlijk, U bent over alle dingen Almachtig.'"
+      "nl": "Zeg: \"O Allah, Heer van de heerschappij, U schenkt de heerschappij aan wie U wilt en U ontneemt de heerschappij aan wie U wilt, en U verheft wie U wilt en U vernedert wie U wilt. In Uw hand is het goede. Waarlijk, U bent over alle dingen Almachtig.\""
+    },
+    {
+      "n": 27,
+      "ar": "تُولِجُ اللَّيْلَ فِي النَّهَارِ وَتُولِجُ النَّهَارَ فِي اللَّيْلِ ۖ وَتُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَتُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ ۖ وَتَرْزُقُ مَن تَشَاءُ بِغَيْرِ حِسَابٍ",
+      "nl": "\"U doet de nacht overvloeien in de dag en U doet de dag overvloeien in de nacht; en U brengt het levende voort uit het dode en U brengt het dode voort uit het levende; en U onderhoudt wie U wilt zonder verrekening.\""
+    },
+    {
+      "n": 28,
+      "ar": "لَّا يَتَّخِذِ الْمُؤْمِنُونَ الْكَافِرِينَ أَوْلِيَاءَ مِن دُونِ الْمُؤْمِنِينَ ۖ وَمَن يَفْعَلْ ذَٰلِكَ فَلَيْسَ مِنَ اللَّهِ فِي شَيْءٍ إِلَّا أَن تَتَّقُوا مِنْهُمْ تُقَاةً ۗ وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ ۗ وَإِلَى اللَّهِ الْمَصِيرُ",
+      "nl": "Laten de gelovigen de ongelovigen niet nemen als beschermers naast de gelovigen; en wie dat doet, heeft niets te verwachten van Allah, behalve wanneer u zich voor hen moet behoeden. En Allah waarschuwt u voor Hemzelf; en tot Allah is de terugkeer."
+    },
+    {
+      "n": 29,
+      "ar": "قُلْ إِن تُخْفُوا مَا فِي صُدُورِكُمْ أَوْ تُبْدُوهُ يَعْلَمْهُ اللَّهُ ۗ وَيَعْلَمُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "nl": "Zeg: \"Of u verbergt wat in uw harten is dan wel openbaart — Allah kent het.\" En Hij weet wat in de hemelen en wat op aarde is. En Allah is over alle dingen Almachtig."
+    },
+    {
+      "n": 30,
+      "ar": "يَوْمَ تَجِدُ كُلُّ نَفْسٍ مَّا عَمِلَتْ مِنْ خَيْرٍ مُّحْضَرًا وَمَا عَمِلَتْ مِن سُوءٍ تَوَدُّ لَوْ أَنَّ بَيْنَهَا وَبَيْنَهُ أَمَدًا بَعِيدًا ۗ وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ ۗ وَاللَّهُ رَءُوفٌ بِالْعِبَادِ",
+      "nl": "Op de Dag dat iedere ziel zal vinden wat zij aan goed heeft verricht, tegenwoordig gesteld; en wat zij aan kwaad heeft verricht — zij zou wensen dat er een grote afstand tussen haar en dat was. En Allah waarschuwt u voor Hemzelf; en Allah is Goedertieren tegenover de dienaren."
+    },
+    {
+      "n": 31,
+      "ar": "قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَاللَّهُ غَفُورٌ رَّحِيمٌ",
+      "nl": "Zeg: \"Indien u Allah liefhebt, volgt u mij dan; Allah zal u liefhebben en uw zonden vergeven.\" En Allah is Vergevingsgezind, de Barmhartige."
+    },
+    {
+      "n": 32,
+      "ar": "قُلْ أَطِيعُوا اللَّهَ وَالرَّسُولَ ۖ فَإِن تَوَلَّوْا فَإِنَّ اللَّهَ لَا يُحِبُّ الْكَافِرِينَ",
+      "nl": "Zeg: \"Gehoorzaam Allah en de Boodschapper.\" Maar indien zij zich afwenden — waarlijk, Allah houdt niet van de ongelovigen."
+    },
+    {
+      "n": 33,
+      "ar": "إِنَّ اللَّهَ اصْطَفَىٰ آدَمَ وَنُوحًا وَآلَ إِبْرَاهِيمَ وَآلَ عِمْرَانَ عَلَى الْعَالَمِينَ",
+      "nl": "Waarlijk, Allah verkoos Adam en Noach en de nakomelingen van Ibrahim en de nakomelingen van Imran boven de werelden,"
+    },
+    {
+      "n": 34,
+      "ar": "ذُرِّيَّةً بَعْضُهَا مِن بَعْضٍ ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ",
+      "nl": "als nakomelingen, voortgekomen uit elkaar. En Allah is Alhorend, Alwetend."
+    },
+    {
+      "n": 35,
+      "ar": "إِذْ قَالَتِ امْرَأَتُ عِمْرَانَ رَبِّ إِنِّي نَذَرْتُ لَكَ مَا فِي بَطْنِي مُحَرَّرًا فَتَقَبَّلْ مِنِّي ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
+      "nl": "Gedenk toen de vrouw van Imran zei: \"Mijn Heer, ik heb U gewijd wat in mijn buik is, geheel vrijgesteld; aanvaard dit dan van mij. Waarlijk, U bent de Alhorende, de Alwetende.\""
+    },
+    {
+      "n": 36,
+      "ar": "فَلَمَّا وَضَعَتْهَا قَالَتْ رَبِّ إِنِّي وَضَعْتُهَا أُنثَىٰ وَاللَّهُ أَعْلَمُ بِمَا وَضَعَتْ وَلَيْسَ الذَّكَرُ كَالْأُنثَىٰ ۖ وَإِنِّي سَمَّيْتُهَا مَرْيَمَ وَإِنِّي أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "nl": "En toen zij haar ter wereld bracht, zei zij: \"Mijn Heer, ik heb een meisje gebaard\" — en Allah wist het beste wat zij gebaard had, en de jongen was niet als het meisje — \"en ik heb haar Maryam genoemd, en ik beveel haar en haar nageslacht aan U ter bescherming tegen de vervloekte Satan.\""
+    },
+    {
+      "n": 37,
+      "ar": "فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٍ وَأَنبَتَهَا نَبَاتًا حَسَنًا وَكَفَّلَهَا زَكَرِيَّا ۖ كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا الْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًا ۖ قَالَ يَا مَرْيَمُ أَنَّىٰ لَكِ هَٰذَا ۖ قَالَتْ هُوَ مِنْ عِندِ اللَّهِ ۖ إِنَّ اللَّهَ يَرْزُقُ مَن يَشَاءُ بِغَيْرِ حِسَابٍ",
+      "nl": "Haar Heer aanvaardde haar met een schone aanvaarding en deed haar op schone wijze opgroeien, en Hij belastte Zakariyya met haar verzorging. Telkens wanneer Zakariyya haar in het heiligdom bezocht, trof hij bij haar voedsel aan. Hij zei: \"O Maryam, vanwaar komt dit voor u?\" Zij zei: \"Dit is van Allah.\" Waarlijk, Allah onderhoudt wie Hij wil zonder verrekening."
+    },
+    {
+      "n": 38,
+      "ar": "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُ ۖ قَالَ رَبِّ هَبْ لِي مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ الدُّعَاءِ",
+      "nl": "Aldaar bad Zakariyya tot zijn Heer; hij zei: \"Mijn Heer, schenk mij uit Uw Tegenwoordigheid een rein nageslacht. Waarlijk, U bent de Verhorer van de gebeden.\""
+    },
+    {
+      "n": 39,
+      "ar": "فَنَادَتْهُ الْمَلَائِكَةُ وَهُوَ قَائِمٌ يُصَلِّي فِي الْمِحْرَابِ أَنَّ اللَّهَ يُبَشِّرُكَ بِيَحْيَىٰ مُصَدِّقًا بِكَلِمَةٍ مِّنَ اللَّهِ وَسَيِّدًا وَحَصُورًا وَنَبِيًّا مِّنَ الصَّالِحِينَ",
+      "nl": "En de engelen riepen hem terwijl hij in het heiligdom stond te bidden: \"Waarlijk, Allah brengt u de blijde tijding van Yahya, die een Woord van Allah zal bevestigen, een leider en kuis, en een profeet uit de rechtvaardigen.\""
+    },
+    {
+      "n": 40,
+      "ar": "قَالَ رَبِّ أَنَّىٰ يَكُونُ لِي غُلَامٌ وَقَدْ بَلَغَنِيَ الْكِبَرُ وَامْرَأَتِي عَاقِرٌ ۖ قَالَ كَذَٰلِكَ اللَّهُ يَفْعَلُ مَا يَشَاءُ",
+      "nl": "Hij zei: \"Mijn Heer, hoe kan ik een zoon hebben terwijl de ouderdom mij heeft bereikt en mijn vrouw onvruchtbaar is?\" Hij zei: \"Zo is het; Allah doet wat Hij wil.\""
+    },
+    {
+      "n": 41,
+      "ar": "قَالَ رَبِّ اجْعَل لِّي آيَةً ۖ قَالَ آيَتُكَ أَلَّا تُكَلِّمَ النَّاسَ ثَلَاثَةَ أَيَّامٍ إِلَّا رَمْزًا ۗ وَاذْكُر رَّبَّكَ كَثِيرًا وَسَبِّحْ بِالْعَشِيِّ وَالْإِبْكَارِ",
+      "nl": "Hij zei: \"Mijn Heer, stel mij een teken.\" Hij zei: \"Uw teken is dat u drie dagen lang niet met de mensen kunt spreken, behalve door gebaren. En gedenk uw Heer veelvuldig en verheerlijk Hem des avonds en des morgens.\""
+    },
+    {
+      "n": 42,
+      "ar": "وَإِذْ قَالَتِ الْمَلَائِكَةُ يَا مَرْيَمُ إِنَّ اللَّهَ اصْطَفَاكِ وَطَهَّرَكِ وَاصْطَفَاكِ عَلَىٰ نِسَاءِ الْعَالَمِينَ",
+      "nl": "En gedenk toen de engelen zeiden: \"O Maryam, waarlijk, Allah heeft u uitverkoren en gereinigd en u boven de vrouwen der werelden uitverkoren.\""
+    },
+    {
+      "n": 43,
+      "ar": "يَا مَرْيَمُ اقْنُتِي لِرَبِّكِ وَاسْجُدِي وَارْكَعِي مَعَ الرَّاكِعِينَ",
+      "nl": "\"O Maryam, wees uw Heer gehoorzaam en werp u neer en kniel samen met de knielers.\""
+    },
+    {
+      "n": 44,
+      "ar": "ذَٰلِكَ مِنْ أَنبَاءِ الْغَيْبِ نُوحِيهِ إِلَيْكَ ۚ وَمَا كُنتَ لَدَيْهِمْ إِذْ يُلْقُونَ أَقْلَامَهُمْ أَيُّهُمْ يَكْفُلُ مَرْيَمَ وَمَا كُنتَ لَدَيْهِمْ إِذْ يَخْتَصِمُونَ",
+      "nl": "Dit behoort tot de berichten van het verborgene die Wij u openbaren. En u was niet bij hen toen zij hun pennen wierpen om te loten wie Maryam zou verzorgen, en u was niet bij hen toen zij twistten."
+    },
+    {
+      "n": 45,
+      "ar": "إِذْ قَالَتِ الْمَلَائِكَةُ يَا مَرْيَمُ إِنَّ اللَّهَ يُبَشِّرُكِ بِكَلِمَةٍ مِّنْهُ اسْمُهُ الْمَسِيحُ عِيسَى ابْنُ مَرْيَمَ وَجِيهًا فِي الدُّنْيَا وَالْآخِرَةِ وَمِنَ الْمُقَرَّبِينَ",
+      "nl": "Gedenk toen de engelen zeiden: \"O Maryam, waarlijk, Allah brengt u de blijde tijding van een Woord van Hem — zijn naam is de Messias, Isa, de zoon van Maryam — geëerd in dit leven en in het Hiernamaals, en behorend tot de naasten.\""
+    },
+    {
+      "n": 46,
+      "ar": "وَيُكَلِّمُ النَّاسَ فِي الْمَهْدِ وَكَهْلًا وَمِنَ الصَّالِحِينَ",
+      "nl": "\"En hij zal met de mensen spreken in de wieg en als volwassene, en hij zal behoren tot de rechtvaardigen.\""
+    },
+    {
+      "n": 47,
+      "ar": "قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِي وَلَدٌ وَلَمْ يَمْسَسْنِي بَشَرٌ ۖ قَالَ كَذَٰلِكِ اللَّهُ يَخْلُقُ مَا يَشَاءُ ۚ إِذَا قَضَىٰ أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُن فَيَكُونُ",
+      "nl": "Zij zei: \"Mijn Heer, hoe kan ik een kind hebben terwijl geen mens mij heeft aangeraakt?\" Hij zei: \"Zo is het; Allah schept wat Hij wil. Wanneer Hij een zaak besluit, zegt Hij slechts: 'Wees!' en het is.\""
+    },
+    {
+      "n": 48,
+      "ar": "وَيُعَلِّمُهُ الْكِتَابَ وَالْحِكْمَةَ وَالتَّوْرَاةَ وَالْإِنجِيلَ",
+      "nl": "\"En Hij zal hem het Boek en de wijsheid en de Thora en het Evangelie leren,\""
+    },
+    {
+      "n": 49,
+      "ar": "وَرَسُولًا إِلَىٰ بَنِي إِسْرَائِيلَ أَنِّي قَدْ جِئْتُكُم بِآيَةٍ مِّن رَّبِّكُمْ ۖ أَنِّي أَخْلُقُ لَكُم مِّنَ الطِّينِ كَهَيْئَةِ الطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًا بِإِذْنِ اللَّهِ ۖ وَأُبْرِئُ الْأَكْمَهَ وَالْأَبْرَصَ وَأُحْيِي الْمَوْتَىٰ بِإِذْنِ اللَّهِ ۖ وَأُنَبِّئُكُم بِمَا تَأْكُلُونَ وَمَا تَدَّخِرُونَ فِي بُيُوتِكُمْ ۚ إِنَّ فِي ذَٰلِكَ لَآيَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "nl": "\"en als boodschapper tot de Kinderen van Israël: 'Ik ben tot u gekomen met een teken van uw Heer: ik maak voor u uit klei iets in de gedaante van een vogel, dan blaas ik daarin en het wordt een vogel met verlof van Allah. En ik genees de blindgeborene en de melaatse en ik wek de doden met verlof van Allah. En ik vertel u wat u eet en wat u in uw huizen opslaat. Daarin is waarlijk een teken voor u, indien u gelovigen bent.'\""
+    },
+    {
+      "n": 50,
+      "ar": "وَمُصَدِّقًا لِّمَا بَيْنَ يَدَيَّ مِنَ التَّوْرَاةِ وَلِأُحِلَّ لَكُم بَعْضَ الَّذِي حُرِّمَ عَلَيْكُمْ ۚ وَجِئْتُكُم بِآيَةٍ مِّن رَّبِّكُمْ فَاتَّقُوا اللَّهَ وَأَطِيعُونِ",
+      "nl": "\"En ter bevestiging van de Thora die vóór mij was, en opdat ik voor u toegestaan maak een deel van hetgeen u verboden was. En ik ben tot u gekomen met een teken van uw Heer; vreest dus Allah en gehoorzaamt mij.\""
+    },
+    {
+      "n": 51,
+      "ar": "إِنَّ اللَّهَ رَبِّي وَرَبُّكُمْ فَاعْبُدُوهُ ۗ هَٰذَا صِرَاطٌ مُّسْتَقِيمٌ",
+      "nl": "Voorwaar, Allah is mijn Heer en uw Heer. Aanbidt Hem dus. Dit is het rechte pad."
+    },
+    {
+      "n": 52,
+      "ar": "فَلَمَّا أَحَسَّ عِيسَىٰ مِنْهُمُ الْكُفْرَ قَالَ مَنْ أَنصَارِي إِلَى اللَّهِ ۖ قَالَ الْحَوَارِيُّونَ نَحْنُ أَنصَارُ اللَّهِ آمَنَّا بِاللَّهِ وَاشْهَدْ بِأَنَّا مُسْلِمُونَ",
+      "nl": "Toen Isa bij hen het ongeloof bemerkte, zei hij: 'Wie zijn mijn helpers op de weg naar Allah?' De apostelen zeiden: 'Wij zijn de helpers van Allah. Wij geloven in Allah, en getuig dat wij moslims zijn.'"
+    },
+    {
+      "n": 53,
+      "ar": "رَبَّنَا آمَنَّا بِمَا أَنزَلْتَ وَاتَّبَعْنَا الرَّسُولَ فَاكْتُبْنَا مَعَ الشَّاهِدِينَ",
+      "nl": "'Onze Heer, wij geloven in wat U heeft neergezonden, en wij volgen de Boodschapper. Schrijf ons dan op bij de getuigen.'"
+    },
+    {
+      "n": 54,
+      "ar": "وَمَكَرُوا وَمَكَرَ اللَّهُ ۖ وَاللَّهُ خَيْرُ الْمَاكِرِينَ",
+      "nl": "En zij smedden een complot, en Allah beschikte Zijn plan. En Allah is de Beste der plannenmakers."
+    },
+    {
+      "n": 55,
+      "ar": "إِذْ قَالَ اللَّهُ يَا عِيسَىٰ إِنِّي مُتَوَفِّيكَ وَرَافِعُكَ إِلَيَّ وَمُطَهِّرُكَ مِنَ الَّذِينَ كَفَرُوا وَجَاعِلُ الَّذِينَ اتَّبَعُوكَ فَوْقَ الَّذِينَ كَفَرُوا إِلَىٰ يَوْمِ الْقِيَامَةِ ۖ ثُمَّ إِلَيَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+      "nl": "Toen Allah zei: 'O Isa, Ik zal u tot Mij nemen en u tot Mij verheffen, en u zuiveren van degenen die ongelovig zijn, en degenen die u volgen stellen boven degenen die ongelovig zijn tot de Dag der Opstanding. Daarna is uw terugkeer tot Mij, en Ik zal oordelen tussen u over hetgeen waarover u van mening verschilde.'"
+    },
+    {
+      "n": 56,
+      "ar": "فَأَمَّا الَّذِينَ كَفَرُوا فَأُعَذِّبُهُمْ عَذَابًا شَدِيدًا فِي الدُّنْيَا وَالْآخِرَةِ وَمَا لَهُم مِّن نَّاصِرِينَ",
+      "nl": "Wat betreft degenen die ongelovig zijn — Ik zal hen zwaar bestraffen in het wereldse leven en in het Hiernamaals, en voor hen zijn er geen helpers."
+    },
+    {
+      "n": 57,
+      "ar": "وَأَمَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ فَيُوَفِّيهِمْ أُجُورَهُمْ ۗ وَاللَّهُ لَا يُحِبُّ الظَّالِمِينَ",
+      "nl": "En wat betreft degenen die geloven en goede daden verrichten — Hij zal hun loon voor hen volledig vergelden. Allah houdt niet van de onrechtvaardigen."
+    },
+    {
+      "n": 58,
+      "ar": "ذَٰلِكَ نَتْلُوهُ عَلَيْكَ مِنَ الْآيَاتِ وَالذِّكْرِ الْحَكِيمِ",
+      "nl": "Dit is wat Wij u voorzeggen van de tekenen en de Wijze Vermaning."
+    },
+    {
+      "n": 59,
+      "ar": "إِنَّ مَثَلَ عِيسَىٰ عِندَ اللَّهِ كَمَثَلِ آدَمَ ۖ خَلَقَهُ مِن تُرَابٍ ثُمَّ قَالَ لَهُ كُن فَيَكُونُ",
+      "nl": "Voorwaar, de gelijkenis van Isa bij Allah is als de gelijkenis van Adam. Hij schiep hem uit stof, en zei vervolgens tot hem: 'Wees!' — en hij was."
+    },
+    {
+      "n": 60,
+      "ar": "الْحَقُّ مِن رَّبِّكَ فَلَا تَكُن مِّنَ الْمُمْتَرِينَ",
+      "nl": "De Waarheid is van uw Heer. Wees dan niet van de twijfelaars."
+    },
+    {
+      "n": 61,
+      "ar": "فَمَنْ حَاجَّكَ فِيهِ مِن بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ فَقُلْ تَعَالَوْا نَدْعُ أَبْنَاءَنَا وَأَبْنَاءَكُمْ وَنِسَاءَنَا وَنِسَاءَكُمْ وَأَنفُسَنَا وَأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَتَ اللَّهِ عَلَى الْكَاذِبِينَ",
+      "nl": "Wie u dan ook hierover betwist nadat de kennis tot u is gekomen, zeg: 'Komt, laat ons onze zonen en uw zonen, onze vrouwen en uw vrouwen, onszelf en uzelf bijeenroepen, en dan smeken wij vurig en leggen wij de vloek van Allah op de leugenaars.'"
+    },
+    {
+      "n": 62,
+      "ar": "إِنَّ هَٰذَا لَهُوَ الْقَصَصُ الْحَقُّ ۚ وَمَا مِنْ إِلَٰهٍ إِلَّا اللَّهُ ۚ وَإِنَّ اللَّهَ لَهُوَ الْعَزِيزُ الْحَكِيمُ",
+      "nl": "Voorwaar, dit is zeker het ware verhaal. En er is geen god dan Allah. En Allah is zeker de Almachtige, de Alwijze."
+    },
+    {
+      "n": 63,
+      "ar": "فَإِن تَوَلَّوْا فَإِنَّ اللَّهَ عَلِيمٌ بِالْمُفْسِدِينَ",
+      "nl": "Als zij zich dan afwenden — voorwaar, Allah heeft weet van de verderfzaaiers."
+    },
+    {
+      "n": 64,
+      "ar": "قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَىٰ كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا اللَّهَ وَلَا نُشْرِكَ بِهِ شَيْئًا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِّن دُونِ اللَّهِ ۚ فَإِن تَوَلَّوْا فَقُولُوا اشْهَدُوا بِأَنَّا مُسْلِمُونَ",
+      "nl": "Zeg: 'O Lieden van het Boek, komt tot een gemeenschappelijk woord tussen ons en u: dat wij niemand aanbidden behalve Allah, en niets met Hem associëren, en dat wij elkander niet als heren nemen naast Allah.' Als zij zich dan afwenden, zegt: 'Getuigt dat wij moslims zijn.'"
+    },
+    {
+      "n": 65,
+      "ar": "يَا أَهْلَ الْكِتَابِ لِمَ تُحَاجُّونَ فِي إِبْرَاهِيمَ وَمَا أُنزِلَتِ التَّوْرَاةُ وَالْإِنجِيلُ إِلَّا مِن بَعْدِهِ ۚ أَفَلَا تَعْقِلُونَ",
+      "nl": "O Lieden van het Boek, waarom betwist u over Ibrahim, terwijl de Tora en het Evangelie toch niet zijn neergezonden dan na hem? Begrijpt u dan niet?"
+    },
+    {
+      "n": 66,
+      "ar": "هَا أَنتُمْ هَٰؤُلَاءِ حَاجَجْتُمْ فِيمَا لَكُم بِهِ عِلْمٌ فَلِمَ تُحَاجُّونَ فِيمَا لَيْسَ لَكُم بِهِ عِلْمٌ ۚ وَاللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ",
+      "nl": "Zie, u betwistte over hetgeen u kennis van had — maar waarom betwist u dan over hetgeen u geen kennis van heeft? Allah weet, en u weet niet."
+    },
+    {
+      "n": 67,
+      "ar": "مَا كَانَ إِبْرَاهِيمُ يَهُودِيًّا وَلَا نَصْرَانِيًّا وَلَٰكِن كَانَ حَنِيفًا مُّسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+      "nl": "Ibrahim was noch jood noch christen, maar hij was een oprecht moslim, en hij behoorde niet tot de veelgodenaanbidders."
+    },
+    {
+      "n": 68,
+      "ar": "إِنَّ أَوْلَى النَّاسِ بِإِبْرَاهِيمَ لَلَّذِينَ اتَّبَعُوهُ وَهَٰذَا النَّبِيُّ وَالَّذِينَ آمَنُوا ۗ وَاللَّهُ وَلِيُّ الْمُؤْمِنِينَ",
+      "nl": "Voorwaar, de mensen die het meeste recht hebben op Ibrahim zijn degenen die hem volgden, en deze Profeet en degenen die geloven. En Allah is de Beschermheer van de gelovigen."
+    },
+    {
+      "n": 69,
+      "ar": "وَدَّت طَّائِفَةٌ مِّنْ أَهْلِ الْكِتَابِ لَوْ يُضِلُّونَكُمْ وَمَا يُضِلُّونَ إِلَّا أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+      "nl": "Een groep van de Lieden van het Boek wenst u te misleiden. Maar zij misleiden slechts zichzelf, zonder het te beseffen."
+    },
+    {
+      "n": 70,
+      "ar": "يَا أَهْلَ الْكِتَابِ لِمَ تَكْفُرُونَ بِآيَاتِ اللَّهِ وَأَنتُمْ تَشْهَدُونَ",
+      "nl": "O Lieden van het Boek, waarom verwerpt u de tekenen van Allah, terwijl u getuige bent?"
+    },
+    {
+      "n": 71,
+      "ar": "يَا أَهْلَ الْكِتَابِ لِمَ تَلْبِسُونَ الْحَقَّ بِالْبَاطِلِ وَتَكْتُمُونَ الْحَقَّ وَأَنتُمْ تَعْلَمُونَ",
+      "nl": "O Lieden van het Boek, waarom vermengt u de Waarheid met valsheid en verbergt u de Waarheid, terwijl u weet?"
+    },
+    {
+      "n": 72,
+      "ar": "وَقَالَت طَّائِفَةٌ مِّنْ أَهْلِ الْكِتَابِ آمِنُوا بِالَّذِي أُنزِلَ عَلَى الَّذِينَ آمَنُوا وَجْهَ النَّهَارِ وَاكْفُرُوا آخِرَهُ لَعَلَّهُمْ يَرْجِعُونَ",
+      "nl": "En een groep van de Lieden van het Boek zei: 'Gelooft aan het begin van de dag in hetgeen is neergezonden op de gelovigen, en verwerpt het aan het einde ervan — opdat zij wellicht terugkeren.'"
+    },
+    {
+      "n": 73,
+      "ar": "وَلَا تُؤْمِنُوا إِلَّا لِمَن تَبِعَ دِينَكُمْ ۗ قُلْ إِنَّ الْهُدَىٰ هُدَى اللَّهِ أَن يُؤْتَىٰ أَحَدٌ مِّثْلَ مَا أُوتِيتُمْ أَوْ يُحَاجُّوكُمْ عِندَ رَبِّكُمْ ۗ قُلْ إِنَّ الْفَضْلَ بِيَدِ اللَّهِ يُؤْتِيهِ مَن يَشَاءُ ۗ وَاللَّهُ وَاسِعٌ عَلِيمٌ",
+      "nl": "'En vertrouwt niemand dan wie uw godsdienst volgt.' Zeg: 'Voorwaar, de leiding is de leiding van Allah — dat aan iemand gegeven wordt wat u gegeven is, of dat zij u betwisten bij uw Heer.' Zeg: 'Voorwaar, de gunst is in de Hand van Allah; Hij geeft haar aan wie Hij wil. En Allah is Alomvattend, Alwetend.'"
+    },
+    {
+      "n": 74,
+      "ar": "يَخْتَصُّ بِرَحْمَتِهِ مَن يَشَاءُ ۗ وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ",
+      "nl": "Hij begunstigt met Zijn barmhartigheid wie Hij wil. En Allah is de Bezitter van de geweldige gunst."
+    },
+    {
+      "n": 75,
+      "ar": "وَمِنْ أَهْلِ الْكِتَابِ مَنْ إِن تَأْمَنْهُ بِقِنطَارٍ يُؤَدِّهِ إِلَيْكَ وَمِنْهُم مَّنْ إِن تَأْمَنْهُ بِدِينَارٍ لَّا يُؤَدِّهِ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَائِمًا ۗ ذَٰلِكَ بِأَنَّهُمْ قَالُوا لَيْسَ عَلَيْنَا فِي الْأُمِّيِّينَ سَبِيلٌ وَيَقُولُونَ عَلَى اللَّهِ الْكَذِبَ وَهُمْ يَعْلَمُونَ",
+      "nl": "En onder de Lieden van het Boek zijn er die, als u hem een grote schat toevertrouwt, hij die aan u teruggeeft. En onder hen zijn er die, als u hem een dinar toevertrouwt, hij die niet aan u teruggeeft tenzij u hem er voortdurend op aanspreekt. Dat is omdat zij zeggen: 'Wij hebben geen verplichting jegens de analfabeten.' En zij spreken leugens over Allah, terwijl zij weten."
+    },
+    {
+      "n": 76,
+      "ar": "بَلَىٰ مَنْ أَوْفَىٰ بِعَهْدِهِ وَاتَّقَىٰ فَإِنَّ اللَّهَ يُحِبُّ الْمُتَّقِينَ",
+      "nl": "Jazeker, wie zijn belofte nakomt en godvrezend is — voorwaar, Allah houdt van de godvrezenden."
+    },
+    {
+      "n": 77,
+      "ar": "إِنَّ الَّذِينَ يَشْتَرُونَ بِعَهْدِ اللَّهِ وَأَيْمَانِهِمْ ثَمَنًا قَلِيلًا أُولَٰئِكَ لَا خَلَاقَ لَهُمْ فِي الْآخِرَةِ وَلَا يُكَلِّمُهُمُ اللَّهُ وَلَا يَنظُرُ إِلَيْهِمْ يَوْمَ الْقِيَامَةِ وَلَا يُزَكِّيهِمْ وَلَهُمْ عَذَابٌ أَلِيمٌ",
+      "nl": "Voorwaar, degenen die het verbond met Allah en hun eden verkopen voor een geringe prijs — voor hen is er geen aandeel in het Hiernamaals. Allah zal niet tot hen spreken, noch naar hen opzien op de Dag der Opstanding, noch hen zuiveren. En voor hen is er een pijnlijke bestraffing."
+    },
+    {
+      "n": 78,
+      "ar": "وَإِنَّ مِنْهُمْ لَفَرِيقًا يَلْوُونَ أَلْسِنَتَهُم بِالْكِتَابِ لِتَحْسَبُوهُ مِنَ الْكِتَابِ وَمَا هُوَ مِنَ الْكِتَابِ وَيَقُولُونَ هُوَ مِنْ عِندِ اللَّهِ وَمَا هُوَ مِنْ عِندِ اللَّهِ وَيَقُولُونَ عَلَى اللَّهِ الْكَذِبَ وَهُمْ يَعْلَمُونَ",
+      "nl": "En voorwaar, er is onder hen een groep die hun tongen verdraaien met het Boek, zodat u het tot het Boek rekent, terwijl het niet tot het Boek behoort. En zij zeggen: 'Het is van Allah,' terwijl het niet van Allah is. En zij spreken leugens over Allah, terwijl zij weten."
+    },
+    {
+      "n": 79,
+      "ar": "مَا كَانَ لِبَشَرٍ أَن يُؤْتِيَهُ اللَّهُ الْكِتَابَ وَالْحُكْمَ وَالنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا عِبَادًا لِّي مِن دُونِ اللَّهِ وَلَٰكِن كُونُوا رَبَّانِيِّينَ بِمَا كُنتُمْ تُعَلِّمُونَ الْكِتَابَ وَبِمَا كُنتُمْ تَدْرُسُونَ",
+      "nl": "Het past geen mens aan wie Allah het Boek, het oordeel en de profeetschap heeft geschonken, dat hij dan tot de mensen zegt: 'Aanbidt mij naast Allah,' maar veeleer: 'Weest godgeleerde dienaren, omdat u het Boek onderwijst en omdat u het bestudeert.'"
+    },
+    {
+      "n": 80,
+      "ar": "وَلَا يَأْمُرَكُمْ أَن تَتَّخِذُوا الْمَلَائِكَةَ وَالنَّبِيِّينَ أَرْبَابًا ۗ أَيَأْمُرُكُم بِالْكُفْرِ بَعْدَ إِذْ أَنتُم مُّسْلِمُونَ",
+      "nl": "En hij zou u niet bevelen de engelen en de profeten als heren te nemen. Zou hij u bevelen tot ongeloof, nadat u moslims bent geworden?"
+    },
+    {
+      "n": 81,
+      "ar": "وَإِذْ أَخَذَ اللَّهُ مِيثَاقَ النَّبِيِّينَ لَمَا آتَيْتُكُم مِّن كِتَابٍ وَحِكْمَةٍ ثُمَّ جَاءَكُمْ رَسُولٌ مُّصَدِّقٌ لِّمَا مَعَكُمْ لَتُؤْمِنُنَّ بِهِ وَلَتَنصُرُنَّهُ ۚ قَالَ أَأَقْرَرْتُمْ وَأَخَذْتُمْ عَلَىٰ ذَٰلِكُمْ إِصْرِي ۖ قَالُوا أَقْرَرْنَا ۚ قَالَ فَاشْهَدُوا وَأَنَا مَعَكُم مِّنَ الشَّاهِدِينَ",
+      "nl": "En toen Allah het verbond nam met de profeten: 'Voor hetgeen Ik u van Boek en Wijsheid heb gegeven — als daarna een Boodschapper tot u komt die bevestigt wat bij u is, gelooft dan zeker in hem en helpt hem.' Hij zei: 'Stemt u daarmee in en aanvaardt u op die basis Mijn verbintenis?' Zij zeiden: 'Wij stemmen in.' Hij zei: 'Getuigt dan, en Ik ben met u van de getuigen.'"
+    },
+    {
+      "n": 82,
+      "ar": "فَمَن تَوَلَّىٰ بَعْدَ ذَٰلِكَ فَأُولَٰئِكَ هُمُ الْفَاسِقُونَ",
+      "nl": "Wie zich dan daarna afwendt — zij zijn de verdorvenen."
+    },
+    {
+      "n": 83,
+      "ar": "أَفَغَيْرَ دِينِ اللَّهِ يَبْغُونَ وَلَهُ أَسْلَمَ مَن فِي السَّمَاوَاتِ وَالْأَرْضِ طَوْعًا وَكَرْهًا وَإِلَيْهِ يُرْجَعُونَ",
+      "nl": "Zoeken zij dan een andere godsdienst dan die van Allah, terwijl al wie in de hemelen en op de aarde is — gewillig of onwillig — zich aan Hem overgeeft, en tot Hem worden zij teruggebracht?"
+    },
+    {
+      "n": 84,
+      "ar": "قُلْ آمَنَّا بِاللَّهِ وَمَا أُنزِلَ عَلَيْنَا وَمَا أُنزِلَ عَلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَمَا أُوتِيَ مُوسَىٰ وَعِيسَىٰ وَالنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُ مُسْلِمُونَ",
+      "nl": "Zeg: 'Wij geloven in Allah en in wat aan ons is neergezonden, en in wat is neergezonden aan Ibrahim, Isma'il, Ishaq, Ya'qub en de stammen, en in wat aan Musa en Isa is gegeven en aan de profeten van hun Heer. Wij maken geen onderscheid tussen een van hen, en wij geven ons aan Hem over.'"
+    },
+    {
+      "n": 85,
+      "ar": "وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِي الْآخِرَةِ مِنَ الْخَاسِرِينَ",
+      "nl": "En wie een andere godsdienst zoekt dan de Islam — het zal van hem niet aanvaard worden, en in het Hiernamaals behoort hij tot de verliezers."
+    },
+    {
+      "n": 86,
+      "ar": "كَيْفَ يَهْدِي اللَّهُ قَوْمًا كَفَرُوا بَعْدَ إِيمَانِهِمْ وَشَهِدُوا أَنَّ الرَّسُولَ حَقٌّ وَجَاءَهُمُ الْبَيِّنَاتُ ۚ وَاللَّهُ لَا يَهْدِي الْقَوْمَ الظَّالِمِينَ",
+      "nl": "Hoe zou Allah een volk leiden dat na hun geloof ongelovig werd, nadat zij getuigden dat de Boodschapper de Waarheid is en nadat de duidelijke bewijzen tot hen waren gekomen? Allah leidt het onrechtvaardige volk niet."
+    },
+    {
+      "n": 87,
+      "ar": "أُولَٰئِكَ جَزَاؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+      "nl": "Hun vergelding is dat over hen de vloek van Allah, de engelen en alle mensen rust."
+    },
+    {
+      "n": 88,
+      "ar": "خَالِدِينَ فِيهَا لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنظَرُونَ",
+      "nl": "Zij verblijven daarin voor eeuwig. De bestraffing zal voor hen niet verlicht worden, en hun wordt geen uitstel gegeven."
+    },
+    {
+      "n": 89,
+      "ar": "إِلَّا الَّذِينَ تَابُوا مِن بَعْدِ ذَٰلِكَ وَأَصْلَحُوا فَإِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ",
+      "nl": "Behalve degenen die daarna berouw tonen en zichzelf verbeteren — Allah is immers Vergevingsgezind, Barmhartig."
+    },
+    {
+      "n": 90,
+      "ar": "إِنَّ الَّذِينَ كَفَرُوا بَعْدَ إِيمَانِهِمْ ثُمَّ ازْدَادُوا كُفْرًا لَّن تُقْبَلَ تَوْبَتُهُمْ وَأُولَٰئِكَ هُمُ الضَّالُّونَ",
+      "nl": "Voorwaar, degenen die ongelovig worden na hun geloof en vervolgens toenemen in ongeloof — hun berouw zal nimmer aanvaard worden. Zij zijn de dwalenden."
+    },
+    {
+      "n": 91,
+      "ar": "إِنَّ الَّذِينَ كَفَرُوا وَمَاتُوا وَهُمْ كُفَّارٌ فَلَن يُقْبَلَ مِنْ أَحَدِهِمْ مِّلْءُ الْأَرْضِ ذَهَبًا وَلَوِ افْتَدَىٰ بِهِ ۗ أُولَٰئِكَ لَهُمْ عَذَابٌ أَلِيمٌ وَمَا لَهُم مِّن نَّاصِرِينَ",
+      "nl": "Voorwaar, degenen die ongelovig zijn en sterven als ongelovigen — van hen zal zelfs de aarde vol goud als losgeld nooit aanvaard worden. Voor hen is er een pijnlijke bestraffing, en voor hen zijn er geen helpers."
+    },
+    {
+      "n": 92,
+      "ar": "لَن تَنَالُوا الْبِرَّ حَتَّىٰ تُنفِقُوا مِمَّا تُحِبُّونَ ۚ وَمَا تُنفِقُوا مِن شَيْءٍ فَإِنَّ اللَّهَ بِهِ عَلِيمٌ",
+      "nl": "U zult de ware vroomheid niet bereiken totdat u geeft van datgene waarvan u houdt. En wat u ook geeft — Allah heeft er weet van."
+    },
+    {
+      "n": 93,
+      "ar": "كُلُّ الطَّعَامِ كَانَ حِلًّا لِّبَنِي إِسْرَائِيلَ إِلَّا مَا حَرَّمَ إِسْرَائِيلُ عَلَىٰ نَفْسِهِ مِن قَبْلِ أَن تُنَزَّلَ التَّوْرَاةُ ۗ قُلْ فَأْتُوا بِالتَّوْرَاةِ فَاتْلُوهَا إِن كُنتُمْ صَادِقِينَ",
+      "nl": "Al het voedsel was toegestaan voor de Kinderen van Isra'il, behalve wat Isra'il zichzelf verbood vóór de openbaring van de Tora. Zeg: 'Brengt de Tora en leest die voor, als u de waarheid spreekt.'"
+    },
+    {
+      "n": 94,
+      "ar": "فَمَنِ افْتَرَىٰ عَلَى اللَّهِ الْكَذِبَ مِن بَعْدِ ذَٰلِكَ فَأُولَٰئِكَ هُمُ الظَّالِمُونَ",
+      "nl": "Wie daarna nog leugens over Allah verzint — zij zijn de onrechtvaardigen."
+    },
+    {
+      "n": 95,
+      "ar": "قُلْ صَدَقَ اللَّهُ ۗ فَاتَّبِعُوا مِلَّةَ إِبْرَاهِيمَ حَنِيفًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+      "nl": "Zeg: 'Allah heeft de Waarheid gesproken. Volgt dan de godsdienst van Ibrahim, de oprechte, want hij behoorde niet tot de veelgodenaanbidders.'"
+    },
+    {
+      "n": 96,
+      "ar": "إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكًا وَهُدًى لِّلْعَالَمِينَ",
+      "nl": "Voorwaar, het eerste huis dat voor de mensen is opgericht is zeker dat in Bakka — een zegen en leiding voor alle werelden."
+    },
+    {
+      "n": 97,
+      "ar": "فِيهِ آيَاتٌ بَيِّنَاتٌ مَّقَامُ إِبْرَاهِيمَ ۖ وَمَن دَخَلَهُ كَانَ آمِنًا ۗ وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا ۚ وَمَن كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ عَنِ الْعَالَمِينَ",
+      "nl": "Daarin zijn duidelijke tekenen: de Standplaats van Ibrahim. Wie het betreedt, is veilig. En Allah heeft van de mensen de bedevaart naar dit Huis verplicht gesteld voor wie daartoe de mogelijkheid heeft. En wie ongelovig is — Allah heeft alle werelden niet nodig."
+    },
+    {
+      "n": 98,
+      "ar": "قُلْ يَا أَهْلَ الْكِتَابِ لِمَ تَكْفُرُونَ بِآيَاتِ اللَّهِ وَاللَّهُ شَهِيدٌ عَلَىٰ مَا تَعْمَلُونَ",
+      "nl": "Zeg: 'O Lieden van het Boek, waarom verwerpt u de tekenen van Allah, terwijl Allah getuige is van wat u doet?'"
+    },
+    {
+      "n": 99,
+      "ar": "قُلْ يَا أَهْلَ الْكِتَابِ لِمَ تَصُدُّونَ عَن سَبِيلِ اللَّهِ مَنْ آمَنَ تَبْغُونَهَا عِوَجًا وَأَنتُمْ شُهَدَاءُ ۗ وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ",
+      "nl": "Zeg: 'O Lieden van het Boek, waarom weerhoudt u degenen die geloven van de weg van Allah en zoekt u die te verdraaien, terwijl u getuigen bent? En Allah is niet onachtzaam omtrent wat u doet.'"
+    },
+    {
+      "n": 100,
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِن تُطِيعُوا فَرِيقًا مِّنَ الَّذِينَ أُوتُوا الْكِتَابَ يَرُدُّوكُمْ بَعْدَ إِيمَانِكُمْ كَافِرِينَ",
+      "nl": "O jullie die geloven, als jullie een groep gehoorzamen van degenen die het Boek hebben gegeven, zullen zij jullie na jullie geloof terugvoeren naar het ongeloof."
+    },
+    {
+      "n": 101,
+      "ar": "وَكَيْفَ تَكْفُرُونَ وَأَنتُمْ تُتْلَىٰ عَلَيْكُمْ آيَاتُ اللَّهِ وَفِيكُمْ رَسُولُهُ ۗ وَمَن يَعْتَصِم بِاللَّهِ فَقَدْ هُدِيَ إِلَىٰ صِرَاطٍ مُّسْتَقِيمٍ",
+      "nl": "En hoe zoudt gij ongelovig worden, terwijl u de tekenen van Allah worden voorgelezen en Zijn Boodschapper onder u is? En wie zich vastklamt aan Allah, die is geleid naar een rechte weg."
+    },
+    {
+      "n": 102,
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ",
+      "nl": "O gij die gelooft! Vreest Allah zoals het Hem betaamt te vrezen, en sterft niet anders dan als moslims."
+    },
+    {
+      "n": 103,
+      "ar": "وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ۚ وَاذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَاءً فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِ إِخْوَانًا ۚ وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍ مِّنَ النَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ اللَّهُ لَكُمْ آيَاتِهِ لَعَلَّكُمْ تَهْتَدُونَ",
+      "nl": "En houd u allen vast aan het touw van Allah en verdeelt u niet. En gedenkt de gunst van Allah jegens u, toen gij vijanden waart en Hij uw harten verenigde, zodat gij door Zijn gunst broeders werd. En gij waart aan de rand van een put van het Vuur, en Hij redde u daaruit. Zo maakt Allah Zijn tekenen voor u duidelijk, opdat gij geleid moogt worden."
+    },
+    {
+      "n": 104,
+      "ar": "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ وَيَأْمُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنكَرِ ۚ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ",
+      "nl": "En laat er uit uw midden een gemeenschap zijn die uitnodigt tot het goede, die het behoorlijke gebiedt en het verwerpelijke verbiedt. En zij zijn degenen die zullen slagen."
+    },
+    {
+      "n": 105,
+      "ar": "وَلَا تَكُونُوا كَالَّذِينَ تَفَرَّقُوا وَاخْتَلَفُوا مِن بَعْدِ مَا جَاءَهُمُ الْبَيِّنَاتُ ۚ وَأُولَٰئِكَ لَهُمْ عَذَابٌ عَظِيمٌ",
+      "nl": "En weest niet als degenen die uiteengingen en van mening verschilden nadat de duidelijke bewijzen tot hen gekomen waren. Voor hen is een geweldige bestraffing."
+    },
+    {
+      "n": 106,
+      "ar": "يَوْمَ تَبْيَضُّ وُجُوهٌ وَتَسْوَدُّ وُجُوهٌ ۚ فَأَمَّا الَّذِينَ اسْوَدَّتْ وُجُوهُهُمْ أَكَفَرْتُم بَعْدَ إِيمَانِكُمْ فَذُوقُوا الْعَذَابَ بِمَا كُنتُمْ تَكْفُرُونَ",
+      "nl": "Op de Dag waarop sommige gezichten wit zullen worden en andere gezichten zwart zullen worden. Wat betreft degenen wier gezichten zwart zijn geworden: 'Hebt gij ongelovig geworden na uw geloof? Proeft dan de bestraffing wegens wat gij placht te verwerpen.'"
+    },
+    {
+      "n": 107,
+      "ar": "وَأَمَّا الَّذِينَ ابْيَضَّتْ وُجُوهُهُمْ فَفِي رَحْمَةِ اللَّهِ ۖ هُمْ فِيهَا خَالِدُونَ",
+      "nl": "En wat betreft degenen wier gezichten wit zijn geworden: zij zijn in de barmhartigheid van Allah, daarin verblijven zij eeuwig."
+    },
+    {
+      "n": 108,
+      "ar": "تِلْكَ آيَاتُ اللَّهِ نَتْلُوهَا عَلَيْكَ بِالْحَقِّ ۗ وَمَا اللَّهُ يُرِيدُ ظُلْمًا لِّلْعَالَمِينَ",
+      "nl": "Dit zijn de tekenen van Allah, die Wij u in waarheid voorlezen. En Allah beoogt geen onrecht jegens de werelden."
+    },
+    {
+      "n": 109,
+      "ar": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۚ وَإِلَى اللَّهِ تُرْجَعُ الْأُمُورُ",
+      "nl": "En aan Allah behoort wat er in de hemelen is en wat er op aarde is. En tot Allah worden alle zaken teruggevoerd."
+    },
+    {
+      "n": 110,
+      "ar": "كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِالْمَعْرُوفِ وَتَنْهَوْنَ عَنِ الْمُنكَرِ وَتُؤْمِنُونَ بِاللَّهِ ۗ وَلَوْ آمَنَ أَهْلُ الْكِتَابِ لَكَانَ خَيْرًا لَّهُم ۚ مِّنْهُمُ الْمُؤْمِنُونَ وَأَكْثَرُهُمُ الْفَاسِقُونَ",
+      "nl": "Gij zijt de beste gemeenschap die ooit voor de mensen is voortgebracht: gij gebiedt het behoorlijke en verbiedt het verwerpelijke, en gij gelooft in Allah. En als de Mensen van het Boek hadden geloofd, zou het beter voor hen zijn geweest. Onder hen zijn gelovigen, maar de meesten van hen zijn overtreders."
+    },
+    {
+      "n": 111,
+      "ar": "لَن يَضُرُّوكُمْ إِلَّا أَذًى ۖ وَإِن يُقَاتِلُوكُمْ يُوَلُّوكُمُ الْأَدْبَارَ ثُمَّ لَا يُنصَرُونَ",
+      "nl": "Zij zullen u niet anders dan leed toebrengen. En als zij u bevechten, zullen zij u de rug toekeren; daarna zullen zij niet geholpen worden."
+    },
+    {
+      "n": 112,
+      "ar": "ضُرِبَتْ عَلَيْهِمُ الذِّلَّةُ أَيْنَ مَا ثُقِفُوا إِلَّا بِحَبْلٍ مِّنَ اللَّهِ وَحَبْلٍ مِّنَ النَّاسِ وَبَاءُوا بِغَضَبٍ مِّنَ اللَّهِ وَضُرِبَتْ عَلَيْهِمُ الْمَسْكَنَةُ ۚ ذَٰلِكَ بِأَنَّهُمْ كَانُوا يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ الْأَنبِيَاءَ بِغَيْرِ حَقٍّ ۚ ذَٰلِكَ بِمَا عَصَوا وَّكَانُوا يَعْتَدُونَ",
+      "nl": "Vernedering is hun opgelegd, waar zij zich ook bevinden, behalve door een verbond met Allah en een verbond met de mensen. En zij hebben zich de toorn van Allah op de hals gehaald, en armoede is hun opgelegd. Dit is omdat zij de tekenen van Allah verwierpen en de profeten zonder recht doodden. Dit is omdat zij ongehoorzaam waren en plachten over te treden."
+    },
+    {
+      "n": 113,
+      "ar": "لَيْسُوا سَوَاءً ۗ مِّنْ أَهْلِ الْكِتَابِ أُمَّةٌ قَائِمَةٌ يَتْلُونَ آيَاتِ اللَّهِ آنَاءَ اللَّيْلِ وَهُمْ يَسْجُدُونَ",
+      "nl": "Zij zijn niet allen gelijk. Onder de Mensen van het Boek is er een rechtschapen gemeenschap die de tekenen van Allah reciteert tijdens de uren van de nacht, terwijl zij zich neerwerpen in aanbidding."
+    },
+    {
+      "n": 114,
+      "ar": "يُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَيَأْمُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنكَرِ وَيُسَارِعُونَ فِي الْخَيْرَاتِ ۖ وَأُولَٰئِكَ مِنَ الصَّالِحِينَ",
+      "nl": "Zij geloven in Allah en de Laatste Dag, en zij gebieden het behoorlijke en verbieden het verwerpelijke, en zij haasten zich in het verrichten van goede daden. En zij behoren tot de rechtschapenen."
+    },
+    {
+      "n": 115,
+      "ar": "وَمَا يَفْعَلُوا مِنْ خَيْرٍ فَلَن يُكْفَرُوهُ ۗ وَاللَّهُ عَلِيمٌ بِالْمُتَّقِينَ",
+      "nl": "En welk goed zij ook verrichten, het zal hun zeker niet geloochend worden. En Allah kent de godvrezenden."
+    },
+    {
+      "n": 116,
+      "ar": "إِنَّ الَّذِينَ كَفَرُوا لَن تُغْنِيَ عَنْهُمْ أَمْوَالُهُمْ وَلَا أَوْلَادُهُم مِّنَ اللَّهِ شَيْئًا ۖ وَأُولَٰئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ",
+      "nl": "Waarlijk, degenen die ongelovig zijn: noch hun rijkdommen noch hun kinderen zullen hun iets baten tegenover Allah. Zij zijn de bewoners van het Vuur; daarin verblijven zij eeuwig."
+    },
+    {
+      "n": 117,
+      "ar": "مَثَلُ مَا يُنفِقُونَ فِي هَٰذِهِ الْحَيَاةِ الدُّنْيَا كَمَثَلِ رِيحٍ فِيهَا صِرٌّ أَصَابَتْ حَرْثَ قَوْمٍ ظَلَمُوا أَنفُسَهُمْ فَأَهْلَكَتْهُ ۚ وَمَا ظَلَمَهُمُ اللَّهُ وَلَٰكِنْ أَنفُسَهُمْ يَظْلِمُونَ",
+      "nl": "De gelijkenis van wat zij uitgeven in dit aardse leven is als de gelijkenis van een wind met een ijzige kou die het gewas treft van een volk dat zichzelf onrecht heeft aangedaan en het vernietigt. En Allah heeft hen geen onrecht aangedaan, maar zij doen zichzelf onrecht aan."
+    },
+    {
+      "n": 118,
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا بِطَانَةً مِّن دُونِكُمْ لَا يَأْلُونَكُمْ خَبَالًا وَدُّوا مَا عَنِتُّمْ قَدْ بَدَتِ الْبَغْضَاءُ مِنْ أَفْوَاهِهِمْ وَمَا تُخْفِي صُدُورُهُمْ أَكْبَرُ ۚ قَدْ بَيَّنَّا لَكُمُ الْآيَاتِ إِن كُنتُمْ تَعْقِلُونَ",
+      "nl": "O gij die gelooft! Neemt u geen vertrouwelingen buiten uw eigen gelederen; zij zullen niets nalaten om u te schaden. Zij verlangen dat gij in moeilijkheden geraakt. De haat is reeds uit hun monden gebleken, en wat hun borsten verbergen is nog groter. Wij hebben u de tekenen duidelijk gemaakt, als gij het begrijpt."
+    },
+    {
+      "n": 119,
+      "ar": "هَا أَنتُمْ أُولَاءِ تُحِبُّونَهُمْ وَلَا يُحِبُّونَكُمْ وَتُؤْمِنُونَ بِالْكِتَابِ كُلِّهِ وَإِذَا لَقُوكُمْ قَالُوا آمَنَّا وَإِذَا خَلَوْا عَضُّوا عَلَيْكُمُ الْأَنَامِلَ مِنَ الْغَيْظِ ۚ قُلْ مُوتُوا بِغَيْظِكُمْ ۗ إِنَّ اللَّهَ عَلِيمٌ بِذَاتِ الصُّدُورِ",
+      "nl": "Zie, gij zijt het die hen liefhebt, terwijl zij u niet liefhebben; en gij gelooft in het gehele Boek. En wanneer zij u ontmoeten, zeggen zij: 'Wij geloven.' Maar wanneer zij alleen zijn, bijten zij de vingertoppen van woede over u af. Zeg: 'Sterft in uw woede!' Waarlijk, Allah weet wat er in de harten is."
+    },
+    {
+      "n": 120,
+      "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ وَإِن تُصِبْكُمْ سَيِّئَةٌ يَفْرَحُوا بِهَا ۖ وَإِن تَصْبِرُوا وَتَتَّقُوا لَا يَضُرُّكُمْ كَيْدُهُمْ شَيْئًا ۗ إِنَّ اللَّهَ بِمَا يَعْمَلُونَ مُحِيطٌ",
+      "nl": "Als u iets goeds overkomt, bedroefd het hen; en als u iets slechts treft, verblijden zij zich daarin. Maar als gij geduldig zijt en vroom, zal hun list u niets schaden. Waarlijk, Allah omvat wat zij doen."
+    },
+    {
+      "n": 121,
+      "ar": "وَإِذْ غَدَوْتَ مِنْ أَهْلِكَ تُبَوِّئُ الْمُؤْمِنِينَ مَقَاعِدَ لِلْقِتَالِ ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ",
+      "nl": "En gedenk toen gij in de ochtend uw huisgezin verliet om de gelovigen hun strijdposten te wijzen. En Allah is Alhorend, Alwetend."
+    },
+    {
+      "n": 122,
+      "ar": "إِذْ هَمَّت طَّائِفَتَانِ مِنكُمْ أَن تَفْشَلَا وَاللَّهُ وَلِيُّهُمَا ۗ وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ",
+      "nl": "Toen twee groepen van u bijna de moed verloren, maar Allah was hun beschermer. En op Allah laten de gelovigen zich verlaten."
+    },
+    {
+      "n": 123,
+      "ar": "وَلَقَدْ نَصَرَكُمُ اللَّهُ بِبَدْرٍ وَأَنتُمْ أَذِلَّةٌ ۖ فَاتَّقُوا اللَّهَ لَعَلَّكُمْ تَشْكُرُونَ",
+      "nl": "En waarlijk, Allah heeft u bij Badr geholpen, terwijl gij in een zwakke positie waart. Vreest dus Allah, opdat gij dankbaar zijt."
+    },
+    {
+      "n": 124,
+      "ar": "إِذْ تَقُولُ لِلْمُؤْمِنِينَ أَلَن يَكْفِيَكُمْ أَن يُمِدَّكُمْ رَبُّكُم بِثَلَاثَةِ آلَافٍ مِّنَ الْمَلَائِكَةِ مُنزَلِينَ",
+      "nl": "Toen gij tot de gelovigen zei: 'Is het u niet voldoende dat uw Heer u ondersteunt met drieduizend neerdaalde engelen?'"
+    },
+    {
+      "n": 125,
+      "ar": "بَلَىٰ ۚ إِن تَصْبِرُوا وَتَتَّقُوا وَيَأْتُوكُم مِّن فَوْرِهِمْ هَٰذَا يُمْدِدْكُمْ رَبُّكُم بِخَمْسَةِ آلَافٍ مِّنَ الْمَلَائِكَةِ مُسَوِّمِينَ",
+      "nl": "Jawel, indien gij geduldig zijt en vroom, en zij onmiddellijk op u aanvallen, zal uw Heer u ondersteunen met vijfduizend gemerkte engelen."
+    },
+    {
+      "n": 126,
+      "ar": "وَمَا جَعَلَهُ اللَّهُ إِلَّا بُشْرَىٰ لَكُمْ وَلِتَطْمَئِنَّ قُلُوبُكُم بِهِ ۗ وَمَا النَّصْرُ إِلَّا مِنْ عِندِ اللَّهِ الْعَزِيزِ الْحَكِيمِ",
+      "nl": "En Allah heeft dit slechts als een blijde tijding voor u bestemd, en opdat uw harten daardoor tot rust mogen komen. En de overwinning komt slechts van bij Allah, de Almachtige, de Alwijze."
+    },
+    {
+      "n": 127,
+      "ar": "لِيَقْطَعَ طَرَفًا مِّنَ الَّذِينَ كَفَرُوا أَوْ يَكْبِتَهُمْ فَيَنقَلِبُوا خَائِبِينَ",
+      "nl": "Opdat Hij een deel van de ongelovigen zou afsnijden of hen zou vernederen, zodat zij teleurgesteld zouden terugkeren."
+    },
+    {
+      "n": 128,
+      "ar": "لَيْسَ لَكَ مِنَ الْأَمْرِ شَيْءٌ أَوْ يَتُوبَ عَلَيْهِمْ أَوْ يُعَذِّبَهُمْ فَإِنَّهُمْ ظَالِمُونَ",
+      "nl": "Aan u behoort niets van de zaak. Of Hij wendt Zich tot hen in berouw, of Hij bestraft hen, want zij zijn onrechtvaardigen."
+    },
+    {
+      "n": 129,
+      "ar": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۚ يَغْفِرُ لِمَن يَشَاءُ وَيُعَذِّبُ مَن يَشَاءُ ۚ وَاللَّهُ غَفُورٌ رَّحِيمٌ",
+      "nl": "En aan Allah behoort wat er in de hemelen en op aarde is. Hij vergeeft wie Hij wil en bestraft wie Hij wil. En Allah is Vergevensgezind, Barmhartig."
+    },
+    {
+      "n": 130,
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَأْكُلُوا الرِّبَا أَضْعَافًا مُّضَاعَفَةً ۖ وَاتَّقُوا اللَّهَ ۖ لَعَلَّكُمْ تُفْلِحُونَ",
+      "nl": "O gij die gelooft! Consumeert de woeker niet, veelvuldig verdubbeld. En vreest Allah, opdat gij moogt slagen."
+    },
+    {
+      "n": 131,
+      "ar": "وَاتَّقُوا النَّارَ الَّتِي أُعِدَّتْ لِلْكَافِرِينَ",
+      "nl": "En behoedt u voor het Vuur dat voor de ongelovigen bereid is."
+    },
+    {
+      "n": 132,
+      "ar": "وَأَطِيعُوا اللَّهَ وَالرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+      "nl": "En gehoorzaamt Allah en de Boodschapper, opdat u barmhartigheid betoond moge worden."
+    },
+    {
+      "n": 133,
+      "ar": "وَسَارِعُوا إِلَىٰ مَغْفِرَةٍ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمَاوَاتُ وَالْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+      "nl": "En haast u naar vergiffenis van uw Heer en een tuin welks breedte de hemelen en de aarde omvat, bereid voor de godvrezenden."
+    },
+    {
+      "n": 134,
+      "ar": "الَّذِينَ يُنفِقُونَ فِي السَّرَّاءِ وَالضَّرَّاءِ وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ",
+      "nl": "Degenen die in voor- en tegenspoed uitgeven, die de woede bedwingen en de mensen vergeven. En Allah heeft de weldoeners lief."
+    },
+    {
+      "n": 135,
+      "ar": "وَالَّذِينَ إِذَا فَعَلُوا فَاحِشَةً أَوْ ظَلَمُوا أَنفُسَهُمْ ذَكَرُوا اللَّهَ فَاسْتَغْفَرُوا لِذُنُوبِهِمْ وَمَن يَغْفِرُ الذُّنُوبَ إِلَّا اللَّهُ ۚ وَلَمْ يُصِرُّوا عَلَىٰ مَا فَعَلُوا وَهُمْ يَعْلَمُونَ",
+      "nl": "En degenen die, wanneer zij een schandelijkheid begaan of zichzelf onrecht aandoen, Allah gedenken en vergiffenis vragen voor hun zonden — en wie vergeeft er zonden behalve Allah? — en die niet volharden in wat zij deden terwijl zij het weten."
+    },
+    {
+      "n": 136,
+      "ar": "أُولَٰئِكَ جَزَاؤُهُم مَّغْفِرَةٌ مِّن رَّبِّهِمْ وَجَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا ۚ وَنِعْمَ أَجْرُ الْعَامِلِينَ",
+      "nl": "Voor hen is de beloning vergiffenis van hun Heer, en tuinen waaronder rivieren stromen, waarin zij eeuwig verblijven. En hoe uitstekend is de beloning van de werkenden."
+    },
+    {
+      "n": 137,
+      "ar": "قَدْ خَلَتْ مِن قَبْلِكُمْ سُنَنٌ ۖ فَسِيرُوا فِي الْأَرْضِ فَانظُرُوا كَيْفَ كَانَ عَاقِبَةُ الْمُكَذِّبِينَ",
+      "nl": "Er zijn vóór u levenswijzen vergaan. Reist dus door het land en aanschouwt hoe het einde was van degenen die de waarheid loochenden."
+    },
+    {
+      "n": 138,
+      "ar": "هَٰذَا بَيَانٌ لِّلنَّاسِ وَهُدًى وَمَوْعِظَةٌ لِّلْمُتَّقِينَ",
+      "nl": "Dit is een duidelijke uiteenzetting voor de mensen, een leiding en een vermaning voor de godvrezenden."
+    },
+    {
+      "n": 139,
+      "ar": "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
+      "nl": "En verliest de moed niet en weest niet bedroefd, want gij zijt de overste, indien gij gelovigen zijt."
+    },
+    {
+      "n": 140,
+      "ar": "إِن يَمْسَسْكُمْ قَرْحٌ فَقَدْ مَسَّ الْقَوْمَ قَرْحٌ مِّثْلُهُ ۚ وَتِلْكَ الْأَيَّامُ نُدَاوِلُهَا بَيْنَ النَّاسِ ۖ وَلِيَعْلَمَ اللَّهُ الَّذِينَ آمَنُوا وَيَتَّخِذَ مِنكُمْ شُهَدَاءَ ۗ وَاللَّهُ لَا يُحِبُّ الظَّالِمِينَ",
+      "nl": "Als u een wonde treft, heeft het volk ook een gelijke wonde getroffen. En dergelijke dagen wisselen Wij af onder de mensen, opdat Allah degenen die geloven zou kennen en opdat Hij enkelen van u als getuigen neemt. En Allah heeft de onrechtvaardigen niet lief."
+    },
+    {
+      "n": 141,
+      "ar": "وَلِيُمَحِّصَ اللَّهُ الَّذِينَ آمَنُوا وَيَمْحَقَ الْكَافِرِينَ",
+      "nl": "En opdat Allah degenen die geloven zou louteren en de ongelovigen zou vernietigen."
+    },
+    {
+      "n": 142,
+      "ar": "أَمْ حَسِبْتُمْ أَن تَدْخُلُوا الْجَنَّةَ وَلَمَّا يَعْلَمِ اللَّهُ الَّذِينَ جَاهَدُوا مِنكُمْ وَيَعْلَمَ الصَّابِرِينَ",
+      "nl": "Of dachtet gij dat gij het Paradijs zou binnengaan, terwijl Allah degenen die onder u hebben gestreden nog niet heeft doen kennen en de standvastigen heeft doen kennen?"
+    },
+    {
+      "n": 143,
+      "ar": "وَلَقَدْ كُنتُمْ تَمَنَّوْنَ الْمَوْتَ مِن قَبْلِ أَن تَلْقَوْهُ فَقَدْ رَأَيْتُمُوهُ وَأَنتُمْ تَنظُرُونَ",
+      "nl": "En waarlijk, gij placht de dood te verlangen vóórdat gij hem ontmoette. Welnu, gij hebt hem aanschouwd terwijl gij toekeek."
+    },
+    {
+      "n": 144,
+      "ar": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ ۚ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ ۚ أَفَإِن مَّاتَ أَوْ قُتِلَ انقَلَبْتُمْ عَلَىٰ أَعْقَابِكُمْ ۚ وَمَن يَنقَلِبْ عَلَىٰ عَقِبَيْهِ فَلَن يَضُرَّ اللَّهَ شَيْئًا ۗ وَسَيَجْزِي اللَّهُ الشَّاكِرِينَ",
+      "nl": "En Mohammed is slechts een Boodschapper. Vóór hem zijn de boodschappers heengegaan. Als hij dan sterft of gedood wordt, zult gij dan op uw hielen terugkeren? En wie op zijn hielen terugkeert zal Allah niets schaden. En Allah zal de dankbaren belonen."
+    },
+    {
+      "n": 145,
+      "ar": "وَمَا كَانَ لِنَفْسٍ أَن تَمُوتَ إِلَّا بِإِذْنِ اللَّهِ كِتَابًا مُّؤَجَّلًا ۗ وَمَن يُرِدْ ثَوَابَ الدُّنْيَا نُؤْتِهِ مِنْهَا ۖ وَمَن يُرِدْ ثَوَابَ الْآخِرَةِ نُؤْتِهِ مِنْهَا ۗ وَسَنَجْزِي الشَّاكِرِينَ",
+      "nl": "En het is voor geen ziel mogelijk te sterven anders dan met de toestemming van Allah, op de vastgestelde tijd. En wie de beloning van het aardse leven begeert, Wij geven hem daaruit; en wie de beloning van het Hiernamaals begeert, Wij geven hem daaruit. En Wij zullen de dankbaren belonen."
+    },
+    {
+      "n": 146,
+      "ar": "وَكَأَيِّن مِّن نَّبِيٍّ قَاتَلَ مَعَهُ رِبِّيُّونَ كَثِيرٌ ۚ فَمَا وَهَنُوا لِمَا أَصَابَهُمْ فِي سَبِيلِ اللَّهِ وَمَا ضَعُفُوا وَمَا اسْتَكَانُوا ۗ وَاللَّهُ يُحِبُّ الصَّابِرِينَ",
+      "nl": "En aan hoeveel profeten streden grote aantallen vrome mannen mee. Zij werden niet zwak vanwege wat hen overkwam op de weg van Allah, noch werden zij zwakmoedig noch gaven zij zich over. En Allah heeft de standvastigen lief."
+    },
+    {
+      "n": 147,
+      "ar": "وَمَا كَانَ قَوْلَهُمْ إِلَّا أَن قَالُوا رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+      "nl": "En hun woorden waren niets anders dan: 'Onze Heer, vergeef ons onze zonden en onze overdrijving in onze zaak, en maak onze voeten standvastig, en help ons tegen het volk der ongelovigen.'"
+    },
+    {
+      "n": 148,
+      "ar": "فَآتَاهُمُ اللَّهُ ثَوَابَ الدُّنْيَا وَحُسْنَ ثَوَابِ الْآخِرَةِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ",
+      "nl": "En Allah gaf hun de beloning van het aardse leven en de goede beloning van het Hiernamaals. En Allah heeft de weldoeners lief."
+    },
+    {
+      "n": 149,
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِن تُطِيعُوا الَّذِينَ كَفَرُوا يَرُدُّوكُمْ عَلَىٰ أَعْقَابِكُمْ فَتَنقَلِبُوا خَاسِرِينَ",
+      "nl": "O gij die gelooft! Als gij degenen die ongelovig zijn gehoorzaamt, zullen zij u op uw hielen doen terugkeren en zult gij tot de verliezers behoren."
+    },
+    {
+      "n": 150,
+      "ar": "بَلِ اللَّهُ مَوْلَاكُمْ ۖ وَهُوَ خَيْرُ النَّاصِرِينَ",
+      "nl": "Neen, Allah is uw Beschermer, en Hij is de Beste der helpers."
+    },
+    {
+      "n": 151,
+      "ar": "سَنُلْقِي فِي قُلُوبِ الَّذِينَ كَفَرُوا الرُّعْبَ بِمَا أَشْرَكُوا بِاللَّهِ مَا لَمْ يُنَزِّلْ بِهِ سُلْطَانًا ۖ وَمَأْوَاهُمُ النَّارُ ۚ وَبِئْسَ مَثْوَى الظَّالِمِينَ",
+      "nl": "Wij zullen vrees werpen in de harten van degenen die ongelovig zijn, omdat zij deelgenoten aan Allah toekenden waarvoor Hij geen gezag heeft neergezonden. Hun verblijfplaats is het Vuur, en hoe slecht is de woning van de onrechtplegers."
+    },
+    {
+      "n": 152,
+      "ar": "وَلَقَدْ صَدَقَكُمُ اللَّهُ وَعْدَهُ إِذْ تَحُسُّونَهُمْ بِإِذْنِهِ ۖ حَتَّىٰ إِذَا فَشِلْتُمْ وَتَنَازَعْتُمْ فِي الْأَمْرِ وَعَصَيْتُمْ مِنْ بَعْدِ مَا أَرَاكُمْ مَا تُحِبُّونَ ۚ مِنْكُمْ مَنْ يُرِيدُ الدُّنْيَا وَمِنْكُمْ مَنْ يُرِيدُ الْآخِرَةَ ۚ ثُمَّ صَرَفَكُمْ عَنْهُمْ لِيَبْتَلِيَكُمْ ۖ وَلَقَدْ عَفَا عَنْكُمْ ۗ وَاللَّهُ ذُو فَضْلٍ عَلَى الْمُؤْمِنِينَ",
+      "nl": "En voorzeker heeft Allah u Zijn belofte vervuld, toen u hen met Zijn verlof neersloeg, totdat u de moed verloor en over de zaak onderling van mening verschilde en ongehoorzaam was, nadat Hij u had getoond wat u beminde. Sommigen uwer willen de wereld, en anderen uwer willen het Hiernamaals. Daarna keerde Hij u van hen af om u te beproeven. En voorzeker heeft Hij u vergeven. Allah betoont gunst aan de gelovigen."
+    },
+    {
+      "n": 153,
+      "ar": "إِذْ تُصْعِدُونَ وَلَا تَلْوُونَ عَلَىٰ أَحَدٍ وَالرَّسُولُ يَدْعُوكُمْ فِي أُخْرَاكُمْ فَأَثَابَكُمْ غَمًّا بِغَمٍّ لِكَيْلَا تَحْزَنُوا عَلَىٰ مَا فَاتَكُمْ وَلَا مَا أَصَابَكُمْ ۗ وَاللَّهُ خَبِيرٌ بِمَا تَعْمَلُونَ",
+      "nl": "Gedenk toen u vluchtte zonder op iemand achter u om te kijken, terwijl de Boodschapper u vanachter u riep. Toen vergold Hij u verdriet na verdriet, opdat u niet bedroefd zoudt zijn over hetgeen u ontging, noch over hetgeen u trof. Allah is Alwetend van hetgeen u doet."
+    },
+    {
+      "n": 154,
+      "ar": "ثُمَّ أَنْزَلَ عَلَيْكُمْ مِنْ بَعْدِ الْغَمِّ أَمَنَةً نُعَاسًا يَغْشَىٰ طَائِفَةً مِنْكُمْ ۖ وَطَائِفَةٌ قَدْ أَهَمَّتْهُمْ أَنْفُسُهُمْ يَظُنُّونَ بِاللَّهِ غَيْرَ الْحَقِّ ظَنَّ الْجَاهِلِيَّةِ ۖ يَقُولُونَ هَلْ لَنَا مِنَ الْأَمْرِ مِنْ شَيْءٍ ۗ قُلْ إِنَّ الْأَمْرَ كُلَّهُ لِلَّهِ ۗ يُخْفُونَ فِي أَنْفُسِهِمْ مَا لَا يُبْدُونَ لَكَ ۖ يَقُولُونَ لَوْ كَانَ لَنَا مِنَ الْأَمْرِ شَيْءٌ مَا قُتِلْنَا هَاهُنَا ۗ قُلْ لَوْ كُنْتُمْ فِي بُيُوتِكُمْ لَبَرَزَ الَّذِينَ كُتِبَ عَلَيْهِمُ الْقَتْلُ إِلَىٰ مَضَاجِعِهِمْ ۖ وَلِيَبْتَلِيَ اللَّهُ مَا فِي صُدُورِكُمْ وَلِيُمَحِّصَ مَا فِي قُلُوبِكُمْ ۗ وَاللَّهُ عَلِيمٌ بِذَاتِ الصُّدُورِ",
+      "nl": "Daarna deed Hij na het verdriet een veiligheid over u neerdalen - een sluimering die een groep uwer overviel - terwijl een andere groep slechts bekommerd was om zichzelf; zij koesterden aangaande Allah onware vermoedens, de vermoedens van de Onwetendheid, en zeiden: 'Hebben wij enig aandeel in de beslissing?' Zeg: 'De gehele beslissing behoort Allah toe.' Zij verbergen in zichzelf wat zij u niet openbaar maken, en zeggen: 'Hadden wij enig aandeel in de beslissing gehad, dan waren wij hier niet gedood.' Zeg: 'Zelfs al waart u in uw huizen gebleven, zouden degenen voor wie de dood was voorgeschreven naar hun sterfplaatsen zijn uitgegaan, opdat Allah hetgeen in uw borsten is beproeve en hetgeen in uw harten is zuivere. Allah is Alwetend van hetgeen de borsten bevatten.'"
+    },
+    {
+      "n": 155,
+      "ar": "إِنَّ الَّذِينَ تَوَلَّوْا مِنْكُمْ يَوْمَ الْتَقَى الْجَمْعَانِ إِنَّمَا اسْتَزَلَّهُمُ الشَّيْطَانُ بِبَعْضِ مَا كَسَبُوا ۖ وَلَقَدْ عَفَا اللَّهُ عَنْهُمْ ۗ إِنَّ اللَّهَ غَفُورٌ حَلِيمٌ",
+      "nl": "Voorzeker, zij die onder u de vlucht namen op de dag dat de twee legers elkaar ontmoetten - de Satan deed hen slechts struikelen wegens iets van hetgeen zij hadden verdiend. En voorzeker heeft Allah hen vergeven. Waarlijk, Allah is Vergevensgezind, Verdraagzaam."
+    },
+    {
+      "n": 156,
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَكُونُوا كَالَّذِينَ كَفَرُوا وَقَالُوا لِإِخْوَانِهِمْ إِذَا ضَرَبُوا فِي الْأَرْضِ أَوْ كَانُوا غُزًّى لَوْ كَانُوا عِنْدَنَا مَا مَاتُوا وَمَا قُتِلُوا ۚ لِيَجْعَلَ اللَّهُ ذَٰلِكَ حَسْرَةً فِي قُلُوبِهِمْ ۗ وَاللَّهُ يُحْيِي وَيُمِيتُ ۗ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+      "nl": "O gij die gelooft, weest niet als degenen die ongelovig zijn en over hun broeders zeggen, wanneer zij in het land reizen of ten strijde trekken: 'Waren zij bij ons gebleven, dan zouden zij niet gestorven en niet gedood zijn.' Opdat Allah dit tot smart in hun harten make. Allah schenkt leven en doet sterven. En Allah is Alziend van hetgeen u doet."
+    },
+    {
+      "n": 157,
+      "ar": "وَلَئِنْ قُتِلْتُمْ فِي سَبِيلِ اللَّهِ أَوْ مُتُّمْ لَمَغْفِرَةٌ مِنَ اللَّهِ وَرَحْمَةٌ خَيْرٌ مِمَّا يَجْمَعُونَ",
+      "nl": "En indien u op de weg van Allah wordt gedood of sterft, dan is vergeving van Allah en barmhartigheid zeker beter dan wat zij vergaren."
+    },
+    {
+      "n": 158,
+      "ar": "وَلَئِنْ مُتُّمْ أَوْ قُتِلْتُمْ لَإِلَى اللَّهِ تُحْشَرُونَ",
+      "nl": "En indien u sterft of wordt gedood, tot Allah zult u zeker bijeengebracht worden."
+    },
+    {
+      "n": 159,
+      "ar": "فَبِمَا رَحْمَةٍ مِنَ اللَّهِ لِنْتَ لَهُمْ ۖ وَلَوْ كُنْتَ فَظًّا غَلِيظَ الْقَلْبِ لَانْفَضُّوا مِنْ حَوْلِكَ ۖ فَاعْفُ عَنْهُمْ وَاسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُتَوَكِّلِينَ",
+      "nl": "Het is door de barmhartigheid van Allah dat gij zacht voor hen zijt. En indien gij ruw en hardvochtig van hart waart, zouden zij zich zeker van u hebben afgewend. Vergeef hen derhalve en vraag vergiffenis voor hen, en raadpleeg hen in de zaak. Wanneer gij dan een besluit hebt genomen, vertrouw dan op Allah. Voorwaar, Allah bemint de op Hem vertrouwenden."
+    },
+    {
+      "n": 160,
+      "ar": "إِنْ يَنْصُرْكُمُ اللَّهُ فَلَا غَالِبَ لَكُمْ ۖ وَإِنْ يَخْذُلْكُمْ فَمَنْ ذَا الَّذِي يَنْصُرُكُمْ مِنْ بَعْدِهِ ۗ وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ",
+      "nl": "Indien Allah u helpt, is er niemand die u kan overwinnen. Maar indien Hij u in de steek laat, wie is er dan die u daarna nog kan helpen? En op Allah moeten de gelovigen vertrouwen."
+    },
+    {
+      "n": 161,
+      "ar": "وَمَا كَانَ لِنَبِيٍّ أَنْ يَغُلَّ ۚ وَمَنْ يَغْلُلْ يَأْتِ بِمَا غَلَّ يَوْمَ الْقِيَامَةِ ۚ ثُمَّ تُوَفَّىٰ كُلُّ نَفْسٍ مَا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ",
+      "nl": "Het is voor geen profeet passend te stelen van de oorlogsbuit. En wie steelt, zal op de Dag der Opstanding komen met hetgeen hij heeft gestolen. Daarna zal iedere ziel volledig worden vergolden voor hetgeen zij verdiende, en zij zullen geen onrecht worden aangedaan."
+    },
+    {
+      "n": 162,
+      "ar": "أَفَمَنِ اتَّبَعَ رِضْوَانَ اللَّهِ كَمَنْ بَاءَ بِسَخَطٍ مِنَ اللَّهِ وَمَأْوَاهُ جَهَنَّمُ ۚ وَبِئْسَ الْمَصِيرُ",
+      "nl": "Is dan degene die de tevredenheid van Allah nastreeft, gelijk aan degene die Allah's toorn op zich heeft geladen en wiens verblijfplaats de Hel is? Hoe slecht is die eindbestemming."
+    },
+    {
+      "n": 163,
+      "ar": "هُمْ دَرَجَاتٌ عِنْدَ اللَّهِ ۗ وَاللَّهُ بَصِيرٌ بِمَا يَعْمَلُونَ",
+      "nl": "Zij zijn van verschillende graden bij Allah. En Allah is Alziend van hetgeen zij doen."
+    },
+    {
+      "n": 164,
+      "ar": "لَقَدْ مَنَّ اللَّهُ عَلَى الْمُؤْمِنِينَ إِذْ بَعَثَ فِيهِمْ رَسُولًا مِنْ أَنْفُسِهِمْ يَتْلُو عَلَيْهِمْ آيَاتِهِ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَإِنْ كَانُوا مِنْ قَبْلُ لَفِي ضَلَالٍ مُبِينٍ",
+      "nl": "Voorzeker heeft Allah een weldaad aan de gelovigen bewezen, doordat Hij onder hen een Boodschapper uit henzelf zond die hun Zijn verzen voorleest, hen reinigt en hen het Boek en de Wijsheid onderwijst, terwijl zij voordien in klaarblijkelijke dwaling verkeerden."
+    },
+    {
+      "n": 165,
+      "ar": "أَوَلَمَّا أَصَابَتْكُمْ مُصِيبَةٌ قَدْ أَصَبْتُمْ مِثْلَيْهَا قُلْتُمْ أَنَّىٰ هَٰذَا ۖ قُلْ هُوَ مِنْ عِنْدِ أَنْفُسِكُمْ ۗ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "nl": "En toen u getroffen werd door een ramp - terwijl u reeds het dubbele ervan had toegebracht - zei u: 'Vanwaar komt dit?' Zeg: 'Het is van uzelf.' Voorwaar, Allah heeft macht over alle dingen."
+    },
+    {
+      "n": 166,
+      "ar": "وَمَا أَصَابَكُمْ يَوْمَ الْتَقَى الْجَمْعَانِ فَبِإِذْنِ اللَّهِ وَلِيَعْلَمَ الْمُؤْمِنِينَ",
+      "nl": "En hetgeen u overkwam op de dag dat de twee legers elkaar ontmoetten, was met verlof van Allah, en opdat Hij de gelovigen zou onderscheiden."
+    },
+    {
+      "n": 167,
+      "ar": "وَلِيَعْلَمَ الَّذِينَ نَافَقُوا ۚ وَقِيلَ لَهُمْ تَعَالَوْا قَاتِلُوا فِي سَبِيلِ اللَّهِ أَوِ ادْفَعُوا ۖ قَالُوا لَوْ نَعْلَمُ قِتَالًا لَاتَّبَعْنَاكُمْ ۗ هُمْ لِلْكُفْرِ يَوْمَئِذٍ أَقْرَبُ مِنْهُمْ لِلْإِيمَانِ ۚ يَقُولُونَ بِأَفْوَاهِهِمْ مَا لَيْسَ فِي قُلُوبِهِمْ ۗ وَاللَّهُ أَعْلَمُ بِمَا يَكْتُمُونَ",
+      "nl": "En opdat Hij de huichelaars zou onderscheiden. En er werd hun gezegd: 'Komt en strijdt op de weg van Allah, of verdedigt.' Zij zeiden: 'Indien wij werkelijk strijd verwachtten, zouden wij u zeker gevolgd hebben.' Op die dag waren zij dichter bij het ongeloof dan bij het geloof. Zij spreken met hun monden wat niet in hun harten is. En Allah weet het beste wat zij verbergen."
+    },
+    {
+      "n": 168,
+      "ar": "الَّذِينَ قَالُوا لِإِخْوَانِهِمْ وَقَعَدُوا لَوْ أَطَاعُونَا مَا قُتِلُوا ۗ قُلْ فَادْرَءُوا عَنْ أَنْفُسِكُمُ الْمَوْتَ إِنْ كُنْتُمْ صَادِقِينَ",
+      "nl": "Degenen die, terwijl zij zelf thuisbleven, over hun broeders zeiden: 'Hadden zij ons gehoorzaamd, dan waren zij niet gedood.' Zeg: 'Wend dan de dood van uzelf af, als u waarachtig zijt.'"
+    },
+    {
+      "n": 169,
+      "ar": "وَلَا تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللَّهِ أَمْوَاتًا ۚ بَلْ أَحْيَاءٌ عِنْدَ رَبِّهِمْ يُرْزَقُونَ",
+      "nl": "En acht degenen die op de weg van Allah zijn gedood geenszins dood. Neen, zij leven bij hun Heer en worden onderhouden."
+    },
+    {
+      "n": 170,
+      "ar": "فَرِحِينَ بِمَا آتَاهُمُ اللَّهُ مِنْ فَضْلِهِ وَيَسْتَبْشِرُونَ بِالَّذِينَ لَمْ يَلْحَقُوا بِهِمْ مِنْ خَلْفِهِمْ أَلَّا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+      "nl": "Verheugd over hetgeen Allah hun van Zijn gunst heeft geschonken, en verblijd over degenen die hen nog niet hebben gevolgd, achtergebleven: dat er voor hen geen vrees zal zijn en zij niet zullen treuren."
+    },
+    {
+      "n": 171,
+      "ar": "يَسْتَبْشِرُونَ بِنِعْمَةٍ مِنَ اللَّهِ وَفَضْلٍ وَأَنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُؤْمِنِينَ",
+      "nl": "Zij verblijden zich over een weldaad van Allah en een gunst, en dat Allah de beloning van de gelovigen niet verloren laat gaan."
+    },
+    {
+      "n": 172,
+      "ar": "الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِنْ بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ ۚ لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاتَّقَوْا أَجْرٌ عَظِيمٌ",
+      "nl": "Degenen die de oproep van Allah en de Boodschapper beantwoordden nadat hen letsel had getroffen - voor degenen onder hen die goed handelen en godvrezend zijn, is er een geweldige beloning."
+    },
+    {
+      "n": 173,
+      "ar": "الَّذِينَ قَالَ لَهُمُ النَّاسُ إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ فَزَادَهُمْ إِيمَانًا وَقَالُوا حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+      "nl": "Degenen tot wie de mensen zeiden: 'Voorwaar, de mensen hebben een legermacht voor u bijeengebracht, vreest hen dan.' Dit versterkte slechts hun geloof, en zij zeiden: 'Allah is ons genoeg, en Hij is de beste Bewaarder.'"
+    },
+    {
+      "n": 174,
+      "ar": "فَانْقَلَبُوا بِنِعْمَةٍ مِنَ اللَّهِ وَفَضْلٍ لَمْ يَمْسَسْهُمْ سُوءٌ وَاتَّبَعُوا رِضْوَانَ اللَّهِ ۗ وَاللَّهُ ذُو فَضْلٍ عَظِيمٍ",
+      "nl": "Zij keerden terug met een weldaad van Allah en een gunst; geen kwaad had hen getroffen. Zij volgden de tevredenheid van Allah. En Allah bezit geweldige gunst."
+    },
+    {
+      "n": 175,
+      "ar": "إِنَّمَا ذَٰلِكُمُ الشَّيْطَانُ يُخَوِّفُ أَوْلِيَاءَهُ فَلَا تَخَافُوهُمْ وَخَافُونِ إِنْ كُنْتُمْ مُؤْمِنِينَ",
+      "nl": "Dat is slechts de Satan die zijn aanhangers vrees inboezemt. Vreest hen dus niet, maar vreest Mij, indien u gelovig zijt."
+    },
+    {
+      "n": 176,
+      "ar": "وَلَا يَحْزُنْكَ الَّذِينَ يُسَارِعُونَ فِي الْكُفْرِ ۚ إِنَّهُمْ لَنْ يَضُرُّوا اللَّهَ شَيْئًا ۗ يُرِيدُ اللَّهُ أَلَّا يَجْعَلَ لَهُمْ حَظًّا فِي الْآخِرَةِ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌ",
+      "nl": "En laat u niet bedroeven door degenen die zich haasten naar het ongeloof. Zij zullen Allah geenszins kunnen schaden. Allah wil hun geen aandeel in het Hiernamaals geven. En voor hen is een geweldige bestraffing."
+    },
+    {
+      "n": 177,
+      "ar": "إِنَّ الَّذِينَ اشْتَرَوُا الْكُفْرَ بِالْإِيمَانِ لَنْ يَضُرُّوا اللَّهَ شَيْئًا وَلَهُمْ عَذَابٌ أَلِيمٌ",
+      "nl": "Voorzeker, degenen die het ongeloof hebben ingeruild voor het geloof, zullen Allah geenszins kunnen schaden. En voor hen is een pijnlijke bestraffing."
+    },
+    {
+      "n": 178,
+      "ar": "وَلَا يَحْسَبَنَّ الَّذِينَ كَفَرُوا أَنَّمَا نُمْلِي لَهُمْ خَيْرٌ لِأَنْفُسِهِمْ ۚ إِنَّمَا نُمْلِي لَهُمْ لِيَزْدَادُوا إِثْمًا ۚ وَلَهُمْ عَذَابٌ مُهِينٌ",
+      "nl": "En laten degenen die ongelovig zijn niet denken dat het uitstel dat Wij hun verlenen goed voor hen is. Wij verlenen hun slechts uitstel opdat zij in zonde toenemen. En voor hen is een vernederende bestraffing."
+    },
+    {
+      "n": 179,
+      "ar": "مَا كَانَ اللَّهُ لِيَذَرَ الْمُؤْمِنِينَ عَلَىٰ مَا أَنْتُمْ عَلَيْهِ حَتَّىٰ يَمِيزَ الْخَبِيثَ مِنَ الطَّيِّبِ ۗ وَمَا كَانَ اللَّهُ لِيُطْلِعَكُمْ عَلَى الْغَيْبِ وَلَٰكِنَّ اللَّهَ يَجْتَبِي مِنْ رُسُلِهِ مَنْ يَشَاءُ ۖ فَآمِنُوا بِاللَّهِ وَرُسُلِهِ ۚ وَإِنْ تُؤْمِنُوا وَتَتَّقُوا فَلَكُمْ أَجْرٌ عَظِيمٌ",
+      "nl": "Allah is het niet van plan de gelovigen te laten zoals u bent, totdat Hij het slechte van het goede scheidt. En Allah is het niet van plan u in het onzienlijke in te wijden, maar Allah verkiest uit Zijn Boodschappers wie Hij wil. Gelooft daarom in Allah en Zijn Boodschappers. En indien u gelooft en godvrezend zijt, is er voor u een geweldige beloning."
+    },
+    {
+      "n": 180,
+      "ar": "وَلَا يَحْسَبَنَّ الَّذِينَ يَبْخَلُونَ بِمَا آتَاهُمُ اللَّهُ مِنْ فَضْلِهِ هُوَ خَيْرًا لَهُمْ ۖ بَلْ هُوَ شَرٌّ لَهُمْ ۖ سَيُطَوَّقُونَ مَا بَخِلُوا بِهِ يَوْمَ الْقِيَامَةِ ۗ وَلِلَّهِ مِيرَاثُ السَّمَاوَاتِ وَالْأَرْضِ ۗ وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
+      "nl": "En laten degenen die gierig zijn met hetgeen Allah hun van Zijn gunst heeft geschonken, niet denken dat dit goed voor hen is. Neen, het is slecht voor hen. Hetgeen zij achterhielden, zal op de Dag der Opstanding als een ketting om hun nek worden geslagen. En het erfrecht van de hemelen en de aarde behoort Allah toe. En Allah is Alwetend van hetgeen u doet."
+    },
+    {
+      "n": 181,
+      "ar": "لَقَدْ سَمِعَ اللَّهُ قَوْلَ الَّذِينَ قَالُوا إِنَّ اللَّهَ فَقِيرٌ وَنَحْنُ أَغْنِيَاءُ ۘ سَنَكْتُبُ مَا قَالُوا وَقَتْلَهُمُ الْأَنْبِيَاءَ بِغَيْرِ حَقٍّ وَنَقُولُ ذُوقُوا عَذَابَ الْحَرِيقِ",
+      "nl": "Voorzeker heeft Allah de uitspraak gehoord van degenen die zeiden: 'Waarlijk, Allah is arm en wij zijn rijk.' Wij zullen opschrijven wat zij hebben gezegd en hun moorden op de profeten zonder enig recht, en Wij zullen zeggen: 'Proeft de bestraffing van het brandende Vuur.'"
+    },
+    {
+      "n": 182,
+      "ar": "ذَٰلِكَ بِمَا قَدَّمَتْ أَيْدِيكُمْ وَأَنَّ اللَّهَ لَيْسَ بِظَلَّامٍ لِلْعَبِيدِ",
+      "nl": "Dit is wegens hetgeen uw handen hebben voorgebracht, en omdat Allah geenszins een onderdrukker van de dienaren is."
+    },
+    {
+      "n": 183,
+      "ar": "الَّذِينَ قَالُوا إِنَّ اللَّهَ عَهِدَ إِلَيْنَا أَلَّا نُؤْمِنَ لِرَسُولٍ حَتَّىٰ يَأْتِيَنَا بِقُرْبَانٍ تَأْكُلُهُ النَّارُ ۗ قُلْ قَدْ جَاءَكُمْ رُسُلٌ مِنْ قَبْلِي بِالْبَيِّنَاتِ وَبِالَّذِي قُلْتُمْ فَلِمَ قَتَلْتُمُوهُمْ إِنْ كُنْتُمْ صَادِقِينَ",
+      "nl": "Degenen die zeiden: 'Waarlijk, Allah heeft ons bevolen geen boodschapper te geloven totdat hij ons een offerande brengt die door het vuur wordt verteerd.' Zeg: 'Reeds zijn vóór mij Boodschappers tot u gekomen met duidelijke bewijzen en met hetgeen u beschrijft. Waarom hebt u hen dan gedood, als u waarachtig zijt?'"
+    },
+    {
+      "n": 184,
+      "ar": "فَإِنْ كَذَّبُوكَ فَقَدْ كُذِّبَ رُسُلٌ مِنْ قَبْلِكَ جَاءُوا بِالْبَيِّنَاتِ وَالزُّبُرِ وَالْكِتَابِ الْمُنِيرِ",
+      "nl": "En indien zij u logenstraffen - ook vóór u zijn Boodschappers logengestraft die kwamen met duidelijke bewijzen, met de Geschriften en het verlichte Boek."
     },
     {
       "n": 185,
-      "ar": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ ۖ فَمَن زُحْزِحَ عَنِ النَّارِ وَأُدْخِلَ الْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ",
-      "nl": "Elke ziel zal de dood proeven. En u zult uw volledige loon slechts op de Dag der Opstanding ontvangen. Wie dan van het Vuur wordt weggehouden en in het Paradijs wordt binnengeleid, heeft werkelijk gewonnen. En het wereldse leven is niets anders dan het genot van bedrog."
+      "ar": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ ۖ فَمَنْ زُحْزِحَ عَنِ النَّارِ وَأُدْخِلَ الْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ",
+      "nl": "Iedere ziel zal de dood proeven. En u zult slechts op de Dag der Opstanding uw loon volledig ontvangen. Wie van het Vuur wordt weggehouden en in het Paradijs wordt binnengeleid, die heeft waarlijk gewonnen. En het wereldse leven is slechts het genot van misleiding."
+    },
+    {
+      "n": 186,
+      "ar": "لَتُبْلَوُنَّ فِي أَمْوَالِكُمْ وَأَنْفُسِكُمْ وَلَتَسْمَعُنَّ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ مِنْ قَبْلِكُمْ وَمِنَ الَّذِينَ أَشْرَكُوا أَذًى كَثِيرًا ۚ وَإِنْ تَصْبِرُوا وَتَتَّقُوا فَإِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ",
+      "nl": "U zult zeker worden beproefd in uw bezittingen en uw personen, en u zult zeker veel kwetsende woorden horen van degenen aan wie vóór u het Boek werd gegeven en van degenen die afgodendienaars zijn. Maar indien u geduldig bent en godvrezend, dan behoort dat zeker tot de vastberaden zaken."
+    },
+    {
+      "n": 187,
+      "ar": "وَإِذْ أَخَذَ اللَّهُ مِيثَاقَ الَّذِينَ أُوتُوا الْكِتَابَ لَتُبَيِّنُنَّهُ لِلنَّاسِ وَلَا تَكْتُمُونَهُ فَنَبَذُوهُ وَرَاءَ ظُهُورِهِمْ وَاشْتَرَوْا بِهِ ثَمَنًا قَلِيلًا ۖ فَبِئْسَ مَا يَشْتَرُونَ",
+      "nl": "En gedenk toen Allah het verbond nam met degenen aan wie het Boek was gegeven: 'U zult het zeker aan de mensen duidelijk maken en het niet verbergen.' Maar zij wierpen het achter hun rug en kochten daarvoor een geringe prijs. Hoe slecht is hetgeen zij daarvoor kopen."
+    },
+    {
+      "n": 188,
+      "ar": "لَا تَحْسَبَنَّ الَّذِينَ يَفْرَحُونَ بِمَا أَتَوْا وَيُحِبُّونَ أَنْ يُحْمَدُوا بِمَا لَمْ يَفْعَلُوا فَلَا تَحْسَبَنَّهُمْ بِمَفَازَةٍ مِنَ الْعَذَابِ ۖ وَلَهُمْ عَذَابٌ أَلِيمٌ",
+      "nl": "Meen niet dat degenen die blij zijn over hetgeen zij hebben gedaan en die wensen te worden geprezen voor hetgeen zij niet hebben gedaan - meen niet dat zij veilig zijn voor de bestraffing. Voor hen is een pijnlijke bestraffing."
+    },
+    {
+      "n": 189,
+      "ar": "وَلِلَّهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۗ وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "nl": "En Allah bezit het koninkrijk van de hemelen en de aarde. En Allah heeft macht over alle dingen."
+    },
+    {
+      "n": 190,
+      "ar": "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ",
+      "nl": "Voorwaar, in de schepping van de hemelen en de aarde en in de afwisseling van nacht en dag zijn zeker tekenen voor de bezitters van verstand."
+    },
+    {
+      "n": 191,
+      "ar": "الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
+      "nl": "Degenen die Allah gedenken, staande en zittend en op hun zijden liggend, en nadenken over de schepping van de hemelen en de aarde: 'Onze Heer, U hebt dit niet tevergeefs geschapen. Heilig zijt U. Bewaar ons dan voor de bestraffing van het Vuur.'"
+    },
+    {
+      "n": 192,
+      "ar": "رَبَّنَا إِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ أَخْزَيْتَهُ ۖ وَمَا لِلظَّالِمِينَ مِنْ أَنْصَارٍ",
+      "nl": "'Onze Heer, waarlijk, wie U in het Vuur doet ingaan, die hebt U te schande gemaakt. En voor de onrechtplegers zijn er geen helpers.'"
+    },
+    {
+      "n": 193,
+      "ar": "رَبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلْإِيمَانِ أَنْ آمِنُوا بِرَبِّكُمْ فَآمَنَّا ۚ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ",
+      "nl": "'Onze Heer, voorwaar, wij hebben een oproeper gehoord die opriep tot het geloof, zeggend: Gelooft in uw Heer. En wij hebben geloofd. Onze Heer, vergeef ons dan onze zonden, bedek onze slechte daden van ons, en laat ons sterven samen met de rechtvaardigen.'"
+    },
+    {
+      "n": 194,
+      "ar": "رَبَّنَا وَآتِنَا مَا وَعَدْتَنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ ۗ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ",
+      "nl": "'Onze Heer, schenk ons hetgeen U ons hebt beloofd via Uw Boodschappers, en stel ons niet te schande op de Dag der Opstanding. Voorwaar, U verbreekt Uw belofte niet.'"
+    },
+    {
+      "n": 195,
+      "ar": "فَاسْتَجَابَ لَهُمْ رَبُّهُمْ أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِنْكُمْ مِنْ ذَكَرٍ أَوْ أُنْثَىٰ ۖ بَعْضُكُمْ مِنْ بَعْضٍ ۖ فَالَّذِينَ هَاجَرُوا وَأُخْرِجُوا مِنْ دِيَارِهِمْ وَأُوذُوا فِي سَبِيلِي وَقَاتَلُوا وَقُتِلُوا لَأُكَفِّرَنَّ عَنْهُمْ سَيِّئَاتِهِمْ وَلَأُدْخِلَنَّهُمْ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ ثَوَابًا مِنْ عِنْدِ اللَّهِ ۗ وَاللَّهُ عِنْدَهُ حُسْنُ الثَّوَابِ",
+      "nl": "Toen verhoorde hun Heer hen: 'Voorwaar, Ik laat de daad van geen enkele werker onder u verloren gaan, noch mannelijk noch vrouwelijk - u bent van dezelfde oorsprong. Degenen die zijn uitgeweken en uit hun woningen zijn verdreven en ter wille van Mij zijn gekweld en die hebben gevochten en zijn gedood - Ik zal hun slechte daden zeker van hen bedekken en hen zeker doen ingaan in de Tuinen waardoor rivieren stromen, als beloning van Allah. En bij Allah is de beste beloning.'"
+    },
+    {
+      "n": 196,
+      "ar": "لَا يَغُرَّنَّكَ تَقَلُّبُ الَّذِينَ كَفَرُوا فِي الْبِلَادِ",
+      "nl": "Laat u niet misleiden door het rondtrekken van degenen die ongelovig zijn door de landen."
+    },
+    {
+      "n": 197,
+      "ar": "مَتَاعٌ قَلِيلٌ ثُمَّ مَأْوَاهُمْ جَهَنَّمُ ۚ وَبِئْسَ الْمِهَادُ",
+      "nl": "Een gering genot; daarna is hun verblijfplaats de Hel. Hoe slecht is het rustbed."
+    },
+    {
+      "n": 198,
+      "ar": "لَٰكِنِ الَّذِينَ اتَّقَوْا رَبَّهُمْ لَهُمْ جَنَّاتٌ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا نُزُلًا مِنْ عِنْدِ اللَّهِ ۗ وَمَا عِنْدَ اللَّهِ خَيْرٌ لِلْأَبْرَارِ",
+      "nl": "Maar degenen die hun Heer vrezen, voor hen zijn Tuinen waardoor rivieren stromen, eeuwig daarin verblijvend, als gastvrijheid van Allah. En hetgeen bij Allah is, is beter voor de rechtvaardigen."
+    },
+    {
+      "n": 199,
+      "ar": "وَإِنَّ مِنْ أَهْلِ الْكِتَابِ لَمَنْ يُؤْمِنُ بِاللَّهِ وَمَا أُنْزِلَ إِلَيْكُمْ وَمَا أُنْزِلَ إِلَيْهِمْ خَاشِعِينَ لِلَّهِ لَا يَشْتَرُونَ بِآيَاتِ اللَّهِ ثَمَنًا قَلِيلًا ۗ أُولَٰئِكَ لَهُمْ أَجْرُهُمْ عِنْدَ رَبِّهِمْ ۗ إِنَّ اللَّهَ سَرِيعُ الْحِسَابِ",
+      "nl": "En voorzeker zijn er onder de mensen van het Boek hen die in Allah geloven en in hetgeen aan u is neergezonden en in hetgeen aan hen is neergezonden, in ootmoed voor Allah; zij kopen voor de verzen van Allah geen geringe prijs. Voor hen is hun beloning bij hun Heer. Voorwaar, Allah is snel in het afrekenen."
     },
     {
       "n": 200,
       "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
-      "nl": "O gij die gelooft! Wees standvastig en overtreft anderen in standvastigheid, en blijf paraat, en vreest Allah, opdat u moge slagen."
+      "nl": "O gij die gelooft, weest geduldig en spoort tot geduld aan, en weest standvastig, en vreest Allah, opdat u moge slagen."
     }
   ],
   "uitleg": {

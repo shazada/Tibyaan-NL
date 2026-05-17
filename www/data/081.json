@@ -3,41 +3,35 @@
   "name": "At-Takwir",
   "desc": "Het Samenvouwen — het samenvouwen van de zon, het vallen van sterren en de openbaring van het Koran als openbaring van de eerlijke engel.",
   "ayahs": [
-    {
-      "n": 1,
-      "ar": "إِذَا الشَّمْسُ كُوِّرَتْ",
-      "nl": "Wanneer de zon wordt samengevouwen."
-    },
-    {
-      "n": 2,
-      "ar": "وَإِذَا النُّجُومُ انكَدَرَتْ",
-      "nl": "En wanneer de sterren vallen."
-    },
-    {
-      "n": 3,
-      "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ",
-      "nl": "En wanneer de bergen worden voortbewogen."
-    },
-    {
-      "n": 14,
-      "ar": "عَلِمَتْ نَفْسٌ مَّا أَحْضَرَتْ",
-      "nl": "Zal een ziel weten wat zij heeft meegebracht."
-    },
-    {
-      "n": 19,
-      "ar": "إِنَّهُ لَقَوْلُ رَسُولٍ كَرِيمٍ",
-      "nl": "Waarlijk, het is het woord van een edele boodschapper."
-    },
-    {
-      "n": 27,
-      "ar": "إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَالَمِينَ",
-      "nl": "Het is slechts een Vermaning voor de werelden."
-    },
-    {
-      "n": 28,
-      "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ",
-      "nl": "Voor wie van u wil rechtzinnig zijn."
-    }
+    {"n": 1, "ar": "إِذَا الشَّمْسُ كُوِّرَتْ", "nl": "Wanneer de zon wordt opgerold."},
+    {"n": 2, "ar": "وَإِذَا النُّجُومُ انكَدَرَتْ", "nl": "En wanneer de sterren verduisterd worden."},
+    {"n": 3, "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ", "nl": "En wanneer de bergen worden voortbewogen."},
+    {"n": 4, "ar": "وَإِذَا الْعِشَارُ عُطِّلَتْ", "nl": "En wanneer de drachtige kamelen worden verlaten."},
+    {"n": 5, "ar": "وَإِذَا الْوُحُوشُ حُشِرَتْ", "nl": "En wanneer de wilde dieren worden bijeengebracht."},
+    {"n": 6, "ar": "وَإِذَا الْبِحَارُ سُجِّرَتْ", "nl": "En wanneer de zeeën worden doen ontvlammen."},
+    {"n": 7, "ar": "وَإِذَا النُّفُوسُ زُوِّجَتْ", "nl": "En wanneer de zielen worden gekoppeld."},
+    {"n": 8, "ar": "وَإِذَا الْمَوْءُودَةُ سُئِلَتْ", "nl": "En wanneer de levend begraven meisjes worden gevraagd —"},
+    {"n": 9, "ar": "بِأَيِّ ذَنبٍ قُتِلَتْ", "nl": "Om welke zonde zij werden gedood."},
+    {"n": 10, "ar": "وَإِذَا الصُّحُفُ نُشِرَتْ", "nl": "En wanneer de boekrollen worden ontplooid."},
+    {"n": 11, "ar": "وَإِذَا السَّمَاءُ كُشِطَتْ", "nl": "En wanneer de hemel wordt weggescheurd."},
+    {"n": 12, "ar": "وَإِذَا الْجَحِيمُ سُعِّرَتْ", "nl": "En wanneer de Hel wordt aangestoken."},
+    {"n": 13, "ar": "وَإِذَا الْجَنَّةُ أُزْلِفَتْ", "nl": "En wanneer het Paradijs dichterbij wordt gebracht."},
+    {"n": 14, "ar": "عَلِمَتْ نَفْسٌ مَّا أَحْضَرَتْ", "nl": "Zal een ziel weten wat zij heeft meegebracht."},
+    {"n": 15, "ar": "فَلَا أُقْسِمُ بِالْخُنَّسِ", "nl": "Neen, Ik zweer bij de draaiende sterren —"},
+    {"n": 16, "ar": "الْجَوَارِ الْكُنَّسِ", "nl": "De bewegende, die zich verbergen."},
+    {"n": 17, "ar": "وَاللَّيْلِ إِذَا عَسْعَسَ", "nl": "En bij de nacht wanneer zij valt."},
+    {"n": 18, "ar": "وَالصُّبْحِ إِذَا تَنَفَّسَ", "nl": "En bij de morgenschemering wanneer zij ademt."},
+    {"n": 19, "ar": "إِنَّهُ لَقَوْلُ رَسُولٍ كَرِيمٍ", "nl": "Waarlijk, het is het woord van een edele boodschapper."},
+    {"n": 20, "ar": "ذِي قُوَّةٍ عِندَ ذِي الْعَرْشِ مَكِينٍ", "nl": "Van kracht, gevestigd bij de Bezitter van de Troon."},
+    {"n": 21, "ar": "مُّطَاعٍ ثَمَّ أَمِينٍ", "nl": "Gehoorzaamd aldaar, betrouwbaar."},
+    {"n": 22, "ar": "وَمَا صَاحِبُكُم بِمَجْنُونٍ", "nl": "En uw metgezel is niet bezeten."},
+    {"n": 23, "ar": "وَلَقَدْ رَآهُ بِالْأُفُقِ الْمُبِينِ", "nl": "En hij heeft hem zeker gezien aan de duidelijke horizon."},
+    {"n": 24, "ar": "وَمَا هُوَ عَلَى الْغَيْبِ بِضَنِينٍ", "nl": "En hij is niet gierig met het onzienlijke."},
+    {"n": 25, "ar": "وَمَا هُوَ بِقَوْلِ شَيْطَانٍ رَّجِيمٍ", "nl": "En het is niet het woord van een vervloekte satan."},
+    {"n": 26, "ar": "فَأَيْنَ تَذْهَبُونَ", "nl": "Waar gaat u dan heen?"},
+    {"n": 27, "ar": "إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَالَمِينَ", "nl": "Het is slechts een Vermaning voor de werelden."},
+    {"n": 28, "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ", "nl": "Voor wie van u wil rechtzinnig zijn."},
+    {"n": 29, "ar": "وَمَا تَشَاءُونَ إِلَّا أَن يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ", "nl": "En u wilt niet, tenzij Allah wil, de Heer der werelden."}
   ],
   "uitleg": {
     "context": "At-Takwir werd geopenbaard in de vroege Mekkaanse periode. De soera opent met twaalf tekenen van het Uur — van het samenvouwen van de zon tot het opengaan van de Hel — in een krachtige retorische structuur die de luisteraar overweldigt met het gevoel van de eindtijd.",

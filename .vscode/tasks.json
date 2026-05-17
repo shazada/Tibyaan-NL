@@ -8,7 +8,7 @@
       "options": {
         "env": {
           "ANDROID_HOME": "C:\\Users\\user\\AppData\\Local\\Android\\sdk",
-          "PATH": "${env:PATH};C:\\Users\\user\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin"
+          "PATH": "${env:PATH};C:\\Users\\user\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin;C:\\Users\\user\\AppData\\Local\\Android\\sdk\\emulator;C:\\Users\\user\\AppData\\Local\\Android\\sdk\\platform-tools"
         }
       },
       "group": "build",
@@ -25,7 +25,7 @@
       "options": {
         "env": {
           "ANDROID_HOME": "C:\\Users\\user\\AppData\\Local\\Android\\sdk",
-          "PATH": "${env:PATH};C:\\Users\\user\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin"
+          "PATH": "${env:PATH};C:\\Users\\user\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin;C:\\Users\\user\\AppData\\Local\\Android\\sdk\\emulator;C:\\Users\\user\\AppData\\Local\\Android\\sdk\\platform-tools"
         }
       },
       "group": "test",
@@ -37,7 +37,10 @@
     },
     {
       "label": "Android: Build & Run in Emulator",
-      "dependsOn": ["Android: Build", "Android: Run in Emulator"],
+      "dependsOn": [
+        "Android: Build",
+        "Android: Run in Emulator"
+      ],
       "dependsOrder": "sequence",
       "group": "build",
       "problemMatcher": []

@@ -3,41 +3,23 @@
   "name": "At-Tariq",
   "desc": "De Nachtbezoeker — de ster die 's nachts verschijnt als teken; elk mens heeft een bewaker; de kracht van de Koran als onderscheider.",
   "ayahs": [
-    {
-      "n": 1,
-      "ar": "وَالسَّمَاءِ وَالطَّارِقِ",
-      "nl": "Bij de hemel en de Nachtbezoeker."
-    },
-    {
-      "n": 2,
-      "ar": "وَمَا أَدْرَاكَ مَا الطَّارِقُ",
-      "nl": "En wat doet u weten wat de Nachtbezoeker is?"
-    },
-    {
-      "n": 3,
-      "ar": "النَّجْمُ الثَّاقِبُ",
-      "nl": "De doordringende ster."
-    },
-    {
-      "n": 4,
-      "ar": "إِن كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ",
-      "nl": "Er is geen ziel of er is over haar een bewaker."
-    },
-    {
-      "n": 13,
-      "ar": "إِنَّهُ لَقَوْلٌ فَصْلٌ",
-      "nl": "Waarlijk, het is een beslissend woord."
-    },
-    {
-      "n": 14,
-      "ar": "وَمَا هُوَ بِالْهَزْلِ",
-      "nl": "En het is geen grap."
-    },
-    {
-      "n": 17,
-      "ar": "فَمَهِّلِ الْكَافِرِينَ أَمْهِلْهُمْ رُوَيْدًا",
-      "nl": "Geef de ongelovigen dus uitstel — geef hen een kort uitstel."
-    }
+    {"n": 1, "ar": "وَالسَّمَاءِ وَالطَّارِقِ", "nl": "Bij de hemel en de Nachtbezoeker."},
+    {"n": 2, "ar": "وَمَا أَدْرَاكَ مَا الطَّارِقُ", "nl": "En wat doet u weten wat de Nachtbezoeker is?"},
+    {"n": 3, "ar": "النَّجْمُ الثَّاقِبُ", "nl": "De doordringende ster."},
+    {"n": 4, "ar": "إِن كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ", "nl": "Er is geen ziel of er is over haar een bewaker."},
+    {"n": 5, "ar": "فَلْيَنظُرِ الْإِنسَانُ مِمَّ خُلِقَ", "nl": "Laat de mens dan kijken waaruit hij geschapen is."},
+    {"n": 6, "ar": "خُلِقَ مِن مَّاءٍ دَافِقٍ", "nl": "Hij is geschapen uit een uitstuivend water."},
+    {"n": 7, "ar": "يَخْرُجُ مِن بَيْنِ الصُّلْبِ وَالتَّرَائِبِ", "nl": "Dat voortkomt van tussen de ruggegraat en de ribben."},
+    {"n": 8, "ar": "إِنَّهُ عَلَىٰ رَجْعِهِ لَقَادِرٌ", "nl": "Waarlijk, Hij is zeker in staat hem terug te brengen."},
+    {"n": 9, "ar": "يَوْمَ تُبْلَى السَّرَائِرُ", "nl": "De Dag waarop de geheimen worden beproefd."},
+    {"n": 10, "ar": "فَمَا لَهُ مِن قُوَّةٍ وَلَا نَاصِرٍ", "nl": "Dan heeft hij geen kracht en geen helper."},
+    {"n": 11, "ar": "وَالسَّمَاءِ ذَاتِ الرَّجْعِ", "nl": "Bij de hemel met haar terugkerende regen."},
+    {"n": 12, "ar": "وَالْأَرْضِ ذَاتِ الصَّدْعِ", "nl": "En bij de aarde die opensplijt."},
+    {"n": 13, "ar": "إِنَّهُ لَقَوْلٌ فَصْلٌ", "nl": "Waarlijk, het is een beslissend woord."},
+    {"n": 14, "ar": "وَمَا هُوَ بِالْهَزْلِ", "nl": "En het is geen grap."},
+    {"n": 15, "ar": "إِنَّهُمْ يَكِيدُونَ كَيْدًا", "nl": "Waarlijk, zij beramen een list."},
+    {"n": 16, "ar": "وَأَكِيدُ كَيْدًا", "nl": "En Ik beraam ook een list."},
+    {"n": 17, "ar": "فَمَهِّلِ الْكَافِرِينَ أَمْهِلْهُمْ رُوَيْدًا", "nl": "Geef de ongelovigen dus uitstel — geef hen een kort uitstel."}
   ],
   "uitleg": {
     "context": "At-Tariq werd geopenbaard in de vroege Mekkaanse periode. De 'Nachtbezoeker' is een heldere ster die 's nachts zichtbaar is — een symbool van het onverwachte maar zekere. Net zoals die ster verschijnt, zo zeker verschijnt de Dag des Oordeels. Vers 4 — elke ziel heeft een bewaker — is een vers van zowel troost als verantwoording.",

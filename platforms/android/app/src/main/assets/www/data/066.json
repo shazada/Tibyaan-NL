@@ -1,12 +1,27 @@
 {
   "q": 66,
   "name": "At-Tahrim",
-  "desc": "Het Verbod — het verbod op wat Allah heeft toegestaan; de les van de vrouwen van Nuh en Lut tegenover de vrouw van Farao en Maryam.",
+  "desc": "Het Verbod — het verbod op wat Allah heeft toegestaan; de twee vrouwen van de Profeet ﷺ en het onthulde geheim; oprecht berouw; de vrouw van Farao en Maryam als voorbeelden voor de gelovigen.",
   "ayahs": [
     {
       "n": 1,
       "ar": "يَا أَيُّهَا النَّبِيُّ لِمَ تُحَرِّمُ مَا أَحَلَّ اللَّهُ لَكَ ۖ تَبْتَغِي مَرْضَاتَ أَزْوَاجِكَ ۚ وَاللَّهُ غَفُورٌ رَّحِيمٌ",
       "nl": "O Profeet! Waarom verbiedt u wat Allah voor u heeft toegestaan, terwijl u de tevredenheid van uw echtgenotes zoekt? En Allah is Vergevensgezind, Barmhartig."
+    },
+    {
+      "n": 3,
+      "ar": "وَإِذْ أَسَرَّ النَّبِيُّ إِلَىٰ بَعْضِ أَزْوَاجِهِ حَدِيثًا فَلَمَّا نَبَّأَتْ بِهِ وَأَظْهَرَهُ اللَّهُ عَلَيْهِ عَرَّفَ بَعْضَهُ وَأَعْرَضَ عَن بَعْضٍ ۖ فَلَمَّا نَبَّأَهَا بِهِ قَالَتْ مَنْ أَنبَأَكَ هَٰذَا ۖ قَالَ نَبَّأَنِيَ الْعَلِيمُ الْخَبِيرُ",
+      "nl": "En toen de Profeet in vertrouwen aan een van zijn echtgenotes een woord vertelde, en zij het vervolgens doorgaf — toen Allah hem ervan op de hoogte stelde, maakte hij een deel ervan bekend en zag af van een ander deel. Toen hij haar ervan vertelde, zei zij: 'Wie heeft u dit verteld?' Hij zei: 'De Alwetende, de Alkundige heeft mij het verteld.'"
+    },
+    {
+      "n": 4,
+      "ar": "إِن تَتُوبَا إِلَى اللَّهِ فَقَدْ صَغَتْ قُلُوبُكُمَا ۖ وَإِن تَظَاهَرَا عَلَيْهِ فَإِنَّ اللَّهَ هُوَ مَوْلَاهُ وَجِبْرِيلُ وَصَالِحُ الْمُؤْمِنِينَ ۖ وَالْمَلَائِكَةُ بَعْدَ ذَٰلِكَ ظَهِيرٌ",
+      "nl": "Als u beiden u tot Allah bekeert — uw harten zijn reeds afgeweken — en als u beiden tegen hem samenspant, dan is waarlijk Allah zijn beschermer, en Jibril, en de rechtvaardige gelovigen; en de engelen zijn daarna bovendien zijn helpers."
+    },
+    {
+      "n": 5,
+      "ar": "عَسَىٰ رَبُّهُ إِن طَلَّقَكُنَّ أَن يُبْدِلَهُ أَزْوَاجًا خَيْرًا مِّنكُنَّ مُسْلِمَاتٍ مُّؤْمِنَاتٍ قَانِتَاتٍ تَائِبَاتٍ عَابِدَاتٍ سَائِحَاتٍ ثَيِّبَاتٍ وَأَبْكَارًا",
+      "nl": "Het zou kunnen zijn dat zijn Heer hem, als hij van u scheidt, in uw plaats echtgenoten geeft die beter zijn dan u — gehoorzaam aan Allah, gelovig, vroom, berouwvol, dienend, vastend — weduwen zowel als maagden."
     },
     {
       "n": 6,
@@ -20,13 +35,13 @@
     },
     {
       "n": 11,
-      "ar": "وَضَرَبَ اللَّهُ مَثَلًا لِّلَّذِينَ آمَنُوا امْرَأَتَ فِرْعَوْنَ",
-      "nl": "En Allah geeft een gelijkenis voor degenen die geloven: de vrouw van Farao."
+      "ar": "وَضَرَبَ اللَّهُ مَثَلًا لِّلَّذِينَ آمَنُوا امْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ابْنِ لِي عِندَكَ بَيْتًا فِي الْجَنَّةِ وَنَجِّنِي مِن فِرْعَوْنَ وَعَمَلِهِ وَنَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ",
+      "nl": "En Allah geeft een gelijkenis voor degenen die geloven: de vrouw van Farao, toen zij zei: 'Mijn Heer, bouw voor mij een huis bij U in het Paradijs, en red mij van Farao en zijn daad, en red mij van het onrechtvaardige volk.'"
     },
     {
       "n": 12,
-      "ar": "وَمَرْيَمَ ابْنَتَ عِمْرَانَ الَّتِي أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا",
-      "nl": "En Maryam, de dochter van 'Imran, die haar kuisheid bewaakte, en Wij bliezen daarin van Onze geest."
+      "ar": "وَمَرْيَمَ ابْنَتَ عِمْرَانَ الَّتِي أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتْ بِكَلِمَاتِ رَبِّهَا وَكُتُبِهِ وَكَانَتْ مِنَ الْقَانِتِينَ",
+      "nl": "En Maryam, de dochter van 'Imran, die haar kuisheid bewaakte, en Wij bliezen daarin van Onze geest. En zij bevestigde de woorden van haar Heer en Zijn boeken, en zij behoorde tot de vromen."
     }
   ],
   "uitleg": {

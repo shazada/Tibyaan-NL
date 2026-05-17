@@ -1,12 +1,22 @@
 {
   "q": 64,
   "name": "At-Taghabun",
-  "desc": "De Dag van Wederzijds Verlies — de schepping als test; de vijandschap van sommige families; vergeving en dankbaarheid als weg naar succes.",
+  "desc": "De Dag van Wederzijds Verlies — de schepping als test; de vijandschap van sommige families; vergeving en dankbaarheid als weg naar succes; de mooie lening aan Allah.",
   "ayahs": [
     {
       "n": 1,
       "ar": "يُسَبِّحُ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ ۖ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
       "nl": "Alles wat in de hemelen en op aarde is verheerlijkt Allah. Aan Hem behoort de heerschappij en aan Hem de lof. En Hij is over alle dingen Almachtig."
+    },
+    {
+      "n": 2,
+      "ar": "هُوَ الَّذِي خَلَقَكُمْ فَمِنكُمْ كَافِرٌ وَمِنكُم مُّؤْمِنٌ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+      "nl": "Hij is Degene Die u schiep — en onder u is er een ongelovige en onder u is er een gelovige. En Allah ziet wat u doet."
+    },
+    {
+      "n": 3,
+      "ar": "خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ بِالْحَقِّ وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ ۖ وَإِلَيْهِ الْمَصِيرُ",
+      "nl": "Hij schiep de hemelen en de aarde in waarheid, en Hij vormde u en maakte uw gestalten schoon. En tot Hem is de terugkeer."
     },
     {
       "n": 11,
@@ -22,6 +32,11 @@
       "n": 16,
       "ar": "فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ وَاسْمَعُوا وَأَطِيعُوا وَأَنفِقُوا خَيْرًا لِّأَنفُسِكُمْ ۗ وَمَن يُوقَ شُحَّ نَفْسِهِ فَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ",
       "nl": "Vreest Allah zoveel u kunt, en luistert en gehoorzaamt en geeft uit — dat is beter voor uzelf. En wie bewaard wordt voor de gierigheid van zijn ziel — zij zijn de geslaagden."
+    },
+    {
+      "n": 17,
+      "ar": "إِن تُقْرِضُوا اللَّهَ قَرْضًا حَسَنًا يُضَاعِفْهُ لَكُمْ وَيَغْفِرْ لَكُمْ ۚ وَاللَّهُ شَكُورٌ حَلِيمٌ",
+      "nl": "Als u Allah een mooie lening geeft, zal Hij die voor u vermenigvuldigen en u vergeven. En Allah is Dankbaar, Lankmoedig."
     }
   ],
   "uitleg": {

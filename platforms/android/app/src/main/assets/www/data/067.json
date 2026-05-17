@@ -1,7 +1,7 @@
 {
   "q": 67,
   "name": "Al-Mulk",
-  "desc": "Het Koninkrijk — de soevereiniteit van Allah over alle schepping; de dood als beproeving; de absolute onmacht van valse goden.",
+  "desc": "Het Koninkrijk — de soevereiniteit van Allah; dood en leven als beproeving; de zeven hemelen; de hel die de ontkenners hoort; de vogels gedragen door de Barmhartige; de absolute onmacht van valse goden.",
   "ayahs": [
     {
       "n": 1,
@@ -19,9 +19,29 @@
       "nl": "Degene Die zeven hemelen boven elkaar schiep. U ziet in de schepping van de Barmhartige geen gebreken. Kijk nog eens — ziet u enige scheur?"
     },
     {
+      "n": 7,
+      "ar": "وَإِذَا أُلْقُوا فِيهَا سَمِعُوا لَهَا شَهِيقًا وَهِيَ تَفُورُ",
+      "nl": "En wanneer zij daarin worden geworpen, horen zij haar luid snakken terwijl zij oplaait."
+    },
+    {
+      "n": 8,
+      "ar": "تَكَادُ تَمَيَّزُ مِنَ الْغَيْظِ ۖ كُلَّمَا أُلْقِيَ فِيهَا فَوْجٌ سَأَلَهُمْ خَزَنَتُهَا أَلَمْ يَأْتِكُمْ نَذِيرٌ",
+      "nl": "Bijkans barst zij uiteen van woede. Telkens wanneer een groep daarin wordt geworpen, vragen haar bewakers hun: 'Is er tot u geen waarschuwer gekomen?'"
+    },
+    {
       "n": 14,
       "ar": "أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ اللَّطِيفُ الْخَبِيرُ",
       "nl": "Zou Hij Die schiep het niet weten? En Hij is de Subtiele, de Alkundige."
+    },
+    {
+      "n": 19,
+      "ar": "أَوَلَمْ يَرَوْا إِلَى الطَّيْرِ فَوْقَهُمْ صَافَّاتٍ وَيَقْبِضْنَ ۚ مَا يُمْسِكُهُنَّ إِلَّا الرَّحْمَٰنُ ۚ إِنَّهُ بِكُلِّ شَيْءٍ بَصِيرٌ",
+      "nl": "Hebben zij niet de vogels boven hen gezien, uitgespreid en opvouwend? Niemand houdt hen vast behalve de Barmhartige. Waarlijk, Hij ziet alle dingen."
+    },
+    {
+      "n": 20,
+      "ar": "أَمَّنْ هَٰذَا الَّذِي هُوَ جُندٌ لَّكُمْ يَنصُرُكُم مِّن دُونِ الرَّحْمَٰنِ ۚ إِنِ الْكَافِرُونَ إِلَّا فِي غُرُورٍ",
+      "nl": "Of wie is hij die uw leger is en u helpt buiten de Barmhartige? De ongelovigen zijn slechts in begoocheling."
     },
     {
       "n": 30,

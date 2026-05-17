@@ -1,7 +1,7 @@
 {
   "q": 53,
   "name": "An-Najm",
-  "desc": "De Ster — bevestiging van de goddelijke openbaring; beschrijving van de Hemelreis; de drie godinnen van Quraysh als loze namen.",
+  "desc": "De Ster — Mekkaans. De Mi'raj-verzen: de Profeet ﷺ spreekt niet uit eigen begeerte (1-4); de Machtige in Kracht (Djibril) en de tweede verschijning bij de Lotusboom (5-18); geen ziel draagt een andermans last (38); de mens heeft slechts wat hij nastreeft (39).",
   "ayahs": [
     {
       "n": 1,
@@ -24,6 +24,36 @@
       "nl": "Het is slechts een openbaring die wordt geopenbaard."
     },
     {
+      "n": 5,
+      "ar": "عَلَّمَهُ شَدِيدُ الْقُوَىٰ",
+      "nl": "De Machtige in Kracht heeft het hem onderwezen."
+    },
+    {
+      "n": 9,
+      "ar": "فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَىٰ",
+      "nl": "En hij was op de afstand van twee bogen of dichter."
+    },
+    {
+      "n": 10,
+      "ar": "فَأَوْحَىٰ إِلَىٰ عَبْدِهِ مَا أَوْحَىٰ",
+      "nl": "En Hij openbaarde aan Zijn dienaar wat Hij openbaarde."
+    },
+    {
+      "n": 13,
+      "ar": "وَلَقَدْ رَآهُ نَزْلَةً أُخْرَىٰ",
+      "nl": "En hij heeft hem waarlijk een tweede maal gezien."
+    },
+    {
+      "n": 14,
+      "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ",
+      "nl": "Bij de Lotusboom van het Eindpunt."
+    },
+    {
+      "n": 38,
+      "ar": "أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ",
+      "nl": "Dat geen dragende ziel de last van een andere zal dragen."
+    },
+    {
       "n": 39,
       "ar": "وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ",
       "nl": "En dat de mens slechts heeft wat hij heeft nagestreefd."
@@ -37,7 +67,7 @@
   "uitleg": {
     "context": "An-Najm werd geopenbaard in de vroege Mekkaanse periode. Toen de Profeet ﷺ vers 62 reciteerde, wierpen alle aanwezigen — gelovigen én ongelovigen — zich neer uit ontzag. Dit was de eerste publieke sajda in de geschiedenis van de islam. De soera beschrijft ook de Mi'raj — de Hemelreis.",
     "situatie": "De Mekkanen aanbaden drie godinnen: Lat, Uzza en Manat. De soera verwerpt hen volledig: het zijn slechts namen die mannen en hun vaders hebben bedacht — geen goddelijke werkelijkheid. De Profeet ﷺ spreekt niet uit eigen begeerte: zijn woorden zijn pure openbaring.",
-    "boodschap": "Vers 39 — de mens heeft slechts wat hij heeft nagestreefd — is een van de meest motiverende verzen van de Koran. Geen erfenis van andermans daden baat je op de Dag des Oordeels. Jouw inspanning, jouw intentie, jouw daden — dat is alles wat je bezit. Dit motiveert tot actie.",
+    "boodschap": "Vers 38-39 — geen ziel draagt een andermans last, de mens heeft slechts wat hij nagestreefd heeft — is een van de meest motiverende principes van de Koran. Geen erfenis van andermans daden baat je op de Dag des Oordeels. Jouw inspanning, jouw intentie, jouw daden — dat is alles wat je bezit.",
     "moderne_les": "Vers 3-4 — hij spreekt niet uit eigen begeerte, het is slechts openbaring — is de grondslag van de islamitische epistemologie: de Koran en Sunnah zijn de meest betrouwbare kennisbronnen, omdat ze van buiten de menselijke beperking komen. Menselijke mening veroudert; goddelijke openbaring niet."
   }
 }

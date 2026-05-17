@@ -1,12 +1,17 @@
 {
   "q": 62,
   "name": "Al-Jumu'a",
-  "desc": "Het Vrijdaggebed — de verplichting van het vrijdaggebed; de oproep om handel te staken voor de dhikr van Allah; de gelijkenis van de ezel met boeken.",
+  "desc": "Het Vrijdaggebed — de profeet gezonden aan de ongeletterde; de verplichting van het vrijdaggebed; de oproep om handel te staken voor de dhikr van Allah; de gelijkenis van de ezel met boeken.",
   "ayahs": [
     {
       "n": 1,
       "ar": "يُسَبِّحُ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ الْمَلِكِ الْقُدُّوسِ الْعَزِيزِ الْحَكِيمِ",
       "nl": "Alles wat in de hemelen en op aarde is verheerlijkt Allah, de Koning, de Heilige, de Almachtige, de Alwijze."
+    },
+    {
+      "n": 2,
+      "ar": "هُوَ الَّذِي بَعَثَ فِي الْأُمِّيِّينَ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِهِ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَإِن كَانُوا مِن قَبْلُ لَفِي ضَلَالٍ مُّبِينٍ",
+      "nl": "Hij is Degene Die onder de ongeletterde mensen een boodschapper uit hun midden heeft gezonden die hun Zijn verzen reciteert, hen reinigt en hen het Boek en de wijsheid leert — terwijl zij vóór dien in een duidelijke dwaling verkeerden."
     },
     {
       "n": 5,

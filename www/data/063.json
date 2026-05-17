@@ -1,7 +1,7 @@
 {
   "q": 63,
   "name": "Al-Munafiqun",
-  "desc": "De Huichelaars — de kenmerken en gevaar van de huichelaars in Medina; hun mooie woorden maar lege harten; de waarschuwing tegen hun leider.",
+  "desc": "De Huichelaars — de kenmerken en het gevaar van de huichelaars in Medina; hun mooie woorden maar lege harten; de waarschuwing tegen bezit en kinderen als afleiding.",
   "ayahs": [
     {
       "n": 1,
@@ -12,6 +12,26 @@
       "n": 4,
       "ar": "وَإِذَا رَأَيْتَهُمْ تُعْجِبُكَ أَجْسَامُهُمْ ۖ وَإِن يَقُولُوا تَسْمَعْ لِقَوْلِهِمْ ۖ كَأَنَّهُمْ خُشُبٌ مُّسَنَّدَةٌ",
       "nl": "En wanneer u hen ziet, bevallen u hun lichamen, en als zij spreken luistert u naar hun woorden. Zij zijn als holle houten planken opgesteld."
+    },
+    {
+      "n": 5,
+      "ar": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُولُ اللَّهِ لَوَّوْا رُءُوسَهُمْ وَرَأَيْتَهُمْ يَصُدُّونَ وَهُم مُّسْتَكْبِرُونَ",
+      "nl": "En wanneer er tot hen wordt gezegd: 'Komt, opdat de boodschapper van Allah vergiffenis voor u vraagt', draaien zij hun hoofden en u ziet hen zich afwenden, hoogmoedig."
+    },
+    {
+      "n": 6,
+      "ar": "سَوَاءٌ عَلَيْهِمْ أَسْتَغْفَرْتَ لَهُمْ أَمْ لَمْ تَسْتَغْفِرْ لَهُمْ لَن يَغْفِرَ اللَّهُ لَهُمْ ۚ إِنَّ اللَّهَ لَا يَهْدِي الْقَوْمَ الْفَاسِقِينَ",
+      "nl": "Het is voor hen gelijk of u vergiffenis voor hen vraagt of niet — Allah zal hen nooit vergeven. Waarlijk, Allah leidt het verdorven volk niet."
+    },
+    {
+      "n": 7,
+      "ar": "هُمُ الَّذِينَ يَقُولُونَ لَا تُنفِقُوا عَلَىٰ مَنْ عِندَ رَسُولِ اللَّهِ حَتَّىٰ يَنفَضُّوا ۗ وَلِلَّهِ خَزَائِنُ السَّمَاوَاتِ وَالْأَرْضِ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَفْقَهُونَ",
+      "nl": "Zij zijn degenen die zeggen: 'Geeft niet uit aan degenen die bij de boodschapper van Allah zijn totdat zij uiteenvallen.' Maar aan Allah behoren de schatten van de hemelen en de aarde, al begrijpen de huichelaars dat niet."
+    },
+    {
+      "n": 8,
+      "ar": "يَقُولُونَ لَئِن رَّجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ ۚ وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَعْلَمُونَ",
+      "nl": "Zij zeggen: 'Als wij naar Medina terugkeren zal de edele de verachtelijke daaruit verdrijven.' Maar de eer behoort Allah toe, en Zijn boodschapper, en de gelovigen — al weten de huichelaars dat niet."
     },
     {
       "n": 9,
