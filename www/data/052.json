@@ -3,61 +3,55 @@
   "name": "At-Tur",
   "desc": "De Berg — Mekkaans. Eed bij de berg, het Huis, de kokende zee (1-6); de straf is zeker (7); de beloning van de godvrezenden (17); kinderen van gelovigen worden bij hen gevoegd (21); het rationele bewijs voor het bestaan van Allah (35); geduld onder Allah's ogen (48).",
   "ayahs": [
-    {
-      "n": 1,
-      "ar": "وَالطُّورِ",
-      "nl": "Bij de berg."
-    },
-    {
-      "n": 2,
-      "ar": "وَكِتَابٍ مَّسْطُورٍ",
-      "nl": "En bij een geschreven Boek."
-    },
-    {
-      "n": 3,
-      "ar": "فِي رَقٍّ مَّنشُورٍ",
-      "nl": "Op een uitgespreid perkament."
-    },
-    {
-      "n": 4,
-      "ar": "وَالْبَيْتِ الْمَعْمُورِ",
-      "nl": "En bij het bewoonste Huis."
-    },
-    {
-      "n": 5,
-      "ar": "وَالسَّقْفِ الْمَرْفُوعِ",
-      "nl": "En bij het verheven dak."
-    },
-    {
-      "n": 6,
-      "ar": "وَالْبَحْرِ الْمَسْجُورِ",
-      "nl": "En bij de kokende zee."
-    },
-    {
-      "n": 7,
-      "ar": "إِنَّ عَذَابَ رَبِّكَ لَوَاقِعٌ",
-      "nl": "Waarlijk, de straf van uw Heer zal zeker plaatsvinden."
-    },
-    {
-      "n": 17,
-      "ar": "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ",
-      "nl": "Waarlijk, de godvrezenden zijn in tuinen en genot."
-    },
-    {
-      "n": 21,
-      "ar": "وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُم بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ وَمَا أَلَتْنَاهُم مِّنْ عَمَلِهِم مِّن شَيْءٍ ۚ كُلُّ امْرِئٍ بِمَا كَسَبَ رَهِينٌ",
-      "nl": "En degenen die geloven en wier nakomelingen hen in geloof volgen — Wij voegen hun nakomelingen bij hen, en Wij verkleinen niets van hun daden. Ieder mens is een onderpand voor wat hij heeft verworven."
-    },
-    {
-      "n": 35,
-      "ar": "أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ",
-      "nl": "Of werden zij uit niets geschapen? Of zijn zij de scheppers?"
-    },
-    {
-      "n": 48,
-      "ar": "وَاصْبِرْ لِحُكْمِ رَبِّكَ فَإِنَّكَ بِأَعْيُنِنَا ۖ وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ",
-      "nl": "En wees geduldig voor het oordeel van uw Heer — waarlijk, gij zijt onder Onze ogen. En verheerlijk uw Heer met lof wanneer gij opstaat."
-    }
+    {"n":1,"ar":"وَالطُّورِ","nl":"Bij de berg."},
+    {"n":2,"ar":"وَكِتَابٍ مَّسْطُورٍ","nl":"En bij een geschreven Boek."},
+    {"n":3,"ar":"فِي رَقٍّ مَّنشُورٍ","nl":"Op een uitgespreid perkament."},
+    {"n":4,"ar":"وَالْبَيْتِ الْمَعْمُورِ","nl":"En bij het bewoonste Huis."},
+    {"n":5,"ar":"وَالسَّقْفِ الْمَرْفُوعِ","nl":"En bij het verheven dak."},
+    {"n":6,"ar":"وَالْبَحْرِ الْمَسْجُورِ","nl":"En bij de kokende zee."},
+    {"n":7,"ar":"إِنَّ عَذَابَ رَبِّكَ لَوَاقِعٌ","nl":"Waarlijk, de straf van uw Heer zal zeker plaatsvinden."},
+    {"n":8,"ar":"مَا لَهُ مِن دَافِعٍ","nl":"Er is niets dat het kan afwenden."},
+    {"n":9,"ar":"يَوْمَ تَمُورُ السَّمَاءُ مَوْرًا","nl":"Op de dag waarop de hemel heen en weer zal golven."},
+    {"n":10,"ar":"وَتَسِيرُ الْجِبَالُ سَيْرًا","nl":"En de bergen voort zullen bewegen."},
+    {"n":11,"ar":"فَوَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ","nl":"Dan wee op die dag de loochenaars!"},
+    {"n":12,"ar":"الَّذِينَ هُمْ فِي خَوْضٍ يَلْعَبُونَ","nl":"Degenen die in ijdel spel verzonken zijn."},
+    {"n":13,"ar":"يَوْمَ يُدَعُّونَ إِلَىٰ نَارِ جَهَنَّمَ دَعًّا","nl":"Op de dag waarop zij met geweld naar het vuur van de Hel worden gedreven."},
+    {"n":14,"ar":"هَٰذِهِ النَّارُ الَّتِي كُنتُم بِهَا تُكَذِّبُونَ","nl":"Dit is het vuur dat gij pleegt te loochenen!"},
+    {"n":15,"ar":"أَفَسِحْرٌ هَٰذَا أَمْ أَنتُمْ لَا تُبْصِرُونَ","nl":"Is dit dan toverij, of ziet gij niet?"},
+    {"n":16,"ar":"اصْلَوْهَا فَاصْبِرُوا أَوْ لَا تَصْبِرُوا سَوَاءٌ عَلَيْكُمْ ۖ إِنَّمَا تُجْزَوْنَ مَا كُنتُمْ تَعْمَلُونَ","nl":"Verbrandt daarin — het is hetzelfde voor u of gij geduldig zijt of niet. Gij wordt slechts vergolden voor wat gij placht te doen."},
+    {"n":17,"ar":"إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ","nl":"Waarlijk, de godvrezenden zijn in tuinen en genot."},
+    {"n":18,"ar":"فَاكِهِينَ بِمَا آتَاهُمْ رَبُّهُمْ ۖ وَوَقَاهُمْ رَبُّهُمْ عَذَابَ الْجَحِيمِ","nl":"Verheugd over wat hun Heer hun heeft gegeven, en hun Heer heeft hen gevrijwaard van de straf van de Hel."},
+    {"n":19,"ar":"كُلُوا وَاشْرَبُوا هَنِيئًا بِمَا كُنتُمْ تَعْمَلُونَ","nl":"Eet en drinkt genietend vanwege wat gij placht te doen."},
+    {"n":20,"ar":"مُتَّكِئِينَ عَلَىٰ سُرُرٍ مَّصْفُوفَةٍ ۖ وَزَوَّجْنَاهُم بِحُورٍ عِينٍ","nl":"Leunend op gerangschikte rustbedden. En Wij hebben hen verbonden met schone, grootogige vrouwen."},
+    {"n":21,"ar":"وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُم بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ وَمَا أَلَتْنَاهُم مِّنْ عَمَلِهِم مِّن شَيْءٍ ۚ كُلُّ امْرِئٍ بِمَا كَسَبَ رَهِينٌ","nl":"En degenen die geloven en wier nakomelingen hen in geloof volgen — Wij voegen hun nakomelingen bij hen, en Wij verkleinen niets van hun daden. Ieder mens is een onderpand voor wat hij heeft verworven."},
+    {"n":22,"ar":"وَأَمْدَدْنَاهُم بِفَاكِهَةٍ وَلَحْمٍ مِّمَّا يَشْتَهُونَ","nl":"En Wij voorzien hen ruimschoots van fruit en vlees dat zij begeren."},
+    {"n":23,"ar":"يَتَنَازَعُونَ فِيهَا كَأْسًا لَّا لَغْوٌ فِيهَا وَلَا تَأْثِيمٌ","nl":"Zij reiken elkaar daarin een beker over — geen ijdel gepraat daarin en geen zonde."},
+    {"n":24,"ar":"وَيَطُوفُ عَلَيْهِمْ غِلْمَانٌ لَّهُمْ كَأَنَّهُمْ لُؤْلُؤٌ مَّكْنُونٌ","nl":"En er gaan knapen onder hen rond, aan hen toebehorend, als verborgen parels."},
+    {"n":25,"ar":"وَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَسَاءَلُونَ","nl":"En zij wenden zich tot elkander, ondervragend."},
+    {"n":26,"ar":"قَالُوا إِنَّا كُنَّا قَبْلُ فِي أَهْلِنَا مُشْفِقِينَ","nl":"Zij zeggen: \"Waarlijk, wij waren vroeger onder onze familie vol vrees.\""},
+    {"n":27,"ar":"فَمَنَّ اللَّهُ عَلَيْنَا وَوَقَانَا عَذَابَ السَّمُومِ","nl":"Toen schonk Allah ons gunst en beschermde ons tegen de straf van de brandende wind."},
+    {"n":28,"ar":"إِنَّا كُنَّا مِن قَبْلُ نَدْعُوهُ ۖ إِنَّهُ هُوَ الْبَرُّ الرَّحِيمُ","nl":"Waarlijk, wij riepen Hem vroeger aan — waarlijk, Hij is de Goedertierene, de Barmhartige."},
+    {"n":29,"ar":"فَذَكِّرْ فَمَا أَنتَ بِنِعْمَتِ رَبِّكَ بِكَاهِنٍ وَلَا مَجْنُونٍ","nl":"Blijf dan vermanen — gij zijt door de genade van uw Heer noch een waarzegger noch een bezetene."},
+    {"n":30,"ar":"أَمْ يَقُولُونَ شَاعِرٌ نَّتَرَبَّصُ بِهِ رَيْبَ الْمَنُونِ","nl":"Of zeggen zij: \"Een dichter, voor wie wij de wisselingen van het lot afwachten\"?"},
+    {"n":31,"ar":"قُلْ تَرَبَّصُوا فَإِنِّي مَعَكُم مِّنَ الْمُتَرَبِّصِينَ","nl":"Zeg: \"Wacht dan af — waarlijk, ik ben met u onder de afwachtenden.\""},
+    {"n":32,"ar":"أَمْ تَأْمُرُهُمْ أَحْلَامُهُم بِهَٰذَا ۚ أَمْ هُمْ قَوْمٌ طَاغُونَ","nl":"Of gebieden hun verstandige overwegingen hun dit? Of zijn zij een overmoedig volk?"},
+    {"n":33,"ar":"أَمْ يَقُولُونَ تَقَوَّلَهُ ۚ بَل لَّا يُؤْمِنُونَ","nl":"Of zeggen zij: \"Hij heeft het verzonnen\"? Neen, zij geloven niet."},
+    {"n":34,"ar":"فَلْيَأْتُوا بِحَدِيثٍ مِّثْلِهِ إِن كَانُوا صَادِقِينَ","nl":"Laten zij dan een overlevering als deze voortbrengen, indien zij waarachtig zijn."},
+    {"n":35,"ar":"أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ","nl":"Of werden zij uit niets geschapen? Of zijn zij de scheppers?"},
+    {"n":36,"ar":"أَمْ خَلَقُوا السَّمَاوَاتِ وَالْأَرْضَ ۚ بَل لَّا يُوقِنُونَ","nl":"Of hebben zij de hemelen en de aarde geschapen? Neen, zij zijn niet overtuigd."},
+    {"n":37,"ar":"أَمْ عِندَهُمْ خَزَائِنُ رَبِّكَ أَمْ هُمُ الْمُصَيْطِرُونَ","nl":"Of bezitten zij de schatkamers van uw Heer? Of zijn zij de beheerders?"},
+    {"n":38,"ar":"أَمْ لَهُمْ سُلَّمٌ يَسْتَمِعُونَ فِيهِ ۖ فَلْيَأْتِ مُسْتَمِعُهُم بِسُلْطَانٍ مُّبِينٍ","nl":"Of hebben zij een ladder om daarmee op te luisteren? Laat hun afluisteraar dan een duidelijk bewijs brengen."},
+    {"n":39,"ar":"أَمْ لَهُ الْبَنَاتُ وَلَكُمُ الْبَنُونَ","nl":"Of heeft Hij dochters en hebt gij zonen?"},
+    {"n":40,"ar":"أَمْ تَسْأَلُهُمْ أَجْرًا فَهُم مِّن مَّغْرَمٍ مُّثْقَلُونَ","nl":"Of vraagt gij hun een beloning, zodat zij met schulden bezwaard zijn?"},
+    {"n":41,"ar":"أَمْ عِندَهُمُ الْغَيْبُ فَهُمْ يَكْتُبُونَ","nl":"Of bezitten zij het Ongeziene, zodat zij het optekenen?"},
+    {"n":42,"ar":"أَمْ يُرِيدُونَ كَيْدًا ۖ فَالَّذِينَ كَفَرُوا هُمُ الْمَكِيدُونَ","nl":"Of willen zij een list smeden? Maar degenen die ongeloven, zij zijn degenen die worden bestrikt."},
+    {"n":43,"ar":"أَمْ لَهُمْ إِلَٰهٌ غَيْرُ اللَّهِ ۚ سُبْحَانَ اللَّهِ عَمَّا يُشْرِكُونَ","nl":"Of hebben zij een god naast Allah? Geprezen zij Allah boven hetgeen zij Hem toeschrijven!"},
+    {"n":44,"ar":"وَإِن يَرَوْا كِسْفًا مِّنَ السَّمَاءِ سَاقِطًا يَقُولُوا سَحَابٌ مَّرْكُومٌ","nl":"En als zij een stuk van de hemel zien vallen, zeggen zij: \"Een opeengestapelde wolk.\""},
+    {"n":45,"ar":"فَذَرْهُمْ حَتَّىٰ يُلَاقُوا يَوْمَهُمُ الَّذِي فِيهِ يُصْعَقُونَ","nl":"Laat hen dan over totdat zij hun dag ontmoeten waarop zij zullen worden geslagen."},
+    {"n":46,"ar":"يَوْمَ لَا يُغْنِي عَنْهُمْ كَيْدُهُمْ شَيْئًا وَلَا هُمْ يُنصَرُونَ","nl":"De dag waarop hun list hen niets baat en zij niet geholpen worden."},
+    {"n":47,"ar":"وَإِنَّ لِلَّذِينَ ظَلَمُوا عَذَابًا دُونَ ذَٰلِكَ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ","nl":"En waarlijk, voor de onrechtplegers is er een straf buiten die — maar de meesten van hen weten het niet."},
+    {"n":48,"ar":"وَاصْبِرْ لِحُكْمِ رَبِّكَ فَإِنَّكَ بِأَعْيُنِنَا ۖ وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ","nl":"En wees geduldig voor het oordeel van uw Heer — waarlijk, gij zijt onder Onze ogen. En verheerlijk uw Heer met lof wanneer gij opstaat."},
+    {"n":49,"ar":"وَمِنَ اللَّيْلِ فَسَبِّحْهُ وَإِدْبَارَ النُّجُومِ","nl":"En verheerlijk Hem in een deel van de nacht en bij het ondergaan van de sterren."}
   ],
   "uitleg": {
     "context": "At-Tur werd geopenbaard in de midden-Mekkaanse periode. De berg Tur (Sinaï) is de heilige berg waar Allah met Musa sprak. De eed erbij benadrukt de heiligheid van de openbaring. Vers 35 is een van de krachtigste rationele argumenten voor het bestaan van Allah in de Koran.",
