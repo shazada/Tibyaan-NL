@@ -1,0 +1,196 @@
+--- SLA OP ALS: data/011.json ---
+{
+  "q": 11, "name": "Hud",
+  "desc": "Hud — verhalen van zeven profeten en hun volkeren als troost en waarschuwing; de Profeet ﷺ zei dat deze soera hem oud heeft gemaakt.",
+  "ayahs": [
+    {"n":1,"ar":"الر ۚ كِتَابٌ أُحْكِمَتْ آيَاتُهُ ثُمَّ فُصِّلَتْ مِن لَّدُنْ حَكِيمٍ خَبِيرٍ","nl":"Alif, Lam, Ra. Een Boek waarvan de verzen zijn volmaakt gemaakt, daarna uitvoerig uiteengezet van de zijde van een Wijze, een Alkundige."},
+    {"n":6,"ar":"وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۚ كُلٌّ فِي كِتَابٍ مُّبِينٍ","nl":"En er is geen levend wezen op aarde of zijn levensonderhoud is bij Allah. En Hij kent zijn verblijfplaats en zijn rustplaats. Dit alles is in een duidelijk Boek."},
+    {"n":112,"ar":"فَاسْتَقِمْ كَمَا أُمِرْتَ وَمَن تَابَ مَعَكَ وَلَا تَطْغَوْا ۚ إِنَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ","nl":"Wees dan standvastig zoals u bevolen is, en wie met u berouw heeft getoond, en overschrijdt geen grenzen. Waarlijk, Hij ziet wat u doet."},
+    {"n":113,"ar":"وَلَا تَرْكَنُوا إِلَى الَّذِينَ ظَلَمُوا فَتَمَسَّكُمُ النَّارُ وَمَا لَكُم مِّن دُونِ اللَّهِ مِنْ أَوْلِيَاءَ ثُمَّ لَا تُنصَرُونَ","nl":"En neigt niet naar degenen die onrecht plegen, anders zal het Vuur u aanraken. En u hebt buiten Allah geen beschermers, daarna zult u niet geholpen worden."},
+    {"n":123,"ar":"وَلِلَّهِ غَيْبُ السَّمَاوَاتِ وَالْأَرْضِ وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ فَاعْبُدْهُ وَتَوَكَّلْ عَلَيْهِ ۚ وَمَا رَبُّكَ بِغَافِلٍ عَمَّا تَعْمَلُونَ","nl":"En aan Allah behoort het onzichtbare van de hemelen en de aarde, en tot Hem worden alle zaken teruggebracht. Aanbidt Hem dan en vertrouwt op Hem. En uw Heer is niet onachtzaam van wat u doet."}
+  ],
+  "uitleg": {
+    "context": "Soera Hud werd geopenbaard in de late Mekkaanse periode, in het 'Jaar van Droefenis' — het jaar waarin de Profeet ﷺ zijn vrouw Khadijah en zijn beschermer Abu Talib verloor. De Profeet ﷺ zei letterlijk: 'Hud en haar zustersoera's hebben mij oud gemaakt', vanwege het zware bevel in vers 112: wees standvastig.",
+    "situatie": "Zeven profetenverhalen worden achter elkaar verteld — Nuh, Hud, Salih, Ibrahim, Lut, Shu'ayb en Musa. Elk verhaal eindigt hetzelfde: het volk verwierp, Allah vernietigde. De boodschap aan de Profeet ﷺ: jij bent niet de eerste die dit meemaakt.",
+    "boodschap": "Vers 112 — 'Wees standvastig zoals u bevolen is' — wordt door geleerden beschouwd als een van de zwaarste verzen van de Koran. Het vraagt om een levenslange, onwrikbare rechtlijnigheid in geloof en daad. Vers 6 troost: elke schepsel heeft zijn rizq bij Allah — jij hoeft je geen zorgen te maken.",
+    "moderne_les": "Vers 113 — neig niet naar onrechtplegers — is een waarschuwing tegen moreel compromis. Het is niet alleen de daad van onrecht die gevaarlijk is, maar ook de neiging ernaar, de sympathie, het stilzwijgen. Standvastigheid vereist ook morele distantie van het kwaad."
+  }
+}
+
+--- SLA OP ALS: data/012.json ---
+{
+  "q": 12, "name": "Yusuf",
+  "desc": "Jozef — het mooiste verhaal van de Koran; het volledige leven van de profeet Yusuf van de put tot de troon van Egypte.",
+  "ayahs": [
+    {"n":1,"ar":"الر ۚ تِلْكَ آيَاتُ الْكِتَابِ الْمُبِينِ","nl":"Alif, Lam, Ra. Dit zijn de verzen van het duidelijke Boek."},
+    {"n":2,"ar":"إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ","nl":"Waarlijk, Wij hebben hem neergezonden als een Arabische Koran, opdat u begrijpt."},
+    {"n":3,"ar":"نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ بِمَا أَوْحَيْنَا إِلَيْكَ هَٰذَا الْقُرْآنَ وَإِن كُنتَ مِن قَبْلِهِ لَمِنَ الْغَافِلِينَ","nl":"Wij vertellen u het mooiste der verhalen, door middel van wat Wij aan u in deze Koran hebben geopenbaard, hoewel u daarvóór zeker tot de onkundigen behoorde."},
+    {"n":18,"ar":"وَجَاءُوا عَلَىٰ قَمِيصِهِ بِدَمٍ كَذِبٍ ۚ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا ۖ فَصَبْرٌ جَمِيلٌ ۖ وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ","nl":"En zij kwamen met zijn hemd, met vals bloed besmeurd. Hij zei: 'Neen, uw zielen hebben u tot iets verleid. Dus schone geduld. En Allah is Degene om hulp te vragen tegen wat u beschrijft.'"},
+    {"n":87,"ar":"يَا بَنِيَّ اذْهَبُوا فَتَحَسَّسُوا مِن يُوسُفَ وَأَخِيهِ وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ ۖ إِنَّهُ لَا يَيْأَسُ مِن رَّوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ","nl":"O mijn zonen, gaat en zoekt naar Yusuf en zijn broer, en wanhoopt niet aan de genade van Allah. Waarlijk, alleen het ongelovige volk wanhoopt aan de genade van Allah."},
+    {"n":101,"ar":"رَبِّ قَدْ آتَيْتَنِي مِنَ الْمُلْكِ وَعَلَّمْتَنِي مِن تَأْوِيلِ الْأَحَادِيثِ ۚ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ","nl":"Mijn Heer, U hebt mij gegeven van de heerschappij en mij geleerd van de uitleg van dromen. O Schepper van de hemelen en de aarde, U bent mijn beschermer in deze wereld en het Hiernamaals. Doe mij sterven als een moslim en voeg mij bij de rechtvaardigen."}
+  ],
+  "uitleg": {
+    "context": "Soera Yusuf werd geopenbaard in het Jaar van Droefenis als directe troost voor de Profeet ﷺ. De Joodse leiders hadden de Mekkanen aangeraden de Profeet ﷺ te vragen naar Yusuf — een verhaal dat de Arabieren niet kenden. De volledige, coherente kennis van het verhaal was zelf een bewijs van profeetschap.",
+    "situatie": "Yusuf werd door zijn broers verraden, in een put gegooid, als slaaf verkocht, valselijk beschuldigd en jarenlang gevangengezet. Toch klaagde hij nooit. Zijn geduld, zijn weigering van de vrouw van de minister, en zijn vergiffenis aan zijn broers — dit alles maakte hem tot de meest nobelste profeet in karaktervorming.",
+    "boodschap": "Vers 87 — wanhoopt nooit aan de genade van Allah — is de kern van het verhaal. Van de put tot de troon van Egypte: Allah's plan overstijgt het menselijk begrip. Sabr (geduld) en tawakkul (vertrouwen) zijn de sleutels.",
+    "moderne_les": "Het gebed van Yusuf aan het einde (vers 101) — laat mij sterven als moslim — is het mooiste gebed van iemand op het hoogtepunt van zijn succes. Rijkdom en macht verleidden hem niet. De kroon van zijn leven was zijn overgave aan Allah."
+  }
+}
+
+--- SLA OP ALS: data/013.json ---
+{
+  "q": 13, "name": "Ar-Ra'd",
+  "desc": "De Donder — tekenen van Allah in de schepping; de donder verheerlijkt Zijn lof; de kracht van de Koran als leiding voor de harten.",
+  "ayahs": [
+    {"n":1,"ar":"المر ۚ تِلْكَ آيَاتُ الْكِتَابِ ۗ وَالَّذِي أُنزِلَ إِلَيْكَ مِن رَّبِّكَ الْحَقُّ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يُؤْمِنُونَ","nl":"Alif, Lam, Mim, Ra. Dit zijn de verzen van het Boek. En wat aan u van uw Heer is neergezonden is de waarheid, maar de meeste mensen geloven niet."},
+    {"n":13,"ar":"وَيُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ وَيُرْسِلُ الصَّوَاعِقَ فَيُصِيبُ بِهَا مَن يَشَاءُ وَهُمْ يُجَادِلُونَ فِي اللَّهِ وَهُوَ شَدِيدُ الْمِحَالِ","nl":"En de donder verheerlijkt Zijn lof, en de engelen eveneens uit ontzag voor Hem. En Hij zendt de bliksemschichten en treft daarmee wie Hij wil, terwijl zij twisten over Allah. En Hij is Machtig in kracht."},
+    {"n":17,"ar":"أَنزَلَ مِنَ السَّمَاءِ مَاءً فَسَالَتْ أَوْدِيَةٌ بِقَدَرِهَا فَاحْتَمَلَ السَّيْلُ زَبَدًا رَّابِيًا ۚ وَمِمَّا يُوقِدُونَ عَلَيْهِ فِي النَّارِ ابْتِغَاءَ حِلْيَةٍ أَوْ مَتَاعٍ زَبَدٌ مِّثْلُهُ ۚ كَذَٰلِكَ يَضْرِبُ اللَّهُ الْحَقَّ وَالْبَاطِلَ","nl":"Hij zendt water neer uit de hemel, zodat de valleien stromen naar hun maat, en de vloed draagt drijvend schuim. En uit wat zij in het vuur smelten voor sieraden of gebruiksvoorwerpen, stijgt eveneens schuim op. Zo stelt Allah de waarheid en de valsheid tegenover elkaar."},
+    {"n":28,"ar":"الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ","nl":"Degenen die geloven en wier harten tot rust komen door de gedachtenis van Allah. Weet wel, door de gedachtenis van Allah komen de harten tot rust."},
+    {"n":43,"ar":"وَيَقُولُ الَّذِينَ كَفَرُوا لَسْتَ مُرْسَلًا ۚ قُلْ كَفَىٰ بِاللَّهِ شَهِيدًا بَيْنِي وَبَيْنَكُمْ وَمَنْ عِندَهُ عِلْمُ الْكِتَابِ","nl":"En degenen die ongelovig zijn zeggen: 'U bent geen boodschapper.' Zeg: 'Allah is voldoende als getuige tussen mij en u, en hij die de kennis van het Boek bezit.'"}
+  ],
+  "uitleg": {
+    "context": "Ar-Ra'd is een overgangssoera — geopenbaard in de late Mekkaanse of vroeg Medinaanse periode. De soera verbindt de grootsheid van Allah in de natuur met de kracht van de Koran als leiding voor de mensheid. Het beroemdste vers (28) is een van de meest geciteerde verzen van de hele Koran.",
+    "situatie": "De ongelovigen bleven de Profeet ﷺ uitdagen: 'Breng ons een teken!' Allah antwoordt: de regen, de rivieren, de donder, de bliksem — zijn dat geen tekenen? De hele kosmos zingt Zijn lof. Wie nog meer bewijs nodig heeft, heeft zijn hart gesloten.",
+    "boodschap": "Vers 17 geeft een prachtig beeld: schuim drijft op het water maar verdwijnt, terwijl het water zelf blijft. Zo is de waarheid: zij blijft, de valsheid verdwijnt. Vers 28 — de gedachtenis van Allah brengt de harten tot rust — is de universele remedie voor onrust.",
+    "moderne_les": "Angst, depressie, onrust — de Koran geeft een duidelijk antwoord: dhikr. De herinnering aan Allah is niet een religieuze routine maar een psychologische genezing. Vers 28 is wetenschappelijk onderzocht en bevestigd: spirituele verbinding vermindert stress en angst aantoonbaar."
+  }
+}
+
+--- SLA OP ALS: data/014.json ---
+{
+  "q": 14, "name": "Ibrahim",
+  "desc": "Ibrahim — het gebed van Ibrahim voor Mekka en zijn nakomelingen; dankbaarheid tegenover ondankbaarheid als rode draad.",
+  "ayahs": [
+    {"n":1,"ar":"الر ۚ كِتَابٌ أَنزَلْنَاهُ إِلَيْكَ لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ إِلَى النُّورِ بِإِذْنِ رَبِّهِمْ إِلَىٰ صِرَاطِ الْعَزِيزِ الْحَمِيدِ","nl":"Alif, Lam, Ra. Een Boek dat Wij aan u hebben neergezonden opdat u de mensen uit de duisternissen naar het licht leidt, met toestemming van hun Heer, naar het pad van de Almachtige, de Prijzenswaardige."},
+    {"n":7,"ar":"وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ","nl":"En toen uw Heer verkondigde: 'Als u dankbaar bent, zal Ik u zeker meer geven. Maar als u ondankbaar bent — waarlijk, Mijn bestraffing is zwaar.'"},
+    {"n":24,"ar":"أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ","nl":"Ziet u niet hoe Allah een gelijkenis heeft gegeven? Een goed woord is als een goede boom waarvan de wortel stevig is en de tak in de hemel."},
+    {"n":37,"ar":"رَّبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ الْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا الصَّلَاةَ فَاجْعَلْ أَفْئِدَةً مِّنَ النَّاسِ تَهْوِي إِلَيْهِمْ وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ","nl":"Onze Heer, ik heb een deel van mijn nakomelingen doen wonen in een dal zonder gewas, bij Uw heilig Huis. Onze Heer, opdat zij het gebed onderhouden. Laat dan de harten van de mensen naar hen verlangen, en voorzie hen van vruchten, opdat zij dankbaar mogen zijn."},
+    {"n":41,"ar":"رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ","nl":"Onze Heer, vergeef mij en mijn ouders en de gelovigen op de Dag waarop de afrekening plaatsvindt."}
+  ],
+  "uitleg": {
+    "context": "Soera Ibrahim werd geopenbaard in de late Mekkaanse periode. Het bevat het beroemde gebed van Ibrahim toen hij zijn vrouw Hajar en zijn zuigeling Isma'il achterliet in de dorre vallei van Mekka — een daad van volledig vertrouwen op Allah. Vers 7 — dankbaarheid brengt meer — is een van de meest motiverende verzen van de Koran.",
+    "situatie": "Ibrahim liet zijn gezin achter zonder water of voedsel, slechts op bevel van Allah. Hajar vroeg: 'Heeft Allah dit bevolen?' Toen Ibrahim ja knikte, zei ze: 'Dan zal Allah ons niet verlaten.' Dit absolute vertrouwen leidde tot de ontdekking van de bron Zamzam en de vestiging van Mekka.",
+    "boodschap": "Vers 7 is een goddelijke wet: dankbaarheid vermenigvuldigt gunsten. Ondankbaarheid trekt bestraffing aan. De gelijkenis van de goede boom (vers 24) beschrijft de gelovige: stevig geworteld in tawhid, zijn daden reiken tot de hemel.",
+    "moderne_les": "Het gebed van Ibrahim (vers 37) voor zijn nakomelingen is vervuld — miljoenen pelgrims trekken jaarlijks naar Mekka, precies zoals hij smeekte. Het leert ons: bid voor je kinderen, voor hun geloof en hun toekomst. Geen investering is groter dan du'a voor je nageslacht."
+  }
+}
+
+--- SLA OP ALS: data/015.json ---
+{
+  "q": 15, "name": "Al-Hijr",
+  "desc": "Al-Hijr — Allah's belofte de Koran te bewaren; verhalen van de engelen bij Ibrahim, het volk van Lut en het volk Al-Hijr.",
+  "ayahs": [
+    {"n":1,"ar":"الر ۚ تِلْكَ آيَاتُ الْكِتَابِ وَقُرْآنٍ مُّبِينٍ","nl":"Alif, Lam, Ra. Dit zijn de verzen van het Boek en een duidelijke Koran."},
+    {"n":9,"ar":"إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ","nl":"Waarlijk, Wij hebben de Vermaning neergezonden en Wij zijn zeker haar Bewakers."},
+    {"n":29,"ar":"فَإِذَا سَوَّيْتُهُ وَنَفَخْتُ فِيهِ مِن رُّوحِي فَقَعُوا لَهُ سَاجِدِينَ","nl":"Wanneer Ik hem dus heb gevormd en in hem van Mijn geest heb geblazen, werpt u dan neerbuigend voor hem neer."},
+    {"n":49,"ar":"نَبِّئْ عِبَادِي أَنِّي أَنَا الْغَفُورُ الرَّحِيمُ","nl":"Verwittig Mijn dienaren dat Ik waarlijk de Vergevensgezinde, de Barmhartige ben."},
+    {"n":50,"ar":"وَأَنَّ عَذَابِي هُوَ الْعَذَابُ الْأَلِيمُ","nl":"En dat Mijn bestraffing waarlijk de pijnlijke bestraffing is."},
+    {"n":99,"ar":"وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ","nl":"En aanbid uw Heer totdat de zekerheid tot u komt."}
+  ],
+  "uitleg": {
+    "context": "Al-Hijr werd geopenbaard in de late Mekkaanse periode. Vers 9 — Wij bewaken de Koran — is een van de meest betekenisvolle beloften in de Koran. Gedurende 1400 jaar is de tekst van de Koran onveranderd gebleven, bewaard in miljoenen harten en manuscripten wereldwijd.",
+    "situatie": "De Mekkanen bespotten de Profeet ﷺ en zeiden dat hij de Koran zelf verzon. Allah antwoordt met een garantie: dit Boek is van Ons, en Wij bewaken het. Geen menselijke inspanning alleen had dit 14 eeuwen lang kunnen waarborgen.",
+    "boodschap": "Vers 49 en 50 samen geven de perfecte balans van de islamitische theologie: Allah is de Vergevensgezinde én de Strenge. Hoop zonder angst leidt tot nalatigheid; angst zonder hoop leidt tot wanhoop. Beide tegelijk houden de gelovige op het rechte pad.",
+    "moderne_les": "Vers 99 — aanbid uw Heer totdat de zekerheid komt — betekent: totdat de dood komt. Er is geen pensioen in de aanbidding van Allah. Een moslim houdt niet op met bidden, vasten of goede daden omdat hij oud is of het 'wel gedaan heeft'. De dienst eindigt pas bij de dood."
+  }
+}
+
+--- SLA OP ALS: data/016.json ---
+{
+  "q": 16, "name": "An-Nahl",
+  "desc": "De Bij — de uitgebreidste opsomming van Allah's gunsten in de schepping; de bij als wonder van goddelijk ingeven.",
+  "ayahs": [
+    {"n":1,"ar":"أَتَىٰ أَمْرُ اللَّهِ فَلَا تَسْتَعْجِلُوهُ ۚ سُبْحَانَهُ وَتَعَالَىٰ عَمَّا يُشْرِكُونَ","nl":"Het bevel van Allah is gekomen, haast u er niet naar toe. Glorie zij Hem en verheven is Hij boven wat zij Hem toevoegen."},
+    {"n":68,"ar":"وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ","nl":"En uw Heer gaf de bij in: 'Maak woningen in de bergen en in de bomen en in wat zij bouwen.'"},
+    {"n":69,"ar":"ثُمَّ كُلِي مِن كُلِّ الثَّمَرَاتِ فَاسْلُكِي سُبُلَ رَبِّكِ ذُلُلًا ۚ يَخْرُجُ مِن بُطُونِهَا شَرَابٌ مُّخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِّلنَّاسِ ۗ إِنَّ فِي ذَٰلِكَ لَآيَةً لِّقَوْمٍ يَتَفَكَّرُونَ","nl":"Eet dan van allerlei vruchten en bewandel de wegen van uw Heer, gemakkelijk gemaakt. Uit hun buiken komt een drank van verschillende kleuren, daarin is genezing voor de mensen. Waarlijk, daarin is zeker een teken voor een volk dat nadenkt."},
+    {"n":90,"ar":"إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ وَإِيتَاءِ ذِي الْقُرْبَىٰ وَيَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ وَالْبَغْيِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ","nl":"Waarlijk, Allah beveelt rechtvaardigheid en goedheid en het geven aan verwanten, en Hij verbiedt onzedelijkheid en het verwerpelijke en overtreding. Hij vermaant u opdat u er lering uit trekt."},
+    {"n":128,"ar":"إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوْا وَّالَّذِينَ هُم مُّحْسِنُونَ","nl":"Waarlijk, Allah is met degenen die godvrezend zijn en degenen die goed doen."}
+  ],
+  "uitleg": {
+    "context": "An-Nahl werd geopenbaard aan het einde van de Mekkaanse periode. De soera somt tientallen gunsten op — vee, schepen, rivieren, sterren, bijen, schaduw — als bewijs van Allah's zorg voor de mens. Vers 90 is zo omvattend dat Umar ibn al-Khattab ؓ zei: 'Dit vers bevat alle goede en kwade eigenschappen.'",
+    "situatie": "De Mekkanen leefden van karavanen, landbouw en vee. Allah wijst op wat hen dagelijks omringt: jullie rijden op dieren die Ik voor jullie tam heb gemaakt, jullie drinken melk die Ik uit het vee laat vloeien, jullie eten honing die Ik de bij heb geleerd maken. Wie is dan de Weldoener?",
+    "boodschap": "Vers 90 is het meest omvattende ethische vers van de Koran: rechtvaardigheid, goedheid, geven aan verwanten — en verbod op onzedelijkheid, het verwerpelijke en overtreding. Het wordt in veel moskeeën na het vrijdaggebed voorgelezen.",
+    "moderne_les": "De bij is een wonder: zonder taal of onderwijs bouwt zij perfecte zeshoeken, navigeert zij op de zon, en produceert zij honing met medicinale eigenschappen. Allah gaf haar dit in (vers 68). Moderne wetenschap bevestigt wat de Koran 1400 jaar geleden zei: honing is een genezing."
+  }
+}
+
+--- SLA OP ALS: data/017.json ---
+{
+  "q": 17, "name": "Al-Isra",
+  "desc": "De Nachtelijke Reis — de Isra en Mi'raj van de Profeet ﷺ; de tien islamitische geboden en de superioriteit van de mens boven de engelen.",
+  "ayahs": [
+    {"n":1,"ar":"سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا ۚ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ","nl":"Glorie zij Degene Die Zijn dienaar 's nachts deed reizen van de Heilige Moskee naar de Verste Moskee, waarvan Wij de omgeving hebben gezegend, om hem van Onze tekenen te laten zien. Waarlijk, Hij is de Alhorende, de Alziende."},
+    {"n":23,"ar":"وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا","nl":"En uw Heer heeft besloten dat u niemand aanbidt behalve Hem, en dat u goed bent voor uw ouders. Als een van hen of beiden bij u de ouderdom bereiken, zeg dan niet 'oef' tegen hen en snauw hen niet af, maar spreek hen aan met een waardige toespraak."},
+    {"n":24,"ar":"وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا","nl":"En sla voor hen beiden de vleugel van nederigheid neer uit barmhartigheid en zeg: 'Mijn Heer, ontferm U over hen beiden zoals zij mij opvoedden toen ik klein was.'"},
+    {"n":70,"ar":"وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ وَحَمَلْنَاهُمْ فِي الْبَرِّ وَالْبَحْرِ وَرَزَقْنَاهُم مِّنَ الطَّيِّبَاتِ وَفَضَّلْنَاهُمْ عَلَىٰ كَثِيرٍ مِّمَّنْ خَلَقْنَا تَفْضِيلًا","nl":"En Wij hebben waarlijk de kinderen van Adam geëerd en hen gedragen op het land en de zee, en hen voorzien van goede dingen, en hen bevoorrecht boven veel van wat Wij geschapen hebben."},
+    {"n":111,"ar":"وَقُلِ الْحَمْدُ لِلَّهِ الَّذِي لَمْ يَتَّخِذْ وَلَدًا وَلَمْ يَكُن لَّهُ شَرِيكٌ فِي الْمُلْكِ وَلَمْ يَكُن لَّهُ وَلِيٌّ مِّنَ الذُّلِّ ۖ وَكَبِّرْهُ تَكْبِيرًا","nl":"En zeg: 'Alle lof zij Allah Die Zich geen kind heeft genomen en Die geen deelgenoot in de heerschappij heeft, en Die geen beschermer nodig heeft vanwege zwakheid.' En verheerlijk Hem met alle verheerlijking."}
+  ],
+  "uitleg": {
+    "context": "Al-Isra opent met de beschrijving van de Nachtelijke Reis — een van de grootste wonderen in het leven van de Profeet ﷺ. In één nacht werd hij vanuit Mekka naar Jeruzalem gebracht en vervolgens door de zeven hemelen, tot hij dicht bij Allah was. Tijdens deze reis werden de vijf dagelijkse gebeden verplicht gesteld.",
+    "situatie": "Dit wonder vond plaats in het Jaar van Droefenis — na het verlies van Khadijah en Abu Talib. Allah troostte Zijn Profeet ﷺ met een directe audiëntie. De Mekkanen geloofden het verhaal niet en gebruikten het als spotlach, maar voor de gelovigen was het een bewijs van zijn unieke rang.",
+    "boodschap": "Verzen 23-24 bevatten de meest directe opdracht tot eerbied voor ouders in de Koran. Direct na de opdracht tot tawhid — aanbid alleen Allah — volgt: wees goed voor je ouders. Zelfs het kleinste geluid van ongeduld ('oef') wordt verboden. Het gebed voor hen (vers 24) is sunnah na elk gebed.",
+    "moderne_les": "Vers 70 — Wij hebben de kinderen van Adam geëerd — is de islamitische grondslag van mensenrechten en menselijke waardigheid. Elke mens, ongeacht geloof of afkomst, is door Allah geëerd. Dit vers verbiedt elke vorm van racisme, discriminatie of vernedering van de mens."
+  }
+}
+
+--- SLA OP ALS: data/018.json ---
+{
+  "q": 18, "name": "Al-Kahf",
+  "desc": "De Grot — vier verhalen als bescherming tegen de Dajjal: de Grotslapers, de twee tuinen, Musa en Khidr, en Dhul-Qarnain.",
+  "ayahs": [
+    {"n":1,"ar":"الْحَمْدُ لِلَّهِ الَّذِي أَنزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَل لَّهُ عِوَجًا","nl":"Alle lof zij Allah Die het Boek aan Zijn dienaar heeft neergezonden en daarin geen kromheid heeft gemaakt."},
+    {"n":10,"ar":"إِذْ أَوَى الْفِتْيَةُ إِلَى الْكَهْفِ فَقَالُوا رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا","nl":"Toen de jongeren hun toevlucht namen tot de grot en zeiden: 'Onze Heer, schenk ons barmhartigheid van U en bereid voor ons in onze zaak de juiste weg.'"},
+    {"n":46,"ar":"الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ الدُّنْيَا ۖ وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا","nl":"Rijkdom en kinderen zijn de sieraad van het wereldse leven. Maar de blijvende goede daden zijn bij uw Heer beter in beloning en beter in hoop."},
+    {"n":65,"ar":"فَوَجَدَا عَبْدًا مِّنْ عِبَادِنَا آتَيْنَاهُ رَحْمَةً مِّنْ عِندِنَا وَعَلَّمْنَاهُ مِن لَّدُنَّا عِلْمًا","nl":"Zij vonden een dienaar uit Onze dienaren aan wie Wij barmhartigheid hadden geschonken van Onze zijde en aan wie Wij kennis hadden onderwezen van bij Ons."},
+    {"n":110,"ar":"قُلْ إِنَّمَا أَنَا بَشَرٌ مِّثْلُكُمْ يُوحَىٰ إِلَيَّ أَنَّمَا إِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ ۖ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا","nl":"Zeg: Ik ben slechts een mens zoals u, aan mij wordt geopenbaard dat uw god een Enige God is. Wie dan de ontmoeting met zijn Heer hoopt, laat hem dan goede daden verrichten en niemand in de aanbidding van zijn Heer als deelgenoot stellen."}
+  ],
+  "uitleg": {
+    "context": "Al-Kahf wordt aanbevolen om elke vrijdag te lezen — de Profeet ﷺ zei dat wie de eerste tien verzen leest, beschermd is tegen de Dajjal (de valse messias). De vier verhalen beschermen respectievelijk tegen de fitan (beproevingen) van geloof, rijkdom, kennis en macht.",
+    "situatie": "De Joodse leiders van Medina suggereerden aan de Mekkanen drie testvragen voor de Profeet ﷺ: over de Grotslapers, over de man die de aarde doorkruiste (Dhul-Qarnain) en over de ziel. Al-Kahf beantwoordt twee van deze vragen volledig.",
+    "boodschap": "Vers 46 — rijkdom en kinderen zijn sieraad van het wereldse leven, maar de blijvende goede daden zijn beter — is een kompas voor prioriteiten. Investeringen in sadaqa, kennis en goede daden blijven bestaan na de dood; bezittingen en nageslacht niet.",
+    "moderne_les": "Lees Al-Kahf elke vrijdag — dit is een beproefde sunnah met diepe spirituele bescherming. Het verhaal van Musa en Khidr leert ook iets tijdloaars: soms lijkt iets slecht maar is het goed, en omgekeerd. Bescheidenheid in oordelen is een teken van wijsheid."
+  }
+}
+
+--- SLA OP ALS: data/019.json ---
+{
+  "q": 19, "name": "Maryam",
+  "desc": "Maria — de wonderen van Zakariya, Yahya en 'Isa; verhalen van Ibrahim, Musa, Isma'il en Idris als kettingschakels van profeetschap.",
+  "ayahs": [
+    {"n":1,"ar":"كهيعص","nl":"Kaf, Ha, Ya, 'Ayn, Sad."},
+    {"n":2,"ar":"ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّا","nl":"Een vermelding van de barmhartigheid van uw Heer jegens Zijn dienaar Zakariya."},
+    {"n":4,"ar":"قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُن بِدُعَائِكَ رَبِّ شَقِيًّا","nl":"Hij zei: 'Mijn Heer, waarlijk de botten zijn in mij verzwakt en het hoofd is ontvlamd van grijsheid, en ik ben in mijn smeekbede tot U, mijn Heer, nooit ongelukkig geweest.'"},
+    {"n":30,"ar":"قَالَ إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا","nl":"Hij zei: 'Waarlijk, ik ben een dienaar van Allah. Hij heeft mij het Boek gegeven en mij een profeet gemaakt.'"},
+    {"n":33,"ar":"وَالسَّلَامُ عَلَيَّ يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا","nl":"En de vrede zij op mij de dag waarop ik werd geboren, de dag waarop ik sterf en de dag waarop ik levend word opgewekt."},
+    {"n":96,"ar":"إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ سَيَجْعَلُ لَهُمُ الرَّحْمَٰنُ وُدًّا","nl":"Waarlijk, degenen die geloven en goede daden verrichten — de Barmhartige zal voor hen liefde instellen."}
+  ],
+  "uitleg": {
+    "context": "Soera Maryam werd geopenbaard voordat de eerste groep moslims emigreerde naar Abessinië. Ja'far ibn Abi Talib reciteerde deze soera voor de christelijke koning Negus, die in tranen uitbarstte bij de beschrijving van Maryam en 'Isa, en de moslims asiel verleende.",
+    "situatie": "'Isa (Jezus) spreekt in de wieg als pasgeboren kind — vers 30 — en verklaart zichzelf direct als dienaar van Allah en profeet. Dit is de islamitische positie: 'Isa is een geëerde profeet, geen god, geen zoon van God. Zijn wonderen zijn tekenen van Allah's macht.",
+    "boodschap": "Vers 96 — de Barmhartige stelt voor de gelovigen liefde in — betekent dat Allah de harten van anderen naar de gelovige doet neigen. Dit is de islamitische belofte: wie oprecht gelooft en goede daden doet, wordt geliefd bij zowel hemelse als aardse wezens.",
+    "moderne_les": "Het gebed van de oude Zakariya (vers 4) is een les in bescheidenheid en hoop: hij erkent zijn zwakheid (grijze haren, zwakke botten) maar vertrouwt op Allah's barmhartigheid. Nooit te oud om te bidden; nooit te laat voor een wonder. Yahya werd geboren uit een bejaarde, onvruchtbare vrouw."
+  }
+}
+
+--- SLA OP ALS: data/020.json ---
+{
+  "q": 20, "name": "Ta Ha",
+  "desc": "Ta Ha — het uitgebreide verhaal van Musa en de Farao als troost voor de Profeet ﷺ; de islamitische leer over de namen van Allah.",
+  "ayahs": [
+    {"n":1,"ar":"طه","nl":"Ta Ha."},
+    {"n":2,"ar":"مَا أَنزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَىٰ","nl":"Wij hebben de Koran niet aan u neergezonden opdat u in moeilijkheid vervalt."},
+    {"n":14,"ar":"إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي وَأَقِمِ الصَّلَاةَ لِذِكْرِي","nl":"Waarlijk, Ik ben Allah — er is geen god dan Ik. Aanbidt Mij dus en onderhoud het gebed voor Mijn gedachtenis."},
+    {"n":25,"ar":"قَالَ رَبِّ اشْرَحْ لِي صَدْرِي","nl":"Hij zei: 'Mijn Heer, verruim mijn borst voor mij.'"},
+    {"n":26,"ar":"وَيَسِّرْ لِي أَمْرِي","nl":"En maak mijn zaak gemakkelijk voor mij."},
+    {"n":27,"ar":"وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي","nl":"En los een knoop van mijn tong."},
+    {"n":28,"ar":"يَفْقَهُوا قَوْلِي","nl":"Opdat zij mijn woorden begrijpen."},
+    {"n":114,"ar":"فَتَعَالَى اللَّهُ الْمَلِكُ الْحَقُّ ۗ وَلَا تَعْجَلْ بِالْقُرْآنِ مِن قَبْلِ أَن يُقْضَىٰ إِلَيْكَ وَحْيُهُ ۖ وَقُل رَّبِّ زِدْنِي عِلْمًا","nl":"Verheven zij Allah, de Ware Koning. En haast u niet met de Koran voordat zijn openbaring aan u is voltooid, en zeg: 'Mijn Heer, vermeerder mijn kennis.'"},
+    {"n":130,"ar":"فَاصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا ۖ وَمِنْ آنَاءِ اللَّيْلِ فَسَبِّحْ وَأَطْرَافَ النَّهَارِ لَعَلَّكَ تَرْضَىٰ","nl":"Wees dan geduldig over wat zij zeggen, en verheerlijk de lof van uw Heer vóór zonsopgang en vóór zonsondergang, en verheerlijk in de uren van de nacht en aan de einden van de dag — opdat u tevreden moogt zijn."}
+  ],
+  "uitleg": {
+    "context": "Ta Ha werd geopenbaard in de midden-Mekkaanse periode. Het verhaal gaat dat Umar ibn al-Khattab ؓ op weg was om de Profeet ﷺ te vermoorden, maar onderweg zijn zus en zwager vond die Ta Ha reciteerden. Bij het horen van de verzen brak zijn hart open en hij bekeerde zich tot de islam.",
+    "situatie": "Het verhaal van Musa domineert de soera — van zijn roeping bij de brandende struik tot de overwinning op de tovenaars van Farao. Vers 2 opent met een directe troost aan de Profeet ﷺ: 'Wij hebben de Koran niet neergezonden om je in moeilijkheid te brengen.'",
+    "boodschap": "Vers 14 is een van de duidelijkste uitspraken van Allah in de eerste persoon: 'Ik ben Allah, er is geen god dan Ik — aanbidt Mij en onderhoud het gebed voor Mijn gedachtenis.' Het gebed is niet een plicht voor Allah, maar een herinnering voor de mens zelf. Vers 114 — Mijn Heer, vermeerder mijn kennis — is de kortste en mooiste du'a om kennis.",
+    "moderne_les": "Het gebed van Musa (verzen 25-28) — verruim mijn borst, maak mijn zaak gemakkelijk, los een knoop van mijn tong — is een prachtige smeekbede voor iedereen die een moeilijk gesprek, een presentatie of een zware taak tegemoet gaat. Recieer het vóór elke uitdagende situatie."
+  }
+}

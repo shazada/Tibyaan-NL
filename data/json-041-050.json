@@ -1,0 +1,189 @@
+--- SLA OP ALS: data/041.json ---
+{
+  "q": 41, "name": "Fussilat",
+  "desc": "Uitvoerig Uitgelegd — de Koran als gedetailleerde leiding; de schepping in zes dagen; de ledematen als getuigen op de Dag des Oordeels.",
+  "ayahs": [
+    {"n":2,"ar":"تَنزِيلٌ مِّنَ الرَّحْمَٰنِ الرَّحِيمِ","nl":"Een neerzending van de Barmhartige, de Genadevolle."},
+    {"n":3,"ar":"كِتَابٌ فُصِّلَتْ آيَاتُهُ قُرْآنًا عَرَبِيًّا لِّقَوْمٍ يَعْلَمُونَ","nl":"Een Boek waarvan de verzen uitvoerig zijn uiteengezet — een Arabische Koran voor een volk dat kennis heeft."},
+    {"n":30,"ar":"إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا تَتَنَزَّلُ عَلَيْهِمُ الْمَلَائِكَةُ أَلَّا تَخَافُوا وَلَا تَحْزَنُوا وَأَبْشِرُوا بِالْجَنَّةِ الَّتِي كُنتُمْ تُوعَدُونَ","nl":"Waarlijk, degenen die zeggen: 'Onze Heer is Allah,' en daarna standvastig zijn — op hen dalen de engelen neer: 'Vreest niet en weest niet bedroefd, en verheugt u over het Paradijs dat u was beloofd.'"},
+    {"n":34,"ar":"وَلَا تَسْتَوِي الْحَسَنَةُ وَلَا السَّيِّئَةُ ۚ ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ","nl":"En het goede en het kwade zijn niet gelijk. Drijf af met wat beter is — dan zal degene tussen wie en u vijandschap was, zijn als een innige vriend."},
+    {"n":53,"ar":"سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ","nl":"Wij zullen hun Onze tekenen tonen in de horizonnen en in henzelf, totdat het hun duidelijk wordt dat het de Waarheid is."}
+  ],
+  "uitleg": {
+    "context": "Fussilat werd geopenbaard in de late Mekkaanse periode. De naam verwijst naar de uitvoerige uiteenzetting van de verzen — elke vraag van de mens wordt beantwoord, elke twijfel weerlegd. Vers 53 is een profetische aankondiging: Allah zal tekenen tonen in de kosmos én in de mens zelf — wat de wetenschap eeuwen later bevestigt.",
+    "situatie": "De Mekkanen vroegen om tekenen. Allah antwoordt: de tekenen zijn overal — in de sterren, in de aarde, in jullie eigen lichamen. En op de Dag des Oordeels zullen jullie eigen handen, voeten en huid getuigen tegen jullie. De ledematen kunnen niet liegen.",
+    "boodschap": "Vers 34 — drijf af met wat beter is — is de islamitische methode van conflictresolutie. Reageer niet op kwaad met kwaad, maar met iets beters. Het resultaat is verbluffend: een vijand wordt als een innige vriend. Dit vereist geduld en zelfbeheersing — maar het werkt.",
+    "moderne_les": "Vers 53 — tekenen in de horizonnen en in henzelf — beschrijft de moderne wetenschappelijke ontdekking avant la lettre. Van de Big Bang tot DNA, van sterrenstelsels tot celdeling — elk nieuw wetenschappelijk inzicht is een teken dat de Koran aankondigde. Geloof en wetenschap zijn geen vijanden."
+  }
+}
+
+--- SLA OP ALS: data/042.json ---
+{
+  "q": 42, "name": "Ash-Shura",
+  "desc": "Het Overleg — de eenheid van alle profetische religies; overleg als islamitisch bestuursprincipe; de wijzen van goddelijke openbaring.",
+  "ayahs": [
+    {"n":1,"ar":"حم","nl":"Ha Mim."},
+    {"n":2,"ar":"عسق","nl":"'Ayn Sin Qaf."},
+    {"n":11,"ar":"فَاطِرُ السَّمَاوَاتِ وَالْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا وَمِنَ الْأَنْعَامِ أَزْوَاجًا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ","nl":"De Schepper van de hemelen en de aarde. Hij heeft voor u uit uzelf echtgenotes gemaakt en uit het vee paren. Hij vermenigvuldigt u daarmee. Er is niets gelijk aan Hem. En Hij is de Alhorende, de Alziende."},
+    {"n":38,"ar":"وَالَّذِينَ اسْتَجَابُوا لِرَبِّهِمْ وَأَقَامُوا الصَّلَاةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ","nl":"En degenen die aan hun Heer gehoor geven en het gebed onderhouden, en wier zaken door overleg onder hen worden beslist, en die uitgeven van wat Wij hun hebben geschonken."},
+    {"n":40,"ar":"وَجَزَاءُ سَيِّئَةٍ سَيِّئَةٌ مِّثْلُهَا ۖ فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُ عَلَى اللَّهِ ۚ إِنَّهُ لَا يُحِبُّ الظَّالِمِينَ","nl":"En de vergelding van een slechte daad is een gelijke slechte daad. Maar wie vergeeft en verbetert — zijn beloning is bij Allah. Waarlijk, Hij heeft de onrechtplegers niet lief."}
+  ],
+  "uitleg": {
+    "context": "Ash-Shura werd geopenbaard in de late Mekkaanse periode. De soera legt vast dat alle profetische religies — van Ibrahim tot Musa tot 'Isa tot Muhammad ﷺ — één boodschap hadden. Vers 38 introduceert shura (overleg) als een islamitisch principe van bestuur — de grondslag van islamitische democratische gedachte.",
+    "situatie": "De Mekkanen vroegen hoe Allah met mensen communiceert. De soera antwoordt: via openbaring, via een boodschapper, of via een sluier. De Koran is de meest directe en volledige communicatie — het finale Woord.",
+    "boodschap": "Vers 11 — niets is gelijk aan Hem — is de islamitische kern van tanzih: Allah is boven elke vergelijking, elk beeld, elke beperkte menselijke conceptie. Hij hoort en ziet — maar niet zoals wij horen en zien. Vers 40 balanceert rechtvaardigheid met vergiffenis: vergelden is toegestaan, maar vergeven is beter.",
+    "moderne_les": "Vers 38 — shura, overleg — is 1400 jaar voor moderne democratie een principe van collectieve besluitvorming. Islamitisch leiderschap is niet dictatuur maar raadpleging. Een leider die niet luistert naar zijn gemeenschap handelt in strijd met de Koran."
+  }
+}
+
+--- SLA OP ALS: data/043.json ---
+{
+  "q": 43, "name": "Az-Zukhruf",
+  "desc": "Het Goud — de dwaasheid van het aanbidden van goud en pracht; het verhaal van Ibrahim en de profeet 'Isa; de Koran als moeder van het Boek.",
+  "ayahs": [
+    {"n":3,"ar":"إِنَّا جَعَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ","nl":"Waarlijk, Wij hebben hem gemaakt tot een Arabische Koran opdat u begrijpt."},
+    {"n":4,"ar":"وَإِنَّهُ فِي أُمِّ الْكِتَابِ لَدَيْنَا لَعَلِيٌّ حَكِيمٌ","nl":"En waarlijk, hij is bij Ons in de Moeder van het Boek, verheven en wijs."},
+    {"n":32,"ar":"أَهُمْ يَقْسِمُونَ رَحْمَتَ رَبِّكَ ۚ نَحْنُ قَسَمْنَا بَيْنَهُم مَّعِيشَتَهُمْ فِي الْحَيَاةِ الدُّنْيَا","nl":"Zijn zij degenen die de barmhartigheid van uw Heer verdelen? Wij hebben hun levensonderhoud onder hen verdeeld in het wereldse leven."},
+    {"n":63,"ar":"وَلَمَّا جَاءَ عِيسَىٰ بِالْبَيِّنَاتِ قَالَ قَدْ جِئْتُكُم بِالْحِكْمَةِ وَلِأُبَيِّنَ لَكُم بَعْضَ الَّذِي تَخْتَلِفُونَ فِيهِ ۖ فَاتَّقُوا اللَّهَ وَأَطِيعُونِ","nl":"En toen 'Isa met de duidelijke bewijzen kwam, zei hij: 'Ik ben tot u gekomen met wijsheid en om u te verduidelijken een deel van wat u verdeeld houdt. Vreest Allah dan en gehoorzaamt mij.'"},
+    {"n":70,"ar":"ادْخُلُوا الْجَنَّةَ أَنتُمْ وَأَزْوَاجُكُمْ تُحْبَرُونَ","nl":"'Treedt het Paradijs binnen, u en uw echtgenotes, verheugd.'"}
+  ],
+  "uitleg": {
+    "context": "Az-Zukhruf werd geopenbaard in de midden-Mekkaanse periode. De naam verwijst naar de Mekkaanse obsessie met goud en rijkdom als maatstaf van waarheid — zij zeiden: 'Waarom werd de Koran niet neergezonden op een rijke man uit Mekka of Ta'if?' Allah antwoordt: rijkdom is geen maatstaf van waarheid of waardigheid.",
+    "situatie": "De Mekkanen aanbaden hun goden omdat hun voorouders dat deden. Allah gebruikt Ibrahim als voorbeeld: ook zijn vader aanbad afgoden, maar Ibrahim brak ermee. Blinde navolging van voorouders is geen argument voor de waarheid.",
+    "boodschap": "Vers 4 — de Koran is in de Moeder van het Boek — beschrijft de preëxistentie van de Koran bij Allah. De Koran die wij lezen is de aardse manifestatie van een eeuwig goddelijk woord. Vers 70 — treedt het Paradijs binnen met uw echtgenotes — is een belofte van hereniging in het Paradijs.",
+    "moderne_les": "Vers 32 is een troost voor wie worstelt met ongelijkheid: Allah verdeelt het levensonderhoud — niet mensen. Iemand anders heeft meer geld, jij hebt meer gezondheid; iemand heeft meer kennis, jij hebt meer vrede. De verdeling van Allah is wijs, ook als wij het niet begrijpen."
+  }
+}
+
+--- SLA OP ALS: data/044.json ---
+{
+  "q": 44, "name": "Ad-Dukhan",
+  "desc": "De Rook — de rook als teken van het Uur; het lot van de Farao als waarschuwing; de tafel van het Paradijs voor de rechtvaardigen.",
+  "ayahs": [
+    {"n":1,"ar":"حم","nl":"Ha Mim."},
+    {"n":2,"ar":"وَالْكِتَابِ الْمُبِينِ","nl":"Bij het duidelijke Boek."},
+    {"n":3,"ar":"إِنَّا أَنزَلْنَاهُ فِي لَيْلَةٍ مُّبَارَكَةٍ ۚ إِنَّا كُنَّا مُنذِرِينَ","nl":"Waarlijk, Wij hebben hem neergezonden in een gezegende nacht. Waarlijk, Wij zijn waarschuwers."},
+    {"n":10,"ar":"فَارْتَقِبْ يَوْمَ تَأْتِي السَّمَاءُ بِدُخَانٍ مُّبِينٍ","nl":"Wacht dan op de dag dat de hemel een duidelijke rook zal brengen."},
+    {"n":49,"ar":"ذُقْ إِنَّكَ أَنتَ الْعَزِيزُ الْكَرِيمُ","nl":"'Proef! Waarlijk, jij was de machtige, de edele.'"},
+    {"n":57,"ar":"فَضْلًا مِّن رَّبِّكَ ۚ ذَٰلِكَ هُوَ الْفَوْزُ الْعَظِيمُ","nl":"Als gunst van uw Heer. Dat is de geweldige overwinning."}
+  ],
+  "uitleg": {
+    "context": "Ad-Dukhan werd geopenbaard in de midden-Mekkaanse periode. De 'gezegende nacht' in vers 3 verwijst naar Laylat al-Qadr — de Nacht van de Macht in Ramadan — waarop de Koran begon neer te dalen. De rook (dukhan) als teken van het Uur is een van de tien grote tekenen voor de Dag des Oordeels.",
+    "situatie": "De Mekkanen bleven spotten. De Profeet ﷺ bad: 'O Allah, help mij met zeven jaren zoals de zeven jaren van Yusuf.' Er volgde een periode van droogte zo zwaar dat de Mekkanen hongerenden de lucht zagen trillen als rook. Sommigen smeekten de Profeet ﷺ om du'a — toen het voorbij was, keerden zij terug naar hun afwijzing.",
+    "boodschap": "Vers 49 — 'Proef! Jij was de machtige, de edele' — is de beschamende confrontatie van de arrogante leider op de Dag des Oordeels. Degenen die zichzelf op aarde verhieven, worden vernederd. De aardse rangorde wordt omgekeerd.",
+    "moderne_les": "De gezegende nacht van vers 3 — Laylat al-Qadr — motiveert ons om de laatste tien nachten van Ramadan wakker te blijven. In één nacht, beter dan duizend maanden, daalde de Koran neer. Wie die nacht treft met aanbidding, heeft een levenslange investering gedaan."
+  }
+}
+
+--- SLA OP ALS: data/045.json ---
+{
+  "q": 45, "name": "Al-Jathiya",
+  "desc": "Op de Knieën — tekenen van Allah in de schepping als bewijs; ieder volk zal op de knieën vallen op de Dag des Oordeels voor de afrekening.",
+  "ayahs": [
+    {"n":1,"ar":"حم","nl":"Ha Mim."},
+    {"n":3,"ar":"إِنَّ فِي السَّمَاوَاتِ وَالْأَرْضِ لَآيَاتٍ لِّلْمُؤْمِنِينَ","nl":"Waarlijk, in de hemelen en de aarde zijn tekenen voor de gelovigen."},
+    {"n":12,"ar":"اللَّهُ الَّذِي سَخَّرَ لَكُمُ الْبَحْرَ لِتَجْرِيَ الْفُلْكُ فِيهِ بِأَمْرِهِ وَلِتَبْتَغُوا مِن فَضْلِهِ وَلَعَلَّكُمْ تَشْكُرُونَ","nl":"Allah is Degene Die de zee voor u dienstbaar heeft gemaakt, opdat de schepen daarin varen op Zijn bevel, en opdat u van Zijn gunst zoekt, en opdat u dankbaar bent."},
+    {"n":28,"ar":"وَتَرَىٰ كُلَّ أُمَّةٍ جَاثِيَةً ۚ كُلُّ أُمَّةٍ تُدْعَىٰ إِلَىٰ كِتَابِهَا الْيَوْمَ تُجْزَوْنَ مَا كُنتُمْ تَعْمَلُونَ","nl":"En u zult elk volk zien op de knieën. Elk volk wordt opgeroepen naar zijn Boek. Vandaag wordt u beloond voor wat u deed."},
+    {"n":37,"ar":"وَلَهُ الْكِبْرِيَاءُ فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ وَهُوَ الْعَزِيزُ الْحَكِيمُ","nl":"En aan Hem behoort de majesteit in de hemelen en de aarde. En Hij is de Almachtige, de Alwijze."}
+  ],
+  "uitleg": {
+    "context": "Al-Jathiya werd geopenbaard in de midden-Mekkaanse periode. De naam verwijst naar het angstaanjagende beeld van vers 28: alle volken — groot en klein, machtig en zwak — vallen op de knieën op de Dag des Oordeels. Geen uitzondering, geen privilege. Iedereen wacht op de afrekening.",
+    "situatie": "De Mekkanen leunden op hun stamtrots en rijkdom. Allah confronteert hen: jullie vaders, voorouders, stammen — op die dag vallen ook zij op de knieën. Elk individu staat alleen voor zijn Boek. Geen vader kan zijn zoon redden, geen stam haar leden.",
+    "boodschap": "Vers 3 — in de hemelen en aarde zijn tekenen voor de gelovigen — suggereert dat dezelfde schepping verschillende mensen verschillende dingen laat zien. De gelovige ziet tekenen; de ongelovige ziet slechts materie. Het verschil ligt niet in de tekenen maar in het hart dat kijkt.",
+    "moderne_les": "Vers 28 — ieder volk op de knieën — is een democratisering van de Dag des Oordeels. Geen VIP-behandeling, geen diplomatieke immuniteit. De rijkste man en de armste vrouw staan gelijk. Dit egalitarisme van het Hiernamaals is een van de meest rechtvaardige principes van de islamitische theologie."
+  }
+}
+
+--- SLA OP ALS: data/046.json ---
+{
+  "q": 46, "name": "Al-Ahqaf",
+  "desc": "De Zandduinen — het volk 'Ad in de zandduinen van Al-Ahqaf; de djinn die de Koran hoorden; gehoorzaamheid aan ouders als islamitische plicht.",
+  "ayahs": [
+    {"n":13,"ar":"إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ","nl":"Waarlijk, degenen die zeggen: 'Onze Heer is Allah,' en daarna standvastig zijn — er is geen vrees voor hen en zij zullen niet bedroefd zijn."},
+    {"n":15,"ar":"وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ إِحْسَانًا ۖ حَمَلَتْهُ أُمُّهُ كُرْهًا وَوَضَعَتْهُ كُرْهًا ۖ وَحَمْلُهُ وَفِصَالُهُ ثَلَاثُونَ شَهْرًا","nl":"En Wij hebben de mens opgedragen goed te zijn voor zijn ouders. Zijn moeder droeg hem met moeite en baarde hem met moeite, en zijn zwangerschap en zijn spenen duurt dertig maanden."},
+    {"n":29,"ar":"وَإِذْ صَرَفْنَا إِلَيْكَ نَفَرًا مِّنَ الْجِنِّ يَسْتَمِعُونَ الْقُرْآنَ فَلَمَّا حَضَرُوهُ قَالُوا أَنصِتُوا ۖ فَلَمَّا قُضِيَ وَلَّوْا إِلَىٰ قَوْمِهِمْ مُنذِرِينَ","nl":"En toen Wij een groep djinn naar u toestuurde om de Koran te beluisteren. Toen zij er aanwezig waren zeiden zij: 'Luistert!' Toen het afgelopen was, keerden zij terug naar hun volk als waarschuwers."},
+    {"n":35,"ar":"فَاصْبِرْ كَمَا صَبَرَ أُولُو الْعَزْمِ مِنَ الرُّسُلِ وَلَا تَسْتَعْجِلْ لَهُمْ","nl":"Wees dan geduldig zoals de vastberaden boodschappers geduldig waren, en haast u niet voor hen."}
+  ],
+  "uitleg": {
+    "context": "Al-Ahqaf werd geopenbaard in de late Mekkaanse periode. De 'Ahqaf' zijn de zandduinen van het Arabisch Schiereiland waar het machtige volk 'Ad woonde — totdat Allah een vernietigende wind stuurde die hen wegvaagde. Vers 29 beschrijft de djinn die stiekem de Koran kwamen beluisteren en geloofden.",
+    "situatie": "De Profeet ﷺ was na de moeilijke tocht naar Ta'if op weg terug naar Mekka. In de nacht bij Nakhla hoorden djinn zijn recitatie — en geloofden. Terwijl mensen hem afwezen, accepteerden onzichtbare wezens zijn boodschap. Dit was een troost van Allah: jouw stem bereikt harten die jij niet eens ziet.",
+    "boodschap": "Vers 15 beschrijft de opoffering van de moeder: zwangerschap met moeite, bevalling met moeite, dertig maanden zorgen. Dit is de islamitische grondslag voor de verheven status van de moeder. De Profeet ﷺ zei: 'Het Paradijs ligt onder de voeten van de moeders.'",
+    "moderne_les": "Vers 13 — standvastig zijn na 'Onze Heer is Allah' — is de definitie van istiqama. Het is niet moeilijk om te zeggen dat je gelooft. Het moeilijke is consistent, standvastig, dag na dag, in goede en slechte tijden, die overtuiging te leven. Dat is de ware test."
+  }
+}
+
+--- SLA OP ALS: data/047.json ---
+{
+  "q": 47, "name": "Muhammad",
+  "desc": "Muhammad — regels van jihad en omgang met gevangenen; het contrast tussen de daden van gelovigen en ongelovigen; de rivier van honing in het Paradijs.",
+  "ayahs": [
+    {"n":4,"ar":"فَإِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا فَضَرْبَ الرِّقَابِ حَتَّىٰ إِذَا أَثْخَنتُمُوهُمْ فَشُدُّوا الْوَثَاقَ فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً حَتَّىٰ تَضَعَ الْحَرْبُ أَوْزَارَهَا","nl":"Wanneer u degenen die ongelovig zijn ontmoet, slaat dan de nekken totdat u hen heeft overweldigd, bindt dan de boeien — daarna vrijlating door genade of tegen losgeld, totdat de oorlog haar lasten neerlegt."},
+    {"n":15,"ar":"مَّثَلُ الْجَنَّةِ الَّتِي وُعِدَ الْمُتَّقُونَ ۖ فِيهَا أَنْهَارٌ مِّن مَّاءٍ غَيْرِ آسِنٍ وَأَنْهَارٌ مِّن لَّبَنٍ لَّمْ يَتَغَيَّرْ طَعْمُهُ وَأَنْهَارٌ مِّنْ خَمْرٍ لَّذَّةٍ لِّلشَّارِبِينَ وَأَنْهَارٌ مِّنْ عَسَلٍ مُّصَفًّى","nl":"De gelijkenis van het Paradijs dat de godvrezenden is beloofd: daarin zijn rivieren van water dat niet bederft, en rivieren van melk waarvan de smaak niet verandert, en rivieren van wijn, een genot voor de drinkers, en rivieren van gezuiverde honing."},
+    {"n":19,"ar":"فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ لِذَنبِكَ وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ","nl":"Weet dan dat er geen god is dan Allah, en vraag vergiffenis voor uw zonde en voor de gelovige mannen en vrouwen."},
+    {"n":38,"ar":"هَا أَنتُمْ هَٰؤُلَاءِ تُدْعَوْنَ لِتُنفِقُوا فِي سَبِيلِ اللَّهِ فَمِنكُم مَّن يَبْخَلُ ۖ وَمَن يَبْخَلُ فَإِنَّمَا يَبْخَلُ عَن نَّفْسِهِ","nl":"U bent degenen die worden opgeroepen om uit te geven op de weg van Allah, maar onder u zijn er die gierig zijn. En wie gierig is, is slechts gierig ten opzichte van zichzelf."}
+  ],
+  "uitleg": {
+    "context": "Soera Muhammad werd geopenbaard in de vroege Medinaanse periode, rondom de slag bij Badr. De soera regelt de omgang met gevangenen van oorlog — een vooruitstrevende wetgeving voor een tijd waarin gevangenen standaard werden gedood of tot slaaf gemaakt.",
+    "situatie": "Vers 15 is een van de meest gedetailleerde beschrijvingen van het Paradijs: rivieren van water, melk, honing en paradijswijn — een wijn zonder roes of schade, puur genot. Dit is de islamitische motivatie: het Paradijs is reëel, concreet en schitterend.",
+    "boodschap": "Vers 19 — weet dat er geen god is dan Allah en vraag vergiffenis — combineert tawhid met istighfar. Zelfs de Profeet ﷺ werd bevolen vergiffenis te vragen. Vers 38 — wie gierig is, is gierig ten opzichte van zichzelf — keert de logica om: sadaqa is geen verlies maar een investering in jezelf.",
+    "moderne_les": "De Paradijsbeschrijving van vers 15 is geen bijzaak — het is motivatie. Visie geeft richting. Wie het Paradijs helder voor ogen heeft, kan moeilijkheden van dit leven beter relativeren. De Profeet ﷺ zei: 'Geen enkele moeite van dit leven staat in verhouding tot de kleinste gunst van het Paradijs.'"
+  }
+}
+
+--- SLA OP ALS: data/048.json ---
+{
+  "q": 48, "name": "Al-Fath",
+  "desc": "De Overwinning — het Verdrag van Hudaybiyya als duidelijke overwinning; de profetie van de verovering van Mekka; de kenmerken van de Sahaba.",
+  "ayahs": [
+    {"n":1,"ar":"إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا","nl":"Waarlijk, Wij hebben u een duidelijke overwinning gegeven."},
+    {"n":2,"ar":"لِّيَغْفِرَ لَكَ اللَّهُ مَا تَقَدَّمَ مِن ذَنبِكَ وَمَا تَأَخَّرَ وَيُتِمَّ نِعْمَتَهُ عَلَيْكَ وَيَهْدِيَكَ صِرَاطًا مُّسْتَقِيمًا","nl":"Opdat Allah u vergeeft wat er eerder en later van uw zonde was, en Zijn gunst aan u voltooit, en u leidt op het rechte pad."},
+    {"n":10,"ar":"إِنَّ الَّذِينَ يُبَايِعُونَكَ إِنَّمَا يُبَايِعُونَ اللَّهَ ۚ يَدُ اللَّهِ فَوْقَ أَيْدِيهِمْ","nl":"Waarlijk, degenen die u de trouwbelofte geven, geven slechts Allah de trouwbelofte. De hand van Allah is boven hun handen."},
+    {"n":26,"ar":"إِذْ جَعَلَ الَّذِينَ كَفَرُوا فِي قُلُوبِهِمُ الْحَمِيَّةَ حَمِيَّةَ الْجَاهِلِيَّةِ فَأَنزَلَ اللَّهُ سَكِينَتَهُ عَلَىٰ رَسُولِهِ وَعَلَى الْمُؤْمِنِينَ","nl":"Toen degenen die ongelovig waren in hun harten de trots van de Jahiliyya plaatsten, zond Allah Zijn rust neer over Zijn boodschapper en over de gelovigen."},
+    {"n":29,"ar":"مُّحَمَّدٌ رَّسُولُ اللَّهِ ۚ وَالَّذِينَ مَعَهُ أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ","nl":"Muhammad is de boodschapper van Allah, en degenen die met hem zijn zijn streng tegen de ongelovigen, barmhartig onder elkaar."}
+  ],
+  "uitleg": {
+    "context": "Al-Fath werd geopenbaard na het Verdrag van Hudaybiyya in het zesde jaar van de Hidjra. De moslims waren op weg naar Mekka voor de umra maar werden tegengehouden. Het resulterende verdrag leek een nederlaag — Umar ؓ was woedend. Maar Allah noemde het: een duidelijke overwinning. Twee jaar later was Mekka veroverd.",
+    "situatie": "De Bay'at ar-Ridwan — de trouwbelofte onder de boom — vond hier plaats. Duizend vierhonderd Sahaba beloofden trouw tot de dood. Vers 10 zegt: hun trouwbelofte is een trouwbelofte aan Allah Zelf, Zijn hand is boven hun handen. Dit is een van de grootste eerbewijzen aan de Sahaba in de Koran.",
+    "boodschap": "Vers 1 — Wij hebben u een duidelijke overwinning gegeven — leerde de Sahaba dat Allah's definitie van overwinning anders is dan de menselijke. Wat als verlies lijkt, kan een overwinning zijn. Geduld en vertrouwen onthullen later wat Allah bedoelde.",
+    "moderne_les": "Het Verdrag van Hudaybiyya leert ons: niet elke tegenslag is een mislukking. Soms is wat wij als verlies zien, de opening voor een grotere overwinning. Vertrouw op Allah's plan, ook als je het nu niet begrijpt. Umar ؓ begreep het pas later — en erkende zijn ongelijk."
+  }
+}
+
+--- SLA OP ALS: data/049.json ---
+{
+  "q": 49, "name": "Al-Hujurat",
+  "desc": "De Kamers — islamitische etiquette en broederschap; verbod op roddel, achterdocht en bespotting; de definitie van ware taqwa.",
+  "ayahs": [
+    {"n":6,"ar":"يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا","nl":"O gij die gelooft! Als een verdorven persoon u een bericht brengt, verifieer het dan."},
+    {"n":10,"ar":"إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ ۚ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ","nl":"De gelovigen zijn slechts broeders. Stelt vrede tussen uw twee broers. En vreest Allah opdat u barmhartigheid ontvangt."},
+    {"n":11,"ar":"يَا أَيُّهَا الَّذِينَ آمَنُوا لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰ أَن يَكُونُوا خَيْرًا مِّنْهُمْ","nl":"O gij die gelooft! Laat geen volk spotten met een ander volk — misschien zijn zij beter dan zij."},
+    {"n":12,"ar":"يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِّنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ ۖ وَلَا تَجَسَّسُوا وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا","nl":"O gij die gelooft! Vermijdt veel van de vermoedens, want waarlijk, sommige vermoedens zijn een zonde. En bespioneer niet, en roddel niet over elkaar. Wil een van u het vlees van zijn dode broeder eten?"},
+    {"n":13,"ar":"يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَкُمْ عِندَ اللَّهِ أَتْقَاكُمْ","nl":"O mensen! Waarlijk, Wij hebben u geschapen uit een man en een vrouw en Wij hebben u gemaakt tot volken en stammen opdat u elkaar leert kennen. Waarlijk, de meest edele van u bij Allah is de meest godvrezende van u."}
+  ],
+  "uitleg": {
+    "context": "Al-Hujurat werd geopenbaard in de Medinaanse periode en bevat de meest geconcentreerde islamitische sociale ethiek van de Koran. In slechts achttien verzen worden roddel, achterdocht, bespotting, naamsbelastering en rassendiscriminatie verboden en vervangen door broederschap, verificatie en taqwa.",
+    "situatie": "De islamitische gemeenschap in Medina was divers — Arabieren, voormalige slaven, nieuwe moslims. Sociale spanningen waren onvermijdelijk. Allah geeft directe gedragsregels: verifieer nieuws (vers 6), maak vrede (vers 10), spot niet (vers 11), vermy achterdocht en roddel (vers 12).",
+    "boodschap": "Vers 13 is de islamitische anti-racismeverklaring: volken en stammen bestaan om elkaar te leren kennen, niet om zich boven elkaar te verheffen. De maatstaf bij Allah is niet ras, kleur, taal of nationaliteit — maar taqwa. Vers 12 vergelijkt roddel met het eten van het vlees van je dode broeder — een afschuwwekkend beeld dat de ernst van ghibah toont.",
+    "moderne_les": "Vers 6 — verifieer nieuws — is de islamitische media-ethiek. In het tijdperk van WhatsApp en sociale media is dit urgenter dan ooit. Deel geen nieuws zonder verificatie. De verspreider van valse berichten draagt de last van iedereen die het gelooft."
+  }
+}
+
+--- SLA OP ALS: data/050.json ---
+{
+  "q": 50, "name": "Qaf",
+  "desc": "Qaf — de opstanding is zeker; de macht van Allah over de gehele schepping; de twee engelen die elke daad optekenen.",
+  "ayahs": [
+    {"n":1,"ar":"ق ۚ وَالْقُرْآنِ الْمَجِيدِ","nl":"Qaf. Bij de glorieuze Koran."},
+    {"n":16,"ar":"وَلَقَدْ خَلَقْنَا الْإِنسَانَ وَنَعْلَمُ مَا تُوَسْوِسُ بِهِ نَفْسُهُ ۖ وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ الْوَرِيدِ","nl":"En voorzeker, Wij schiepen de mens en Wij weten wat zijn ziel hem influistert. En Wij zijn hem nader dan zijn halsslagader."},
+    {"n":17,"ar":"إِذْ يَتَلَقَّى الْمُتَلَقِّيَانِ عَنِ الْيَمِينِ وَعَنِ الشِّمَالِ قَعِيدٌ","nl":"Wanneer de twee ontvangers ontvangen, zittend ter rechter- en ter linkerzijde."},
+    {"n":18,"ar":"مَّا يَلْفِظُ مِن قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ","nl":"Geen woord spreekt hij of er is bij hem een bewaker, gereed."},
+    {"n":35,"ar":"لَهُم مَّا يَشَاءُونَ فِيهَا وَلَدَيْنَا مَزِيدٌ","nl":"Voor hen is daarin wat zij wensen — en bij Ons is er nog meer."},
+    {"n":45,"ar":"نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ ۖ وَمَا أَنتَ عَلَيْهِمْ بِجَبَّارٍ ۖ فَذَكِّرْ بِالْقُرْآنِ مَن يَخَافُ وَعِيدِ","nl":"Wij weten het beste wat zij zeggen, en u bent geen dwingeland over hen. Vermaan dan met de Koran wie Mijn waarschuwing vreest."}
+  ],
+  "uitleg": {
+    "context": "Soera Qaf werd geopenbaard in de midden-Mekkaanse periode. De Profeet ﷺ reciteerde deze soera elke vrijdag in het ochtendgebed, en op het Eid-gebed op het open terrein. De soera is volledig gewijd aan de zekerheid van de opstanding en de afrekening.",
+    "situatie": "De Mekkanen vonden de opstanding ongeloofwaardig. Allah beantwoordt met drie bewijzen: de schepping van de hemelen, de groei van de planten uit dode aarde, en de kennis van Allah over elke gedachte. Als Allah de aarde uit dood kan laten leven, kan Hij ook de mens na de dood laten herrijzen.",
+    "boodschap": "Vers 16 — Wij zijn hem nader dan zijn halsslagader — is een van de meest intieme uitspraken over Allah's nabijheid. Allah is niet ver weg in de hemel — Hij is dichter bij jou dan je eigen gedachten. Vers 18 — geen woord of er is een bewaker — maakt bewust: elk woord telt, wordt opgetekend.",
+    "moderne_les": "Vers 18 is een dagelijkse herinnering: bewakers schrijven elk woord op. Niet om Allah te informeren — Hij weet alles — maar als bewijs op de Dag des Oordeels. Denk na voor je spreekt. De Profeet ﷺ zei: 'Wie zwijgt, is gered.' Woorden hebben gewicht — in deze wereld en de volgende."
+  }
+}

@@ -1,0 +1,76 @@
+--- SLA OP ALS: data/007.json ---
+{
+  "q": 7, "name": "Al-A'raf",
+  "desc": "De Hoge Wallen — verhalen van Adam, Nuh, Hud, Salih, Lut, Shu'ayb en Musa; het Vagevuur tussen Paradijs en Hel.",
+  "ayahs": [
+    {"n":1,"ar":"المص","nl":"Alif, Lam, Mim, Sad."},
+    {"n":11,"ar":"وَلَقَدْ خَلَقْنَاكُمْ ثُمَّ صَوَّرْنَاكُمْ ثُمَّ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ لَمْ يَكُن مِّنَ السَّاجِدِينَ","nl":"En voorzeker, Wij schiepen u, daarna gaven Wij u een gestalte, daarna zeiden Wij tot de engelen: 'Werpt u neer voor Adam.' Zij wierpen zich neer, behalve Iblis — hij was niet van de neerwerpers."},
+    {"n":19,"ar":"وَيَا آدَمُ اسْكُنْ أَنتَ وَزَوْجُكَ الْجَنَّةَ فَكُلَا مِنْ حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَٰذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ","nl":"En: 'O Adam, woon jij en uw vrouw in het Paradijs en eet van waar jullie willen, maar nadert deze boom niet, anders behoren jullie tot de onrechtplegers.'"},
+    {"n":46,"ar":"وَبَيْنَهُمَا حِجَابٌ ۚ وَعَلَى الْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّا بِسِيمَاهُمْ","nl":"En tussen hen beiden is een afscheiding, en op de Hoge Wallen zijn mannen die allen aan hun kenmerken herkennen."},
+    {"n":179,"ar":"وَلَقَدْ ذَرَأْنَا لِجَهَنَّمَ كَثِيرًا مِّنَ الْجِنِّ وَالْإِنسِ ۖ لَهُمْ قُلُوبٌ لَّا يَفْقَهُونَ بِهَا وَلَهُمْ أَعْيُنٌ لَّا يُبْصِرُونَ بِهَا وَلَهُمْ آذَانٌ لَّا يَسْمَعُونَ بِهَا ۚ أُولَٰئِكَ كَالْأَنْعَامِ بَلْ هُمْ أَضَلُّ","nl":"En voorzeker, Wij hebben voor de Hel veel djinn en mensen bestemd. Zij hebben harten waarmee zij niet begrijpen, en ogen waarmee zij niet zien, en oren waarmee zij niet horen. Zij zijn als het vee, maar zelfs nog meer verdwaald."},
+    {"n":206,"ar":"إِنَّ الَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِ وَيُسَبِّحُونَهُ وَلَهُ يَسْجُدُونَ ۩","nl":"Waarlijk, degenen die bij uw Heer zijn, schamen zich niet Hem te aanbidden en zij verheerlijken Hem en werpen zich voor Hem neer."}
+  ],
+  "uitleg": {
+    "context": "Al-A'raf is een van de langste Mekkaanse soera's en bevat het meest uitgebreide overzicht van profetenverhalen in de Koran. De soera geeft ook een unieke beschrijving van Al-A'raf — een plek op de Hoge Wallen tussen Paradijs en Hel waar mensen verblijven wier goede en slechte daden gelijk zijn.",
+    "situatie": "De Mekkanen bleven de Profeet ﷺ afwijzen en eisten wonderen. Allah antwoordt met de geschiedenis: kijk naar de volkeren vóór jullie — 'Ad, Thamud, het volk van Lut — ze kregen allemaal tekenen en verwierpen ze. Wat werd hun lot?",
+    "boodschap": "Het verhaal van Adam en Iblis opent de soera als een universele les: hoogmoed is de wortel van alle afwijzing. Iblis weigerde neer te buigen niet omdat hij het niet kon, maar omdat hij zichzelf beter achtte. Dat is de val van elke ongelovige.",
+    "moderne_les": "Vers 179 is een scherpe diagnose: mensen die hun verstand, ogen en oren niet gebruiken om de waarheid te zoeken, zijn slechter dan dieren. De Koran daagt ons uit om na te denken — niet om blind te volgen."
+  }
+}
+
+--- SLA OP ALS: data/008.json ---
+{
+  "q": 8, "name": "Al-Anfal",
+  "desc": "De Oorlogsbuit — geopenbaard na de slag bij Badr; behandelt de verdeling van buit, de ethiek van oorlogvoering en de kracht van eenheid.",
+  "ayahs": [
+    {"n":1,"ar":"يَسْأَلُونَكَ عَنِ الْأَنفَالِ ۖ قُلِ الْأَنفَالُ لِلَّهِ وَالرَّسُولِ ۖ فَاتَّقُوا اللَّهَ وَأَصْلِحُوا ذَاتَ بَيْنِكُمْ ۖ وَأَطِيعُوا اللَّهَ وَرَسُولَهُ إِن كُنتُم مُّؤْمِنِينَ","nl":"Zij vragen u over de oorlogsbuit. Zeg: De oorlogsbuit behoort aan Allah en de boodschapper. Vreest dus Allah en regelt de zaken onder u, en gehoorzaamt Allah en Zijn boodschapper als u gelovigen bent."},
+    {"n":2,"ar":"إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ","nl":"De gelovigen zijn slechts degenen wier harten sidderen wanneer Allah wordt genoemd, en wier geloof toeneemt wanneer Zijn verzen aan hen worden voorgelezen, en die op hun Heer vertrouwen."},
+    {"n":17,"ar":"فَلَمْ تَقْتُلُوهُمْ وَلَٰكِنَّ اللَّهَ قَتَلَهُمْ ۚ وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ","nl":"U hebt hen niet gedood, maar Allah doodde hen. En u wierp niet toen u wierp, maar Allah wierp."},
+    {"n":46,"ar":"وَأَطِيعُوا اللَّهَ وَرَسُولَهُ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ ۖ وَاصْبِرُوا ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ","nl":"En gehoorzaamt Allah en Zijn boodschapper en twist niet onderling, anders zoudt u falen en uw kracht zou verloren gaan. En weest standvastig; waarlijk, Allah is met de standvastigen."},
+    {"n":72,"ar":"إِنَّ الَّذِينَ آمَنُوا وَهَاجَرُوا وَجَاهَدُوا بِأَمْوَالِهِمْ وَأَنفُسِهِمْ فِي سَبِيلِ اللَّهِ وَالَّذِينَ آوَوا وَّنَصَرُوا أُولَٰئِكَ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ","nl":"Waarlijk, degenen die geloofden en emigreerden en met hun bezittingen en hun personen streden op de weg van Allah, en degenen die hen opnamen en hielpen — zij zijn elkaars beschermers."}
+  ],
+  "uitleg": {
+    "context": "Al-Anfal werd geopenbaard direct na de slag bij Badr in het tweede jaar van de Hidjra. Driehonderdertien moslims versloegen een leger van ruim duizend Mekkanen. Na de overwinning onstond discussie over de verdeling van de buit — deze soera lost dat op en trekt de diepere lessen uit de slag.",
+    "situatie": "Badr was een keerpunt. Voor het eerst vochten de moslims in een open slag, en wonnen. De Profeet ﷺ wierp een handvol zand richting het vijandelijke leger — vers 17 zegt dat het Allah was die wierp. De overwinning was niet van de mensen, maar van Allah.",
+    "boodschap": "Eenheid en gehoorzaamheid aan Allah en Zijn boodschapper zijn de sleutel tot kracht. Verdeeldheid is de grootste bedreiging — niet de vijand van buiten. Vers 46 is een tijdloze les over leiderschap en cohesie.",
+    "moderne_les": "Badr laat zien dat getalsmatige minderheden kunnen winnen als ze verenigd zijn en op Allah vertrouwen. Intern conflict is gevaarlijker dan externe vijanden — een les die elke gemeenschap, elke organisatie, elke familie raakt."
+  }
+}
+
+--- SLA OP ALS: data/009.json ---
+{
+  "q": 9, "name": "At-Tawba",
+  "desc": "Het Berouw — de enige soera zonder Bismillah; een van de laatste openbaringen, over ontheffing van verdragen met polytheïsten en de slag bij Tabuk.",
+  "ayahs": [
+    {"n":1,"ar":"بَرَاءَةٌ مِّنَ اللَّهِ وَرَسُولِهِ إِلَى الَّذِينَ عَاهَدتُّم مِّنَ الْمُشْرِكِينَ","nl":"Een verklaring van ontheffing van Allah en Zijn boodschapper aan de polytheïsten met wie u een verbond had gesloten."},
+    {"n":24,"ar":"قُلْ إِن كَانَ آبَاؤُكُمْ وَأَبْنَاؤُكُمْ وَإِخْوَانُكُمْ وَأَزْوَاجُكُمْ وَعَشِيرَتُكُمْ وَأَمْوَالٌ اقْتَرَفْتُمُوهَا وَتِجَارَةٌ تَخْشَوْنَ كَسَادَهَا وَمَسَاكِنُ تَرْضَوْنَهَا أَحَبَّ إِلَيْكُم مِّنَ اللَّهِ وَرَسُولِهِ وَجِهَادٍ فِي سَبِيلِهِ فَتَرَبَّصُوا حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ","nl":"Zeg: Als uw vaders, uw zonen, uw broeders, uw echtgenotes, uw verwanten, de bezittingen die u verworven hebt, de handel waarvan u vreest dat zij slecht loopt, en de woningen die u behaagt, u liever zijn dan Allah en Zijn boodschapper en het strijden op Zijn weg — wacht dan totdat Allah Zijn bevel laat komen."},
+    {"n":40,"ar":"إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ اللَّهُ إِذْ أَخْرَجَهُ الَّذِينَ كَفَرُوا ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا","nl":"Als u hem niet helpt, dan heeft Allah hem reeds geholpen, toen degenen die ongelovig waren hem verdreven — als tweede van de twee, toen zij in de grot waren, toen hij tot zijn metgezel zei: 'Wees niet bedroefd, waarlijk Allah is met ons.'"},
+    {"n":128,"ar":"لَقَدْ جَاءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِالْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ","nl":"Voorzeker, er is tot u een boodschapper uit uw eigen midden gekomen, wie uw lijden zwaar valt, die begerig is naar uw welzijn, en jegens de gelovigen vriendelijk en barmhartig is."},
+    {"n":129,"ar":"فَإِن تَوَلَّوْا فَقُلْ حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ","nl":"Als zij dan de rug toekeren, zeg dan: 'Allah is mij genoeg. Er is geen god dan Hij. Op Hem heb ik mijn vertrouwen gesteld, en Hij is de Heer van de Geweldige Troon.'"}
+  ],
+  "uitleg": {
+    "context": "At-Tawba is de enige soera van de Koran zonder de Bismillah aan het begin. Islamitische geleerden verklaren dit omdat het een soera van het zwaard is — een harde waarschuwing aan verdragsbrekers — en de Bismillah een uitdrukking van barmhartigheid is. De soera werd geopenbaard in het negende jaar van de Hidjra.",
+    "situatie": "Verschillende Arabische stammen hadden hun verdragen met de moslims gebroken. De Profeet ﷺ was net teruggekeerd van de moeizame tocht naar Tabuk in de brandende zomer. Munafiqun (huichelaars) hadden geweigerd mee te gaan — deze soera stelt hen bloot.",
+    "boodschap": "Vers 40 verwijst naar de Hidjra: in de grot Thawr zei de Profeet ﷺ tot Abu Bakr: 'Wees niet bedroefd, Allah is met ons.' Dit vers is een bewijs van de rang van Abu Bakr als naaste metgezel. De laatste twee verzen (128-129) zijn een troostende afsluiting: als niemand je helpt, is Allah genoeg.",
+    "moderne_les": "Vers 24 is een zelfexamen: wat is je dierbaarst — familie, geld, comfort, of Allah en Zijn boodschapper? De rangorde van liefde in het hart bepaalt de richting van het leven. Hasbiyallah — Allah is mij genoeg — is een van de krachtigste dhikr die een gelovige kan doen."
+  }
+}
+
+--- SLA OP ALS: data/010.json ---
+{
+  "q": 10, "name": "Yunus",
+  "desc": "Yunus — verhalen van Nuh, Musa en Yunus als troost voor de Profeet ﷺ; de onweerlegbare eenheid van Allah en de zekerheid van het Hiernamaals.",
+  "ayahs": [
+    {"n":1,"ar":"الر ۚ تِلْكَ آيَاتُ الْكِتَابِ الْحَكِيمِ","nl":"Alif, Lam, Ra. Dit zijn de verzen van het Wijze Boek."},
+    {"n":10,"ar":"دَعْوَاهُمْ فِيهَا سُبْحَانَكَ اللَّهُمَّ وَتَحِيَّتُهُمْ فِيهَا سَلَامٌ ۚ وَآخِرُ دَعْوَاهُمْ أَنِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ","nl":"Hun smeekbede daarin zal zijn: 'Glorie zij U, o Allah,' en hun begroeting daarin zal zijn: 'Vrede.' En het einde van hun smeekbede zal zijn: 'Alle lof zij Allah, de Heer der werelden.'"},
+    {"n":57,"ar":"يَا أَيُّهَا النَّاسُ قَدْ جَاءَتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ وَشِفَاءٌ لِّمَا فِي الصُّدُورِ وَهُدًى وَرَحْمَةٌ لِّلْمُؤْمِنِينَ","nl":"O mensen! Er is tot u een vermaning gekomen van uw Heer, en een genezing voor wat in de harten is, en een leiding en een barmhartigheid voor de gelovigen."},
+    {"n":98,"ar":"فَلَوْلَا كَانَتْ قَرْيَةٌ آمَنَتْ فَنَفَعَهَا إِيمَانُهَا إِلَّا قَوْمَ يُونُسَ لَمَّا آمَنُوا كَشَفْنَا عَنْهُمْ عَذَابَ الْخِزْيِ فِي الْحَيَاةِ الدُّنْيَا وَمَتَّعْنَاهُمْ إِلَىٰ حِينٍ","nl":"Is er dan geen stad geweest die geloofde zodat haar geloof haar baatte — behalve het volk van Yunus? Toen zij geloofden, verwijderden Wij van hen de bestraffing der schande in het wereldse leven en lieten Wij hen tot een bepaalde tijd genieten."},
+    {"n":107,"ar":"وَإِن يَمْسَسْكَ اللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُ إِلَّا هُوَ ۖ وَإِن يُرِدْكَ بِخَيْرٍ فَلَا رَادَّ لِفَضْلِهِ ۚ وَهُوَ الْغَفُورُ الرَّحِيمُ","nl":"En als Allah u met tegenspoed treft, is er niemand die het kan wegnemen behalve Hij. En als Hij u goed wenst, is er niemand die Zijn gunst kan afweren. Hij laat het ten goede komen aan wie Hij wil van Zijn dienaren. En Hij is de Vergevensgezinde, de Barmhartige."}
+  ],
+  "uitleg": {
+    "context": "Soera Yunus werd geopenbaard in de late Mekkaanse periode, toen de Profeet ﷺ jaar na jaar predikte zonder massale bekering. De Mekkanen bleven spotten en eisen stellen. Allah troost de Profeet ﷺ met de verhalen van Nuh, die 950 jaar preekte, en Yunus, wiens volk op het laatste moment geloofde.",
+    "situatie": "De Profeet ﷺ zag hoe zijn eigen familie, vrienden en stadsgenoten zijn boodschap verwierpen. Hij vroeg zich misschien af: doe ik genoeg? Klopt mijn aanpak? Allah antwoordt: jouw taak is te verkondigen — de leiding ligt bij Allah.",
+    "boodschap": "Vers 57 beschrijft de Koran als een genezing voor wat in de harten is. Niet alleen informatie, maar een remedie voor angst, twijfel, verdriet en verlies van richting. Het verhaal van Yunus' volk — het enige volk dat tijdig geloofde en gered werd — geeft hoop: bekering is altijd mogelijk.",
+    "moderne_les": "Vers 107 is een anker in moeilijke tijden: als Allah tegenspoed stuurt, kan niemand het wegnemen — maar als Hij goed wil, kan niemand het tegenhouden. Dit is geen fatalisme maar bevrijding: je hoeft niet elke kracht in de wereld te vrezen. Alleen Allah beslist."
+  }
+}

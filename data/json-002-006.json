@@ -1,0 +1,104 @@
+--- SLA OP ALS: data/002.json ---
+{
+  "q": 2, "name": "Al-Baqara",
+  "desc": "De langste soera van de Koran — geloofsgrondslag, wetgeving, gebedsrichting en het verhaal van Musa. Geopenbaard over meerdere jaren in Medina.",
+  "ayahs": [
+    {"n":1,"ar":"الم","nl":"Alif, Lam, Mim."},
+    {"n":2,"ar":"ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ","nl":"Dit is het Boek waaraan geen twijfel is, een leiding voor de godvrezenden."},
+    {"n":3,"ar":"الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ","nl":"Degenen die geloven in het onzichtbare, het gebed onderhouden en uitgeven van wat Wij hen hebben geschonken."},
+    {"n":4,"ar":"وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنزِلَ إِلَيْكَ وَمَا أُنزِلَ مِن قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ","nl":"En degenen die geloven in wat aan u is neergezonden en wat voor u is neergezonden, en die overtuigd zijn van het Hiernamaals."},
+    {"n":5,"ar":"أُولَٰئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ ۖ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ","nl":"Zij zijn het die op leiding van hun Heer zijn, en zij zijn de geslaagden."},
+    {"n":6,"ar":"إِنَّ الَّذِينَ كَفَرُوا سَوَاءٌ عَلَيْهِمْ أَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ","nl":"Waarlijk, degenen die ongelovig zijn — het maakt voor hen geen verschil of u hen waarschuwt of niet, zij geloven niet."},
+    {"n":7,"ar":"خَتَمَ اللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ ۖ وَعَلَىٰ أَبْصَارِهِمْ غِشَاوَةٌ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌ","nl":"Allah heeft hun harten en hun gehoor verzegeld, en over hun ogen ligt een sluier. En voor hen is er een geweldige bestraffing."},
+    {"n":8,"ar":"وَمِنَ النَّاسِ مَن يَقُولُ آمَنَّا بِاللَّهِ وَبِالْيَوْمِ الْآخِرِ وَمَا هُم بِمُؤْمِنِينَ","nl":"En onder de mensen zijn er die zeggen: 'Wij geloven in Allah en in de Laatste Dag,' terwijl zij geen gelovigen zijn."},
+    {"n":9,"ar":"يُخَادِعُونَ اللَّهَ وَالَّذِينَ آمَنُوا وَمَا يَخْدَعُونَ إِلَّا أَنفُسَهُمْ وَمَا يَشْعُرُونَ","nl":"Zij trachten Allah en de gelovigen te bedriegen, maar zij bedriegen alleen zichzelf zonder het te beseffen."},
+    {"n":10,"ar":"فِي قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ اللَّهُ مَرَضًا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْذِبُونَ","nl":"In hun harten is een ziekte, en Allah heeft hun ziekte doen toenemen. En voor hen is een pijnlijke bestraffing vanwege hun leugens."},
+    {"n":255,"ar":"اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ","nl":"Allah — er is geen god dan Hij, de Eeuwig Levende, de Albestendigende. Sluimering noch slaap overmant Hem. Aan Hem behoort wat in de hemelen en wat op aarde is. Wie kan bij Hem voor iemand bemiddelen dan slechts met Zijn toestemming? Hij weet wat vóór hen en wat achter hen is, en zij omvatten niets van Zijn kennis behalve wat Hij wil. Zijn Voetenbank omvat de hemelen en de aarde, en het bewaken ervan vermoeit Hem niet. En Hij is de Verhevene, de Geweldige."},
+    {"n":256,"ar":"لَا إِكْرَاهَ فِي الدِّينِ ۖ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ ۚ فَمَن يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِن بِاللَّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىٰ لَا انفِصَامَ لَهَا ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ","nl":"Er is geen dwang in de godsdienst. De rechte weg is duidelijk onderscheiden van de dwaalweg. Wie de valse goden verwerpt en in Allah gelooft, heeft de stevigte handgreep gegrepen die niet kan breken. En Allah is Alhorend, Alwetend."},
+    {"n":285,"ar":"آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ","nl":"De boodschapper gelooft in wat aan hem van zijn Heer is neergezonden, en de gelovigen eveneens. Allen geloven in Allah, Zijn engelen, Zijn Boeken en Zijn boodschappers. Wij maken geen onderscheid tussen enige van Zijn boodschappers. En zij zeggen: 'Wij horen en gehoorzamen. Uw vergiffenis, onze Heer, en tot U is de terugkeer.'"},
+    {"n":286,"ar":"لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ","nl":"Allah belast geen ziel behalve met wat zij aankan. Voor haar is wat zij heeft verdiend, en tegen haar is wat zij heeft verdiend. Onze Heer, bestraf ons niet als wij vergeten of fouten maken. Onze Heer, leg ons geen last op zoals U die legde op degenen vóór ons. Onze Heer, belaad ons niet met wat wij niet kunnen dragen. En vergeef ons, schenk ons vergeving en ontferm U over ons. U bent onze Beschermer, help ons dan tegen het ongelovige volk."}
+  ],
+  "uitleg": {
+    "context": "Al-Baqara is de langste soera van de Koran en werd over meerdere jaren in Medina geopenbaard. Het laatste vers (286) was een van de laatste openbaringen überhaupt. De soera bevat de beroemde Ayat al-Kursi (vers 255), het verbod op riba, en de verandering van de gebedsrichting van Jeruzalem naar Mekka.",
+    "situatie": "De Profeet ﷺ was net aangekomen in Medina en had een jonge islamitische gemeenschap te leiden naast grote Joodse stammen en huichelaars. Deze soera geeft de spelregels van het samenleven, de wetten van de gemeenschap en de geloofsfundamenten.",
+    "boodschap": "De soera opent met de definitie van de ware gelovige en sluit met een troostende belofte: Allah belast geen ziel meer dan zij aankan. Ayat al-Kursi in het midden is het machtigste vers van de Koran — een beschrijving van Allah's absolute soevereiniteit.",
+    "moderne_les": "Lees Ayat al-Kursi elke avond voor het slapen. De laatste twee verzen (285-286) zijn een dagelijks schild — de Profeet ﷺ zei dat wie ze 's nachts leest, beschermd is. En vers 256 — geen dwang in de godsdienst — is een van de meest universele principes van de islam."
+  }
+}
+
+--- SLA OP ALS: data/003.json ---
+{
+  "q": 3, "name": "Al-'Imran",
+  "desc": "De Familie van Imran — geopenbaard na de slagen bij Badr en Uhud; bevat de geboorte van Maryam en 'Isa en een diepgaand gesprek met christelijke geleerden.",
+  "ayahs": [
+    {"n":1,"ar":"الم","nl":"Alif, Lam, Mim."},
+    {"n":2,"ar":"اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","nl":"Allah — er is geen god dan Hij, de Eeuwig Levende, de Albestendigende."},
+    {"n":3,"ar":"نَزَّلَ عَلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ التَّوْرَاةَ وَالْإِنجِيلَ","nl":"Hij heeft het Boek met de waarheid aan u neergezonden, ter bevestiging van wat daarvóór was. En Hij heeft de Thora en het Evangelie neergezonden."},
+    {"n":4,"ar":"مِن قَبْلُ هُدًى لِّلنَّاسِ وَأَنزَلَ الْفُرْقَانَ ۗ إِنَّ الَّذِينَ كَفَرُوا بِآيَاتِ اللَّهِ لَهُمْ عَذَابٌ شَدِيدٌ ۗ وَاللَّهُ عَزِيزٌ ذُو انتِقَامٍ","nl":"Tevoren als leiding voor de mensen, en Hij heeft de Onderscheider neergezonden. Waarlijk, degenen die de tekenen van Allah verwerpen — voor hen is er een zware bestraffing. En Allah is Almachtig, Heer van de vergelding."},
+    {"n":26,"ar":"قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ وَتَنزِعُ الْمُلْكَ مِمَّن تَشَاءُ وَتُعِزُّ مَن تَشَاءُ وَتُذِلُّ مَن تَشَاءُ ۖ بِيَدِكَ الْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ","nl":"Zeg: 'O Allah, Meester van alle heerschappij, U geeft heerschappij aan wie U wil en U ontneemt heerschappij aan wie U wil. U verheft wie U wil en U vernedert wie U wil. In Uw hand is het goede. Waarlijk, U bent over alle dingen Almachtig.'"},
+    {"n":185,"ar":"كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ ۖ فَمَن زُحْزِحَ عَنِ النَّارِ وَأُدْخِلَ الْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ","nl":"Elke ziel zal de dood proeven. En u zult uw volledige loon slechts op de Dag der Opstanding ontvangen. Wie dan van het Vuur wordt weggehouden en in het Paradijs wordt binnengeleid, heeft werkelijk gewonnen. En het wereldse leven is niets anders dan het genot van bedrog."},
+    {"n":200,"ar":"يَا أَيُّهَا الَّذِينَ آمَنُوا اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ","nl":"O gij die gelooft! Wees standvastig en overtreft anderen in standvastigheid, en blijf paraat, en vreest Allah, opdat u moge slagen."}
+  ],
+  "uitleg": {
+    "context": "Al-'Imran werd geopenbaard in het tweede en derde jaar na de Hidjra, deels na de overwinning bij Badr en deels na de pijnlijke slag bij Uhud. Een delegatie van christelijke geleerden uit Najran bezocht de Profeet ﷺ in Medina — een groot deel van deze soera is een reactie op hun theologische vragen over 'Isa.",
+    "situatie": "Na Uhud waren zeventig Sahaba gesneuveld, inclusief de oom van de Profeet ﷺ, Hamza ibn Abd al-Muttalib. De gemeenschap was in rouw en verwarring. Allah troost hen: de dood is voor iedereen, maar wie van het Vuur wordt gered en het Paradijs binnengaat, heeft echt gewonnen.",
+    "boodschap": "'Isa is een dienaar en boodschapper van Allah, geboren zonder vader als teken van Allah's macht — net als Adam zonder vader én moeder werd geschapen. De soera nodigt de Mensen van het Boek uit tot het gemeenschappelijke woord: aanbid Allah alleen.",
+    "moderne_les": "Vers 26 — Allah geeft macht aan wie Hij wil — is een les in bescheidenheid voor machthebbers en een troost voor onderdrukten. Vers 185 — elke ziel proeft de dood — herinnert ons eraan dat het echte succes niet in rijkdom of aanzien ligt, maar in redding op de Dag des Oordeels."
+  }
+}
+
+--- SLAAP OP ALS: data/004.json ---
+{
+  "q": 4, "name": "An-Nisa",
+  "desc": "De Vrouwen — uitgebreide wetgeving over familierecht, erfrecht en huwelijk; geopenbaard na de slag bij Uhud.",
+  "ayahs": [
+    {"n":1,"ar":"يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً ۚ وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ ۚ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا","nl":"O mensen! Vreest uw Heer Die u schiep uit één ziel, en uit haar haar wederhelft schiep, en uit hen beiden vele mannen en vrouwen verbreidde. En vreest Allah in Wiens naam u aan elkaar vraagt, en de baarmoederlijke banden. Waarlijk, Allah is een Bewaker over u."},
+    {"n":36,"ar":"وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا وَبِذِي الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينِ وَالْجَارِ ذِي الْقُرْبَىٰ وَالْجَارِ الْجُنُبِ وَالصَّاحِبِ بِالْجَنبِ وَابْنِ السَّبِيلِ وَمَا مَلَكَتْ أَيْمَانُكُمْ ۗ إِنَّ اللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًا فَخُورًا","nl":"En aanbidt Allah en associeert niets met Hem. En bewijst goedheid aan de ouders, de verwanten, de wezen, de armen, de nabije buurman, de verre buurman, de metgezel aan uw zijde, de reiziger, en wat uw rechterhand bezit. Waarlijk, Allah heeft degene die verwaand en trots is niet lief."},
+    {"n":135,"ar":"يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَوِ الْوَالِدَيْنِ وَالْأَقْرَبِينَ","nl":"O gij die gelooft! Weest standvastig in het handhaven van rechtvaardigheid, als getuigen voor Allah, ook al is het ten nadele van uzelf of van ouders en verwanten."},
+    {"n":176,"ar":"يَسْتَفْتُونَكَ قُلِ اللَّهُ يُفْتِيكُمْ فِي الْكَلَالَةِ","nl":"Zij vragen u om een godsdienstige uitspraak. Zeg: Allah geeft u een uitspraak betreffende de erfgenaam zonder directe afstammelingen."}
+  ],
+  "uitleg": {
+    "context": "An-Nisa werd geopenbaard na de slag bij Uhud, toen de islamitische gemeenschap veel mannen verloren had. Er waren veel weduwen en wezen achtergebleven. Allah geeft in deze soera uitgebreide wetgeving over de bescherming van vrouwen, wezen en zwakkeren in de samenleving.",
+    "situatie": "In het pre-islamitische Arabië erfden vrouwen niets en werden soms zelf als erfenis doorgegeven. De soera corrigeert dit radicaal: vrouwen krijgen erfrecht, bruidsschat is hun eigendom, en mishandeling wordt verboden.",
+    "boodschap": "De islamitische samenleving wordt gebouwd op rechtvaardigheid — ook als die rechtvaardigheid ten koste gaat van jezelf, je ouders of je familie. Vers 135 is een van de meest krachtige uitspraken over rechtvaardigheid in de hele Koran.",
+    "moderne_les": "An-Nisa herinnert ons eraan dat de rechten van vrouwen, wezen en armen geen bijzaak zijn — ze staan centraal in de islamitische wetgeving. Sociale rechtvaardigheid is een geloofszaak, geen politieke keuze."
+  }
+}
+
+--- SLA OP ALS: data/005.json ---
+{
+  "q": 5, "name": "Al-Ma'ida",
+  "desc": "De Gedekte Tafel — een van de laatste geopenbaarde soera's; bevat de voltooiing van de deen, spijswetten en het verbond met de Mensen van het Boek.",
+  "ayahs": [
+    {"n":1,"ar":"يَا أَيُّهَا الَّذِينَ آمَنُوا أَوْفُوا بِالْعُقُودِ","nl":"O gij die gelooft! Komt uw verbintenissen na."},
+    {"n":3,"ar":"الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا","nl":"Heden heb Ik uw godsdienst voor u vervolmaakt en Mijn gunst aan u voltooid, en Ik heb de islam als godsdienst voor u goedgekeurd."},
+    {"n":32,"ar":"مَن قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا","nl":"Wie een ziel doodt zonder dat het een vergelding voor een andere ziel is of voor het verspreiden van verderf op aarde, het is alsof hij de gehele mensheid heeft gedood. En wie een ziel in leven houdt, het is alsof hij de gehele mensheid in leven heeft gehouden."},
+    {"n":116,"ar":"وَإِذْ قَالَ اللَّهُ يَا عِيسَى ابْنَ مَرْيَمَ أَأَنتَ قُلْتَ لِلنَّاسِ اتَّخِذُونِي وَأُمِّيَ إِلَٰهَيْنِ مِن دُونِ اللَّهِ ۖ قَالَ سُبْحَانَكَ مَا يَكُونُ لِي أَن أَقُولَ مَا لَيْسَ لِي بِحَقٍّ","nl":"En toen Allah zei: 'O 'Isa, zoon van Maryam, hebt u de mensen gezegd: Neemt mij en mijn moeder als twee goden naast Allah?' Hij zei: 'Glorie zij U! Het was niet aan mij te zeggen wat ik geen recht had te zeggen.'"},
+    {"n":120,"ar":"لِلَّهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَا فِيهِنَّ ۚ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ","nl":"Aan Allah behoort de heerschappij over de hemelen en de aarde en wat daarin is. En Hij is over alle dingen Almachtig."}
+  ],
+  "uitleg": {
+    "context": "Al-Ma'ida behoort tot de laatste geopenbaarde soera's, vlak voor het overlijden van de Profeet ﷺ. Vers 3 — 'Heden heb Ik uw godsdienst voor u vervolmaakt' — daalde neer op de dag van 'Arafat tijdens de Afscheidsbedevaart. Umar ؓ huilde bij het horen ervan: hij wist dat de voltooiing ook het einde van de profeetschap aankondigde.",
+    "situatie": "De islamitische gemeenschap had Mekka veroverd en de islam was de dominante kracht op het Arabisch Schiereiland. Nu waren verfijnde wetten nodig voor een volwassen samenleving — over voedsel, overeenkomsten, omgang met niet-moslims en rechtspraak.",
+    "boodschap": "Vers 32 — wie één ziel doodt is het alsof hij de gehele mensheid heeft gedood — is een van de krachtigste uitspraken over de heiligheid van het menselijk leven. De godsdienst is volmaakt; niets hoeft te worden toegevoegd of weggelaten.",
+    "moderne_les": "Al-Ma'ida sluit het wetgevende hoofdstuk van de Koran af. De deen is compleet. Dit vers (3) wordt ook wel het 'vers van de voltooiing' genoemd — een herinnering dat de islam geen evoluerende ideologie is maar een afgeronde openbaring."
+  }
+}
+
+--- SLAAP OP ALS: data/006.json ---
+{
+  "q": 6, "name": "Al-An'am",
+  "desc": "Het Vee — volledig in één nacht neergezonden in Mekka; de meest uitgebreide weerlegging van polytheïsme en de kern van de islamitische geloofsleer.",
+  "ayahs": [
+    {"n":1,"ar":"الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ ۖ ثُمَّ الَّذِينَ كَفَرُوا بِرَبِّهِمْ يَعْدِلُونَ","nl":"Alle lof zij Allah, Die de hemelen en de aarde schiep en de duisternissen en het licht instelde. Desondanks stellen degenen die ongelovig zijn anderen gelijk aan hun Heer."},
+    {"n":59,"ar":"وَعِندَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا إِلَّا هُوَ ۚ وَيَعْلَمُ مَا فِي الْبَرِّ وَالْبَحْرِ ۚ وَمَا تَسْقُطُ مِن وَرَقَةٍ إِلَّا يَعْلَمُهَا وَلَا حَبَّةٍ فِي ظُلُمَاتِ الْأَرْضِ وَلَا رَطْبٍ وَلَا يَابِسٍ إِلَّا فِي كِتَابٍ مُّبِينٍ","nl":"En bij Hem zijn de sleutels van het onzichtbare — niemand kent ze behalve Hij. En Hij weet wat er op het land en in de zee is. En geen blad valt zonder dat Hij het weet, en er is geen korrel in de duisternissen van de aarde, niets nats en niets drogs, of het staat in een duidelijk Boek."},
+    {"n":102,"ar":"ذَٰلِكُمُ اللَّهُ رَبُّكُمْ ۖ لَا إِلَٰهَ إِلَّا هُوَ ۖ خَالِقُ كُلِّ شَيْءٍ فَاعْبُدُوهُ ۚ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ وَكِيلٌ","nl":"Dat is Allah, uw Heer. Er is geen god dan Hij, de Schepper van alle dingen. Aanbidt Hem dan. En Hij is de Bewaker over alle dingen."},
+    {"n":151,"ar":"قُلْ تَعَالَوْا أَتْلُ مَا حَرَّمَ رَبُّكُمْ عَلَيْكُمْ ۖ أَلَّا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا ۖ وَلَا تَقْتُلُوا أَوْلَادَكُم مِّنْ إِمْلَاقٍ","nl":"Zeg: Komt, ik zal voorlezen wat uw Heer u verboden heeft: dat u niets met Hem associeert, en dat u goed bent voor de ouders, en dat u uw kinderen niet doodt uit armoede."},
+    {"n":165,"ar":"وَهُوَ الَّذِي جَعَلَكُمْ خَلَائِفَ الْأَرْضِ وَرَفَعَ بَعْضَكُمْ فَوْقَ بَعْضٍ دَرَجَاتٍ لِّيَبْلُوَكُمْ فِي مَا آتَاكُمْ ۗ إِنَّ رَبَّكَ سَرِيعُ الْعِقَابِ وَإِنَّهُ لَغَفُورٌ رَّحِيمٌ","nl":"En Hij is Degene Die u opvolgers op aarde heeft gemaakt en sommigen van u in rang boven anderen heeft verheven, opdat Hij u beproeft in wat Hij u heeft gegeven. Waarlijk, uw Heer is snel in de bestraffing, en waarlijk, Hij is Vergevensgezind, Barmhartig."}
+  ],
+  "uitleg": {
+    "context": "Al-An'am is bijzonder: de gehele soera van 165 verzen daalde in één nacht neer in Mekka, vergezeld van zeventig engelen, zo vermelden de overleveringen. Dit is uitzonderlijk — de meeste lange soera's werden over maanden of jaren geopenbaard.",
+    "situatie": "De Profeet ﷺ en zijn volgelingen stonden onder zware druk van de Mekkaanse leiders die hen beschuldigden van het uitvinden van leugens. Al-An'am geeft een rationele, gedetailleerde weerlegging van het polytheïsme en bevestigt de eenheid van Allah met kosmische argumenten.",
+    "boodschap": "Vers 59 — geen blad valt zonder dat Allah het weet — is een van de meest indrukwekkende uitspraken over Allah's alwetendheid in de Koran. Allah schiep alles; hoe kan men dan iets van Zijn schepping aanbidden als gelijkwaardige?",
+    "moderne_les": "Al-An'am leert ons dat geloof niet blind is — het is gebaseerd op observatie van de schepping en rationeel nadenken. Elke boom, elk blad, elke ster is een teken. Wie de tekenen ziet en nadenkt, vindt zijn weg naar tawhid."
+  }
+}

@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>De Edele Koran — Chronologische Volgorde</title>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #c8972a;
+    --gold-light: #e8c46a;
+    --gold-pale: #f5e4a8;
+    --ink: #1a1208;
+    --parchment: #fdf6e3;
+    --mekka: #8b3a1e;
+    --medina: #1e4a6b;
+    --text: #2d1f0a;
+    --shadow: rgba(26,18,8,0.15);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:'Cormorant Garamond',Georgia,serif;
+    background:var(--parchment);
+    color:var(--text);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  body::before {
+    content:'';
+    position:fixed;
+    inset:0;
+    background-image:
+      radial-gradient(ellipse at 15% 15%, rgba(200,151,42,0.07) 0%, transparent 55%),
+      radial-gradient(ellipse at 85% 85%, rgba(200,151,42,0.05) 0%, transparent 55%);
+    pointer-events:none;
+    z-index:0;
+  }
+  header {
+    position:relative; z-index:10;
+    text-align:center;
+    padding:2.8rem 2rem 1.8rem;
+    border-bottom:2px solid var(--gold);
+    background:linear-gradient(to bottom,rgba(200,151,42,0.09),transparent);
+  }
+  .bismillah {
+    font-family:'Scheherazade New',serif;
+    font-size:2.8rem; color:var(--gold);
+    text-shadow:0 2px 10px rgba(200,151,42,0.25);
+    direction:rtl; margin-bottom:0.4rem;
+  }
+  header h1 {
+    font-size:2.2rem; font-weight:300;
+    letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--ink); margin-bottom:0.2rem;
+  }
+  header p { font-style:italic; font-size:1rem; color:var(--gold); letter-spacing:0.06em; }
+  .ornament { font-size:1.3rem; color:var(--gold); opacity:0.6; margin:0.4rem 0; }
+  .controls {
+    position:sticky; top:0; z-index:100;
+    background:rgba(253,246,227,0.97);
+    border-bottom:1px solid var(--gold-light);
+    padding:0.7rem 1.5rem;
+    display:flex; align-items:center; gap:0.8rem; flex-wrap:wrap;
+    backdrop-filter:blur(6px);
+  }
+  .search-box {
+    flex:1; min-width:180px;
+    padding:0.45rem 0.9rem;
+    border:1px solid var(--gold-light);
+    background:white; font-family:inherit; font-size:0.92rem;
+    color:var(--text); outline:none; transition:border-color .2s;
+  }
+  .search-box:focus { border-color:var(--gold); }
+  .filter-btns { display:flex; gap:0.4rem; }
+  .filter-btn {
+    padding:0.4rem 0.85rem; border:1px solid var(--gold);
+    background:transparent; font-family:inherit; font-size:0.8rem;
+    cursor:pointer; letter-spacing:0.05em; transition:all .2s;
+  }
+  .filter-btn.active,.filter-btn:hover { background:var(--gold); color:white; }
+  .filter-btn.mekka-btn { border-color:var(--mekka); }
+  .filter-btn.mekka-btn.active { background:var(--mekka); color:white; }
+  .filter-btn.medina-btn { border-color:var(--medina); }
+  .filter-btn.medina-btn.active { background:var(--medina); color:white; }
+  .count-display { margin-left:auto; font-size:0.82rem; color:var(--gold); font-style:italic; }
+  .order-toggle {
+    display:flex; align-items:center; gap:0; border:1px solid var(--gold);
+    overflow:hidden; flex-shrink:0;
+  }
+  .order-btn {
+    padding:0.38rem 0.75rem; border:none;
+    background:transparent; font-family:inherit; font-size:0.78rem;
+    cursor:pointer; letter-spacing:0.04em; color:var(--gold);
+    transition:all .2s; white-space:nowrap;
+  }
+  .order-btn.active { background:var(--gold); color:white; }
+  .order-btn:not(.active):hover { background:rgba(200,151,42,0.12); }
+  .container {
+    position:relative; z-index:1;
+    max-width:920px; margin:0 auto;
+    padding:1.8rem 1.4rem 4rem;
+  }
+  .era-divider {
+    text-align:center; margin:2rem 0 1rem;
+    position:relative;
+  }
+  .era-divider::before {
+    content:'';
+    position:absolute; top:50%; left:0; right:0;
+    height:1px;
+    background:linear-gradient(to right,transparent,var(--gold),transparent);
+  }
+  .era-label {
+    display:inline-block; position:relative;
+    background:var(--parchment);
+    padding:0.25rem 1.1rem;
+    font-size:0.75rem; letter-spacing:0.18em; text-transform:uppercase;
+    color:var(--gold); border:1px solid var(--gold-light);
+  }
+  .surah-card {
+    margin-bottom:1rem;
+    border:1px solid var(--gold-light);
+    background:rgba(255,255,255,0.55);
+    transition:box-shadow .25s, border-color .25s;
+    animation:fadeUp .35s ease both;
+  }
+  @keyframes fadeUp {
+    from { opacity:0; transform:translateY(7px); }
+    to   { opacity:1; transform:translateY(0); }
+  }
+  .surah-card:hover { box-shadow:0 3px 18px var(--shadow); border-color:var(--gold); }
+  .surah-header {
+    display:flex; align-items:center; gap:0.9rem;
+    padding:0.85rem 1.1rem; cursor:pointer; user-select:none;
+  }
+  .chron-num {
+    font-size:0.68rem; font-weight:700; letter-spacing:0.05em;
+    color:white; background:var(--gold);
+    width:34px; height:34px;
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .surah-card.mekka .chron-num { background:var(--mekka); }
+  .surah-card.medina .chron-num { background:var(--medina); }
+  .surah-info { flex:1; min-width:0; }
+  .surah-title { font-size:1.1rem; font-weight:600; color:var(--ink); }
+  .surah-meta { font-size:0.78rem; color:#999; font-style:italic; margin-top:0.05rem; }
+  .arabic-name { font-family:'Scheherazade New',serif; font-size:1.45rem; color:var(--gold); direction:rtl; flex-shrink:0; }
+  .badge {
+    font-size:0.65rem; padding:0.18rem 0.55rem;
+    letter-spacing:0.07em; text-transform:uppercase;
+    border:1px solid; flex-shrink:0;
+  }
+  .badge.mekka { color:var(--mekka); border-color:var(--mekka); }
+  .badge.medina { color:var(--medina); border-color:var(--medina); }
+  .expand-icon { font-size:0.8rem; color:var(--gold); transition:transform .3s; flex-shrink:0; }
+  .surah-card.open .expand-icon { transform:rotate(180deg); }
+  .surah-body { display:none; padding:0 1.3rem 1.3rem; border-top:1px solid var(--gold-pale); }
+  .surah-card.open .surah-body { display:block; }
+  .context-box {
+    font-size:0.9rem; line-height:1.7;
+    color:#5a3d1a; padding:0.7rem 0.9rem;
+    background:rgba(200,151,42,0.06);
+    border-left:3px solid var(--gold);
+    margin-bottom:1rem; font-style:italic;
+  }
+  .tab-bar {
+    display:flex; gap:0; margin-bottom:1rem;
+    border-bottom:2px solid var(--gold-pale);
+  }
+  .tab-btn {
+    padding:0.45rem 1.1rem; border:none;
+    background:transparent; font-family:inherit; font-size:0.85rem;
+    color:#aaa; cursor:pointer; letter-spacing:0.05em;
+    border-bottom:2px solid transparent; margin-bottom:-2px;
+    transition:all .2s;
+  }
+  .tab-btn.active { color:var(--gold); border-bottom-color:var(--gold); font-weight:600; }
+  .tab-btn:hover:not(.active) { color:var(--text); }
+  .tab-pane { display:none; }
+  .tab-pane.active { display:block; }
+  .ayah {
+    margin-bottom:1.3rem; padding-bottom:1.3rem;
+    border-bottom:1px dotted var(--gold-pale);
+  }
+  .ayah:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+  .ayah-arabic {
+    font-family:'Scheherazade New',serif;
+    font-size:1.75rem; line-height:2.3;
+    direction:rtl; text-align:right;
+    color:var(--ink); margin-bottom:0.5rem;
+  }
+  .ayah-nl { font-size:0.96rem; line-height:1.75; color:#3a2a12; }
+  .ayah-num {
+    display:inline-flex; align-items:center; justify-content:center;
+    width:22px; height:22px; border:1px solid var(--gold); border-radius:50%;
+    font-size:0.68rem; color:var(--gold); margin-right:0.4rem; flex-shrink:0;
+    vertical-align:middle;
+  }
+  .uitleg-content { font-size:0.97rem; line-height:1.85; color:var(--text); }
+  .uitleg-content h4 {
+    font-size:1rem; font-weight:600; color:var(--mekka);
+    margin:1rem 0 0.3rem; letter-spacing:0.04em;
+  }
+  .surah-card.medina .uitleg-content h4 { color:var(--medina); }
+  .uitleg-content p { margin-bottom:0.8rem; }
+  .load-btn {
+    display:block; margin:1.2rem auto 0;
+    padding:0.55rem 1.6rem;
+    background:transparent; border:1px solid var(--gold);
+    color:var(--gold); font-family:inherit; font-size:0.88rem;
+    cursor:pointer; letter-spacing:0.1em; text-transform:uppercase;
+    transition:all .2s;
+  }
+  .load-btn:hover { background:var(--gold); color:white; }
+  .loading-steps { padding:1.2rem 0; }
+  .loading-step {
+    display:flex; align-items:center; gap:0.6rem;
+    font-size:0.88rem; color:#bbb; margin-bottom:0.5rem;
+    font-style:italic; transition:color .3s;
+  }
+  .loading-step.done { color:var(--gold); }
+  .loading-step.active { color:var(--text); }
+  .step-icon { font-size:1rem; width:1.2rem; text-align:center; }
+  .spinner { display:inline-block; animation:spin 1s linear infinite; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  .error-msg { color:#c0392b; font-style:italic; font-size:0.88rem; padding:0.5rem; text-align:center; }
+  footer {
+    text-align:center; padding:2rem;
+    border-top:1px solid var(--gold-light);
+    font-size:0.78rem; color:#bbb; font-style:italic;
+    position:relative; z-index:1;
+  }
+  /* ── Favorieten ── */
+  .fav-btn {
+    background:none; border:none; cursor:pointer;
+    font-size:1.15rem; line-height:1; padding:0.2rem 0.3rem;
+    transition:transform .2s; flex-shrink:0;
+    opacity:0.4;
+  }
+  .fav-btn:hover { transform:scale(1.25); opacity:1; }
+  .fav-btn.liked { opacity:1; filter:drop-shadow(0 0 4px rgba(200,40,40,0.5)); }
+  .favorites-bar {
+    position:relative; z-index:10;
+    background:rgba(253,246,227,0.98);
+    border-bottom:2px solid var(--gold-light);
+    padding:0.6rem 1.5rem;
+  }
+  .favorites-bar-inner {
+    max-width:920px; margin:0 auto;
+  }
+  .fav-label {
+    font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase;
+    color:var(--gold); margin-bottom:0.45rem; font-style:italic;
+  }
+  .fav-chips {
+    display:flex; flex-wrap:wrap; gap:0.4rem;
+  }
+  .fav-chip {
+    display:inline-flex; align-items:center; gap:0.35rem;
+    padding:0.3rem 0.7rem;
+    border:1px solid var(--gold);
+    background:white; cursor:pointer;
+    font-family:inherit; font-size:0.8rem; color:var(--ink);
+    transition:all .2s; white-space:nowrap;
+  }
+  .fav-chip:hover { background:var(--gold); color:white; }
+  .fav-chip .chip-arabic { font-family:'Scheherazade New',serif; font-size:1rem; color:var(--gold); }
+  .fav-chip:hover .chip-arabic { color:white; }
+  .fav-chip .chip-remove { color:#ccc; font-size:0.75rem; margin-left:0.1rem; }
+  .fav-chip:hover .chip-remove { color:rgba(255,255,255,0.7); }
+  .fav-empty { font-size:0.83rem; color:#bbb; font-style:italic; }
+
+  @media(max-width:600px) {
+    header h1 { font-size:1.5rem; }
+    .bismillah { font-size:2rem; }
+    .controls { padding:0.6rem 0.9rem; }
+    .container { padding:1rem 0.7rem 3rem; }
+    .surah-header { gap:0.6rem; padding:0.7rem 0.8rem; }
+    .arabic-name { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+  <div class="ornament">✦ ✦ ✦</div>
+  <h1>De Edele Koran</h1>
+  <p>Chronologische volgorde van openbaring · Nederlandse vertaling &amp; uitleg</p>
+</header>
+
+<div class="favorites-bar" id="favoritesBar" style="display:none">
+  <div class="favorites-bar-inner">
+    <div class="fav-label">❤️ Mijn favorieten</div>
+    <div class="fav-chips" id="favChips"></div>
+  </div>
+</div>
+
+<div class="controls">
+  <input class="search-box" type="text" placeholder="Zoek op naam, betekenis of nummer…" id="searchBox">
+  <div class="filter-btns">
+    <button class="filter-btn active" data-filter="all">Alle</button>
+    <button class="filter-btn mekka-btn" data-filter="mekka">Mekkaans</button>
+    <button class="filter-btn medina-btn" data-filter="medina">Medinaans</button>
+  </div>
+  <div class="order-toggle">
+    <button class="order-btn active" id="ordChron" onclick="setOrder('chron')">📅 Openbaring</button>
+    <button class="order-btn" id="ordQuran" onclick="setOrder('quran')">📖 Koran</button>
+  </div>
+  <span class="count-display" id="countDisplay">114 soera's</span>
+</div>
+
+<div class="container" id="surahList"></div>
+
+<footer>Vertaling in de stijl van de Edele Koran · Uitleg op basis van klassieke tafsir-wetenschap</footer>
+
+<script>
+// ── Favorieten ──
+let favorites = new Set(JSON.parse(localStorage.getItem('quran_favs') || '[]'));
+
+function saveFavorites() {
+  localStorage.setItem('quran_favs', JSON.stringify([...favorites]));
+}
+
+function toggleFav(e, chron) {
+  e.stopPropagation();
+  if (favorites.has(chron)) {
+    favorites.delete(chron);
+  } else {
+    favorites.add(chron);
+  }
+  saveFavorites();
+  renderFavBar();
+  // Update de knop in de lijst zonder opnieuw te renderen
+  const btn = e.currentTarget;
+  btn.classList.toggle('liked', favorites.has(chron));
+}
+
+function jumpToSurah(chron) {
+  // Zorg dat de surah zichtbaar is (reset filters indien nodig)
+  const s = SURAHS.find(x => x.chron === chron);
+  if (!s) return;
+  const card = document.getElementById('card-' + chron);
+  if (!card) {
+    // Kaart is gefilterd weg — reset filters en render opnieuw
+    currentFilter = 'all';
+    currentSearch = '';
+    document.getElementById('searchBox').value = '';
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    document.querySelector('[data-filter="all"]').classList.add('active');
+    renderList();
+  }
+  setTimeout(() => {
+    const target = document.getElementById('card-' + chron);
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      // Open de kaart als hij nog dicht is
+      if (!target.classList.contains('open')) {
+        target.classList.add('open');
+      }
+      // Knippereffect
+      target.style.outline = '2px solid var(--gold)';
+      setTimeout(() => target.style.outline = '', 1200);
+    }
+  }, 80);
+}
+
+function removeFav(e, chron) {
+  e.stopPropagation();
+  favorites.delete(chron);
+  saveFavorites();
+  renderFavBar();
+  const btn = document.querySelector(`#card-${chron} .fav-btn`);
+  if (btn) btn.classList.remove('liked');
+}
+
+function renderFavBar() {
+  const bar = document.getElementById('favoritesBar');
+  const chips = document.getElementById('favChips');
+  if (favorites.size === 0) {
+    bar.style.display = 'none';
+    return;
+  }
+  bar.style.display = 'block';
+  const sorted = [...favorites].sort((a,b) => a - b);
+  chips.innerHTML = sorted.map(chron => {
+    const s = SURAHS.find(x => x.chron === chron);
+    if (!s) return '';
+    return `<button class="fav-chip" onclick="jumpToSurah(${chron})">
+      <span class="chip-arabic">${s.arabic}</span>
+      <span>${s.name}</span>
+      <span style="font-size:0.7rem;color:#aaa">· ${s.quran}</span>
+      <span class="chip-remove" onclick="removeFav(event,${chron})" title="Verwijder">✕</span>
+    </button>`;
+  }).join('');
+}
+
+const SURAHS = [
+  {chron:1,  quran:96,  name:"Al-'Alaq",      arabic:"العلق",        meaning:"Het Bloedklonter",       type:"mekka",  ayahs:19,  period:"Vroeg Mekkaans",  desc:"De allereerste openbaring — bevel tot lezen in de naam van Allah."},
+  {chron:2,  quran:68,  name:"Al-Qalam",       arabic:"القلم",        meaning:"De Pen",                 type:"mekka",  ayahs:52,  period:"Vroeg Mekkaans",  desc:"Bevestiging van de profeetschap; morele grootheid van de Profeet ﷺ."},
+  {chron:3,  quran:73,  name:"Al-Muzzammil",   arabic:"المزمل",       meaning:"De Gewikkelde",          type:"mekka",  ayahs:20,  period:"Vroeg Mekkaans",  desc:"Opdracht tot nachtgebed en geduld in de vroegste periode van de Islam."},
+  {chron:4,  quran:74,  name:"Al-Muddaththir", arabic:"المدثر",       meaning:"De Bedekte",             type:"mekka",  ayahs:56,  period:"Vroeg Mekkaans",  desc:"Eerste openbare oproep tot de Islam na de eerste openbaringen."},
+  {chron:5,  quran:1,   name:"Al-Fatiha",      arabic:"الفاتحة",      meaning:"De Opening",             type:"mekka",  ayahs:7,   period:"Vroeg Mekkaans",  desc:"De openingssoera — het hart van elk gebed, zeven maal daags gelezen."},
+  {chron:6,  quran:111, name:"Al-Masad",        arabic:"المسد",        meaning:"De Palmvezel",           type:"mekka",  ayahs:5,   period:"Vroeg Mekkaans",  desc:"Over Abu Lahab en zijn vrouw die de Profeet ﷺ hevig bestreden."},
+  {chron:7,  quran:81,  name:"At-Takwir",       arabic:"التكوير",      meaning:"Het Samenvouwen",        type:"mekka",  ayahs:29,  period:"Vroeg Mekkaans",  desc:"Beschrijving van de Dag des Oordeels; de oprechtheid van de openbaring."},
+  {chron:8,  quran:87,  name:"Al-A'la",         arabic:"الأعلى",       meaning:"De Allerhoogste",        type:"mekka",  ayahs:19,  period:"Vroeg Mekkaans",  desc:"Lof voor Allah; belofte dat de Koran nooit vergeten zal worden."},
+  {chron:9,  quran:92,  name:"Al-Layl",         arabic:"الليل",        meaning:"De Nacht",               type:"mekka",  ayahs:21,  period:"Vroeg Mekkaans",  desc:"De vrijgevige tegenover de gierigaard; twee paden in het leven."},
+  {chron:10, quran:89,  name:"Al-Fajr",         arabic:"الفجر",        meaning:"Het Ochtendgloren",      type:"mekka",  ayahs:30,  period:"Vroeg Mekkaans",  desc:"Lot van volkeren die de profeten verwierpen; de Dag des Oordeels."},
+  {chron:11, quran:93,  name:"Ad-Duha",         arabic:"الضحى",        meaning:"De Voormiddag",          type:"mekka",  ayahs:11,  period:"Vroeg Mekkaans",  desc:"Troost voor de Profeet ﷺ na een pijnlijke stilte in de openbaring."},
+  {chron:12, quran:94,  name:"Ash-Sharh",       arabic:"الشرح",        meaning:"De Verruiming",          type:"mekka",  ayahs:8,   period:"Vroeg Mekkaans",  desc:"Verlichting van de last van de Profeet ﷺ; na elke moeilijkheid volgt gemak."},
+  {chron:13, quran:103, name:"Al-'Asr",          arabic:"العصر",        meaning:"De Tijd",                type:"mekka",  ayahs:3,   period:"Vroeg Mekkaans",  desc:"De mens verkeert in verlies — behalve wie gelooft en raadt tot geduld."},
+  {chron:14, quran:100, name:"Al-'Adiyat",       arabic:"العاديات",     meaning:"De Stormlopers",         type:"mekka",  ayahs:11,  period:"Vroeg Mekkaans",  desc:"De ondankbaarheid van de mens tegenover zijn Heer."},
+  {chron:15, quran:108, name:"Al-Kawthar",       arabic:"الكوثر",       meaning:"De Overvloed",           type:"mekka",  ayahs:3,   period:"Vroeg Mekkaans",  desc:"Allah schenkt de Profeet ﷺ Al-Kawthar als troost na het verlies van zijn zonen."},
+  {chron:16, quran:102, name:"At-Takathur",      arabic:"التكاثر",      meaning:"De Wedijver",            type:"mekka",  ayahs:8,   period:"Vroeg Mekkaans",  desc:"Waarschuwing tegen wedijver in wereldse rijkdom en aanzien."},
+  {chron:17, quran:107, name:"Al-Ma'un",         arabic:"الماعون",      meaning:"De Kleine Gunsten",      type:"mekka",  ayahs:7,   period:"Vroeg Mekkaans",  desc:"Degenen die de wees wegdrijven en het gebed verwaarlozen."},
+  {chron:18, quran:109, name:"Al-Kafirun",       arabic:"الكافرون",     meaning:"De Ongelovigen",         type:"mekka",  ayahs:6,   period:"Vroeg Mekkaans",  desc:"Absolute scheiding tussen Islam en afgoderij; geen compromis in geloof."},
+  {chron:19, quran:105, name:"Al-Fil",           arabic:"الفيل",        meaning:"De Olifant",             type:"mekka",  ayahs:5,   period:"Vroeg Mekkaans",  desc:"Vernietiging van het leger van Abraha dat de Ka'ba wilde slopen."},
+  {chron:20, quran:113, name:"Al-Falaq",         arabic:"الفلق",        meaning:"Het Ochtendgloren",      type:"mekka",  ayahs:5,   period:"Vroeg Mekkaans",  desc:"Bescherming zoeken bij Allah tegen het kwaad van de schepping."},
+  {chron:21, quran:114, name:"An-Nas",           arabic:"الناس",        meaning:"De Mensen",              type:"mekka",  ayahs:6,   period:"Vroeg Mekkaans",  desc:"Bescherming bij Allah tegen de influisteraar die in de harten influistert."},
+  {chron:22, quran:112, name:"Al-Ikhlas",        arabic:"الإخلاص",      meaning:"De Oprechtheid",         type:"mekka",  ayahs:4,   period:"Vroeg Mekkaans",  desc:"De zuivere eenheid van Allah — in waarde gelijkwaardig aan een derde van de Koran."},
+  {chron:23, quran:53,  name:"An-Najm",          arabic:"النجم",        meaning:"De Ster",                type:"mekka",  ayahs:62,  period:"Vroeg Mekkaans",  desc:"Bevestiging van de goddelijke openbaring; beschrijving van de Hemelreis."},
+  {chron:24, quran:80,  name:"'Abasa",           arabic:"عبس",          meaning:"Hij Fronste",            type:"mekka",  ayahs:42,  period:"Vroeg Mekkaans",  desc:"Vermaning aan de Profeet ﷺ voor het afwenden van 'Abdullah ibn Umm Maktum."},
+  {chron:25, quran:97,  name:"Al-Qadr",          arabic:"القدر",        meaning:"De Nacht van de Macht",  type:"mekka",  ayahs:5,   period:"Vroeg Mekkaans",  desc:"De Nacht van de Macht — beter dan duizend maanden aanbidding."},
+  {chron:26, quran:91,  name:"Ash-Shams",        arabic:"الشمس",        meaning:"De Zon",                 type:"mekka",  ayahs:15,  period:"Vroeg Mekkaans",  desc:"De ziel en haar zuivering of bederf als sleutel tot succes of ondergang."},
+  {chron:27, quran:85,  name:"Al-Buruj",         arabic:"البروج",       meaning:"De Sterrenbeelden",      type:"mekka",  ayahs:22,  period:"Vroeg Mekkaans",  desc:"De martelaren van de Put; Allah's onbegrensde macht en wraak op vervolgers."},
+  {chron:28, quran:95,  name:"At-Tin",           arabic:"التين",        meaning:"De Vijg",                type:"mekka",  ayahs:8,   period:"Vroeg Mekkaans",  desc:"De mens als meest volmaakte schepping; oordeel op de Dag des Oordeels."},
+  {chron:29, quran:106, name:"Quraysh",          arabic:"قريش",         meaning:"Quraysh",                type:"mekka",  ayahs:4,   period:"Vroeg Mekkaans",  desc:"Oproep aan Quraysh tot dankbaarheid voor de gunsten van veiligheid en voeding."},
+  {chron:30, quran:101, name:"Al-Qari'a",        arabic:"القارعة",      meaning:"De Slaande Ramp",        type:"mekka",  ayahs:11,  period:"Vroeg Mekkaans",  desc:"De verschrikkingen van de Dag des Oordeels; weging van de daden."},
+  {chron:31, quran:75,  name:"Al-Qiyama",        arabic:"القيامة",      meaning:"De Opstanding",          type:"mekka",  ayahs:40,  period:"Vroeg Mekkaans",  desc:"De absolute zekerheid van de opstanding; het oordeel op de Dag des Oordeels."},
+  {chron:32, quran:104, name:"Al-Humaza",        arabic:"الهمزة",       meaning:"De Lasteraar",           type:"mekka",  ayahs:9,   period:"Vroeg Mekkaans",  desc:"Wee de lasteraar die vermogen ophoopt en denkt onsterfelijk te zijn."},
+  {chron:33, quran:77,  name:"Al-Mursalat",      arabic:"المرسلات",     meaning:"De Uitgezondenen",       type:"mekka",  ayahs:50,  period:"Vroeg Mekkaans",  desc:"Wee op die Dag aan de loochenaars — als indringende herhaalde waarschuwing."},
+  {chron:34, quran:50,  name:"Qaf",              arabic:"ق",            meaning:"Qaf",                    type:"mekka",  ayahs:45,  period:"Midden Mekkaans", desc:"De opstanding is zeker; de macht van Allah over de gehele schepping."},
+  {chron:35, quran:90,  name:"Al-Balad",         arabic:"البلد",        meaning:"De Stad",                type:"mekka",  ayahs:20,  period:"Midden Mekkaans", desc:"De mens is geschapen voor inspanning; de steile weg omhoog versus de weg omlaag."},
+  {chron:36, quran:86,  name:"At-Tariq",         arabic:"الطارق",       meaning:"De Nachtbezoeker",       type:"mekka",  ayahs:17,  period:"Midden Mekkaans", desc:"Elke ziel heeft een goddelijke bewaker; de kracht van de Koran als onderscheider."},
+  {chron:37, quran:54,  name:"Al-Qamar",         arabic:"القمر",        meaning:"De Maan",                type:"mekka",  ayahs:55,  period:"Midden Mekkaans", desc:"Het splijten van de maan als teken; lot van volkeren die profeten verwierpen."},
+  {chron:38, quran:38,  name:"Sad",              arabic:"ص",            meaning:"Sad",                    type:"mekka",  ayahs:88,  period:"Midden Mekkaans", desc:"Verhalen van Dawud, Sulayman en Ayyub; de koppigheid van de leiders van Quraysh."},
+  {chron:39, quran:7,   name:"Al-A'raf",         arabic:"الأعراف",      meaning:"De Hoge Wallen",         type:"mekka",  ayahs:206, period:"Midden Mekkaans", desc:"Uitgebreide verhalen van profeten; het Vagevuur tussen Paradijs en Hel."},
+  {chron:40, quran:72,  name:"Al-Jinn",          arabic:"الجن",         meaning:"De Djinn",               type:"mekka",  ayahs:28,  period:"Midden Mekkaans", desc:"De djinn die de Koran hoorden en geloofden; hun openbare getuigenis."},
+  {chron:41, quran:36,  name:"Ya-Sin",           arabic:"يس",           meaning:"Ya Sin",                 type:"mekka",  ayahs:83,  period:"Midden Mekkaans", desc:"Het hart van de Koran; bewijs van profeetschap en de zekerheid van de opstanding."},
+  {chron:42, quran:25,  name:"Al-Furqan",        arabic:"الفرقان",      meaning:"De Onderscheider",       type:"mekka",  ayahs:77,  period:"Midden Mekkaans", desc:"De Koran als scheidslijn; spot van ongelovigen op de Profeet ﷺ weerlegd."},
+  {chron:43, quran:35,  name:"Fatir",            arabic:"فاطر",         meaning:"De Schepper",            type:"mekka",  ayahs:45,  period:"Midden Mekkaans", desc:"Allah als Originator van hemel en aarde; de engelen als Zijn boodschappers."},
+  {chron:44, quran:19,  name:"Maryam",           arabic:"مريم",         meaning:"Maria",                  type:"mekka",  ayahs:98,  period:"Midden Mekkaans", desc:"Miraculeuze geboorte van Yahya en 'Isa; verhaal van Maryam, Ibrahim en anderen."},
+  {chron:45, quran:20,  name:"Ta Ha",            arabic:"طه",           meaning:"Ta Ha",                  type:"mekka",  ayahs:135, period:"Midden Mekkaans", desc:"Verhaal van Musa en de Farao als troost voor de Profeet ﷺ in moeilijke tijden."},
+  {chron:46, quran:56,  name:"Al-Waqi'a",        arabic:"الواقعة",      meaning:"De Onvermijdelijke",     type:"mekka",  ayahs:96,  period:"Midden Mekkaans", desc:"De drie groepen op de Dag des Oordeels; beschrijvingen van Paradijs en Hel."},
+  {chron:47, quran:26,  name:"Ash-Shu'ara",      arabic:"الشعراء",      meaning:"De Dichters",            type:"mekka",  ayahs:227, period:"Midden Mekkaans", desc:"Verhalen van acht profeten; de Koran als superieur aan menselijke poëzie."},
+  {chron:48, quran:27,  name:"An-Naml",          arabic:"النمل",        meaning:"De Mieren",              type:"mekka",  ayahs:93,  period:"Midden Mekkaans", desc:"Sulayman en de koningin van Saba; de mieren als teken van Allah's grootheid."},
+  {chron:49, quran:28,  name:"Al-Qasas",         arabic:"القصص",        meaning:"De Verhalen",            type:"mekka",  ayahs:88,  period:"Midden Mekkaans", desc:"Uitgebreid verhaal van Musa van zijn geboorte tot zijn profeetschap."},
+  {chron:50, quran:17,  name:"Al-Isra",          arabic:"الإسراء",      meaning:"De Nachtelijke Reis",    type:"mekka",  ayahs:111, period:"Midden Mekkaans", desc:"De Nachtelijke Reis en Hemelvaart van de Profeet ﷺ; de islamitische tien geboden."},
+  {chron:51, quran:10,  name:"Yunus",            arabic:"يونس",         meaning:"Yunus",                  type:"mekka",  ayahs:109, period:"Midden Mekkaans", desc:"Eenheid van Allah; verhalen van Nuh, Musa en Yunus als troost voor de Profeet ﷺ."},
+  {chron:52, quran:11,  name:"Hud",              arabic:"هود",          meaning:"Hud",                    type:"mekka",  ayahs:123, period:"Midden Mekkaans", desc:"Verhalen van zeven profeten en hun volkeren; standvastigheid als boodschap."},
+  {chron:53, quran:12,  name:"Yusuf",            arabic:"يوسف",         meaning:"Jozef",                  type:"mekka",  ayahs:111, period:"Midden Mekkaans", desc:"Het mooiste verhaal — het volledige leven van de profeet Yusuf ibn Ya'qub."},
+  {chron:54, quran:15,  name:"Al-Hijr",          arabic:"الحجر",        meaning:"Al-Hijr",                type:"mekka",  ayahs:99,  period:"Midden Mekkaans", desc:"Allah's belofte de Koran te bewaren; verhalen van Ibrahim, Lut en het volk Al-Hijr."},
+  {chron:55, quran:6,   name:"Al-An'am",         arabic:"الأنعام",      meaning:"Het Vee",                type:"mekka",  ayahs:165, period:"Midden Mekkaans", desc:"Tawhid en verwerping van polytheïsme; in één nacht volledig neergezonden."},
+  {chron:56, quran:37,  name:"As-Saffat",        arabic:"الصافات",      meaning:"De Rijen",               type:"mekka",  ayahs:182, period:"Midden Mekkaans", desc:"Verhalen van profeten in rijen; de engelen in rijen voor Allah de Almachtige."},
+  {chron:57, quran:31,  name:"Luqman",           arabic:"لقمان",        meaning:"Luqman",                 type:"mekka",  ayahs:34,  period:"Midden Mekkaans", desc:"Wijsheid van Luqman aan zijn zoon; dankbaarheid en gehoorzaamheid aan Allah."},
+  {chron:58, quran:34,  name:"Saba",             arabic:"سبأ",          meaning:"Saba",                   type:"mekka",  ayahs:54,  period:"Midden Mekkaans", desc:"Dankbaarheid van Dawud en Sulayman; ondankbaarheid en val van het koninkrijk Saba."},
+  {chron:59, quran:39,  name:"Az-Zumar",         arabic:"الزمر",        meaning:"De Groepen",             type:"mekka",  ayahs:75,  period:"Midden Mekkaans", desc:"Oprechtheid in aanbidding; de groepen gelovigen en ongelovigen op de Dag des Oordeels."},
+  {chron:60, quran:40,  name:"Ghafir",           arabic:"غافر",         meaning:"De Vergever",            type:"mekka",  ayahs:85,  period:"Midden Mekkaans", desc:"De gelovige uit de familie van Farao; de vergiffenis en macht van Allah."},
+  {chron:61, quran:41,  name:"Fussilat",         arabic:"فصلت",         meaning:"Uitvoerig Uitgelegd",    type:"mekka",  ayahs:54,  period:"Midden Mekkaans", desc:"De Koran als gedetailleerde leiding; het lot van 'Ad en Thamud."},
+  {chron:62, quran:42,  name:"Ash-Shura",        arabic:"الشورى",       meaning:"Het Overleg",            type:"mekka",  ayahs:53,  period:"Midden Mekkaans", desc:"Eenheid van alle godsdiensten; overleg als islamitisch principe van bestuur."},
+  {chron:63, quran:43,  name:"Az-Zukhruf",       arabic:"الزخرف",       meaning:"Het Goud",               type:"mekka",  ayahs:89,  period:"Midden Mekkaans", desc:"De Koran in duidelijk Arabisch; verhaal van Ibrahim en de profeet 'Isa."},
+  {chron:64, quran:44,  name:"Ad-Dukhan",        arabic:"الدخان",       meaning:"De Rook",                type:"mekka",  ayahs:59,  period:"Midden Mekkaans", desc:"De rook als teken van het Uur; het lot van de Farao als waarschuwing."},
+  {chron:65, quran:45,  name:"Al-Jathiya",       arabic:"الجاثية",      meaning:"Op de Knieën",           type:"mekka",  ayahs:37,  period:"Midden Mekkaans", desc:"Tekenen van Allah in de schepping; ieder volk zal op de knieën vallen."},
+  {chron:66, quran:46,  name:"Al-Ahqaf",         arabic:"الأحقاف",      meaning:"De Zandduinen",          type:"mekka",  ayahs:35,  period:"Midden Mekkaans", desc:"Verhaal van het volk 'Ad; de djinn die de Koran hoorden in de zandduinen."},
+  {chron:67, quran:51,  name:"Adh-Dhariyat",     arabic:"الذاريات",     meaning:"De Uitstrooiende",       type:"mekka",  ayahs:60,  period:"Midden Mekkaans", desc:"Bezoek van engelen aan Ibrahim; lot van eerdere volkeren als waarschuwing."},
+  {chron:68, quran:88,  name:"Al-Ghashiya",      arabic:"الغاشية",      meaning:"De Overweldigende",      type:"mekka",  ayahs:26,  period:"Midden Mekkaans", desc:"De Dag des Oordeels; gezichten van de gelukzaligen en de verdoemden."},
+  {chron:69, quran:18,  name:"Al-Kahf",          arabic:"الكهف",        meaning:"De Grot",                type:"mekka",  ayahs:110, period:"Midden Mekkaans", desc:"Vier verhalen: de Grotslapers, Musa en Khidr, de twee tuinen, Dhul-Qarnain."},
+  {chron:70, quran:16,  name:"An-Nahl",          arabic:"النحل",        meaning:"De Bij",                 type:"mekka",  ayahs:128, period:"Laat Mekkaans",   desc:"Tekenen van Allah in de schepping; de bij als wonder; gunsten van Allah."},
+  {chron:71, quran:71,  name:"Nuh",              arabic:"نوح",          meaning:"Nuh",                    type:"mekka",  ayahs:28,  period:"Laat Mekkaans",   desc:"De onvermoeibare roeping van profeet Nuh gedurende 950 jaar."},
+  {chron:72, quran:14,  name:"Ibrahim",          arabic:"إبراهيم",      meaning:"Ibrahim",                type:"mekka",  ayahs:52,  period:"Laat Mekkaans",   desc:"Het gebed van Ibrahim voor Mekka en zijn nakomelingen; dankbaarheid en ondankbaarheid."},
+  {chron:73, quran:21,  name:"Al-Anbiya",        arabic:"الأنبياء",     meaning:"De Profeten",            type:"mekka",  ayahs:112, period:"Laat Mekkaans",   desc:"Verhalen van vele profeten; eenheid van de islamitische boodschap door de eeuwen."},
+  {chron:74, quran:23,  name:"Al-Mu'minun",      arabic:"المؤمنون",     meaning:"De Gelovigen",           type:"mekka",  ayahs:118, period:"Laat Mekkaans",   desc:"Eigenschappen van de geslaagde gelovigen; verhalen van profeten als spiegels."},
+  {chron:75, quran:32,  name:"As-Sajda",         arabic:"السجدة",       meaning:"De Neerknieling",        type:"mekka",  ayahs:30,  period:"Laat Mekkaans",   desc:"De Koran als openbaring van de Heer der werelden; schepping van de mens."},
+  {chron:76, quran:52,  name:"At-Tur",           arabic:"الطور",        meaning:"De Berg",                type:"mekka",  ayahs:49,  period:"Laat Mekkaans",   desc:"Eed bij de berg Tur; het Paradijs voor de gelovigen; de kracht van Allah."},
+  {chron:77, quran:67,  name:"Al-Mulk",          arabic:"الملك",        meaning:"Het Koninkrijk",         type:"mekka",  ayahs:30,  period:"Laat Mekkaans",   desc:"Soevereiniteit van Allah over alle schepping; de dood als ultieme beproeving."},
+  {chron:78, quran:69,  name:"Al-Haqqa",         arabic:"الحاقة",       meaning:"De Onvermijdelijke",     type:"mekka",  ayahs:52,  period:"Laat Mekkaans",   desc:"De Dag des Oordeels als absolute zekerheid; lot van volkeren die verwierpen."},
+  {chron:79, quran:70,  name:"Al-Ma'arij",       arabic:"المعارج",      meaning:"De Trappen",             type:"mekka",  ayahs:44,  period:"Laat Mekkaans",   desc:"De dag van vijftigduizend jaren; de eigenschappen van de ware gelovigen."},
+  {chron:80, quran:78,  name:"An-Naba",          arabic:"النبأ",        meaning:"De Grote Tijding",       type:"mekka",  ayahs:40,  period:"Laat Mekkaans",   desc:"De grote tijding van de opstanding; beschrijvingen van het Paradijs en de Hel."},
+  {chron:81, quran:79,  name:"An-Nazi'at",       arabic:"النازعات",     meaning:"De Uittrekkers",         type:"mekka",  ayahs:46,  period:"Laat Mekkaans",   desc:"De engelen die de zielen uittrekken; het verhaal van Musa en de Farao."},
+  {chron:82, quran:82,  name:"Al-Infitar",       arabic:"الإنفطار",     meaning:"Het Uiteensplijten",     type:"mekka",  ayahs:19,  period:"Laat Mekkaans",   desc:"Het uiteensplijten van de hemel op de Dag des Oordeels; de engelen als optekenaars."},
+  {chron:83, quran:84,  name:"Al-Inshiqaq",      arabic:"الانشقاق",     meaning:"Het Opensplijten",       type:"mekka",  ayahs:25,  period:"Laat Mekkaans",   desc:"Het opensplijten van de hemel; de boekhouding van elke ziel."},
+  {chron:84, quran:30,  name:"Ar-Rum",           arabic:"الروم",        meaning:"De Byzantijnen",         type:"mekka",  ayahs:60,  period:"Laat Mekkaans",   desc:"Profetische voorspelling van de Byzantijnse overwinning als teken; tawhid en opstanding."},
+  {chron:85, quran:29,  name:"Al-'Ankabut",      arabic:"العنكبوت",     meaning:"De Spin",                type:"mekka",  ayahs:69,  period:"Laat Mekkaans",   desc:"De beproeving van de gelovigen; het spinnenweb als symbool van valse bescherming."},
+  {chron:86, quran:83,  name:"Al-Mutaffifin",    arabic:"المطففين",     meaning:"De Bedriegers",          type:"mekka",  ayahs:36,  period:"Laat Mekkaans",   desc:"Wee aan degenen die de maat te kort houden; het boek van de zondaars en rechtvaardigen."},
+  {chron:87, quran:2,   name:"Al-Baqara",        arabic:"البقرة",       meaning:"De Koe",                 type:"medina", ayahs:286, period:"Vroeg Medinaans", desc:"De langste soera; geloofsgrondslag, wetgeving en het verhaal van Musa."},
+  {chron:88, quran:8,   name:"Al-Anfal",         arabic:"الأنفال",      meaning:"De Oorlogsbuit",         type:"medina", ayahs:75,  period:"Vroeg Medinaans", desc:"Na de slag bij Badr; verdeling van oorlogsbuit en regels van jihad."},
+  {chron:89, quran:3,   name:"Al-'Imran",        arabic:"آل عمران",     meaning:"De Familie van Imran",   type:"medina", ayahs:200, period:"Vroeg Medinaans", desc:"Na de slagen bij Badr en Uhud; dialoog met Christenen; familie van Maryam."},
+  {chron:90, quran:33,  name:"Al-Ahzab",         arabic:"الأحزاب",      meaning:"De Groeperingen",        type:"medina", ayahs:73,  period:"Medinaans",       desc:"De slag bij de Gracht; gedragsregels voor het huishouden van de Profeet ﷺ."},
+  {chron:91, quran:60,  name:"Al-Mumtahana",     arabic:"الممتحنة",     meaning:"De Ondervraagde",        type:"medina", ayahs:13,  period:"Medinaans",       desc:"Regels voor omgang met ongelovigen; verbod op vriendschap met vijanden van Allah."},
+  {chron:92, quran:4,   name:"An-Nisa",          arabic:"النساء",       meaning:"De Vrouwen",             type:"medina", ayahs:176, period:"Medinaans",       desc:"Familierecht, erfrecht, huwelijksrecht; rechten en behandeling van vrouwen."},
+  {chron:93, quran:99,  name:"Az-Zalzala",       arabic:"الزلزلة",      meaning:"De Aardbeving",          type:"medina", ayahs:8,   period:"Medinaans",       desc:"De aardbeving van het Uur; zelfs het kleinste atoom zal gewogen worden."},
+  {chron:94, quran:57,  name:"Al-Hadid",         arabic:"الحديد",       meaning:"Het IJzer",              type:"medina", ayahs:29,  period:"Medinaans",       desc:"Oproep tot bijdragen aan de zaak van Allah; het wereldse leven als vergankelijk spel."},
+  {chron:95, quran:47,  name:"Muhammad",         arabic:"محمد",         meaning:"Muhammad",               type:"medina", ayahs:38,  period:"Medinaans",       desc:"Regels van jihad; contrast tussen de daden van gelovigen en ongelovigen."},
+  {chron:96, quran:13,  name:"Ar-Ra'd",          arabic:"الرعد",        meaning:"De Donder",              type:"medina", ayahs:43,  period:"Medinaans",       desc:"Tekenen van Allah; de donder verheerlijkt Zijn lof; de kracht van de Koran."},
+  {chron:97, quran:55,  name:"Ar-Rahman",        arabic:"الرحمن",       meaning:"De Barmhartige",         type:"medina", ayahs:78,  period:"Medinaans",       desc:"Welke gunsten van uw Heer loochent gij dan? — als refrain herhaald 31 maal."},
+  {chron:98, quran:76,  name:"Al-Insan",         arabic:"الإنسان",      meaning:"De Mens",                type:"medina", ayahs:31,  period:"Medinaans",       desc:"Het Paradijs voor rechtvaardigen die voeden en standvastig geduldig zijn."},
+  {chron:99, quran:65,  name:"At-Talaq",         arabic:"الطلاق",       meaning:"De Scheiding",           type:"medina", ayahs:12,  period:"Medinaans",       desc:"Gedetailleerde regels voor echtscheiding en de wachtperiode."},
+  {chron:100,quran:98,  name:"Al-Bayyina",       arabic:"البينة",       meaning:"Het Duidelijke Bewijs",  type:"medina", ayahs:8,   period:"Medinaans",       desc:"Mensen van het Boek en polytheïsten; de gelovigen als beste der schepselen."},
+  {chron:101,quran:59,  name:"Al-Hashr",         arabic:"الحشر",        meaning:"De Verzameling",         type:"medina", ayahs:24,  period:"Medinaans",       desc:"Verdrijving van de Banu Nadir; de prachtige namen en eigenschappen van Allah."},
+  {chron:102,quran:24,  name:"An-Nur",           arabic:"النور",        meaning:"Het Licht",              type:"medina", ayahs:64,  period:"Medinaans",       desc:"Regels over kuisheid; de lasteraanval op 'A'isha; Allah als licht der hemelen."},
+  {chron:103,quran:22,  name:"Al-Hajj",          arabic:"الحج",         meaning:"De Hadj",                type:"medina", ayahs:78,  period:"Medinaans",       desc:"De plichten van de pelgrimstocht; rechtvaardiging van strijd ter verdediging."},
+  {chron:104,quran:63,  name:"Al-Munafiqun",     arabic:"المنافقون",    meaning:"De Huichelaars",         type:"medina", ayahs:11,  period:"Medinaans",       desc:"De eigenschappen en het gevaar van de huichelaars in de gemeente van Medina."},
+  {chron:105,quran:58,  name:"Al-Mujadila",      arabic:"المجادلة",     meaning:"De Betwistende Vrouw",   type:"medina", ayahs:22,  period:"Medinaans",       desc:"De vrouw die bij Allah smeekte; regels over dhihar en geheime vergaderingen."},
+  {chron:106,quran:49,  name:"Al-Hujurat",       arabic:"الحجرات",      meaning:"De Kamers",              type:"medina", ayahs:18,  period:"Medinaans",       desc:"Islamitische etiquette; broederschap van gelovigen; roddel en achterdocht verboden."},
+  {chron:107,quran:66,  name:"At-Tahrim",        arabic:"التحريم",      meaning:"Het Verbod",             type:"medina", ayahs:12,  period:"Medinaans",       desc:"Verbod op wat Allah heeft toegestaan; voorbeelden van vrouwen als lessen."},
+  {chron:108,quran:64,  name:"At-Taghabun",      arabic:"التغابن",      meaning:"De Wederzijdse Afkeer",  type:"medina", ayahs:18,  period:"Medinaans",       desc:"Schepping van Allah; de Dag des Oordeels; vergeving en dankbaarheid."},
+  {chron:109,quran:61,  name:"As-Saff",          arabic:"الصف",         meaning:"De Rij",                 type:"medina", ayahs:14,  period:"Medinaans",       desc:"Strijd in de rij voor Allah; de profetie van 'Isa over de komst van Ahmad ﷺ."},
+  {chron:110,quran:62,  name:"Al-Jumu'a",        arabic:"الجمعة",       meaning:"Het Vrijdaggebed",       type:"medina", ayahs:11,  period:"Medinaans",       desc:"Het verplichte vrijdaggebed; oproep om handel te staken voor de dhikr van Allah."},
+  {chron:111,quran:48,  name:"Al-Fath",          arabic:"الفتح",        meaning:"De Overwinning",         type:"medina", ayahs:29,  period:"Medinaans",       desc:"Het Verdrag van Hudaybiyya als duidelijke overwinning; profetie van de verovering van Mekka."},
+  {chron:112,quran:5,   name:"Al-Ma'ida",        arabic:"المائدة",      meaning:"De Gedekte Tafel",       type:"medina", ayahs:120, period:"Laat Medinaans",  desc:"Voltooiing van de deen; verbod op varkensvlees; overeenkomsten met Joden en Christenen."},
+  {chron:113,quran:9,   name:"At-Tawba",         arabic:"التوبة",       meaning:"Het Berouw",             type:"medina", ayahs:129, period:"Laat Medinaans",  desc:"Verklaring van ontheffing van verdragen met polytheïsten; de slag bij Tabuk."},
+  {chron:114,quran:110, name:"An-Nasr",          arabic:"النصر",        meaning:"De Hulp",                type:"medina", ayahs:3,   period:"Laat Medinaans",  desc:"De laatste grote openbaring — de overwinning en voorbode van de dood van de Profeet ﷺ."},
+];
+
+let currentFilter = 'all';
+let currentSearch = '';
+let currentOrder = 'chron'; // 'chron' | 'quran'
+const loadedData = {};
+
+function setOrder(order) {
+  currentOrder = order;
+  document.getElementById('ordChron').classList.toggle('active', order === 'chron');
+  document.getElementById('ordQuran').classList.toggle('active', order === 'quran');
+  renderList();
+}
+
+function renderList() {
+  const list = document.getElementById('surahList');
+  const countEl = document.getElementById('countDisplay');
+  let filtered = SURAHS.filter(s => {
+    const okF = currentFilter === 'all' || s.type === currentFilter;
+    const q = currentSearch.toLowerCase().trim();
+    const okS = !q || s.name.toLowerCase().includes(q) || s.meaning.toLowerCase().includes(q)
+      || s.arabic.includes(q) || String(s.quran) === q || String(s.chron) === q;
+    return okF && okS;
+  });
+
+  // Sort by chosen order
+  if (currentOrder === 'quran') {
+    filtered = [...filtered].sort((a, b) => a.quran - b.quran);
+  }
+  // 'chron' is already the natural order of the SURAHS array
+
+  countEl.textContent = filtered.length + " soera's";
+  let html = '', lastGroup = '';
+  filtered.forEach((s, i) => {
+    // Grouping label depends on sort mode
+    let groupKey, groupLabel;
+    if (currentOrder === 'chron') {
+      groupKey = s.period + s.type;
+      groupLabel = s.period;
+    } else {
+      // Group by Juz (roughly every 10 surahs in Quran order, or by simple ranges)
+      const juz = Math.ceil(s.quran / 10);
+      groupKey = 'juz' + juz;
+      groupLabel = `Soera's ${(juz-1)*10+1}–${Math.min(juz*10,114)}`;
+    }
+    if (groupKey !== lastGroup) {
+      html += `<div class="era-divider"><span class="era-label">${groupLabel}</span></div>`;
+      lastGroup = groupKey;
+    }
+    // Badge number shown depends on mode
+    const badgeNum = currentOrder === 'chron' ? s.chron : s.quran;
+    const badgeTitle = currentOrder === 'chron' ? `Openbaringsvolgorde: #${s.chron}` : `Koranvolgorde: #${s.quran}`;
+    const delay = Math.min(i * 0.016, 0.45);
+    html += `
+    <div class="surah-card ${s.type}" id="card-${s.chron}" style="animation-delay:${delay}s">
+      <div class="surah-header" onclick="toggleCard(${s.chron})">
+        <div class="chron-num" title="${badgeTitle}">${badgeNum}</div>
+        <div class="surah-info">
+          <div class="surah-title">${s.name} <span style="font-weight:300;font-size:0.8em;color:#aaa">· ${currentOrder==='chron'?'Soera '+s.quran:'#'+s.chron+' geopenbaard'} · ${s.ayahs} verzen</span></div>
+          <div class="surah-meta">${s.meaning}</div>
+        </div>
+        <div class="arabic-name">${s.arabic}</div>
+        <span class="badge ${s.type}">${s.type==='mekka'?'Mekkaans':'Medinaans'}</span>
+        <button class="fav-btn ${favorites.has(s.chron)?'liked':''}" onclick="toggleFav(event,${s.chron})" title="Voeg toe aan favorieten">❤️</button>
+        <span class="expand-icon">▼</span>
+      </div>
+      <div class="surah-body">
+        <div class="context-box">${s.desc}</div>
+        <div id="inner-${s.chron}">
+          <button class="load-btn" onclick="loadSurah(${s.chron})">📖 Laad volledige vertaling &amp; uitleg</button>
+        </div>
+      </div>
+    </div>`;
+  });
+  list.innerHTML = html || '<p style="text-align:center;padding:3rem;color:#aaa;font-style:italic">Geen resultaten gevonden.</p>';
+}
+
+function toggleCard(chron) {
+  const card = document.getElementById('card-' + chron);
+  card.classList.toggle('open');
+  if (card.classList.contains('open') && loadedData[chron]) renderSurahContent(chron);
+}
+
+async function loadSurah(chron) {
+  if (loadedData[chron]) { renderSurahContent(chron); return; }
+  const s = SURAHS.find(x => x.chron === chron);
+  if (!s) return;
+  const inner = document.getElementById('inner-' + chron);
+  inner.innerHTML = `<div class="loading-steps">
+    <div class="loading-step active" id="st1-${chron}"><span class="step-icon"><span class="spinner">⏳</span></span> Alle ${s.ayahs} verzen ophalen via AI…</div>
+    <div class="loading-step" id="st2-${chron}"><span class="step-icon">📖</span> Historische uitleg samenstellen…</div>
+  </div>`;
+
+  const markStep = (n, done) => {
+    const el = document.getElementById(`st${n}-${chron}`);
+    if (!el) return;
+    el.classList.remove('active');
+    if (done) { el.classList.add('done'); el.querySelector('.step-icon').textContent = '✅'; }
+  };
+  const activateStep = (n) => {
+    const el = document.getElementById(`st${n}-${chron}`);
+    if (el) el.classList.add('active');
+  };
+
+  try {
+    // ── API call 1: full translation ──
+    const tPrompt = `Je bent een islamitische geleerde gespecialiseerd in Nederlandse Koranvertaling.
+
+Vertaal ALLE verzen van Soera ${s.name} (Soera nummer ${s.quran}, totaal ${s.ayahs} verzen).
+
+Geef uitsluitend dit JSON object terug (geen markdown, geen backticks, geen extra tekst):
+{"ayahs":[{"num":1,"arabic":"Arabische tekst met harakat","nl":"Nederlandse vertaling"},...]}
+
+Vereisten:
+- Geef PRECIES alle ${s.ayahs} verzen, genummerd van 1 t/m ${s.ayahs}
+- Authentieke Arabische tekst met volledige harakat (korte klinkers en tashdid)
+- Vertaling in klassieke, formele Nederlandse stijl zoals de Edele Koran (Salafi-stijl)
+- Geen toevoegingen buiten de JSON structuur`;
+
+    // ── API call 2: contextual explanation ──
+    const uPrompt = `Je bent een islamitische geschiedkundige die informeel en toegankelijk schrijft voor een breed Nederlandstalig publiek.
+
+Schrijf een diepgaande uitleg over Soera ${s.name} (Soera ${s.quran}, ${s.period}).
+
+Geef uitsluitend dit JSON object terug (geen markdown, geen backticks, geen extra tekst):
+{"context":"Wanneer en waarom daalde deze soera neer? Wat was de historische aanleiding? (3-4 zinnen, informeel)","situatie":"Wat maakte de Profeet ﷺ en de eerste moslims op dit moment mee? Wat was hun toestand, hun pijn, hun hoop? (3-5 zinnen, concreet)","boodschap":"Wat was de kernboodschap van Allah aan de Profeet ﷺ en de gelovigen? Waarom was dit precies nu nodig? (3-4 zinnen)","moderne_les":"Hoe is deze soera vandaag de dag nog relevant? Wat kunnen wij er persoonlijk van leren? (2-3 zinnen)"}
+
+Schrijf informeel, warm en duidelijk Nederlands. Wees concreet met historische details en namen.`;
+
+    const [tRaw, uRaw] = await Promise.all([
+      callClaude(tPrompt, 4096),
+      callClaude(uPrompt, 1200)
+    ]);
+
+    markStep(1, true); markStep(2, true);
+
+    let ayahs, uitleg;
+    try { ayahs = JSON.parse(tRaw.replace(/```json|```/g,'').trim()).ayahs || []; }
+    catch(e) { throw new Error('Vertaling kon niet worden geparsed. Probeer opnieuw.'); }
+    try { uitleg = JSON.parse(uRaw.replace(/```json|```/g,'').trim()); }
+    catch(e) { uitleg = { context:'Uitleg tijdelijk niet beschikbaar.', situatie:'', boodschap:'', moderne_les:'' }; }
+
+    loadedData[chron] = { ayahs, uitleg };
+    renderSurahContent(chron);
+
+  } catch(err) {
+    document.getElementById('inner-' + chron).innerHTML = `
+      <div class="error-msg">⚠️ ${err.message || 'Er is iets misgegaan.'}</div>
+      <button class="load-btn" onclick="delete loadedData[${chron}];loadSurah(${chron})" style="margin-top:0.8rem">🔄 Opnieuw proberen</button>`;
+  }
+}
+
+async function callClaude(prompt, maxTokens) {
+  const res = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: 'claude-sonnet-4-20250514',
+      max_tokens: maxTokens,
+      system: 'Je geeft uitsluitend valide JSON terug. Absoluut geen markdown, geen backticks, geen preamble, geen tekst buiten de JSON.',
+      messages: [{ role: 'user', content: prompt }]
+    })
+  });
+  if (!res.ok) {
+    const e = await res.json().catch(() => ({}));
+    throw new Error(e.error?.message || `API fout (${res.status})`);
+  }
+  const d = await res.json();
+  if (d.error) throw new Error(d.error.message);
+  return (d.content || []).map(b => b.text || '').join('').trim();
+}
+
+function renderSurahContent(chron) {
+  const inner = document.getElementById('inner-' + chron);
+  const s = SURAHS.find(x => x.chron === chron);
+  const { ayahs, uitleg } = loadedData[chron];
+
+  const ayahsHtml = ayahs.map(a => `
+    <div class="ayah">
+      <div class="ayah-arabic">${a.arabic} ﴿${a.num}﴾</div>
+      <div class="ayah-nl"><span class="ayah-num">${a.num}</span>${a.nl}</div>
+    </div>`).join('');
+
+  const uitlegHtml = `<div class="uitleg-content">
+    ${uitleg.context ? `<h4>📜 Historische Context</h4><p>${uitleg.context}</p>` : ''}
+    ${uitleg.situatie ? `<h4>🕌 Situatie van de Profeet ﷺ & de Sahaba</h4><p>${uitleg.situatie}</p>` : ''}
+    ${uitleg.boodschap ? `<h4>💬 Wat Allah hierme bedoelt</h4><p>${uitleg.boodschap}</p>` : ''}
+    ${uitleg.moderne_les ? `<h4>🌙 Les voor ons vandaag</h4><p>${uitleg.moderne_les}</p>` : ''}
+  </div>`;
+
+  inner.innerHTML = `
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="switchTab(${chron},'vertaling',this)">📖 Vertaling (${ayahs.length} verzen)</button>
+      <button class="tab-btn" onclick="switchTab(${chron},'uitleg',this)">🔍 Uitgebreide Uitleg</button>
+    </div>
+    <div class="tab-pane active" id="tab-vertaling-${chron}">${ayahsHtml}</div>
+    <div class="tab-pane" id="tab-uitleg-${chron}">${uitlegHtml}</div>`;
+}
+
+function switchTab(chron, tab, btn) {
+  document.querySelectorAll('#inner-' + chron + ' .tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('#inner-' + chron + ' .tab-pane').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tab-' + tab + '-' + chron).classList.add('active');
+}
+
+document.getElementById('searchBox').addEventListener('input', e => { currentSearch = e.target.value; renderList(); });
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    renderList();
+  });
+});
+
+renderList();
+renderFavBar();
+</script>
+</body>
+</html>

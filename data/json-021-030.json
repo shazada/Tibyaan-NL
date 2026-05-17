@@ -1,0 +1,195 @@
+--- SLA OP ALS: data/021.json ---
+{
+  "q": 21, "name": "Al-Anbiya",
+  "desc": "De Profeten — verhalen van achttien profeten aaneengeregen als één ketting van goddelijke leiding door de geschiedenis.",
+  "ayahs": [
+    {"n":1,"ar":"اقْتَرَبَ لِلنَّاسِ حِسَابُهُمْ وَهُمْ فِي غَفْلَةٍ مُّعْرِضُونَ","nl":"De afrekening van de mensen is naderbij gekomen, terwijl zij in onachtzaamheid zich afwenden."},
+    {"n":25,"ar":"وَمَا أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ","nl":"En Wij hebben vóór u geen boodschapper gezonden of Wij openbaarden aan hem: 'Er is geen god dan Ik, aanbidt Mij dan.'"},
+    {"n":35,"ar":"كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَنَبْلُوكُم بِالشَّرِّ وَالْخَيْرِ فِتْنَةً ۖ وَإِلَيْنَا تُرْجَعُونَ","nl":"Elke ziel zal de dood proeven. En Wij beproeven u met het kwade en het goede als beproeving. En tot Ons wordt u teruggebracht."},
+    {"n":87,"ar":"وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ","nl":"En de metgezel van de vis, toen hij toornig wegging en dacht dat Wij hem nooit zouden beperken. Hij riep in de duisternissen: 'Er is geen god dan U, glorie zij U, waarlijk ik ben van de onrechtplegers geweest.'"},
+    {"n":107,"ar":"وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ","nl":"En Wij hebben u niet gezonden dan als een barmhartigheid voor de werelden."}
+  ],
+  "uitleg": {
+    "context": "Al-Anbiya werd geopenbaard in de late Mekkaanse periode. De soera presenteert achttien profeten — van Ibrahim tot Dhul-Kifl — als bewijs dat de boodschap van tawhid universeel en tijdloos is. Vers 107 is een van de bekendste verzen van de Koran: de Profeet ﷺ als barmhartigheid voor alle werelden.",
+    "situatie": "De Mekkanen behandelden de profeetschap als een lokaal fenomeen. Allah antwoordt: alle profeten door de geschiedenis hadden dezelfde boodschap — aanbid Allah alleen. De Profeet Muhammad ﷺ is niet een uitzondering maar de afsluiting van deze universele keten.",
+    "boodschap": "Vers 87 bevat het gebed van Yunus in de buik van de vis — Dua Yunus. Dit is een van de krachtigste smeekbeden: erkenning van eigen zwakheid en schuld, gevolgd door de verklaring van Allah's eenheid en heiligheid. De Profeet ﷺ zei dat wie hiermee smeekt, zeker wordt verhoord.",
+    "moderne_les": "Vers 107 — barmhartigheid voor alle werelden — betekent dat de islam geen exclusieve religie voor Arabieren of één volk is. De boodschap van de Profeet ﷺ is voor elk mens, elk tijdperk, elke cultuur. Barmhartigheid, niet heerszucht, is de kern van zijn zending."
+  }
+}
+
+--- SLA OP ALS: data/022.json ---
+{
+  "q": 22, "name": "Al-Hajj",
+  "desc": "De Hadj — de spirituele en wetgevende fundering van de bedevaart; rechtvaardiging van strijd ter verdediging van godsdienstvrijheid.",
+  "ayahs": [
+    {"n":1,"ar":"يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ ۚ إِنَّ زَلْزَلَةَ السَّاعَةِ شَيْءٌ عَظِيمٌ","nl":"O mensen! Vreest uw Heer. Waarlijk, de aardbeving van het Uur is een geweldige zaak."},
+    {"n":27,"ar":"وَأَذِّن فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ","nl":"En verkondig onder de mensen de Hadj, zij zullen te voet tot u komen en op elke magere kameel, komend uit elke diepe bergpas."},
+    {"n":37,"ar":"لَن يَنَالَ اللَّهَ لُحُومُهَا وَلَا دِمَاؤُهَا وَلَٰكِن يَنَالُهُ التَّقْوَىٰ مِنكُمْ","nl":"Noch hun vlees noch hun bloed bereikt Allah, maar de godsvrees van u bereikt Hem."},
+    {"n":40,"ar":"الَّذِينَ أُخْرِجُوا مِن دِيَارِهِم بِغَيْرِ حَقٍّ إِلَّا أَن يَقُولُوا رَبُّنَا اللَّهُ","nl":"Degenen die uit hun huizen werden verdreven zonder recht, slechts omdat zij zeiden: 'Onze Heer is Allah.'"},
+    {"n":78,"ar":"وَجَاهِدُوا فِي اللَّهِ حَقَّ جِهَادِهِ ۚ هُوَ اجْتَبَاكُمْ وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ","nl":"En strijdt voor Allah met de strijd die Hem toekomt. Hij heeft u uitverkoren en heeft u in de godsdienst geen moeilijkheid opgelegd."}
+  ],
+  "uitleg": {
+    "context": "Al-Hajj is een bijzondere soera die zowel Mekkaanse als Medinaanse verzen bevat. De bedevaart werd ingesteld toen Ibrahim de oproep deed die in vers 27 staat beschreven — en zijn gebed werd verhoord. Tot op heden komen miljoenen mensen jaarlijks vanuit elke uithoek van de wereld.",
+    "situatie": "De eerste moslims werden uit Mekka verdreven enkel omdat zij zeiden 'Onze Heer is Allah' (vers 40). Dit vers geeft voor het eerst toestemming tot gewapende verdediging — niet aanvalsoorlog, maar bescherming van godsdienstvrijheid. Zonder die verdediging zouden kerken, synagogen en moskeeën zijn verwoest.",
+    "boodschap": "Vers 37 is de kern van de Hadj-filosofie: Allah kijkt niet naar het bloed of vlees van het offerdier, maar naar de taqwa in het hart. Rituelen zijn vormen — de inhoud is godsvrees, oprechtheid en overgave. Een Hadj zonder innerlijke transformatie is een lege reis.",
+    "moderne_les": "De Hadj is de grootste jaarlijkse bijeenkomst van mensen op aarde — meer dan twee miljoen gelovigen uit 180 landen, één kleding, één richting, één God. Het is het meest zichtbare teken van islamitische eenheid en gelijkheid: de rijke en de arme staan naast elkaar in ihram."
+  }
+}
+
+--- SLA OP ALS: data/023.json ---
+{
+  "q": 23, "name": "Al-Mu'minun",
+  "desc": "De Gelovigen — de kenmerken van de geslaagde gelovige; verhalen van Nuh, Hud, Musa en 'Isa als spiegels voor de ziel.",
+  "ayahs": [
+    {"n":1,"ar":"قَدْ أَفْلَحَ الْمُؤْمِنُونَ","nl":"Voorzeker, de gelovigen zijn geslaagd."},
+    {"n":2,"ar":"الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ","nl":"Degenen die in hun gebed nederig zijn."},
+    {"n":3,"ar":"وَالَّذِينَ هُمْ عَنِ اللَّغْوِ مُعْرِضُونَ","nl":"En degenen die zich afwenden van zinloosheid."},
+    {"n":4,"ar":"وَالَّذِينَ هُمْ لِلزَّكَاةِ فَاعِلُونَ","nl":"En degenen die de Zakat betalen."},
+    {"n":5,"ar":"وَالَّذِينَ هُمْ لِفُرُوجِهِمْ حَافِظُونَ","nl":"En degenen die hun kuisheid bewaken."},
+    {"n":8,"ar":"وَالَّذِينَ هُمْ لِأَمَانَاتِهِمْ وَعَهْدِهِمْ رَاعُونَ","nl":"En degenen die hun toevertrouwde zaken en hun beloften nakomen."},
+    {"n":9,"ar":"وَالَّذِينَ هُمْ عَلَىٰ صَلَوَاتِهِمْ يُحَافِظُونَ","nl":"En degenen die hun gebeden bewaken."},
+    {"n":10,"ar":"أُولَٰئِكَ هُمُ الْوَارِثُونَ","nl":"Zij zijn de erfgenamen."},
+    {"n":11,"ar":"الَّذِينَ يَرِثُونَ الْفِرْدَوْسَ هُمْ فِيهَا خَالِدُونَ","nl":"Degenen die Al-Firdaws zullen erven — zij zullen daarin eeuwig verblijven."},
+    {"n":118,"ar":"وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ","nl":"En zeg: 'Mijn Heer, vergeef en ontferm U, en U bent de Beste der barmhartigen.'"}
+  ],
+  "uitleg": {
+    "context": "Al-Mu'minun opent met een van de meest krachtige passages van de Koran — zeven eigenschappen van de geslaagde gelovige in zeven verzen. De Profeet ﷺ zei dat bij het neerdalen van deze verzen hij zijn hoofd neerboog uit eerbied voor hun gewicht.",
+    "situatie": "In Mekka waar succes werd gemeten in rijkdom, stamverbanden en aanzien, definieert Allah 'succes' geheel anders: nedergheid in gebed, vermijden van zinloosheid, kuisheid, eerlijkheid. Dit was een revolutionaire herdefinitie van wie de winnaar is.",
+    "boodschap": "Al-Firdaws is de hoogste graad van het Paradijs — direct onder de Troon van Allah. De Profeet ﷺ zei: als u smeekt om het Paradijs, smeek dan om Al-Firdaws. De zeven eigenschappen zijn bereikbaar voor elke gelovige, rijk of arm, geleerd of ongeletterd.",
+    "moderne_les": "Vers 3 — afwenden van zinloosheid — is in het digitale tijdperk bijzonder relevant. Uren scrollen, zinloze series, lege gesprekken — de gelovige bewaakt zijn tijd als een kostbaar goed. Elke minuut zinloosheid is een minuut minder voor wat blijft."
+  }
+}
+
+--- SLA OP ALS: data/024.json ---
+{
+  "q": 24, "name": "An-Nur",
+  "desc": "Het Licht — wetgeving over kuisheid en eerlijkheid; Allah als het Licht der hemelen en de aarde; de lasteraanval op 'A'isha ؓ.",
+  "ayahs": [
+    {"n":2,"ar":"الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِّنْهُمَا مِائَةَ جَلْدَةٍ ۖ وَلَا تَأْخُذْكُم بِهِمَا رَأْفَةٌ فِي دِينِ اللَّهِ","nl":"De overspelige vrouw en de overspelige man — geeft elk van hen honderd geselslagen, en laat geen medelijden met hen u bevangen in de godsdienst van Allah."},
+    {"n":11,"ar":"إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِّنكُمْ ۚ لَا تَحْسَبُوهُ شَرًّا لَّكُم ۖ بَلْ هُوَ خَيْرٌ لَّكُمْ","nl":"Waarlijk, degenen die de leugen hebben gebracht zijn een groep uit uw midden. Beschouwt het niet als slecht voor u — neen, het is goed voor u."},
+    {"n":26,"ar":"الْخَبِيثَاتُ لِلْخَبِيثِينَ وَالْخَبِيثُونَ لِلْخَبِيثَاتِ ۖ وَالطَّيِّبَاتُ لِلطَّيِّبِينَ وَالطَّيِّبُونَ لِلطَّيِّبَاتِ ۚ أُولَٰئِكَ مُبَرَّءُونَ مِمَّا يَقُولُونَ","nl":"Slechte vrouwen zijn voor slechte mannen en slechte mannen zijn voor slechte vrouwen. En goede vrouwen zijn voor goede mannen en goede mannen zijn voor goede vrouwen. Zij zijn vrijgepleit van wat zij zeggen."},
+    {"n":35,"ar":"اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ ۖ الْمِصْبَاحُ فِي زُجَاجَةٍ ۖ الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ يُوقَدُ مِن شَجَرَةٍ مُّبَارَكَةٍ زَيْتُونَةٍ لَّا شَرْقِيَّةٍ وَلَا غَرْبِيَّةٍ يَكَادُ زَيْتُهَا يُضِيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ ۚ نُّورٌ عَلَىٰ نُورٍ","nl":"Allah is het Licht der hemelen en der aarde. De gelijkenis van Zijn licht is als een nis waarin een lamp staat, de lamp in een glas, het glas als het ware een schitterende ster, ontstoken uit een gezegende olijfboom die noch oostelijk noch westelijk is, waarvan de olie bijna verlicht zonder dat vuur haar raakt. Licht op licht."},
+    {"n":31,"ar":"وَقُل لِّلْمُؤْمِنَاتِ يَغْضُضْنَ مِنْ أَبْصَارِهِنَّ وَيَحْفَظْنَ فُرُوجَهُنَّ","nl":"En zeg tot de gelovige vrouwen dat zij hun blikken neerslaan en hun kuisheid bewaken."}
+  ],
+  "uitleg": {
+    "context": "An-Nur werd geopenbaard na de lasteraanval op 'A'isha ؓ — de echtgenote van de Profeet ﷺ. Hypocrieten verspreidden geruchten over haar kuisheid. Een maand lang leed de Profeet ﷺ in pijn en onzekerheid, totdat Allah haar onschuld bevestigde in de Koran zelf — het meest permanente getuigenis denkbaar.",
+    "situatie": "De gemeenschap van Medina was geschokt. Hoe kon men over de vrouw van de Profeet ﷺ zulke leugens verspreiden? Allah legt een les vast die voor alle tijden geldt: voor een beschuldiging van overspel zijn vier getuigen nodig. Zonder bewijs is een beschuldiging zelf een zonde.",
+    "boodschap": "Vers 35 — het Licht-vers — is een van de meest becommentarieerde verzen van de Koran. Mystici, filosofen en geleerden hebben er eeuwen over geschreven. Het is een beschrijving van Allah's aanwezigheid in de schepping die elke verbeelding overstijgt: Licht op Licht.",
+    "moderne_les": "In een tijdperk van sociale media en virale geruchten is An-Nur urgenter dan ooit. Vier getuigen voor een beschuldiging van overspel — dit is een wet die roddel en online laster aan de wortel bestrijdt. Wie zonder bewijs beschuldigt, zondigt. Zwijgen is soms de meest islamitische keuze."
+  }
+}
+
+--- SLA OP ALS: data/025.json ---
+{
+  "q": 25, "name": "Al-Furqan",
+  "desc": "De Onderscheider — de Koran als scheidslijn tussen waarheid en valsheid; spot van ongelovigen weerlegd; kenmerken van de dienaren van de Barmhartige.",
+  "ayahs": [
+    {"n":1,"ar":"تَبَارَكَ الَّذِي نَزَّلَ الْفُرْقَانَ عَلَىٰ عَبْدِهِ لِيَكُونَ لِلْعَالَمِينَ نَذِيرًا","nl":"Gezegend is Degene Die de Onderscheider aan Zijn dienaar heeft neergezonden om voor de werelden een waarschuwer te zijn."},
+    {"n":63,"ar":"وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا","nl":"En de dienaren van de Barmhartige zijn degenen die bescheiden over de aarde lopen, en wanneer de onwetenden hen aanspreken, zeggen zij: 'Vrede.'"},
+    {"n":64,"ar":"وَالَّذِينَ يَبِيتُونَ لِرَبِّهِمْ سُجَّدًا وَقِيَامًا","nl":"En degenen die de nacht doorbrengen voor hun Heer in neerknieling en staand."},
+    {"n":72,"ar":"وَالَّذِينَ لَا يَشْهَدُونَ الزُّورَ وَإِذَا مَرُّوا بِاللَّغْوِ مَرُّوا كِرَامًا","nl":"En degenen die geen valse getuigenis geven, en wanneer zij lege praat passeren, dit waardig voorbijgaan."},
+    {"n":74,"ar":"وَالَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا","nl":"En degenen die zeggen: 'Onze Heer, schenk ons van onze echtgenotes en ons nageslacht troost der ogen, en maak ons tot een voorganger voor de godvrezenden.'"}
+  ],
+  "uitleg": {
+    "context": "Al-Furqan werd geopenbaard in de midden-Mekkaanse periode. De soera begint met het weerleggen van de aanvallen op de Profeet ﷺ — 'Waarom eet hij, waarom loopt hij op de markt?' — en eindigt met een prachtige beschrijving van de ideale islamitische persoonlijkheid: de 'Ibad ar-Rahman, de dienaren van de Barmhartige.",
+    "situatie": "De Mekkanen vonden het vreemd dat een profeet een gewoon mensenleven leidde. Ze verwachtten een engel of een koning. Allah antwoordt: de grootste mensen zijn niet zij die pronken, maar zij die bescheiden lopen, de nacht doorbrengen in gebed, en vredevol reageren op provocatie.",
+    "boodschap": "Verzen 63-74 beschrijven tien eigenschappen van de 'Ibad ar-Rahman — de dienaren van de Barmhartige. Dit zijn de mensen die Allah het meest liefheeft. Het gebed in vers 74 — maak ons tot troost der ogen voor onze families — is een van de mooiste familiesmeekbeden van de Koran.",
+    "moderne_les": "Vers 63 — bescheiden lopen en vrede zeggen tegen dwazen — is de islamitische filosofie van conflictresolutie. Niet elke uitdaging verdient een antwoord. Niet elke provocatie verdient een reactie. De sterkste mens is hij die zijn woede beheerst en vrede kiest als antwoord."
+  }
+}
+
+--- SLA OP ALS: data/026.json ---
+{
+  "q": 26, "name": "Ash-Shu'ara",
+  "desc": "De Dichters — verhalen van Musa, Ibrahim, Nuh, Hud, Salih, Lut en Shu'ayb; de Koran als superieur aan menselijke poëzie.",
+  "ayahs": [
+    {"n":2,"ar":"تِلْكَ آيَاتُ الْكِتَابِ الْمُبِينِ","nl":"Dit zijn de verzen van het duidelijke Boek."},
+    {"n":3,"ar":"لَعَلَّكَ بَاخِعٌ نَّفْسَكَ أَلَّا يَكُونُوا مُؤْمِنِينَ","nl":"Misschien doodt u zichzelf van verdriet omdat zij geen gelovigen zijn."},
+    {"n":89,"ar":"إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ","nl":"Behalve degene die tot Allah komt met een gaaf hart."},
+    {"n":193,"ar":"نَزَلَ بِهِ الرُّوحُ الْأَمِينُ","nl":"De trouwe geest heeft hem neergebracht."},
+    {"n":227,"ar":"إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَذَكَرُوا اللَّهَ كَثِيرًا وَانتَصَرُوا مِن بَعْدِ مَا ظُلِمُوا","nl":"Behalve degenen die geloven en goede daden verrichten en Allah veel gedenken en zichzelf verdedigen nadat hun onrecht is aangedaan."}
+  ],
+  "uitleg": {
+    "context": "Ash-Shu'ara werd geopenbaard in de midden-Mekkaanse periode. De naam verwijst naar het laatste gedeelte waar Allah onderscheid maakt tussen de Koran en menselijke poëzie. De Arabieren waren trots op hun dichters — de grootste beïnvloeders van hun tijd. Allah stelt: de Koran is van een andere orde.",
+    "situatie": "Vers 3 toont de diepe emotionele pijn van de Profeet ﷺ — hij leed bijna aan verdriet omdat zijn volk niet geloofde. Allah troost hem: jij bent niet verantwoordelijk voor hun keuze. Jouw taak is verkondigen, niet leiden naar geloof.",
+    "boodschap": "Vers 89 — een gaaf hart — is de essentie van wat Allah zoekt. Niet rijkdom, niet kennis, niet afkomst. Op de Dag des Oordeels helpt niets behalve een qalb salim: een hart vrij van shirk, nifaq, haat en hoogmoed. Dit is de ware rijkdom.",
+    "moderne_les": "Vers 3 is een boodschap aan elke da'i, elke ouder, elke leraar: je kunt je hart geven aan mensen, maar je kunt hen niet dwingen te geloven. Zorg goed voor je eigen hart — een gaaf hart (vers 89) — en laat de uitkomst aan Allah over."
+  }
+}
+
+--- SLA OP ALS: data/027.json ---
+{
+  "q": 27, "name": "An-Naml",
+  "desc": "De Mieren — Sulayman en de hoopoe; de koningin van Saba; de mieren als teken van Allah's grootheid in de kleinste schepping.",
+  "ayahs": [
+    {"n":1,"ar":"طس ۚ تِلْكَ آيَاتُ الْقُرْآنِ وَكِتَابٍ مُّبِينٍ","nl":"Ta Sin. Dit zijn de verzen van de Koran en een duidelijk Boek."},
+    {"n":18,"ar":"حَتَّىٰ إِذَا أَتَوْا عَلَىٰ وَادِ النَّمْلِ قَالَتْ نَمْلَةٌ يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ وَهُمْ لَا يَشْعُرُونَ","nl":"Totdat zij bij de vallei van de mieren kwamen, zei een mier: 'O mieren! Gaat uw woningen binnen, zodat Sulayman en zijn legers u niet vertrappelen terwijl zij het niet merken.'"},
+    {"n":19,"ar":"فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِي أَن أَشْكُرَ نِعْمَتَكَ","nl":"Hij glimlachte lachend om haar woord en zei: 'Mijn Heer, geef mij in Uw gunst te danken voor Uw gunst die U aan mij en mijn ouders hebt bewezen.'"},
+    {"n":62,"ar":"أَمَّن يُجِيبُ الْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ السُّوءَ وَيَجْعَلُكُمْ خُلَفَاءَ الْأَرْضِ ۗ أَإِلَٰهٌ مَّعَ اللَّهِ","nl":"Of wie verhoort de noodlijdende wanneer hij Hem aanroept en verwijdert het kwaad, en maakt u tot opvolgers op aarde? Is er een god naast Allah?"},
+    {"n":93,"ar":"وَقُلِ الْحَمْدُ لِلَّهِ سَيُرِيكُمْ آيَاتِهِ فَتَعْرِفُونَهَا ۚ وَمَا رَبُّكَ بِغَافِلٍ عَمَّا تَعْمَلُونَ","nl":"En zeg: 'Alle lof zij Allah. Hij zal u Zijn tekenen tonen en u zult ze herkennen.' En uw Heer is niet onachtzaam van wat u doet."}
+  ],
+  "uitleg": {
+    "context": "An-Naml werd geopenbaard in de midden-Mekkaanse periode. De soera bevat het verhaal van Sulayman die de taal van dieren en vogels verstond — een uniek wonder. De mier waarschuwt haar soortgenoten voor het naderende leger; Sulayman hoort het en glimlacht dankbaar naar Allah.",
+    "situatie": "De hoopoe brengt Sulayman nieuws over de koningin van Saba die de zon aanbidt. Sulayman stuurt haar een brief — 'In de naam van Allah, de Barmhartige, de Genadevolle' — en zij besluit niet te vechten maar te capituleren voor de waarheid. Een machtige koningin buigt voor de waarheid.",
+    "boodschap": "Vers 62 is een van de meest directe uitdagingen aan het polytheïsme: wie verhoort de noodlijdende? Wie verwijdert het kwaad? Is er iemand naast Allah? Het antwoord is stil en duidelijk: niemand. Vers 19 toont Sulayman als voorbeeld van dankbaarheid zelfs op het hoogtepunt van macht.",
+    "moderne_les": "De mier in vers 18 handelt vanuit gemeenschapszin en waarschuwt haar soortgenoten — niet uit angst maar uit verantwoordelijkheid. Dit kleine dier is een model van leiderschap: waarnemen, communiceren en beschermen. De Koran vindt lessen in de kleinste schepselen."
+  }
+}
+
+--- SLA OP ALS: data/028.json ---
+{
+  "q": 28, "name": "Al-Qasas",
+  "desc": "De Verhalen — het meest uitgebreide verhaal van Musa: van zijn geboorte en redding tot zijn profeetschap en confrontatie met de Farao.",
+  "ayahs": [
+    {"n":3,"ar":"نَتْلُو عَلَيْكَ مِن نَّبَإِ مُوسَىٰ وَفِرْعَوْنَ بِالْحَقِّ لِقَوْمٍ يُؤْمِنُونَ","nl":"Wij vertellen u van het nieuws van Musa en de Farao met de waarheid, voor een volk dat gelooft."},
+    {"n":7,"ar":"وَأَوْحَيْنَا إِلَىٰ أُمِّ مُوسَىٰ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِي الْيَمِّ وَلَا تَخَافِي وَلَا تَحْزَنِي ۖ إِنَّا رَادُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ الْمُرْسَلِينَ","nl":"En Wij gaven de moeder van Musa in: 'Zoog hem, en als u voor hem vreest, leg hem dan in de rivier, en vrees niet en wees niet bedroefd — waarlijk, Wij zullen hem aan u teruggeven en hem tot een van de boodschappers maken.'"},
+    {"n":56,"ar":"إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ","nl":"Waarlijk, u leidt niet wie u liefhebt, maar Allah leidt wie Hij wil."},
+    {"n":77,"ar":"وَابْتَغِ فِيمَا آتَاكَ اللَّهُ الدَّارَ الْآخِرَةَ ۖ وَلَا تَنسَ نَصِيبَكَ مِنَ الدُّنْيَا","nl":"En zoek in wat Allah u heeft gegeven het huis van het Hiernamaals, maar vergeet uw deel van de wereld niet."},
+    {"n":88,"ar":"وَلَا تَدْعُ مَعَ اللَّهِ إِلَٰهًا آخَرَ ۘ لَا إِلَٰهَ إِلَّا هُوَ ۚ كُلُّ شَيْءٍ هَالِكٌ إِلَّا وَجْهَهُ","nl":"En roep naast Allah geen andere god aan. Er is geen god dan Hij. Alles vergaat behalve Zijn Aangezicht."}
+  ],
+  "uitleg": {
+    "context": "Al-Qasas werd geopenbaard in de late Mekkaanse periode, kort voor de Hidjra. Het verhaal van Musa begint bij zijn geboorte — zijn moeder legt hem in de rivier op bevel van Allah — en eindigt bij zijn profeetschap. Vers 56 werd geopenbaard over Abu Talib, de oom van de Profeet ﷺ die stierf zonder islam te aanvaarden.",
+    "situatie": "De Profeet ﷺ hield van zijn oom Abu Talib die hem zijn hele leven beschermde. Maar Abu Talib stierf als polytheïst. Dit vers was een pijnlijke maar noodzakelijke les: leiding is van Allah, niet van de mens. Zelfs de Profeet ﷺ kon zijn meest geliefden niet leiden.",
+    "boodschap": "Vers 77 is de islamitische middenweg: zoek het Hiernamaals maar vergeet je deel van de wereld niet. Islam verwerpt geen werelds leven — het plaatst het in de juiste volgorde. Werk, verdien, geniet — maar als middel, niet als doel. Vers 88 is de essentie van tawhid: alles vergaat behalve Allah.",
+    "moderne_les": "Vers 7 — de moeder van Musa legt haar kind in de rivier op Gods bevel — is een les in tawakkul op zijn meest radicale: loslaten wat je het meest liefhebt omdat Allah het zo bepaald heeft. De zekerheid dat Allah hem zou teruggeven maakte de onmogelijke daad mogelijk."
+  }
+}
+
+--- SLA OP ALS: data/029.json ---
+{
+  "q": 29, "name": "Al-'Ankabut",
+  "desc": "De Spin — beproeving als onvermijdelijk pad van elke gelovige; het spinnenweb als symbool van de kwetsbaarheid van valse bescherming.",
+  "ayahs": [
+    {"n":1,"ar":"الم","nl":"Alif, Lam, Mim."},
+    {"n":2,"ar":"أَحَسِبَ النَّاسُ أَن يُتْرَكُوا أَن يَقُولُوا آمَنَّا وَهُمْ لَا يُفْتَنُونَ","nl":"Denken de mensen dat zij met rust gelaten worden als zij zeggen: 'Wij geloven,' terwijl zij niet beproefd worden?"},
+    {"n":41,"ar":"مَثَلُ الَّذِينَ اتَّخَذُوا مِن دُونِ اللَّهِ أَوْلِيَاءَ كَمَثَلِ الْعَنكَبُوتِ اتَّخَذَتْ بَيْتًا ۖ وَإِنَّ أَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنكَبُوتِ لَوْ كَانُوا يَعْلَمُونَ","nl":"De gelijkenis van degenen die buiten Allah beschermers nemen is als de gelijkenis van de spin die een huis maakt — en het zwakste huis is waarlijk het huis van de spin, als zij het maar wisten."},
+    {"n":45,"ar":"اتْلُ مَا أُوحِيَ إِلَيْكَ مِنَ الْكِتَابِ وَأَقِمِ الصَّلَاةَ ۖ إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ","nl":"Reciteer wat aan u van het Boek is geopenbaard en onderhoud het gebed. Waarlijk, het gebed weerhoud van onzedelijkheid en het verwerpelijke."},
+    {"n":69,"ar":"وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ اللَّهَ لَمَعَ الْمُحْسِنِينَ","nl":"En degenen die voor Ons streven — Wij zullen hen zeker leiden op Onze wegen. En waarlijk, Allah is met de goeddoeners."}
+  ],
+  "uitleg": {
+    "context": "Al-'Ankabut werd geopenbaard aan het einde van de Mekkaanse periode, toen de vervolging van moslims op zijn zwaarst was. Sommige moslims werden gemarteld — Bilal, de familie van Yasir. Vers 2 is direct en ontnuchterend: denken jullie dat je zonder beproeving kunt zeggen 'ik geloof'?",
+    "situatie": "Beproeving is geen straf maar een zeef — ze onderscheidt het echte geloof van het oppervlakkige. De Sahaba die in Mekka bleven terwijl ze gemarteld werden, bewezen de echtheid van hun geloof. De Hidjra naar Medina was de uitkomst van hun doorzettingsvermogen.",
+    "boodschap": "Vers 41 — het spinnenweb — is een van de meest treffende metaforen van de Koran. Geld, macht, familienaam, vriendschappen als vervanging voor Allah: ze zien er stevig uit maar zijn de zwakste bescherming denkbaar. Vers 69 belooft: wie voor Allah streeft, wordt geleid.",
+    "moderne_les": "Vers 45 — het gebed weerhoud van onzedelijkheid — stelt dat een goed gebeden gebed gedragsverandering tot gevolg heeft. Als het gebed geen effect heeft op het karakter, is de kwaliteit van het gebed in kwestie te stellen. Salah is niet slechts een ritueel maar een hervormer van de ziel."
+  }
+}
+
+--- SLA OP ALS: data/030.json ---
+{
+  "q": 30, "name": "Ar-Rum",
+  "desc": "De Byzantijnen — een profetische voorspelling van de Byzantijnse overwinning als teken van Allah's kennis van het onzichtbare; tekenen van Allah in de schepping.",
+  "ayahs": [
+    {"n":1,"ar":"الم","nl":"Alif, Lam, Mim."},
+    {"n":2,"ar":"غُلِبَتِ الرُّومُ","nl":"De Byzantijnen zijn verslagen."},
+    {"n":3,"ar":"فِي أَدْنَى الْأَرْضِ وَهُم مِّن بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ","nl":"In het dichtstbijzijnde land, maar zij zullen na hun nederlaag overwinnen."},
+    {"n":21,"ar":"وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ","nl":"En van Zijn tekenen is dat Hij voor u uit uzelf echtgenotes heeft geschapen opdat u bij hen rust vindt, en Hij heeft genegenheid en barmhartigheid tussen u gesteld. Waarlijk, daarin zijn tekenen voor een volk dat nadenkt."},
+    {"n":30,"ar":"فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ","nl":"Richt uw gelaat dan rechtzinnig naar de godsdienst — de natuur van Allah waarmee Hij de mensen heeft geschapen. Er is geen verandering in de schepping van Allah. Dat is de juiste godsdienst."},
+    {"n":60,"ar":"فَاصْبِرْ إِنَّ وَعْدَ اللَّهِ حَقٌّ ۖ وَلَا يَسْتَخِفَّنَّكَ الَّذِينَ لَا يُوقِنُونَ","nl":"Wees dan geduldig, waarlijk de belofte van Allah is waar. En laat u niet ontmoedigen door degenen die geen overtuiging hebben."}
+  ],
+  "uitleg": {
+    "context": "Ar-Rum opent met een van de meest opmerkelijke profetische voorspellingen van de Koran. In 613-614 CE versloegen de Perzen de Byzantijnen — de Mekkanen, als bondgenoten van Perzië, jubelden. De Koran voorspelde: de Byzantijnen zullen binnen tien jaar terugwinnen. In 622-628 CE — precies zoals voorspeld — versloegen de Byzantijnen de Perzen volledig.",
+    "situatie": "De moslims in Mekka waren bedroefd: de christelijke Byzantijnen (Ahl al-Kitab) hadden verloren van de Perzische polytheïsten. Allah troost: dit is tijdelijk. Zijn plan overstijgt politieke schommelingen. De voorspelling en haar vervulling waren een bewijs van profeetschap.",
+    "boodschap": "Vers 21 — genegenheid en barmhartigheid in het huwelijk — is de islamitische definitie van een goed huwelijk. Niet slechts een contract, maar een teken van Allah: mawadda (liefde en genegenheid) en rahma (barmhartigheid en medeleven). Vers 30 introduceert de fitra: elke mens wordt geboren met een aangeboren neiging tot Allah.",
+    "moderne_les": "Vers 30 — de fitra — is de islamitische mensvisie: elk kind wordt geboren als moslim in de zin van overgave aan Allah. De omgeving vormt daarna de richting. Dit verklaart waarom mensen die de Koran voor het eerst horen soms zeggen: 'Dit wist ik al, diep vanbinnen.' De fitra herkent haar Schepper."
+  }
+}
