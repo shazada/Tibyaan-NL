@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Android: Build",
+      "type": "shell",
+      "command": "cordova build android",
+      "options": {
+        "env": {
+          "ANDROID_HOME": "C:\\Users\\user\\AppData\\Local\\Android\\sdk",
+          "PATH": "${env:PATH};C:\\Users\\user\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin"
+        }
+      },
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Run in Emulator",
+      "type": "shell",
+      "command": "cordova run android --emulator",
+      "options": {
+        "env": {
+          "ANDROID_HOME": "C:\\Users\\user\\AppData\\Local\\Android\\sdk",
+          "PATH": "${env:PATH};C:\\Users\\user\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin"
+        }
+      },
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Build & Run in Emulator",
+      "dependsOn": ["Android: Build", "Android: Run in Emulator"],
+      "dependsOrder": "sequence",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
