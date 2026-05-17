@@ -1,7 +1,7 @@
 {
   "q": 55,
   "name": "Ar-Rahman",
-  "desc": "De Barmhartige — de schoonste opsomming van Allah's gunsten; de refrain 'Welke gunsten van uw Heer loochent gij?' herhaald 31 maal.",
+  "desc": "De Barmhartige — Medinaans. De gunsten van Allah opgesomd (1-13); de refrain 'Welke weldaad van uw Heer verloochent gij beiden?' (13 en verder herhaald); alles vergaat behalve het Aangezicht van Allah (26-27); de twee tuinen voor wie zijn Heer vreest (46); is de beloning voor goedheid iets anders dan goedheid? (60).",
   "ayahs": [
     {
       "n": 1,
@@ -26,7 +26,7 @@
     {
       "n": 13,
       "ar": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ",
-      "nl": "Welke dan van de gunsten van uw Heer loochent gij beiden?"
+      "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
     },
     {
       "n": 26,
@@ -39,15 +39,25 @@
       "nl": "En het Aangezicht van uw Heer, de Bezitter van Majesteit en Eer, blijft bestaan."
     },
     {
+      "n": 46,
+      "ar": "وَلِمَنْ خَافَ مَقَامَ رَبِّهِ جَنَّتَانِ",
+      "nl": "En voor wie de positie van zijn Heer heeft gevreesd zijn twee tuinen."
+    },
+    {
       "n": 60,
       "ar": "هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ",
       "nl": "Is de beloning voor goedheid iets anders dan goedheid?"
+    },
+    {
+      "n": 78,
+      "ar": "تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ",
+      "nl": "Gezegend is de naam van uw Heer, de Bezitter van Majesteit en Eer."
     }
   ],
   "uitleg": {
-    "context": "Ar-Rahman is een van de meest geliefde soera's van de Koran. De refrain — 'Welke gunsten van uw Heer loochent gij?' — wordt 31 maal herhaald, afwisselend na een gunst en na een waarschuwing. De Profeet ﷺ reciteerde deze soera voor de djinn — zij antwoordden steeds: 'Geen van Uw gunsten loochenen wij, o onze Heer, en U zij de lof.'",
+    "context": "Ar-Rahman is een van de meest geliefde soera's van de Koran. De refrain — 'Welke weldaden van uw Heer verloochent gij?' — wordt 31 maal herhaald, afwisselend na een gunst en na een waarschuwing. De Profeet ﷺ reciteerde deze soera voor de djinn — zij antwoordden steeds: 'Geen van Uw gunsten loochenen wij, o onze Heer, en U zij de lof.'",
     "situatie": "De soera richt zich tot zowel de djinn als de mensen — vandaar het dubbelvoud 'gij beiden'. Beide soorten schepselen genieten van Allah's gunsten: de zon, de maan, de twee zeeën, de vruchten, de parelen. Beide worden gevraagd: erken je dit? Of lochent gij het?",
     "boodschap": "Vers 26-27 is een van de meest troostende en soberende uitspraken van de Koran: alles vergaat — maar het Aangezicht van Allah blijft bestaan. Echte rijkdom is niet wat je ophoopt maar de relatie met de Eeuwige. Vers 60 — is de beloning voor goedheid iets anders dan goedheid? — is een universele wet: ihsan brengt ihsan terug.",
-    "moderne_les": "De refrain van Ar-Rahman is een meditatie over dankbaarheid. 31 keer de vraag: loochent gij dit? Elk vers is een gunst om bij stil te staan — ogen die zien, oren die horen, een tong die spreekt, een hart dat klopt. Tel je gunsten en je zult zien dat ondankbaarheid onmogelijk is."
+    "moderne_les": "De refrain van Ar-Rahman is een meditatie over dankbaarheid. 31 keer de vraag: verloochent gij dit? Elk vers is een gunst om bij stil te staan — ogen die zien, oren die horen, een tong die spreekt, een hart dat klopt. Tel je gunsten en je zult zien dat ondankbaarheid onmogelijk is."
   }
 }

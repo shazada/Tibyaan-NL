@@ -1,7 +1,7 @@
 {
   "q": 51,
   "name": "Adh-Dhariyat",
-  "desc": "De Uitstrooiende — eed bij de winden; het bezoek van engelen aan Ibrahim; het lot van volkeren die profeten verwierpen.",
+  "desc": "De Uitstrooiende — Mekkaans. Eed bij de verspreide winden (1-4); tekenen van Allah in aarde en in uzelf (20-21); de geëerde gasten van Ibrahim (24-25); het lot van Nuh, 'Ad, Farao en Lut; het doel van de schepping: aanbidding (56).",
   "ayahs": [
     {
       "n": 1,
@@ -14,6 +14,16 @@
       "nl": "En bij de dragenden die een last dragen."
     },
     {
+      "n": 3,
+      "ar": "فَالْجَارِيَاتِ يُسْرًا",
+      "nl": "En bij de varenden die gemakkelijk varen."
+    },
+    {
+      "n": 4,
+      "ar": "فَالْمُقَسِّمَاتِ أَمْرًا",
+      "nl": "En bij de verdelers die een zaak verdelen."
+    },
+    {
       "n": 20,
       "ar": "وَفِي الْأَرْضِ آيَاتٌ لِّلْمُوقِنِينَ",
       "nl": "En in de aarde zijn tekenen voor degenen met overtuiging."
@@ -21,12 +31,22 @@
     {
       "n": 21,
       "ar": "وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ",
-      "nl": "En in uzelf. Ziet u dan niet?"
+      "nl": "En in uzelf. Ziet gij dan niet?"
+    },
+    {
+      "n": 24,
+      "ar": "هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ الْمُكْرَمِينَ",
+      "nl": "Is u het verhaal van de geëerde gasten van Ibrahim bereikt?"
+    },
+    {
+      "n": 25,
+      "ar": "إِذْ دَخَلُوا عَلَيْهِ فَقَالُوا سَلَامًا ۖ قَالَ سَلَامٌ قَوْمٌ مُّنكَرُونَ",
+      "nl": "Toen zij tot hem kwamen en zeiden: 'Vrede.' Hij zei: 'Vrede — een onbekend volk.'"
     },
     {
       "n": 49,
       "ar": "وَمِن كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ",
-      "nl": "En van alle dingen hebben Wij paren geschapen, opdat u er lering uit trekt."
+      "nl": "En van alle dingen hebben Wij paren geschapen, opdat gij er lering uit trekt."
     },
     {
       "n": 56,

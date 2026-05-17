@@ -3,41 +3,14 @@
   "name": "At-Tin",
   "desc": "De Vijg — de mens als meest volmaakte schepping; zijn val naar het laagste der lage; het oordeel van Allah als het meest rechtvaardige.",
   "ayahs": [
-    {
-      "n": 1,
-      "ar": "وَالتِّينِ وَالزَّيْتُونِ",
-      "nl": "Bij de vijg en de olijf."
-    },
-    {
-      "n": 2,
-      "ar": "وَطُورِ سِينِينَ",
-      "nl": "En bij de berg Sinaï."
-    },
-    {
-      "n": 3,
-      "ar": "وَهَٰذَا الْبَلَدِ الْأَمِينِ",
-      "nl": "En bij deze veilige stad."
-    },
-    {
-      "n": 4,
-      "ar": "لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ",
-      "nl": "Voorzeker, Wij hebben de mens in de mooiste gestalte geschapen."
-    },
-    {
-      "n": 5,
-      "ar": "ثُمَّ رَدَدْنَاهُ أَسْفَلَ سَافِلِينَ",
-      "nl": "Daarna deden Wij hem terugvallen naar het laagste der lage."
-    },
-    {
-      "n": 6,
-      "ar": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ",
-      "nl": "Behalve degenen die geloven en goede daden verrichten — voor hen is een niet-afgebroken beloning."
-    },
-    {
-      "n": 8,
-      "ar": "أَلَيْسَ اللَّهُ بِأَحْكَمِ الْحَاكِمِينَ",
-      "nl": "Is Allah niet de Wijste der rechters?"
-    }
+    {"n": 1, "ar": "وَالتِّينِ وَالزَّيْتُونِ", "nl": "Bij de vijg en de olijf."},
+    {"n": 2, "ar": "وَطُورِ سِينِينَ", "nl": "En bij de berg Sinaï."},
+    {"n": 3, "ar": "وَهَٰذَا الْبَلَدِ الْأَمِينِ", "nl": "En bij deze veilige stad."},
+    {"n": 4, "ar": "لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ", "nl": "Voorzeker, Wij hebben de mens in de mooiste gestalte geschapen."},
+    {"n": 5, "ar": "ثُمَّ رَدَدْنَاهُ أَسْفَلَ سَافِلِينَ", "nl": "Daarna deden Wij hem terugvallen naar het laagste der lage."},
+    {"n": 6, "ar": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ", "nl": "Behalve degenen die geloven en goede daden verrichten — voor hen is een niet-afgebroken beloning."},
+    {"n": 7, "ar": "فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّينِ", "nl": "Wat doet u dan nog het Oordeel loochenen?"},
+    {"n": 8, "ar": "أَلَيْسَ اللَّهُ بِأَحْكَمِ الْحَاكِمِينَ", "nl": "Is Allah niet de Wijste der rechters?"}
   ],
   "uitleg": {
     "context": "At-Tin werd geopenbaard in de vroege Mekkaanse periode. De drie eden — bij de vijg en olijf (symbolen van de landen van de profeten Isa en Musa), bij de berg Sinaï (openbaring aan Musa) en bij de veilige stad (Mekka, geboorteplaats van Muhammad ﷺ) — omvatten de drie grote profetische tradities.",

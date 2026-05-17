@@ -3,36 +3,21 @@
   "name": "Ash-Shams",
   "desc": "De Zon — de ziel en haar loutering of bederf als sleutel tot succes of ondergang; het lot van Thamud dat de kameel doodde.",
   "ayahs": [
-    {
-      "n": 1,
-      "ar": "وَالشَّمْسِ وَضُحَاهَا",
-      "nl": "Bij de zon en haar voormiddag."
-    },
-    {
-      "n": 2,
-      "ar": "وَالْقَمَرِ إِذَا تَلَاهَا",
-      "nl": "En bij de maan wanneer zij haar volgt."
-    },
-    {
-      "n": 7,
-      "ar": "وَنَفْسٍ وَمَا سَوَّاهَا",
-      "nl": "En bij de ziel en Degene Die haar evenwichtig maakte."
-    },
-    {
-      "n": 8,
-      "ar": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا",
-      "nl": "En haar haar verdorvenheid en haar godsvrees ingaf."
-    },
-    {
-      "n": 9,
-      "ar": "قَدْ أَفْلَحَ مَن زَكَّاهَا",
-      "nl": "Hij is zeker geslaagd die haar reinigt."
-    },
-    {
-      "n": 10,
-      "ar": "وَقَدْ خَابَ مَن دَسَّاهَا",
-      "nl": "En hij is zeker mislukt die haar bedorven heeft."
-    }
+    {"n": 1, "ar": "وَالشَّمْسِ وَضُحَاهَا", "nl": "Bij de zon en haar voormiddag."},
+    {"n": 2, "ar": "وَالْقَمَرِ إِذَا تَلَاهَا", "nl": "En bij de maan wanneer zij haar volgt."},
+    {"n": 3, "ar": "وَالنَّهَارِ إِذَا جَلَّاهَا", "nl": "En bij de dag wanneer hij haar onthult."},
+    {"n": 4, "ar": "وَاللَّيْلِ إِذَا يَغْشَاهَا", "nl": "En bij de nacht wanneer zij haar bedekt."},
+    {"n": 5, "ar": "وَالسَّمَاءِ وَمَا بَنَاهَا", "nl": "En bij de hemel en Degene Die haar heeft gebouwd."},
+    {"n": 6, "ar": "وَالْأَرْضِ وَمَا طَحَاهَا", "nl": "En bij de aarde en Degene Die haar heeft uitgespreid."},
+    {"n": 7, "ar": "وَنَفْسٍ وَمَا سَوَّاهَا", "nl": "En bij de ziel en Degene Die haar evenwichtig maakte."},
+    {"n": 8, "ar": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا", "nl": "En haar haar verdorvenheid en haar godsvrees ingaf."},
+    {"n": 9, "ar": "قَدْ أَفْلَحَ مَن زَكَّاهَا", "nl": "Hij is zeker geslaagd die haar reinigt."},
+    {"n": 10, "ar": "وَقَدْ خَابَ مَن دَسَّاهَا", "nl": "En hij is zeker mislukt die haar bedorven heeft."},
+    {"n": 11, "ar": "كَذَّبَتْ ثَمُودُ بِطَغْوَاهَا", "nl": "Thamud loochende door zijn overmoed."},
+    {"n": 12, "ar": "إِذِ انبَعَثَ أَشْقَاهَا", "nl": "Toen de meest ellendige van hen optrad."},
+    {"n": 13, "ar": "فَقَالَ لَهُمْ رَسُولُ اللَّهِ نَاقَةَ اللَّهِ وَسُقْيَاهَا", "nl": "De boodschapper van Allah zei tot hen: 'De kameel van Allah en haar drinkwater!'"},
+    {"n": 14, "ar": "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنبِهِمْ فَسَوَّاهَا", "nl": "Maar zij loochenden hem en slachtten haar. Toen deed hun Heer over hen de straf neerstorten vanwege hun zonde en maakte haar gelijkmatig."},
+    {"n": 15, "ar": "وَلَا يَخَافُ عُقْبَاهَا", "nl": "En Hij vreest de gevolgen daarvan niet."}
   ],
   "uitleg": {
     "context": "Ash-Shams werd geopenbaard in de vroege Mekkaanse periode. De soera bevat de langste reeks eden in de Koran — elf eden bij zeven paren van kosmische en menselijke verschijnselen — allemaal om één uitspraak te bevestigen: de sleutel tot succes ligt in de zuivering van de ziel.",

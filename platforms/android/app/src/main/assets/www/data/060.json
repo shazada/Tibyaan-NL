@@ -5,13 +5,33 @@
   "ayahs": [
     {
       "n": 1,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا عَدُوِّي وَعَدُوَّكُمْ أَوْلِيَاءَ",
-      "nl": "O gij die gelooft! Neemt Mijn vijanden en uw vijanden niet als beschermers."
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا عَدُوِّي وَعَدُوَّكُمْ أَوْلِيَاءَ تُلْقُونَ إِلَيْهِم بِالْمَوَدَّةِ وَقَدْ كَفَرُوا بِمَا جَاءَكُم مِّنَ الْحَقِّ يُخْرِجُونَ الرَّسُولَ وَإِيَّاكُمْ أَن تُؤْمِنُوا بِاللَّهِ رَبِّكُمْ إِن كُنتُمْ خَرَجْتُمْ جِهَادًا فِي سَبِيلِي وَابْتِغَاءَ مَرْضَاتِي ۚ تُسِرُّونَ إِلَيْهِم بِالْمَوَدَّةِ وَأَنَا أَعْلَمُ بِمَا أَخْفَيْتُمْ وَمَا أَعْلَنتُمْ ۚ وَمَن يَفْعَلْهُ مِنكُمْ فَقَدْ ضَلَّ سَوَاءَ السَّبِيلِ",
+      "nl": "O gij die gelooft! Neemt Mijn vijanden en uw vijanden niet als beschermers, u toont hen vriendelijkheid terwijl zij de waarheid die tot u is gekomen verwerpen. Zij verdrijven de boodschapper en u omdat u in Allah, uw Heer, gelooft. Als u bent uitgetrokken om te strijden op Mijn weg en Mijn welbehagen te zoeken — hoe kunt u dan heimelijk vriendelijkheid aan hen bewijzen? Ik weet het best wat u verbergt en wat u openbaar maakt. En wie van u dat doet, heeft waarlijk het rechte pad gemist."
+    },
+    {
+      "n": 2,
+      "ar": "إِن يَثْقَفُوكُمْ يَكُونُوا لَكُمْ أَعْدَاءً وَيَبْسُطُوا إِلَيْكُمْ أَيْدِيَهُمْ وَأَلْسِنَتَهُم بِالسُّوءِ وَوَدُّوا لَوْ تَكْفُرُونَ",
+      "nl": "Als zij u in hun macht krijgen zullen zij uw vijanden zijn en hun handen en tongen in het kwade tegen u uitstrekken. En zij wensen dat u ongelovig wordt."
+    },
+    {
+      "n": 3,
+      "ar": "لَن تَنفَعَكُمْ أَرْحَامُكُمْ وَلَا أَوْلَادُكُمْ ۚ يَوْمَ الْقِيَامَةِ يَفْصِلُ بَيْنَكُمْ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+      "nl": "Uw bloedverwanten en uw kinderen zullen u niet baten op de Dag der Opstanding. Hij zal tussen u scheiden. En Allah ziet wat u doet."
     },
     {
       "n": 4,
-      "ar": "قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌ فِي إِبْرَاهِيمَ وَالَّذِينَ مَعَهُ",
-      "nl": "Er is voorzeker voor u een goed voorbeeld in Ibrahim en degenen die met hem waren."
+      "ar": "قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌ فِي إِبْرَاهِيمَ وَالَّذِينَ مَعَهُ إِذْ قَالُوا لِقَوْمِهِمْ إِنَّا بُرَآءُ مِنكُمْ وَمِمَّا تَعْبُدُونَ مِن دُونِ اللَّهِ كَفَرْنَا بِكُمْ وَبَدَا بَيْنَنَا وَبَيْنَكُمُ الْعَدَاوَةُ وَالْبَغْضَاءُ أَبَدًا حَتَّىٰ تُؤْمِنُوا بِاللَّهِ وَحْدَهُ إِلَّا قَوْلَ إِبْرَاهِيمَ لِأَبِيهِ لَأَسْتَغْفِرَنَّ لَكَ وَمَا أَمْلِكُ لَكَ مِنَ اللَّهِ مِن شَيْءٍ ۖ رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ",
+      "nl": "Er is voorzeker voor u een goed voorbeeld in Ibrahim en degenen die met hem waren, toen zij tot hun volk zeiden: 'Wij zijn vrij van u en van hetgeen u buiten Allah aanbidt. Wij verwerpen u en tussen ons is vijandschap en haat voor altijd, totdat u in Allah alleen gelooft' — behalve de woorden van Ibrahim tot zijn vader: 'Ik zal zeker vergiffenis voor u vragen, maar ik bezit niets voor u tegenover Allah.' Onze Heer, op U vertrouwen wij, tot U keren wij terug en tot U is de terugkeer."
+    },
+    {
+      "n": 5,
+      "ar": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلَّذِينَ كَفَرُوا وَاغْفِرْ لَنَا رَبَّنَا ۖ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ",
+      "nl": "Onze Heer, maak ons niet tot een beproeving voor de ongelovigen, en vergeef ons. Onze Heer, U bent waarlijk de Almachtige, de Alwijze."
+    },
+    {
+      "n": 6,
+      "ar": "لَقَدْ كَانَ لَكُمْ فِيهِمْ أُسْوَةٌ حَسَنَةٌ لِمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ ۚ وَمَن يَتَوَلَّ فَإِنَّ اللَّهَ هُوَ الْغَنِيُّ الْحَمِيدُ",
+      "nl": "Voorzeker, er is voor u in hen een goed voorbeeld voor degene die Allah en de Laatste Dag hoopt te ontmoeten. En wie zich afwendt — Allah is waarlijk de Rijke, de Geprezen."
     },
     {
       "n": 7,
@@ -24,14 +44,29 @@
       "nl": "Allah verbiedt u niet goed te zijn voor degenen die u niet vanwege de godsdienst hebben bestreden en u niet uit uw huizen hebben verdreven — goed te zijn voor hen en rechtvaardig jegens hen. Waarlijk, Allah heeft de rechtvaardigen lief."
     },
     {
+      "n": 9,
+      "ar": "إِنَّمَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ قَاتَلُوكُمْ فِي الدِّينِ وَأَخْرَجُوكُم مِّن دِيَارِكُمْ وَظَاهَرُوا عَلَىٰ إِخْرَاجِكُمْ أَن تَوَلَّوْهُمْ ۚ وَمَن يَتَوَلَّهُمْ فَأُولَٰئِكَ هُمُ الظَّالِمُونَ",
+      "nl": "Allah verbiedt u slechts vriendschap te sluiten met degenen die u vanwege de godsdienst hebben bestreden en u uit uw huizen hebben verdreven en geholpen hebben bij uw verdrijving. En wie hen als vrienden neemt — zij zijn de onrechtvaardigen."
+    },
+    {
       "n": 10,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا جَاءَكُمُ الْمُؤْمِنَاتُ مُهَاجِرَاتٍ فَامْتَحِنُوهُنَّ ۖ اللَّهُ أَعْلَمُ بِإِيمَانِهِنَّ ۖ فَإِنْ عَلِمْتُمُوهُنَّ مُؤْمِنَاتٍ فَلَا تَرْجِعُوهُنَّ إِلَى الْكُفَّارِ ۖ لَا هُنَّ حِلٌّ لَّهُمْ وَلَا هُمْ يَحِلُّونَ لَهُنَّ",
-      "nl": "O gij die gelooft! Wanneer gelovige vrouwen tot u komen als emigranten, onderzoekt hen dan. Allah weet het best over hun geloof. Als u weet dat zij gelovig zijn, zendt hen dan niet terug naar de ongelovigen. Zij zijn niet geoorloofd voor hen, en zij zijn niet geoorloofd voor de ongelovigen."
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا جَاءَكُمُ الْمُؤْمِنَاتُ مُهَاجِرَاتٍ فَامْتَحِنُوهُنَّ ۖ اللَّهُ أَعْلَمُ بِإِيمَانِهِنَّ ۖ فَإِنْ عَلِمْتُمُوهُنَّ مُؤْمِنَاتٍ فَلَا تَرْجِعُوهُنَّ إِلَى الْكُفَّارِ ۖ لَا هُنَّ حِلٌّ لَّهُمْ وَلَا هُمْ يَحِلُّونَ لَهُنَّ ۖ وَآتُوهُم مَّا أَنفَقُوا ۚ وَلَا جُنَاحَ عَلَيْكُمْ أَن تَنكِحُوهُنَّ إِذَا آتَيْتُمُوهُنَّ أُجُورَهُنَّ ۚ وَلَا تُمْسِكُوا بِعِصَمِ الْكَوَافِرِ وَاسْأَلُوا مَا أَنفَقْتُمْ وَلْيَسْأَلُوا مَا أَنفَقُوا ۚ ذَٰلِكُمْ حُكْمُ اللَّهِ ۖ يَحْكُمُ بَيْنَكُمْ ۚ وَاللَّهُ عَلِيمٌ حَكِيمٌ",
+      "nl": "O gij die gelooft! Wanneer gelovige vrouwen tot u komen als emigranten, onderzoekt hen dan. Allah weet het best over hun geloof. Als u weet dat zij gelovig zijn, zendt hen dan niet terug naar de ongelovigen. Zij zijn niet geoorloofd voor hen, en de ongelovigen zijn niet geoorloofd voor de gelovige vrouwen. Geeft hen wat zij hebben uitgegeven terug. En er is voor u geen bezwaar hen te trouwen als u hun bruidsgiften geeft. En houdt de huwelijksbanden met de ongelovige vrouwen niet vast. Vraagt wat u hebt uitgegeven terug, en laten zij vragen wat zij hebben uitgegeven. Dat is het oordeel van Allah — Hij oordeelt tussen u. En Allah is Alwetend, Alwijs."
+    },
+    {
+      "n": 11,
+      "ar": "وَإِن فَاتَكُمْ شَيْءٌ مِّنْ أَزْوَاجِكُمْ إِلَى الْكُفَّارِ فَعَاقَبْتُمْ فَآتُوا الَّذِينَ ذَهَبَتْ أَزْوَاجُهُمْ مِّثْلَ مَا أَنفَقُوا ۚ وَاتَّقُوا اللَّهَ الَّذِي أَنتُم بِهِ مُؤْمِنُونَ",
+      "nl": "En als iets van uw echtgenoten naar de ongelovigen is overgelopen en u dan een tegenprestatie levert — geeft dan aan degenen wier echtgenoten zijn weggegaan het equivalent van wat zij hebben uitgegeven. En vreest Allah in Wie u gelooft."
     },
     {
       "n": 12,
-      "ar": "يَا أَيُّهَا النَّبِيُّ إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ",
-      "nl": "O Profeet, wanneer de gelovige vrouwen tot u komen om u de trouwbelofte te geven."
+      "ar": "يَا أَيُّهَا النَّبِيُّ إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ عَلَىٰ أَن لَّا يُشْرِكْنَ بِاللَّهِ شَيْئًا وَلَا يَسْرِقْنَ وَلَا يَزْنِينَ وَلَا يَقْتُلْنَ أَوْلَادَهُنَّ وَلَا يَأْتِينَ بِبُهْتَانٍ يَفْتَرِينَهُ بَيْنَ أَيْدِيهِنَّ وَأَرْجُلِهِنَّ وَلَا يَعْصِينَكَ فِي مَعْرُوفٍ ۙ فَبَايِعْهُنَّ وَاسْتَغْفِرْ لَهُنَّ اللَّهَ ۖ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ",
+      "nl": "O Profeet, wanneer de gelovige vrouwen tot u komen om u de trouwbelofte te geven dat zij niets met Allah zullen vereenzelvigen, niet zullen stelen, niet zullen overspel plegen, hun kinderen niet zullen doden, geen laster zullen bedenken tussen hun handen en voeten, en u niet zullen ongehoorzamen in wat goed is — aanvaardt dan hun trouwbelofte en vraagt Allah vergiffenis voor hen. Waarlijk, Allah is Vergevensgezind, Barmhartig."
+    },
+    {
+      "n": 13,
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَوَلَّوْا قَوْمًا غَضِبَ اللَّهُ عَلَيْهِمْ قَدْ يَئِسُوا مِنَ الْآخِرَةِ كَمَا يَئِسَ الْكُفَّارُ مِنْ أَصْحَابِ الْقُبُورِ",
+      "nl": "O gij die gelooft! Sluit geen vriendschap met een volk waarop Allah toornig is — zij hebben de hoop op het Hiernamaals al opgegeven, zoals de ongelovigen de hoop op de bewoners van de graven hebben opgegeven."
     }
   ],
   "uitleg": {

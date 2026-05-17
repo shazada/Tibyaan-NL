@@ -2,7 +2,7 @@
 <widget id="nl.malik.tibyaan" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
     <name>Tibyaan NL</name>
     <description>De Edele Koran in het Nederlands — met chronologische volgorde en tafsir.</description>
-    <author email="info@tibyaan.nl" href="https://tibyaan.nl">Tahir Malik</author>
+    <author email="info@tibyaan.nl" href="https://tibyaan.nl">Tahir &amp;amp; Sofiyaan Malik</author>
     <content src="index.html" />
     <access origin="https://fonts.googleapis.com" />
     <access origin="https://fonts.gstatic.com" />
@@ -12,6 +12,12 @@
     <allow-intent href="sms:*" />
     <allow-intent href="mailto:*" />
     <allow-intent href="market:*" />
+    <icon density="ldpi" src="res/android/ldpi.png" />
+    <icon density="mdpi" src="res/android/mdpi.png" />
+    <icon density="hdpi" src="res/android/hdpi.png" />
+    <icon density="xhdpi" src="res/android/xhdpi.png" />
+    <icon density="xxhdpi" src="res/android/xxhdpi.png" />
+    <icon density="xxxhdpi" src="res/android/xxxhdpi.png" />
     <preference name="loglevel" value="DEBUG" />
     <preference name="DisallowOverscroll" value="true" />
     <preference name="android-minSdkVersion" value="24" />

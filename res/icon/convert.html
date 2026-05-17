@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>Tibyaan Logo → PNG</title>
+<style>
+  body { font-family: sans-serif; padding: 40px; background: #0c1f33; color: #fdf6e3; max-width: 660px; }
+  h1 { color: #c8972a; margin-bottom: 4px; }
+  .sub { color: #e8c46a; margin-bottom: 28px; }
+  canvas { border-radius: 16px; display: block; margin: 0 auto 28px; box-shadow: 0 0 40px #c8972a44; }
+  .big-btn {
+    display: block; width: 100%; padding: 16px; margin-bottom: 10px;
+    background: #c8972a; color: #1a1208; border: none; border-radius: 10px;
+    font-size: 17px; font-weight: bold; cursor: pointer; letter-spacing: .5px;
+  }
+  .big-btn:hover { background: #f5e4a8; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+  .sm-btn {
+    padding: 9px 4px; background: #1e4a6b; color: #f5e4a8; border: 1px solid #c8972a44;
+    border-radius: 8px; cursor: pointer; font-size: 12px; font-weight: bold;
+  }
+  .sm-btn:hover { background: #2a6694; }
+  #status {
+    margin-top: 18px; padding: 12px 16px; background: #1e4a6b;
+    border-radius: 8px; font-size: 13px; min-height: 18px; line-height: 1.6;
+  }
+  .step { background: #0d2239; border-left: 3px solid #c8972a; padding: 12px 16px;
+          border-radius: 0 8px 8px 0; margin: 12px 0; font-size: 13px; color: #e8c46a; }
+  .step b { color: #f5e4a8; }
+  code { background: #1e4a6b; padding: 2px 6px; border-radius: 4px; font-size: 12px; color: #f5e4a8; }
+</style>
+</head>
+<body>
+
+<h1>Tibyaan NL — Logo Converter</h1>
+<p class="sub">Vervang het standaard Cordova robot-icoon in 3 stappen.</p>
+
+<canvas id="preview" width="200" height="200"></canvas>
+
+<!-- Alles in één klik -->
+<button class="big-btn" onclick="dlAll()">⬇ Download alle maten (1 klik)</button>
+
+<!-- Los per maat -->
+<div class="grid">
+  <button class="sm-btn" onclick="dl(36,'ldpi')">36×36 ldpi</button>
+  <button class="sm-btn" onclick="dl(48,'mdpi')">48×48 mdpi</button>
+  <button class="sm-btn" onclick="dl(72,'hdpi')">72×72 hdpi</button>
+  <button class="sm-btn" onclick="dl(96,'xhdpi')">96×96 xhdpi</button>
+  <button class="sm-btn" onclick="dl(144,'xxhdpi')">144×144 xxhdpi</button>
+  <button class="sm-btn" onclick="dl(192,'xxxhdpi')">192×192 xxxhdpi</button>
+  <button class="sm-btn" onclick="dl(512,'play-store')" style="grid-column:1/-1;background:#8b3a1e">512×512 Play Store</button>
+</div>
+
+<div id="status">Logo laden…</div>
+
+<hr style="border-color:#c8972a33; margin:28px 0">
+
+<div class="step">
+  <b>Stap 1</b> — Klik op "Download alle maten". Je krijgt 7 PNG bestanden in je Downloads map.<br>
+  De bestanden heten al correct: <code>ldpi.png</code>, <code>mdpi.png</code> etc.
+</div>
+<div class="step">
+  <b>Stap 2</b> — Verplaats de 6 launcher-PNG's (ldpi t/m xxxhdpi) naar:<br>
+  <code>C:\Projecten\shazada\tibyaan-nl\res\android\</code><br>
+  De <code>play-store-512.png</code> bewaar je apart voor de Play Store listing.
+</div>
+<div class="step">
+  <b>Stap 3</b> — Herbouw de app in de terminal:<br>
+  <code>cordova build android</code><br>
+  Dan installeren op je telefoon:<br>
+  <code>cordova run android</code>
+</div>
+
+<script>
+const SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e4a6b"/>
+      <stop offset="100%" stop-color="#0c1f33"/>
+    </linearGradient>
+    <linearGradient id="goldStar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e4a8"/>
+      <stop offset="45%" stop-color="#c8972a"/>
+      <stop offset="100%" stop-color="#9a6e1a"/>
+    </linearGradient>
+    <radialGradient id="parchment" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fdf6e3"/>
+      <stop offset="100%" stop-color="#f0d880"/>
+    </radialGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8972a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#c8972a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="80" fill="url(#bg)"/>
+  <rect x="8" y="8" width="496" height="496" rx="74" fill="none" stroke="#c8972a" stroke-width="1.2" opacity="0.2"/>
+  <circle cx="256" cy="256" r="240" fill="url(#starGlow)"/>
+  <polygon points="256,56 288.5,177.5 397.4,114.6 334.5,223.5 456,256 334.5,288.5 397.4,397.4 288.5,334.5 256,456 223.5,334.5 114.6,397.4 177.5,288.5 56,256 177.5,223.5 114.6,114.6 223.5,177.5" fill="url(#goldStar)"/>
+  <polygon points="306,136 295,217 376,206 311,256 376,306 295,295 306,376 256,311 206,376 217,295 136,306 201,256 136,206 217,217 206,136 256,201" fill="none" stroke="#fdf6e3" stroke-width="1.8" opacity="0.45"/>
+  <circle cx="256" cy="56" r="7" fill="#f5e4a8"/>
+  <circle cx="397.4" cy="114.6" r="7" fill="#f5e4a8"/>
+  <circle cx="456" cy="256" r="7" fill="#f5e4a8"/>
+  <circle cx="397.4" cy="397.4" r="7" fill="#f5e4a8"/>
+  <circle cx="256" cy="456" r="7" fill="#f5e4a8"/>
+  <circle cx="114.6" cy="397.4" r="7" fill="#f5e4a8"/>
+  <circle cx="56" cy="256" r="7" fill="#f5e4a8"/>
+  <circle cx="114.6" cy="114.6" r="7" fill="#f5e4a8"/>
+  <circle cx="256" cy="256" r="76" fill="url(#parchment)"/>
+  <circle cx="256" cy="256" r="76" fill="none" stroke="#c8972a" stroke-width="3"/>
+  <circle cx="256" cy="256" r="70" fill="none" stroke="#9a6e1a" stroke-width="1" opacity="0.5"/>
+  <text x="256" y="274" font-family="'Scheherazade New','Amiri','Traditional Arabic',serif" font-size="50" font-weight="400" fill="#1a1208" text-anchor="middle" dominant-baseline="middle" direction="rtl" unicode-bidi="bidi-override">&#x062A;&#x0628;&#x064A;&#x0627;&#x0646;</text>
+</svg>`;
+
+function render(size) {
+  return new Promise(resolve => {
+    const c = document.createElement('canvas');
+    c.width = size; c.height = size;
+    const blob = new Blob([SVG], { type: 'image/svg+xml;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const img = new Image();
+    img.onload = () => { c.getContext('2d').drawImage(img, 0, 0, size, size); URL.revokeObjectURL(url); resolve(c); };
+    img.onerror = () => { URL.revokeObjectURL(url); resolve(null); };
+    img.src = url;
+  });
+}
+
+function triggerDownload(canvas, filename) {
+  const a = document.createElement('a');
+  a.download = filename;
+  a.href = canvas.toDataURL('image/png');
+  a.click();
+}
+
+async function dl(size, name) {
+  const filename = name === 'play-store' ? 'play-store-512.png' : `${name}.png`;
+  document.getElementById('status').textContent = `${size}×${size} renderen…`;
+  const canvas = await render(size);
+  if (!canvas) { document.getElementById('status').textContent = 'Fout bij renderen.'; return; }
+  triggerDownload(canvas, filename);
+  document.getElementById('status').textContent = `✓ ${filename} gedownload — zet dit in res/android/`;
+}
+
+async function dlAll() {
+  const sizes = [
+    [36, 'ldpi'], [48, 'mdpi'], [72, 'hdpi'],
+    [96, 'xhdpi'], [144, 'xxhdpi'], [192, 'xxxhdpi'], [512, 'play-store']
+  ];
+  document.getElementById('status').textContent = 'Alle maten renderen…';
+  for (const [size, name] of sizes) {
+    const filename = name === 'play-store' ? 'play-store-512.png' : `${name}.png`;
+    const canvas = await render(size);
+    if (canvas) { triggerDownload(canvas, filename); await new Promise(r => setTimeout(r, 300)); }
+  }
+  document.getElementById('status').innerHTML =
+    '✓ Alle 7 bestanden gedownload!<br>' +
+    'Verplaats <b>ldpi.png t/m xxxhdpi.png</b> naar <code>res/android/</code><br>' +
+    'Bewaar <b>play-store-512.png</b> apart voor de Play Store.';
+}
+
+// Preview
+render(200).then(canvas => {
+  if (!canvas) return;
+  document.getElementById('preview').getContext('2d').drawImage(canvas, 0, 0);
+  document.getElementById('status').textContent = 'Klaar! Klik op "Download alle maten".';
+});
+</script>
+</body>
+</html>

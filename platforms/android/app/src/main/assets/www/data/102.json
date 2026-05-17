@@ -19,6 +19,11 @@
       "nl": "Neen! U zult het zeker weten."
     },
     {
+      "n": 4,
+      "ar": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "nl": "Dan neen! U zult het zeker weten."
+    },
+    {
       "n": 5,
       "ar": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ",
       "nl": "Neen! Als u het met zekere kennis zou weten —"
@@ -27,6 +32,11 @@
       "n": 6,
       "ar": "لَتَرَوُنَّ الْجَحِيمَ",
       "nl": "U zult zeker de Hel zien."
+    },
+    {
+      "n": 7,
+      "ar": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ",
+      "nl": "Dan zult u haar zeker met het oog der zekerheid zien."
     },
     {
       "n": 8,

@@ -1,7 +1,7 @@
 {
   "q": 56,
-  "name": "Al-Waqi'a",
-  "desc": "De Onvermijdelijke — de drie groepen op de Dag des Oordeels: de Voorlopers, de Mensen van Rechts en de Mensen van Links.",
+  "name": "Al-Waqi'ah",
+  "desc": "De Onvermijdelijke — Mekkaans. De drie groepen op de Dag des Oordeels: de Voorsten (As-Sabiqun, de Nabijgebrachten) (10-12); de Mensen van de Rechterhand (As-hab al-Yamin) (27); de Mensen van de Linkerhand (As-hab al-Shimal) (41); niemand raakt de Koran aan behalve de gezuiverden (79).",
   "ayahs": [
     {
       "n": 1,
@@ -16,17 +16,42 @@
     {
       "n": 7,
       "ar": "وَكُنتُمْ أَزْوَاجًا ثَلَاثَةً",
-      "nl": "En u zult in drie groepen zijn."
+      "nl": "En gij zult in drie groepen zijn."
+    },
+    {
+      "n": 8,
+      "ar": "فَأَصْحَابُ الْمَيْمَنَةِ مَا أَصْحَابُ الْمَيْمَنَةِ",
+      "nl": "De Mensen van de Rechterhand — wat zijn de Mensen van de Rechterhand?"
+    },
+    {
+      "n": 9,
+      "ar": "وَأَصْحَابُ الْمَشْأَمَةِ مَا أَصْحَابُ الْمَشْأَمَةِ",
+      "nl": "En de Mensen van de Linkerhand — wat zijn de Mensen van de Linkerhand?"
     },
     {
       "n": 10,
       "ar": "وَالسَّابِقُونَ السَّابِقُونَ",
-      "nl": "En de Voorlopers, de Voorlopers."
+      "nl": "En de Voorsten, de Voorsten."
     },
     {
       "n": 11,
       "ar": "أُولَٰئِكَ الْمُقَرَّبُونَ",
       "nl": "Zij zijn de Nabijgebrachten."
+    },
+    {
+      "n": 12,
+      "ar": "فِي جَنَّاتِ النَّعِيمِ",
+      "nl": "In de Tuinen van Genot."
+    },
+    {
+      "n": 27,
+      "ar": "وَأَصْحَابُ الْيَمِينِ مَا أَصْحَابُ الْيَمِينِ",
+      "nl": "En de Mensen van de Rechterhand — wat zijn de Mensen van de Rechterhand?"
+    },
+    {
+      "n": 41,
+      "ar": "وَأَصْحَابُ الشِّمَالِ مَا أَصْحَابُ الشِّمَالِ",
+      "nl": "En de Mensen van de Linkerhand — wat zijn de Mensen van de Linkerhand?"
     },
     {
       "n": 79,
@@ -40,9 +65,9 @@
     }
   ],
   "uitleg": {
-    "context": "Al-Waqi'a werd geopenbaard in de midden-Mekkaanse periode. De soera deelt de mensheid op de Dag des Oordeels in drie groepen: de As-Sabiqun (Voorlopers, de beste gelovigen), de As-hab al-Yamin (Mensen van Rechts, de gewone gelovigen) en de As-hab al-Shimal (Mensen van Links, de verworpenen). De beschrijvingen van het Paradijs voor de eerste twee groepen zijn uitgebreid en gedetailleerd.",
-    "situatie": "De Profeet ﷺ zei dat wie Al-Waqi'a elke nacht leest, nooit armoede zal treffen. Dit is een van de meest gelezen soera's voor rizq (levensonderhoud). De soera herinnert ons dat het leven eindig is en de keuze urgent.",
+    "context": "Al-Waqi'ah werd geopenbaard in de midden-Mekkaanse periode. De soera deelt de mensheid op de Dag des Oordeels in drie groepen: de As-Sabiqun (Voorsten, de beste gelovigen), de As-hab al-Yamin (Mensen van de Rechterhand, de gewone gelovigen) en de As-hab al-Shimal (Mensen van de Linkerhand, de verworpenen). De beschrijvingen van het Paradijs voor de eerste twee groepen zijn uitgebreid en gedetailleerd.",
+    "situatie": "De Profeet ﷺ zei dat wie Al-Waqi'ah elke nacht leest, nooit armoede zal treffen. Dit is een van de meest gelezen soera's voor rizq (levensonderhoud). De soera herinnert ons dat het leven eindig is en de keuze urgent.",
     "boodschap": "Vers 79 — niemand raakt de Koran aan behalve de gezuiverden — heeft twee uitleggen: de hemelse Koran wordt alleen aangeraakt door reine engelen, en de aardse Koran wordt bij voorkeur aangeraakt in staat van wudu. Reinheid van lichaam en hart is vereist voor de omgang met het Woord van Allah.",
-    "moderne_les": "De drie groepen van Al-Waqi'a stellen ons voor een vraag: in welke groep wil jij zijn? De Sabiqun zijn degenen die extra doen — vrijwillige gebeden, extra vasten, meer sadaqa. Het is niet genoeg om het minimum te doen. De beste groep vereist bewuste inspanning boven het verplichte."
+    "moderne_les": "De drie groepen van Al-Waqi'ah stellen ons voor een vraag: in welke groep wil jij zijn? De Sabiqun zijn degenen die extra doen — vrijwillige gebeden, extra vasten, meer sadaqa. Het is niet genoeg om het minimum te doen. De beste groep vereist bewuste inspanning boven het verplichte."
   }
 }
