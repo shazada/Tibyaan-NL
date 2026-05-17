@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Deep blue achtergrond gradient (medina kleur naar donker) -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e4a6b"/>
+      <stop offset="100%" stop-color="#0c1f33"/>
+    </linearGradient>
+
+    <!-- Goud gradient voor de ster -->
+    <linearGradient id="goldStar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e4a8"/>
+      <stop offset="45%" stop-color="#c8972a"/>
+      <stop offset="100%" stop-color="#9a6e1a"/>
+    </linearGradient>
+
+    <!-- Pergament gradient voor het centrale cirkel -->
+    <radialGradient id="parchment" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fdf6e3"/>
+      <stop offset="100%" stop-color="#f0d880"/>
+    </radialGradient>
+
+    <!-- Zachte glow achter de ster -->
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8972a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#c8972a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════
+       ACHTERGROND
+       ═══════════════════════════════════════════ -->
+  <rect width="512" height="512" rx="80" fill="url(#bg)"/>
+
+  <!-- Subtiele binnenrand -->
+  <rect x="8" y="8" width="496" height="496" rx="74" fill="none" stroke="#c8972a" stroke-width="1.2" opacity="0.2"/>
+
+  <!-- ═══════════════════════════════════════════
+       GLOW ACHTER DE STER
+       ═══════════════════════════════════════════ -->
+  <circle cx="256" cy="256" r="240" fill="url(#starGlow)"/>
+
+  <!-- ═══════════════════════════════════════════
+       HOOFD 8-PUNTIGE ISLAMITISCHE STER
+       Outer radius: 200 | Inner radius: 85
+       Buitenpunten op -90°, -45°, 0°, 45°, 90°, 135°, 180°, 225°
+       Binnenpunten op -67.5°, -22.5°, 22.5°, 67.5°, 112.5°, 157.5°, 202.5°, 247.5°
+       ═══════════════════════════════════════════ -->
+  <polygon
+    points="
+      256,56
+      288.5,177.5
+      397.4,114.6
+      334.5,223.5
+      456,256
+      334.5,288.5
+      397.4,397.4
+      288.5,334.5
+      256,456
+      223.5,334.5
+      114.6,397.4
+      177.5,288.5
+      56,256
+      177.5,223.5
+      114.6,114.6
+      223.5,177.5"
+    fill="url(#goldStar)"/>
+
+  <!-- ═══════════════════════════════════════════
+       DECORATIEVE BINNENSTE STER
+       22.5° geroteerd, outer r=130, inner r=55
+       Uniek geometrisch detail — niet in andere apps
+       ═══════════════════════════════════════════ -->
+  <polygon
+    points="
+      306,136  295,217
+      376,206  311,256
+      376,306  295,295
+      306,376  256,311
+      206,376  217,295
+      136,306  201,256
+      136,206  217,217
+      206,136  256,201"
+    fill="none" stroke="#fdf6e3" stroke-width="1.8" opacity="0.45"/>
+
+  <!-- ═══════════════════════════════════════════
+       DECORATIEVE STIPPEN OP DE 8 STERPUNTEN
+       ═══════════════════════════════════════════ -->
+  <!-- Boven -->
+  <circle cx="256" cy="56" r="7" fill="#f5e4a8"/>
+  <!-- Rechtsboven -->
+  <circle cx="397.4" cy="114.6" r="7" fill="#f5e4a8"/>
+  <!-- Rechts -->
+  <circle cx="456" cy="256" r="7" fill="#f5e4a8"/>
+  <!-- Rechtsonder -->
+  <circle cx="397.4" cy="397.4" r="7" fill="#f5e4a8"/>
+  <!-- Onder -->
+  <circle cx="256" cy="456" r="7" fill="#f5e4a8"/>
+  <!-- Linksonder -->
+  <circle cx="114.6" cy="397.4" r="7" fill="#f5e4a8"/>
+  <!-- Links -->
+  <circle cx="56" cy="256" r="7" fill="#f5e4a8"/>
+  <!-- Linksboven -->
+  <circle cx="114.6" cy="114.6" r="7" fill="#f5e4a8"/>
+
+  <!-- ═══════════════════════════════════════════
+       CENTRAAL PERGAMENT CIRKEL
+       ═══════════════════════════════════════════ -->
+  <circle cx="256" cy="256" r="76" fill="url(#parchment)"/>
+  <!-- Gouden ring om de cirkel -->
+  <circle cx="256" cy="256" r="76" fill="none" stroke="#c8972a" stroke-width="3"/>
+  <!-- Dunne binnenring voor diepte -->
+  <circle cx="256" cy="256" r="70" fill="none" stroke="#9a6e1a" stroke-width="1" opacity="0.5"/>
+
+  <!-- ═══════════════════════════════════════════
+       ARABISCHE TEKST: تبيان
+       Font: Scheherazade New (in de app al in gebruik)
+       ═══════════════════════════════════════════ -->
+  <text
+    x="256"
+    y="274"
+    font-family="'Scheherazade New', 'Amiri', 'Traditional Arabic', 'Arabic Typesetting', serif"
+    font-size="50"
+    font-weight="400"
+    fill="#1a1208"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    direction="rtl"
+    unicode-bidi="bidi-override">تبيان</text>
+
+</svg>
