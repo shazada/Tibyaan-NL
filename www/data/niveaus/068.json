@@ -107,5 +107,13 @@
   "Zijn Heer koos hem uit en maakte hem een van de goede mensen.",
   "De mensen die niet geloven horen de Koran. Dan kijken ze zo vol haat naar jou dat hun blikken je bijna omver duwen. En ze zeggen: 'Hij is echt gek!'",
   "Maar de Koran is niets anders dan een herinnering voor iedereen in alle werelden."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een eed en richt zich dan meteen tot de Profeet, tegenover degenen die hem voor gek verklaren. Bemoediging en waarschuwing wisselen elkaar af.",
+  "bruggen": {
+   "17": "Als vergelijking volgt een kort verhaal over de eigenaren van een tuin.",
+   "34": "Na het verhaal keert de soera terug naar het heden. Eerst een woord over de godvrezenden, dan een reeks vragen aan de ontkenners.",
+   "48": "Tot slot spreekt de soera de Profeet weer zelf aan, met een oproep tot geduld en een verwijzing naar Yoenoes."
+  }
+ }
 }
