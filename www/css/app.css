@@ -258,3 +258,12 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 /* ── Voetnoten bij de vertaling ── */
 .fnm { font-family: var(--ui); font-size: .6em; color: var(--text-3); vertical-align: .5em; line-height: 0; margin-left: 1px; }
 .fn { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: .86rem; line-height: 1.55; color: var(--text-2); }
+
+/* ── Leesniveaus ── */
+.levels button { background: var(--surface-2); color: var(--text); }
+.lvl-avail { margin: -6px 16px 14px; font-size: .84rem; color: var(--text-2); }
+.lvl-avail a { color: var(--accent); font-weight: 600; cursor: pointer; }
+.lvl-note { margin: 18px 20px 0; padding: 10px 14px; border-radius: 12px; background: var(--accent-soft); font-size: .86rem; line-height: 1.45; color: var(--text); }
+.lvl-note b { display: block; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
+.retell { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); font-family: var(--read); font-size: var(--fs-nl); line-height: 1.65; }
+.retell span, .sheet .lbl { display: block; font-family: var(--ui); font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }

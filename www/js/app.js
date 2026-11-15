@@ -41,6 +41,7 @@ const state = {
   sizeAr: store.get('sizeAr', 1.75),
   arabic: store.get('showArabic', true),
   mode: store.get('mode', 'boek'),        // boek | vers | uitleg
+  level: store.get('level', 'orig'),      // orig | 15 | 9
   order: store.get('order', 'quran'),     // quran | chrono
   filter: 'all',
   query: '',
@@ -50,6 +51,20 @@ const state = {
 };
 const SIZE = { nl: { min: 0.9, max: 1.54, step: 0.08, def: 1.06 }, ar: { min: 1.3, max: 2.65, step: 0.15, def: 1.75 } };
 const cache = {};
+
+// ── Leesniveaus ──
+// Origineel is de vertaling zelf. De andere niveaus zijn hertellingen en staan per soera in data/niveaus/NNN.json;
+// data/niveaus/index.json zegt voor welke soera's een niveau beschikbaar is.
+const LEVELS = [{ id: 'orig', label: 'Origineel' }, { id: '15', label: '15 jaar' }, { id: '9', label: '9 jaar' }];
+let levelIndex = {};
+const levelCache = {};
+const hasLevel = (q, lvl = state.level) => lvl !== 'orig' && (levelIndex[lvl] || []).includes(q);
+const levelLabel = (lvl = state.level) => LEVELS.find(l => l.id === lvl)?.label || '';
+async function loadLevels(q) {
+  if (!LEVELS.some(l => hasLevel(q, l.id))) return null;
+  if (!levelCache[q]) levelCache[q] = fetch(`data/niveaus/${pad(q)}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null);
+  return levelCache[q];
+}
 
 function applyDisplay() {
   const r = document.documentElement;
@@ -156,33 +171,40 @@ function viewHome() {
 }
 
 // ── Lezer ──
-function paragraphs(ayahs) {
+function paragraphs(ayahs, text = a => a.nl) {
   // Verzen aaneenrijgen tot alinea's: een nieuwe alinea na een zinseinde, zodra er genoeg tekst staat.
   const out = []; let cur = [], len = 0;
   for (const a of ayahs) {
-    cur.push(a); len += a.nl.length;
-    if (len > 420 && /[.!?…]['’”"]?$/.test(a.nl.trim())) { out.push(cur); cur = []; len = 0; }
+    const t = text(a);
+    cur.push(a); len += t.length;
+    if (len > 420 && /[.!?…]['’”"]?$/.test(t.trim())) { out.push(cur); cur = []; len = 0; }
   }
   if (cur.length) out.push(cur);
   return out;
 }
 const UITLEG = [['context', 'Context'], ['situatie', 'Situatie'], ['boodschap', 'Boodschap'], ['moderne_les', 'Les voor vandaag']];
 
-function surahBody(d, s) {
+function surahBody(d, s, lv) {
   const marked = new Set(state.marks.filter(m => m.q === s.q).map(m => m.n));
+  const retold = state.level !== 'orig' && lv && lv[state.level] ? lv[state.level] : null;
+  const note = state.level === 'orig' ? '' : retold
+    ? `<div class="lvl-note"><b>Hertelling · ${levelLabel()}</b>Eenvoudiger naverteld, geen vertaling. Tik op een vers voor de originele vertaling en het Arabisch.</div>`
+    : `<div class="lvl-note"><b>Nog geen hertelling voor ${levelLabel()}</b>Voor deze soera lees je de originele vertaling.</div>`;
   if (state.mode === 'uitleg') {
     const u = d.uitleg || {};
     return `<div class="uitleg">${UITLEG.filter(([k]) => u[k]).map(([k, t]) => `<div class="card"><h3>${t}</h3><p>${esc(u[k])}</p></div>`).join('')
       || '<div class="empty">Bij deze soera is nog geen uitleg beschikbaar.</div>'}</div>`;
   }
   if (state.mode === 'vers') {
-    return `<div class="verses">${d.ayahs.map(a => `<article class="verse" id="v${a.n}" data-n="${a.n}">
+    return `${note}<div class="verses">${d.ayahs.map(a => `<article class="verse" id="v${a.n}" data-n="${a.n}">
       <div class="vh"><span class="vn">${s.q}:${a.n}</span>
         <button class="icon-btn ${marked.has(a.n) ? 'on' : ''}" data-act="mark" data-n="${a.n}" aria-label="Bladwijzer">${marked.has(a.n) ? icon.markOn : icon.mark}</button></div>
-      <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}</article>`).join('')}</div>`;
+      <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}
+      ${retold ? `<div class="retell"><span>Hertelling · ${levelLabel()}</span>${esc(retold[a.n - 1])}</div>` : ''}</article>`).join('')}</div>`;
   }
-  return `<div class="book">${paragraphs(d.ayahs).map(p => `<p>${p.map(a =>
-    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${nlHtml(a.nl)}</span>`).join(' ')}</p>`).join('')}</div>`;
+  const text = a => (retold ? retold[a.n - 1] : a.nl);
+  return `${note}<div class="book">${paragraphs(d.ayahs, text).map(p => `<p>${p.map(a =>
+    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl)}</span>`).join(' ')}</p>`).join('')}</div>`;
 }
 
 async function viewSurah(q, verse) {
@@ -214,8 +236,10 @@ async function viewSurah(q, verse) {
   let d;
   try { d = await loadSurah(q); } catch { $('#body').innerHTML = '<div class="empty"><b>Kon de soera niet laden</b>Probeer het opnieuw.</div>'; return; }
   if (!location.hash.startsWith(`#/s/${q}`)) return;   // intussen weggenavigeerd
+  const lv = await loadLevels(q);
+  if (!location.hash.startsWith(`#/s/${q}`)) return;
   $('#desc').textContent = d.desc || '';
-  current = { q, s, d };
+  current = { q, s, d, lv };
   drawBody(verse);
 
   let ticking = false;
@@ -239,7 +263,7 @@ async function viewSurah(q, verse) {
 let current = null;
 function drawBody(verse) {
   if (!current) return;
-  $('#body').innerHTML = surahBody(current.d, current.s);
+  $('#body').innerHTML = surahBody(current.d, current.s, current.lv);
   app.querySelectorAll('.seg button').forEach(b => b.classList.toggle('on', b.dataset.val === state.mode));
   if (verse && verse > 1) {
     const el = $('#v' + verse);
@@ -322,7 +346,11 @@ function displayControls() {
     return `<div class="set"><span class="grow">${label}<small>${sub}</small></span><span class="stepper">
       <button data-act="size" data-k="${k}" data-d="-1" ${v <= c.min + 0.001 ? 'disabled' : ''} aria-label="Kleiner">−</button><span>${pct(v, k)}</span>
       <button data-act="size" data-k="${k}" data-d="1" ${v >= c.max - 0.001 ? 'disabled' : ''} aria-label="Groter">+</button></span></div>`; };
-  return `<div class="set"><span class="grow">Thema</span></div>
+  const avail = SURAHS.filter(x => LEVELS.some(l => hasLevel(x.q, l.id)));
+  const lvl = !avail.length ? '' : `<div class="set"><span class="grow">Leesniveau<small>Origineel is de vertaling. De andere niveaus zijn hertellingen in eenvoudiger Nederlands.</small></span></div>
+    <div class="themes levels">${LEVELS.map(l => `<button class="${state.level === l.id ? 'on' : ''}" data-act="level" data-val="${l.id}">${l.label}</button>`).join('')}</div>
+    ${avail.length < 114 ? `<p class="lvl-avail">Proef: hertellingen zijn er nu voor ${avail.map(x => `<a data-go="#/s/${x.q}">${esc(x.name)}</a>`).join(', ')}.</p>` : ''}`;
+  return `${lvl}<div class="set"><span class="grow">Thema</span></div>
     <div class="themes">${th('auto', 'Auto')}${th('light', 'Licht')}${th('sepia', 'Sepia')}${th('dark', 'Donker')}</div>
     ${step('nl', 'Nederlandse tekst', 'Lettergrootte')}${step('ar', 'Arabische tekst', 'Lettergrootte')}
     <button class="set" data-act="arabic"><span class="grow">Arabisch tonen<small>In de weergave vers voor vers</small></span><span class="switch ${state.arabic ? 'on' : ''}"></span></button>`;
@@ -347,6 +375,7 @@ function refreshDisplay() {
   applyDisplay();
   if ($('#display')) viewSettings();
   if (sheet.dataset.kind === 'display') sheet.querySelector('#sheet-display').innerHTML = displayControls();
+  if (current) drawBody(topVerse());
 }
 function subPage(title, html) {
   renderNav(null);
@@ -388,7 +417,8 @@ function verseSheet(n) {
   app.querySelectorAll('.sel').forEach(e => e.classList.remove('sel'));
   $('#v' + n)?.classList.add('sel');
   openSheet('verse', `<div class="ref">${esc(current.s.name)} ${q}:${n}</div>
-    <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}
+    <div class="a" lang="ar">${a.ar}</div>
+    ${hasLevel(q) && current.lv ? '<div class="lbl">Originele vertaling</div>' : ''}<div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}
     <div class="actions">
       <button class="btn ${on ? '' : 'primary'}" data-act="mark" data-n="${n}">${on ? icon.markOn : icon.mark}${on ? 'Bladwijzer weg' : 'Bladwijzer'}</button>
       <button class="btn" data-act="copy" data-n="${n}">${icon.copy}Kopieer</button></div>`);
@@ -426,6 +456,7 @@ document.addEventListener('click', e => {
       state[key] = Math.round(Math.max(c.min, Math.min(c.max, state[key] + c.step * +d.d)) * 100) / 100;
       store.set(key, state[key]); return refreshDisplay();
     }
+    if (a === 'level') { state.level = d.val; store.set('level', d.val); return refreshDisplay(); }
     if (a === 'arabic') { state.arabic = !state.arabic; store.set('showArabic', state.arabic); return refreshDisplay(); }
   }
   const link = e.target.closest('[data-go]');
@@ -439,4 +470,4 @@ scrim.addEventListener('click', closeSheet);
 addEventListener('hashchange', route);
 
 applyDisplay();
-route();
+fetch('data/niveaus/index.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})).then(ix => { levelIndex = ix || {}; route(); });

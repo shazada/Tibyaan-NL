@@ -22,6 +22,20 @@ VERZEN.forEach((verwacht, i) => {
   if (!d.name || !d.uitleg) fouten.push(`${pad}: naam of uitleg ontbreekt`);
 });
 
+// Hertellingen per leesniveau: elk niveau moet voor elke opgegeven soera precies evenveel verzen hebben.
+let index = {};
+try { index = JSON.parse(readFileSync('www/data/niveaus/index.json', 'utf8')); } catch {}
+for (const [niveau, soeras] of Object.entries(index)) {
+  for (const q of soeras) {
+    const pad = `www/data/niveaus/${String(q).padStart(3, '0')}.json`;
+    try {
+      const teksten = JSON.parse(readFileSync(pad, 'utf8'))[niveau];
+      if (!Array.isArray(teksten) || teksten.length !== VERZEN[q - 1]) fouten.push(`${pad}: niveau ${niveau} heeft ${teksten?.length ?? 0} verzen, verwacht ${VERZEN[q - 1]}`);
+      else teksten.forEach((t, i) => { if (!t || !t.trim()) fouten.push(`${pad}: niveau ${niveau}, vers ${i + 1} is leeg`); });
+    } catch (e) { fouten.push(`${pad}: ${e.message}`); }
+  }
+}
+
 if (fouten.length) {
   console.error(`${fouten.length} fout(en) in de Koran-data:`);
   fouten.slice(0, 50).forEach(f => console.error(' - ' + f));
