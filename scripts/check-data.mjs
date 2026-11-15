@@ -30,6 +30,11 @@ for (const [niveau, soeras] of Object.entries(index)) {
     const pad = `www/data/niveaus/${String(q).padStart(3, '0')}.json`;
     try {
       const teksten = JSON.parse(readFileSync(pad, 'utf8'))[niveau];
+      if (niveau === 'roman') {   // geen hertelling maar verbindende tekst: { intro, bruggen: { versnummer: tekst } }
+        if (!teksten?.intro?.trim() || typeof teksten.bruggen !== 'object') fouten.push(`${pad}: roman mist intro of bruggen`);
+        else for (const [n, t] of Object.entries(teksten.bruggen)) if (!(+n >= 2 && +n <= VERZEN[q - 1]) || !String(t).trim()) fouten.push(`${pad}: roman, overgang bij vers ${n} is ongeldig`);
+        continue;
+      }
       if (!Array.isArray(teksten) || teksten.length !== VERZEN[q - 1]) fouten.push(`${pad}: niveau ${niveau} heeft ${teksten?.length ?? 0} verzen, verwacht ${VERZEN[q - 1]}`);
       else teksten.forEach((t, i) => { if (!t || !t.trim()) fouten.push(`${pad}: niveau ${niveau}, vers ${i + 1} is leeg`); });
     } catch (e) { fouten.push(`${pad}: ${e.message}`); }

@@ -59,7 +59,9 @@ const cache = {};
 // ── Leesniveaus ──
 // Origineel is de vertaling zelf. De andere niveaus zijn hertellingen en staan per soera in data/niveaus/NNN.json;
 // data/niveaus/index.json zegt voor welke soera's een niveau beschikbaar is.
-const LEVELS = [{ id: 'orig', label: 'Origineel' }, { id: '15', label: '15 jaar' }, { id: '9', label: '9 jaar' }];
+// Roman is geen hertelling: de verzen blijven de originele vertaling, met verbindende tekst van Tibyaan ertussen
+// ({ intro, bruggen: { versnummer: tekst } }).
+const LEVELS = [{ id: 'orig', label: 'Origineel' }, { id: 'roman', label: 'Roman' }, { id: '15', label: '15 jaar' }, { id: '9', label: '9 jaar' }];
 let levelIndex = {};
 const levelCache = {};
 const hasLevel = (q, lvl = state.level) => lvl !== 'orig' && (levelIndex[lvl] || []).includes(q);
@@ -193,8 +195,14 @@ const UITLEG = [['context', 'Context'], ['situatie', 'Situatie'], ['boodschap', 
 
 function surahBody(d, s, lv) {
   const marked = new Set(state.marks.filter(m => m.q === s.q).map(m => m.n));
-  const retold = state.level !== 'orig' && lv && lv[state.level] ? lv[state.level] : null;
-  const note = state.level === 'orig' ? '' : retold
+  const retold = state.level !== 'orig' && lv && Array.isArray(lv[state.level]) ? lv[state.level] : null;
+  const roman = state.level === 'roman' && lv && lv.roman ? lv.roman : null;
+  const bridge = n => (roman && roman.bruggen[n] ? `<div class="bridge">${esc(roman.bruggen[n])}</div>` : '');
+  const intro = roman ? `<div class="bridge">${esc(roman.intro)}</div>` : '';
+  const note = state.level === 'orig' ? '' : roman
+    ? `<div class="lvl-note"><b>Roman</b>De originele vertaling, met verbindende tekst ertussen. De schuingedrukte stukken zijn toegevoegd door Tibyaan en horen niet bij de Koran.</div>`
+    : state.level === 'roman' ? `<div class="lvl-note"><b>Nog geen verbindende tekst</b>Voor deze soera lees je de originele vertaling.</div>`
+    : retold
     ? `<div class="lvl-note"><b>Hertelling · ${levelLabel()}</b>Eenvoudiger naverteld, geen vertaling. ${state.mode === 'vers' ? 'De hertelling staat onder elk vers.' : 'Tik op een vers voor de originele vertaling en het Arabisch.'}</div>`
     : `<div class="lvl-note"><b>Nog geen hertelling voor ${levelLabel()}</b>Voor deze soera lees je de originele vertaling.</div>`;
   if (state.mode === 'uitleg') {
@@ -203,15 +211,19 @@ function surahBody(d, s, lv) {
       || '<div class="empty">Bij deze soera is nog geen uitleg beschikbaar.</div>'}</div>`;
   }
   if (state.mode === 'vers') {
-    return `${note}<div class="verses">${d.ayahs.map(a => `<article class="verse" id="v${a.n}" data-n="${a.n}">
+    return `${note}<div class="verses">${intro}${d.ayahs.map(a => `${bridge(a.n)}<article class="verse" id="v${a.n}" data-n="${a.n}">
       <div class="vh"><span class="vn">${s.q}:${a.n}</span>
         <button class="icon-btn ${marked.has(a.n) ? 'on' : ''}" data-act="mark" data-n="${a.n}" aria-label="Bladwijzer">${marked.has(a.n) ? icon.markOn : icon.mark}</button></div>
       <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}${corrHtml(s.q, a.n)}
       ${retold ? `<div class="retell"><span>Hertelling · ${levelLabel()}</span>${esc(retold[a.n - 1])}</div>` : ''}</article>`).join('')}</div>`;
   }
   const text = a => (retold ? retold[a.n - 1] : a.nl);
-  return `${note}<div class="book">${paragraphs(d.ayahs, text).map(p => `<p>${p.map(a =>
-    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`).join(' ')}</p>`).join('')}</div>`;
+  // In de roman begint bij elke overgang een nieuw stuk; daarbinnen lopen de verzen door in alinea's.
+  const parts = [[]];
+  for (const a of d.ayahs) { if (roman && roman.bruggen[a.n] && parts[parts.length - 1].length) parts.push([]); parts[parts.length - 1].push(a); }
+  const para = list => paragraphs(list, text).map(p => `<p>${p.map(a =>
+    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`).join(' ')}</p>`).join('');
+  return `${note}<div class="book">${intro}${parts.map(list => bridge(list[0].n) + para(list)).join('')}</div>`;
 }
 
 async function viewSurah(q, verse) {
@@ -403,9 +415,10 @@ function displayControls() {
       <button data-act="size" data-k="${k}" data-d="-1" ${v <= c.min + 0.001 ? 'disabled' : ''} aria-label="Kleiner">−</button><span>${pct(v, k)}</span>
       <button data-act="size" data-k="${k}" data-d="1" ${v >= c.max - 0.001 ? 'disabled' : ''} aria-label="Groter">+</button></span></div>`; };
   const avail = SURAHS.filter(x => LEVELS.some(l => hasLevel(x.q, l.id)));
-  const lvl = !avail.length ? '' : `<div class="set"><span class="grow">Leesniveau<small>Origineel is de vertaling. De andere niveaus zijn hertellingen in eenvoudiger Nederlands.</small></span></div>
-    <div class="themes levels">${LEVELS.map(l => `<button class="${state.level === l.id ? 'on' : ''}" data-act="level" data-val="${l.id}">${l.label}</button>`).join('')}</div>
-    ${avail.length < 114 ? `<p class="lvl-avail">Hertellingen zijn er nu voor ${avail.length} van de 114 soera's${avail.length <= 6 ? ': ' + avail.map(x => `<a data-go="#/s/${x.q}">${esc(x.name)}</a>`).join(', ') : ', in openbaringsvolgorde. De rest volgt'}.</p>` : ''}`;
+  const lvl = !avail.length ? '' : `<div class="set"><span class="grow">Leesniveau<small>Origineel is de vertaling. Roman voegt verbindende tekst toe. 15 jaar en 9 jaar zijn hertellingen in eenvoudiger Nederlands.</small></span></div>
+    <div class="themes levels">${LEVELS.filter(l => l.id === 'orig' || (levelIndex[l.id] || []).length).map(l => `<button class="${state.level === l.id ? 'on' : ''}" data-act="level" data-val="${l.id}">${l.label}</button>`).join('')}</div>
+    ${LEVELS.filter(l => l.id !== 'orig').map(l => { const have = SURAHS.filter(x => hasLevel(x.q, l.id));
+      return have.length && have.length < 114 ? `<p class="lvl-avail">${l.label}: nu voor ${have.length <= 6 ? have.map(x => `<a data-go="#/s/${x.q}">${esc(x.name)}</a>`).join(', ') : have.length + " van de 114 soera's"}.</p>` : ''; }).join('')}`;
   return `${lvl}<div class="set"><span class="grow">Thema</span></div>
     <div class="themes">${th('auto', 'Auto')}${th('light', 'Licht')}${th('sepia', 'Sepia')}${th('dark', 'Donker')}</div>
     ${step('nl', 'Nederlandse tekst', 'Lettergrootte')}${step('ar', 'Arabische tekst', 'Lettergrootte')}
