@@ -349,7 +349,7 @@ function displayControls() {
   const avail = SURAHS.filter(x => LEVELS.some(l => hasLevel(x.q, l.id)));
   const lvl = !avail.length ? '' : `<div class="set"><span class="grow">Leesniveau<small>Origineel is de vertaling. De andere niveaus zijn hertellingen in eenvoudiger Nederlands.</small></span></div>
     <div class="themes levels">${LEVELS.map(l => `<button class="${state.level === l.id ? 'on' : ''}" data-act="level" data-val="${l.id}">${l.label}</button>`).join('')}</div>
-    ${avail.length < 114 ? `<p class="lvl-avail">Proef: hertellingen zijn er nu voor ${avail.map(x => `<a data-go="#/s/${x.q}">${esc(x.name)}</a>`).join(', ')}.</p>` : ''}`;
+    ${avail.length < 114 ? `<p class="lvl-avail">Hertellingen zijn er nu voor ${avail.length} van de 114 soera's${avail.length <= 6 ? ': ' + avail.map(x => `<a data-go="#/s/${x.q}">${esc(x.name)}</a>`).join(', ') : ', in openbaringsvolgorde. De rest volgt'}.</p>` : ''}`;
   return `${lvl}<div class="set"><span class="grow">Thema</span></div>
     <div class="themes">${th('auto', 'Auto')}${th('light', 'Licht')}${th('sepia', 'Sepia')}${th('dark', 'Donker')}</div>
     ${step('nl', 'Nederlandse tekst', 'Lettergrootte')}${step('ar', 'Arabische tekst', 'Lettergrootte')}
