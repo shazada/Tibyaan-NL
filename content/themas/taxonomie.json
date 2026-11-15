@@ -1,0 +1,334 @@
+{
+ "groepen": [
+  {
+   "naam": "Profeten en personen",
+   "themas": [
+    {
+     "id": "adam",
+     "naam": "Adam"
+    },
+    {
+     "id": "noeh",
+     "naam": "Noeh"
+    },
+    {
+     "id": "hoed",
+     "naam": "Hoed en het volk van ‘Ad"
+    },
+    {
+     "id": "salih",
+     "naam": "Salih en het volk van Thamoed"
+    },
+    {
+     "id": "ibraahiem",
+     "naam": "Ibraahiem"
+    },
+    {
+     "id": "loet",
+     "naam": "Loet"
+    },
+    {
+     "id": "ismael",
+     "naam": "Ismaël"
+    },
+    {
+     "id": "isaac-yacoeb",
+     "naam": "Isaac en Yacoeb"
+    },
+    {
+     "id": "yoesoef",
+     "naam": "Yoesoef"
+    },
+    {
+     "id": "shoeaib",
+     "naam": "Shoe’aib en het volk van Madyan"
+    },
+    {
+     "id": "moesa",
+     "naam": "Moesa"
+    },
+    {
+     "id": "haaroen",
+     "naam": "Haaroen"
+    },
+    {
+     "id": "farao",
+     "naam": "Farao"
+    },
+    {
+     "id": "dawoed",
+     "naam": "Dawoed"
+    },
+    {
+     "id": "soeleiman",
+     "naam": "Soeleiman"
+    },
+    {
+     "id": "ayyoeb",
+     "naam": "Ayyoeb"
+    },
+    {
+     "id": "yoenoes",
+     "naam": "Yoenoes"
+    },
+    {
+     "id": "zakariyya-yahya",
+     "naam": "Zakariyya en Yahya"
+    },
+    {
+     "id": "maryam",
+     "naam": "Maryam"
+    },
+    {
+     "id": "isa",
+     "naam": "Isa"
+    },
+    {
+     "id": "mohammed",
+     "naam": "De profeet Mohammed"
+    },
+    {
+     "id": "andere-profeten",
+     "naam": "Andere profeten"
+    },
+    {
+     "id": "iblies",
+     "naam": "Iblies en Shaytaan"
+    },
+    {
+     "id": "loekman",
+     "naam": "Loekman"
+    },
+    {
+     "id": "mensen-van-de-grot",
+     "naam": "De mensen van de grot"
+    },
+    {
+     "id": "dhoel-qarnain",
+     "naam": "Dhoel-Qarnain"
+    },
+    {
+     "id": "kinderen-van-israel",
+     "naam": "De Kinderen van Israël"
+    }
+   ]
+  },
+  {
+   "naam": "Geloof",
+   "themas": [
+    {
+     "id": "allah",
+     "naam": "Allah: namen en eigenschappen"
+    },
+    {
+     "id": "eenheid",
+     "naam": "Alleen Allah aanbidden"
+    },
+    {
+     "id": "schepping",
+     "naam": "De schepping"
+    },
+    {
+     "id": "engelen",
+     "naam": "Engelen"
+    },
+    {
+     "id": "djinn",
+     "naam": "Djinn"
+    },
+    {
+     "id": "koran",
+     "naam": "De Koran en de openbaring"
+    },
+    {
+     "id": "eerdere-boeken",
+     "naam": "Thora, Indjiel en eerdere boeken"
+    },
+    {
+     "id": "dag-des-oordeels",
+     "naam": "De Dag des Oordeels"
+    },
+    {
+     "id": "paradijs",
+     "naam": "Het Paradijs"
+    },
+    {
+     "id": "hel",
+     "naam": "De Hel"
+    },
+    {
+     "id": "dood-en-opstanding",
+     "naam": "Dood en opstanding"
+    }
+   ]
+  },
+  {
+   "naam": "Aanbidding",
+   "themas": [
+    {
+     "id": "gebed",
+     "naam": "Het gebed"
+    },
+    {
+     "id": "zakat",
+     "naam": "Zakat en liefdadigheid"
+    },
+    {
+     "id": "vasten",
+     "naam": "Vasten en Ramadan"
+    },
+    {
+     "id": "hadj",
+     "naam": "Hadj en het Heilige Huis"
+    },
+    {
+     "id": "smeekbede",
+     "naam": "Smeekbeden"
+    },
+    {
+     "id": "gedenken",
+     "naam": "Allah gedenken en prijzen"
+    },
+    {
+     "id": "berouw",
+     "naam": "Berouw en vergeving"
+    }
+   ]
+  },
+  {
+   "naam": "Regels",
+   "themas": [
+    {
+     "id": "verboden",
+     "naam": "Wat verboden is"
+    },
+    {
+     "id": "toegestaan",
+     "naam": "Wat toegestaan is"
+    },
+    {
+     "id": "voedsel",
+     "naam": "Eten en drinken"
+    },
+    {
+     "id": "huwelijk",
+     "naam": "Huwelijk"
+    },
+    {
+     "id": "scheiding",
+     "naam": "Scheiding"
+    },
+    {
+     "id": "erfrecht",
+     "naam": "Erfrecht"
+    },
+    {
+     "id": "handel",
+     "naam": "Handel, schulden en rente"
+    },
+    {
+     "id": "eden",
+     "naam": "Eden en beloften"
+    },
+    {
+     "id": "straffen",
+     "naam": "Straffen"
+    },
+    {
+     "id": "strijd",
+     "naam": "Strijd en vrede"
+    },
+    {
+     "id": "rechtvaardigheid",
+     "naam": "Rechtspraak en getuigen"
+    },
+    {
+     "id": "reinheid",
+     "naam": "Reinheid"
+    }
+   ]
+  },
+  {
+   "naam": "Mensen en plichten",
+   "themas": [
+    {
+     "id": "ouders",
+     "naam": "Ouders"
+    },
+    {
+     "id": "kinderen",
+     "naam": "Kinderen"
+    },
+    {
+     "id": "mannen",
+     "naam": "Mannen: plichten en rechten"
+    },
+    {
+     "id": "vrouwen",
+     "naam": "Vrouwen: plichten en rechten"
+    },
+    {
+     "id": "wezen",
+     "naam": "Wezen"
+    },
+    {
+     "id": "armen",
+     "naam": "Armen en behoeftigen"
+    },
+    {
+     "id": "familie",
+     "naam": "Familie en verwanten"
+    },
+    {
+     "id": "gelovigen",
+     "naam": "De gelovigen"
+    },
+    {
+     "id": "ongelovigen",
+     "naam": "De ongelovigen"
+    },
+    {
+     "id": "huichelaars",
+     "naam": "De huichelaars"
+    },
+    {
+     "id": "mensen-van-het-boek",
+     "naam": "Mensen van het Boek"
+    }
+   ]
+  },
+  {
+   "naam": "Karakter",
+   "themas": [
+    {
+     "id": "geduld",
+     "naam": "Geduld"
+    },
+    {
+     "id": "dankbaarheid",
+     "naam": "Dankbaarheid"
+    },
+    {
+     "id": "eerlijkheid",
+     "naam": "Eerlijkheid en rechtvaardig zijn"
+    },
+    {
+     "id": "hoogmoed",
+     "naam": "Hoogmoed en nederigheid"
+    },
+    {
+     "id": "vertrouwen",
+     "naam": "Vertrouwen op Allah"
+    },
+    {
+     "id": "kennis",
+     "naam": "Kennis en nadenken"
+    },
+    {
+     "id": "goed-doen",
+     "naam": "Goed doen en het goede opdragen"
+    }
+   ]
+  }
+ ]
+}
