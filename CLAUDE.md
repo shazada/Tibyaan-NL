@@ -89,12 +89,14 @@ Geldt niet voor de QuranEnc-tekst, die blijft zoals hij is.
 ## Stand van zaken
 Klaar: Capacitor-build in GitHub Actions; alle verzen compleet met de QuranEnc-vertaling als Origineel (incl.
 voetnoten); nieuw ontwerp met leesboek, vers voor vers, uitleg, bladwijzers, verder lezen, thema's; zoeken in
-alle verzen.
+alle verzen; hertellingen voor 9 en 15 jaar; terugknop van Android.
 
 Volgorde hierna:
 1. Categorieën per vers, met bladerpagina's en koppeling aan zoeken.
-2. Leesniveaus: proef voor 9 en 15 jaar staat in de app voor soera 96, 68 en 73 (eerste openbaringen). Na akkoord
-   van de eigenaar verder in openbaringsvolgorde; daarna Roman.
+2. Leesniveaus: 9 en 15 jaar zijn compleet voor alle 114 soera's (door de eigenaar goedgekeurd op de proef met
+   soera 96, 68 en 73). Open: beslissing van de eigenaar over strenge verzen op niveau 9 jaar (o.a. 4:34, 9:5,
+   24:2), een lijst van fouten in de QuranEnc-tekst om bij de bron te melden (o.a. 29:5 bevat de tekst van 30:33),
+   en het niveau Roman.
 3. Uitleg per soera laten nalezen of opnieuw opbouwen uit een betrouwbare bron.
 4. iOS-build (macOS-runner, vraagt een Apple Developer-account) en Play Store-release met een eigen sleutel in
    GitHub Secrets.
