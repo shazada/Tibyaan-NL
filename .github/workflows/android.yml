@@ -1,0 +1,65 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      VERSION_NAME: 0.9.${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - run: npm ci
+
+      - name: Android-project genereren
+        run: scripts/prepare-android.sh "${{ github.run_number }}" "$VERSION_NAME"
+
+      # Vaste debug-sleutel, zodat elke nieuwe APK over de vorige heen geinstalleerd kan worden.
+      - name: Vaste test-sleutel gebruiken
+        run: mkdir -p ~/.android && cp ci/debug.keystore ~/.android/debug.keystore
+
+      - name: APK bouwen
+        working-directory: android
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: APK hernoemen
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk "tibyaan-nl-$VERSION_NAME.apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tibyaan-nl-${{ env.VERSION_NAME }}
+          path: tibyaan-nl-*.apk
+
+      - name: Release aanmaken
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$VERSION_NAME" "tibyaan-nl-$VERSION_NAME.apk" \
+            --target "$GITHUB_SHA" \
+            --title "Tibyaan NL $VERSION_NAME (test)" \
+            --notes "Testversie van branch \`$GITHUB_REF_NAME\` (commit ${GITHUB_SHA::7}). Download de .apk hieronder en installeer hem op je Android-toestel." \
+            --prerelease

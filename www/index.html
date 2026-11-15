@@ -587,15 +587,7 @@ document.querySelectorAll('.filter-btn').forEach(btn=>{
   });
 });
 
-document.addEventListener('deviceready', () => {
-  applyFontSizes();
-  renderList();
-  renderFavBar();
-}, false);
-
-// Browser fallback (deviceready vuurt niet buiten Cordova)
-if (!window.cordova) { applyFontSizes(); renderList(); renderFavBar(); }
+applyFontSizes(); renderList(); renderFavBar();
 </script>
-<script src="cordova.js"></script>
 </body>
 </html>
