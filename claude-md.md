@@ -6,11 +6,18 @@ Volledig offline Nederlandse Koran-app gebouwd met Apache Cordova. Bevat alle 11
 ---
 
 ## Tech stack
-- **Apache Cordova** — HTML/CSS/JS wrapper naar Android APK
+- **Capacitor 7** — verpakt de web-app in `www/` als Android-app (later ook iOS)
 - **Vanilla JavaScript** — geen frameworks
 - **Offline-first** — geen internet of API vereist
-- **Target:** Android (Google Play Store)
-- **App ID:** `com.tibyaan.nl` (nog aan te passen)
+- **Target:** Android eerst, daarna iOS
+- **App ID:** `nl.malik.tibyaan`
+
+## Bouwen (geen lokale Gradle nodig)
+- Elke push naar `main` of een `claude/**`-branch start `.github/workflows/android.yml`.
+- Die genereert `android/` met `scripts/prepare-android.sh`, bouwt een debug-APK en publiceert die als pre-release `v0.9.<buildnummer>` onder GitHub Releases.
+- `android/` staat niet in git; native aanpassingen horen in `scripts/prepare-android.sh`.
+- `ci/debug.keystore` is een vaste test-sleutel (wachtwoord `android`), zodat updates over elkaar heen installeren. Niet gebruiken voor de Play Store.
+- Lokaal in de browser testen: `npm run serve`.
 
 ---
 
@@ -74,28 +81,6 @@ Elke soera heeft:
 // q = Koran nummer, c = chronologisch nummer
 // type = "mekka" | "medina"
 // period = bijv. "Vroeg Mekkaans", "Medinaans"
-```
-
----
-
-## Cordova commando's
-```bash
-# Installeer Cordova (eenmalig)
-npm install -g cordova
-
-# Project aanmaken (eenmalig)
-cordova create QuranApp com.tibyaan.nl "Tibyaan NL"
-cd QuranApp
-cordova platform add android
-
-# Bouwen
-cordova build android
-
-# Testen op aangesloten telefoon
-cordova run android
-
-# APK locatie na build
-platforms/android/app/build/outputs/apk/debug/app-debug.apk
 ```
 
 ---
