@@ -1,4 +1,5 @@
-// Metadata van alle 114 soera's. q = Korannummer, c = chronologisch nummer.
+// Metadata van alle 114 soera's. q = Korannummer, c = chronologisch nummer (gangbare Egyptische standaardvolgorde).
+// also = tweede indeling voor een soera waarover de geleerden verschillen; die staat dan onder beide filters.
 export const SURAHS = [
   {q:1,  c:5,  name:"Al-Fatiha",      ar:"الفاتحة",   meaning:"De Opening",              type:"mekka",  ayahs:7,   period:"Vroeg Mekkaans"},
   {q:2,  c:87, name:"Al-Baqara",      ar:"البقرة",    meaning:"De Koe",                  type:"medina", ayahs:286, period:"Vroeg Medinaans"},
@@ -54,7 +55,7 @@ export const SURAHS = [
   {q:52, c:76, name:"At-Tur",         ar:"الطور",     meaning:"De Berg",                 type:"mekka",  ayahs:49,  period:"Laat Mekkaans"},
   {q:53, c:23, name:"An-Najm",        ar:"النجم",     meaning:"De Ster",                 type:"mekka",  ayahs:62,  period:"Vroeg Mekkaans"},
   {q:54, c:37, name:"Al-Qamar",       ar:"القمر",     meaning:"De Maan",                 type:"mekka",  ayahs:55,  period:"Midden Mekkaans"},
-  {q:55, c:97, name:"Ar-Rahman",      ar:"الرحمن",    meaning:"De Barmhartige",          type:"medina", ayahs:78,  period:"Medinaans"},
+  {q:55, c:97, name:"Ar-Rahman",      ar:"الرحمن",    meaning:"De Barmhartige",          type:"medina", also:"mekka", ayahs:78,  period:"Medinaans"},
   {q:56, c:46, name:"Al-Waqi'a",      ar:"الواقعة",   meaning:"De Onvermijdelijke",      type:"mekka",  ayahs:96,  period:"Midden Mekkaans"},
   {q:57, c:94, name:"Al-Hadid",       ar:"الحديد",    meaning:"Het IJzer",               type:"medina", ayahs:29,  period:"Medinaans"},
   {q:58, c:105,name:"Al-Mujadila",    ar:"المجادلة",  meaning:"De Betwistende Vrouw",    type:"medina", ayahs:22,  period:"Medinaans"},

@@ -13,7 +13,7 @@ const fnHtml = a => (a.fn ? `<div class="fn">${esc(a.fn)}</div>` : '');
 // Correcties van Tibyaan op de bronvertaling. De vertaling zelf blijft ongewijzigd; de correctie staat er los onder.
 let corrections = {};
 const corrHtml = (q, n) => { const c = corrections[`${q}:${n}`]; return c ? `<div class="corr"><span>Opmerking van Tibyaan bij deze vertaling</span>${esc(c.probleem)}<em>Volgens het Arabisch: ${esc(c.correctie)}</em></div>` : ''; };
-const typeLabel = t => (t === 'mekka' ? 'Mekkaans' : 'Medinaans');
+const typeLabel = s => (s.also ? 'Mekkaans of Medinaans' : s.type === 'mekka' ? 'Mekkaans' : 'Medinaans');
 
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
@@ -117,7 +117,7 @@ function route() {
 // ── Start: lijst met soera's ──
 function listItems() {
   const q = state.query.trim().toLowerCase();
-  let items = SURAHS.filter(s => state.filter === 'all' || s.type === state.filter);
+  let items = SURAHS.filter(s => state.filter === 'all' || s.type === state.filter || s.also === state.filter);
   if (q) items = items.filter(s => s.name.toLowerCase().replace(/[^a-z0-9 ]/g, '').includes(q.replace(/[^a-z0-9 ]/g, '')) && q.replace(/[^a-z0-9 ]/g, '') !== ''
     || s.meaning.toLowerCase().includes(q) || s.ar.includes(state.query.trim()) || String(s.q) === q);
   if (state.order === 'chrono') items = [...items].sort((x, y) => x.c - y.c);
@@ -128,7 +128,7 @@ function surahRow(s, n) {
   return `<div class="item" data-go="#/s/${s.q}" role="button" tabindex="0">
     <span class="num">${n}</span>
     <span class="grow"><span class="name">${esc(s.name)}</span>
-      <span class="meta"><span class="cut"><i class="dot ${s.type}"></i>${esc(s.meaning)}</span><span class="keep">&nbsp;· ${s.ayahs} verzen</span></span></span>
+      <span class="meta"><span class="cut"><i class="dot ${s.type}"></i>${s.also ? `<i class="dot ${s.also}"></i>` : ''}${esc(s.meaning)}</span><span class="keep">&nbsp;· ${s.ayahs} verzen</span></span></span>
     <span class="ar" lang="ar">${s.ar}</span>
     <button class="icon-btn ${fav ? 'on' : ''}" data-act="fav" data-q="${s.q}" aria-label="Favoriet">${fav ? icon.heartOn : icon.heart}</button>
   </div>`;
@@ -230,7 +230,7 @@ async function viewSurah(q, verse) {
     <div class="seg">${seg('boek', 'Leesboek')}${seg('vers', 'Vers voor vers')}${seg('uitleg', 'Uitleg')}</div>
     <header class="s-head">
       <div class="ar" lang="ar">${s.ar}</div><h1>${esc(s.name)}</h1><div class="mean">${esc(s.meaning)}</div>
-      <div class="meta">Soera ${s.q} · ${typeLabel(s.type)} · ${s.ayahs} verzen</div>
+      <div class="meta">Soera ${s.q} · ${typeLabel(s)} · ${s.ayahs} verzen</div>
       <p class="desc" id="desc"></p><div class="orn"></div>
     </header>
     <div id="body"><div class="empty">Laden…</div></div>
