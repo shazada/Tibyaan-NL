@@ -467,6 +467,16 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Enter' && e.target.matches?.('.item[data-go]')) go(e.target.dataset.go);
 });
 scrim.addEventListener('click', closeSheet);
+
+// Terugknop van Android: eerst het paneel sluiten, dan een scherm terug, dan naar het startscherm,
+// en pas op het startscherm de app verlaten. In de browser bestaat Capacitor niet en gebeurt er niets.
+const nativeApp = window.Capacitor?.Plugins?.App;
+nativeApp?.addListener('backButton', ({ canGoBack }) => {
+  if (sheet.classList.contains('open')) return closeSheet();
+  if (canGoBack) return history.back();
+  if (location.hash.replace(/^#\/?/, '')) return go('#/');
+  nativeApp.exitApp();
+});
 addEventListener('hashchange', route);
 
 applyDisplay();
