@@ -1,38 +1,563 @@
 {
-  "q": 18,
-  "name": "Al-Kahf",
-  "desc": "De Grot — vier verhalen als bescherming tegen de Dajjal: de Grotslapers, de twee tuinen, Musa en Khidr, en Dhul-Qarnain.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَنزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَل لَّهُ عِوَجًا",
-      "nl": "Alle lof zij Allah Die het Boek aan Zijn dienaar heeft neergezonden en daarin geen kromheid heeft gemaakt."
-    },
-    {
-      "n": 10,
-      "ar": "إِذْ أَوَى الْفِتْيَةُ إِلَى الْكَهْفِ فَقَالُوا رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
-      "nl": "Toen de jongeren hun toevlucht namen tot de grot en zeiden: 'Onze Heer, schenk ons barmhartigheid van U en bereid voor ons in onze zaak de juiste weg.'"
-    },
-    {
-      "n": 46,
-      "ar": "الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ الدُّنْيَا ۖ وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا",
-      "nl": "Rijkdom en kinderen zijn de sieraad van het wereldse leven. Maar de blijvende goede daden zijn bij uw Heer beter in beloning en beter in hoop."
-    },
-    {
-      "n": 65,
-      "ar": "فَوَجَدَا عَبْدًا مِّنْ عِبَادِنَا آتَيْنَاهُ رَحْمَةً مِّنْ عِندِنَا وَعَلَّمْنَاهُ مِن لَّدُنَّا عِلْمًا",
-      "nl": "Zij vonden een dienaar uit Onze dienaren aan wie Wij barmhartigheid hadden geschonken van Onze zijde en aan wie Wij kennis hadden onderwezen van bij Ons."
-    },
-    {
-      "n": 110,
-      "ar": "قُلْ إِنَّمَا أَنَا بَشَرٌ مِّثْلُكُمْ يُوحَىٰ إِلَيَّ أَنَّمَا إِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ ۖ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا",
-      "nl": "Zeg: Ik ben slechts een mens zoals u, aan mij wordt geopenbaard dat uw god een Enige God is. Wie dan de ontmoeting met zijn Heer hoopt, laat hem dan goede daden verrichten en niemand in de aanbidding van zijn Heer als deelgenoot stellen."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Kahf wordt aanbevolen om elke vrijdag te lezen — de Profeet ﷺ zei dat wie de eerste tien verzen leest, beschermd is tegen de Dajjal (de valse messias). De vier verhalen beschermen respectievelijk tegen de fitan (beproevingen) van geloof, rijkdom, kennis en macht.",
-    "situatie": "De Joodse leiders van Medina suggereerden aan de Mekkanen drie testvragen voor de Profeet ﷺ: over de Grotslapers, over de man die de aarde doorkruiste (Dhul-Qarnain) en over de ziel. Al-Kahf beantwoordt twee van deze vragen volledig.",
-    "boodschap": "Vers 46 — rijkdom en kinderen zijn sieraad van het wereldse leven, maar de blijvende goede daden zijn beter — is een kompas voor prioriteiten. Investeringen in sadaqa, kennis en goede daden blijven bestaan na de dood; bezittingen en nageslacht niet.",
-    "moderne_les": "Lees Al-Kahf elke vrijdag — dit is een beproefde sunnah met diepe spirituele bescherming. Het verhaal van Musa en Khidr leert ook iets tijdloaars: soms lijkt iets slecht maar is het goed, en omgekeerd. Bescheidenheid in oordelen is een teken van wijsheid."
+ "q": 18,
+ "name": "Al-Kahf",
+ "desc": "De Grot — vier verhalen als bescherming tegen de Dajjal: de Grotslapers, de twee tuinen, Musa en Khidr, en Dhul-Qarnain.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِيٓ أَنزَلَ عَلَىٰ عَبۡدِهِ ٱلۡكِتَٰبَ وَلَمۡ يَجۡعَل لَّهُۥ عِوَجَاۜ",
+   "nl": "Alle lof zij Allah Die het Boek aan Zijn dienaar heeft neergezonden en daarin geen kromheid heeft gemaakt."
+  },
+  {
+   "n": 2,
+   "ar": "قَيِّمٗا لِّيُنذِرَ بَأۡسٗا شَدِيدٗا مِّن لَّدُنۡهُ وَيُبَشِّرَ ٱلۡمُؤۡمِنِينَ ٱلَّذِينَ يَعۡمَلُونَ ٱلصَّـٰلِحَٰتِ أَنَّ لَهُمۡ أَجۡرًا حَسَنٗا",
+   "nl": "Recht, om te waarschuwen voor een strenge bestraffing van Zijn zijde en om de gelovigen die goede daden verrichten de blijde tijding te brengen dat er voor hen een schone beloning is."
+  },
+  {
+   "n": 3,
+   "ar": "مَّـٰكِثِينَ فِيهِ أَبَدٗا",
+   "nl": "Waarin zij voor eeuwig zullen verblijven."
+  },
+  {
+   "n": 4,
+   "ar": "وَيُنذِرَ ٱلَّذِينَ قَالُواْ ٱتَّخَذَ ٱللَّهُ وَلَدٗا",
+   "nl": "En om degenen te waarschuwen die zeggen: 'Allah heeft Zich een kind genomen.'"
+  },
+  {
+   "n": 5,
+   "ar": "مَّا لَهُم بِهِۦ مِنۡ عِلۡمٖ وَلَا لِأٓبَآئِهِمۡۚ كَبُرَتۡ كَلِمَةٗ تَخۡرُجُ مِنۡ أَفۡوَٰهِهِمۡۚ إِن يَقُولُونَ إِلَّا كَذِبٗا",
+   "nl": "Zij hebben daar geen kennis van, en hun vaderen evenmin. Ernstig is het woord dat uit hun monden komt; zij spreken slechts leugens."
+  },
+  {
+   "n": 6,
+   "ar": "فَلَعَلَّكَ بَٰخِعٞ نَّفۡسَكَ عَلَىٰٓ ءَاثَٰرِهِمۡ إِن لَّمۡ يُؤۡمِنُواْ بِهَٰذَا ٱلۡحَدِيثِ أَسَفًا",
+   "nl": "Misschien zult u zich nog doodkwellen van verdriet over hen, als zij niet in deze boodschap geloven."
+  },
+  {
+   "n": 7,
+   "ar": "إِنَّا جَعَلۡنَا مَا عَلَى ٱلۡأَرۡضِ زِينَةٗ لَّهَا لِنَبۡلُوَهُمۡ أَيُّهُمۡ أَحۡسَنُ عَمَلٗا",
+   "nl": "Waarlijk, Wij hebben wat op de aarde is tot een versiering voor haar gemaakt, om hen te beproeven wie van hen het best is in daden."
+  },
+  {
+   "n": 8,
+   "ar": "وَإِنَّا لَجَٰعِلُونَ مَا عَلَيۡهَا صَعِيدٗا جُرُزًا",
+   "nl": "En waarlijk, Wij zullen wat op haar is zeker tot een dorre, kale vlakte maken."
+  },
+  {
+   "n": 9,
+   "ar": "أَمۡ حَسِبۡتَ أَنَّ أَصۡحَٰبَ ٱلۡكَهۡفِ وَٱلرَّقِيمِ كَانُواْ مِنۡ ءَايَٰتِنَا عَجَبًا",
+   "nl": "Of denkt u dat de mensen van de grot en het opschrift een wonder onder Onze tekenen waren?"
+  },
+  {
+   "n": 10,
+   "ar": "إِذۡ أَوَى ٱلۡفِتۡيَةُ إِلَى ٱلۡكَهۡفِ فَقَالُواْ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا",
+   "nl": "Toen de jongeren hun toevlucht namen tot de grot en zeiden: 'Onze Heer, schenk ons barmhartigheid van U en bereid voor ons in onze zaak de juiste weg.'"
+  },
+  {
+   "n": 11,
+   "ar": "فَضَرَبۡنَا عَلَىٰٓ ءَاذَانِهِمۡ فِي ٱلۡكَهۡفِ سِنِينَ عَدَدٗا",
+   "nl": "Toen sloten Wij in de grot hun oren af, een aantal jaren lang."
+  },
+  {
+   "n": 12,
+   "ar": "ثُمَّ بَعَثۡنَٰهُمۡ لِنَعۡلَمَ أَيُّ ٱلۡحِزۡبَيۡنِ أَحۡصَىٰ لِمَا لَبِثُوٓاْ أَمَدٗا",
+   "nl": "Daarna wekten Wij hen op, om te weten welke van de twee groepen het best had berekend hoe lang zij er hadden verbleven."
+  },
+  {
+   "n": 13,
+   "ar": "نَّحۡنُ نَقُصُّ عَلَيۡكَ نَبَأَهُم بِٱلۡحَقِّۚ إِنَّهُمۡ فِتۡيَةٌ ءَامَنُواْ بِرَبِّهِمۡ وَزِدۡنَٰهُمۡ هُدٗى",
+   "nl": "Wij verhalen u hun geschiedenis naar waarheid. Waarlijk, zij waren jongelingen die in hun Heer geloofden, en Wij vermeerderden hun leiding."
+  },
+  {
+   "n": 14,
+   "ar": "وَرَبَطۡنَا عَلَىٰ قُلُوبِهِمۡ إِذۡ قَامُواْ فَقَالُواْ رَبُّنَا رَبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ لَن نَّدۡعُوَاْ مِن دُونِهِۦٓ إِلَٰهٗاۖ لَّقَدۡ قُلۡنَآ إِذٗا شَطَطًا",
+   "nl": "En Wij versterkten hun harten toen zij opstonden en zeiden: 'Onze Heer is de Heer der hemelen en der aarde. Nooit zullen wij buiten Hem een god aanroepen; dan zouden wij zeker iets buitensporigs hebben gezegd.'"
+  },
+  {
+   "n": 15,
+   "ar": "هَـٰٓؤُلَآءِ قَوۡمُنَا ٱتَّخَذُواْ مِن دُونِهِۦٓ ءَالِهَةٗۖ لَّوۡلَا يَأۡتُونَ عَلَيۡهِم بِسُلۡطَٰنِۭ بَيِّنٖۖ فَمَنۡ أَظۡلَمُ مِمَّنِ ٱفۡتَرَىٰ عَلَى ٱللَّهِ كَذِبٗا",
+   "nl": "'Dezen, ons volk, hebben buiten Hem goden genomen. Waarom brengen zij daarvoor geen duidelijk bewijs? En wie is onrechtvaardiger dan degene die een leugen over Allah verzint?'"
+  },
+  {
+   "n": 16,
+   "ar": "وَإِذِ ٱعۡتَزَلۡتُمُوهُمۡ وَمَا يَعۡبُدُونَ إِلَّا ٱللَّهَ فَأۡوُۥٓاْ إِلَى ٱلۡكَهۡفِ يَنشُرۡ لَكُمۡ رَبُّكُم مِّن رَّحۡمَتِهِۦ وَيُهَيِّئۡ لَكُم مِّنۡ أَمۡرِكُم مِّرۡفَقٗا",
+   "nl": "'En wanneer jullie je van hen en van wat zij buiten Allah aanbidden hebben afgezonderd, zoek dan toevlucht in de grot; jullie Heer zal Zijn barmhartigheid over jullie uitspreiden en jullie in jullie zaak verlichting bereiden.'"
+  },
+  {
+   "n": 17,
+   "ar": "۞وَتَرَى ٱلشَّمۡسَ إِذَا طَلَعَت تَّزَٰوَرُ عَن كَهۡفِهِمۡ ذَاتَ ٱلۡيَمِينِ وَإِذَا غَرَبَت تَّقۡرِضُهُمۡ ذَاتَ ٱلشِّمَالِ وَهُمۡ فِي فَجۡوَةٖ مِّنۡهُۚ ذَٰلِكَ مِنۡ ءَايَٰتِ ٱللَّهِۗ مَن يَهۡدِ ٱللَّهُ فَهُوَ ٱلۡمُهۡتَدِۖ وَمَن يُضۡلِلۡ فَلَن تَجِدَ لَهُۥ وَلِيّٗا مُّرۡشِدٗا",
+   "nl": "En u zou de zon zien, wanneer zij opkwam, van hun grot afbuigen naar rechts, en wanneer zij onderging, hen links voorbijgaan, terwijl zij zich in een open ruimte ervan bevonden. Dat behoort tot de tekenen van Allah. Wie Allah leidt, hij is de rechtgeleide; en wie Hij doet dwalen, voor hem zult u geen beschermer vinden die hem de juiste weg wijst."
+  },
+  {
+   "n": 18,
+   "ar": "وَتَحۡسَبُهُمۡ أَيۡقَاظٗا وَهُمۡ رُقُودٞۚ وَنُقَلِّبُهُمۡ ذَاتَ ٱلۡيَمِينِ وَذَاتَ ٱلشِّمَالِۖ وَكَلۡبُهُم بَٰسِطٞ ذِرَاعَيۡهِ بِٱلۡوَصِيدِۚ لَوِ ٱطَّلَعۡتَ عَلَيۡهِمۡ لَوَلَّيۡتَ مِنۡهُمۡ فِرَارٗا وَلَمُلِئۡتَ مِنۡهُمۡ رُعۡبٗا",
+   "nl": "En u zou denken dat zij wakker waren, terwijl zij sliepen. En Wij keerden hen om naar rechts en naar links, terwijl hun hond zijn voorpoten uitstrekte op de drempel. Als u hen had gezien, zou u zich zeker van hen hebben afgewend en zijn gevlucht, en zou u zeker met schrik voor hen zijn vervuld."
+  },
+  {
+   "n": 19,
+   "ar": "وَكَذَٰلِكَ بَعَثۡنَٰهُمۡ لِيَتَسَآءَلُواْ بَيۡنَهُمۡۚ قَالَ قَآئِلٞ مِّنۡهُمۡ كَمۡ لَبِثۡتُمۡۖ قَالُواْ لَبِثۡنَا يَوۡمًا أَوۡ بَعۡضَ يَوۡمٖۚ قَالُواْ رَبُّكُمۡ أَعۡلَمُ بِمَا لَبِثۡتُمۡ فَٱبۡعَثُوٓاْ أَحَدَكُم بِوَرِقِكُمۡ هَٰذِهِۦٓ إِلَى ٱلۡمَدِينَةِ فَلۡيَنظُرۡ أَيُّهَآ أَزۡكَىٰ طَعَامٗا فَلۡيَأۡتِكُم بِرِزۡقٖ مِّنۡهُ وَلۡيَتَلَطَّفۡ وَلَا يُشۡعِرَنَّ بِكُمۡ أَحَدًا",
+   "nl": "En zo wekten Wij hen op, opdat zij elkaar zouden ondervragen. Een van hen zei: 'Hoe lang hebben jullie verbleven?' Zij zeiden: 'Wij hebben een dag of een deel van een dag verbleven.' Zij zeiden: 'Jullie Heer weet het best hoe lang jullie hebben verbleven. Zend dan een van jullie met dit zilvergeld van jullie naar de stad; laat hem zien welk voedsel het reinst is en jullie daarvan een voorraad brengen. En laat hem behoedzaam zijn en niemand iets over jullie laten merken.'"
+  },
+  {
+   "n": 20,
+   "ar": "إِنَّهُمۡ إِن يَظۡهَرُواْ عَلَيۡكُمۡ يَرۡجُمُوكُمۡ أَوۡ يُعِيدُوكُمۡ فِي مِلَّتِهِمۡ وَلَن تُفۡلِحُوٓاْ إِذًا أَبَدٗا",
+   "nl": "'Waarlijk, als zij jullie in hun macht krijgen, zullen zij jullie stenigen of jullie tot hun geloof doen terugkeren, en dan zullen jullie nooit meer welslagen.'"
+  },
+  {
+   "n": 21,
+   "ar": "وَكَذَٰلِكَ أَعۡثَرۡنَا عَلَيۡهِمۡ لِيَعۡلَمُوٓاْ أَنَّ وَعۡدَ ٱللَّهِ حَقّٞ وَأَنَّ ٱلسَّاعَةَ لَا رَيۡبَ فِيهَآ إِذۡ يَتَنَٰزَعُونَ بَيۡنَهُمۡ أَمۡرَهُمۡۖ فَقَالُواْ ٱبۡنُواْ عَلَيۡهِم بُنۡيَٰنٗاۖ رَّبُّهُمۡ أَعۡلَمُ بِهِمۡۚ قَالَ ٱلَّذِينَ غَلَبُواْ عَلَىٰٓ أَمۡرِهِمۡ لَنَتَّخِذَنَّ عَلَيۡهِم مَّسۡجِدٗا",
+   "nl": "En zo deden Wij hen ontdekken, opdat zij zouden weten dat de belofte van Allah waar is en dat er aan het Uur geen twijfel is. Toen zij onderling over hun zaak twistten, zeiden zij: 'Bouw een bouwwerk over hen; hun Heer weet het best over hen.' Degenen die in hun zaak de overhand hadden, zeiden: 'Wij zullen zeker een gebedshuis over hen oprichten.'"
+  },
+  {
+   "n": 22,
+   "ar": "سَيَقُولُونَ ثَلَٰثَةٞ رَّابِعُهُمۡ كَلۡبُهُمۡ وَيَقُولُونَ خَمۡسَةٞ سَادِسُهُمۡ كَلۡبُهُمۡ رَجۡمَۢا بِٱلۡغَيۡبِۖ وَيَقُولُونَ سَبۡعَةٞ وَثَامِنُهُمۡ كَلۡبُهُمۡۚ قُل رَّبِّيٓ أَعۡلَمُ بِعِدَّتِهِم مَّا يَعۡلَمُهُمۡ إِلَّا قَلِيلٞۗ فَلَا تُمَارِ فِيهِمۡ إِلَّا مِرَآءٗ ظَٰهِرٗا وَلَا تَسۡتَفۡتِ فِيهِم مِّنۡهُمۡ أَحَدٗا",
+   "nl": "Zij zullen zeggen: 'Drie, en hun hond was de vierde.' En zij zullen zeggen: 'Vijf, en hun hond was de zesde', gissend naar het verborgene. En zij zullen zeggen: 'Zeven, en hun hond was de achtste.' Zeg: 'Mijn Heer weet het best hoeveel zij waren; slechts weinigen kennen hen.' Twist dus niet over hen, behalve met een duidelijk betoog, en vraag niemand van hen naar hen."
+  },
+  {
+   "n": 23,
+   "ar": "وَلَا تَقُولَنَّ لِشَاْيۡءٍ إِنِّي فَاعِلٞ ذَٰلِكَ غَدًا",
+   "nl": "En zeg nooit over iets: 'Voorwaar, ik zal dat morgen doen.'"
+  },
+  {
+   "n": 24,
+   "ar": "إِلَّآ أَن يَشَآءَ ٱللَّهُۚ وَٱذۡكُر رَّبَّكَ إِذَا نَسِيتَ وَقُلۡ عَسَىٰٓ أَن يَهۡدِيَنِ رَبِّي لِأَقۡرَبَ مِنۡ هَٰذَا رَشَدٗا",
+   "nl": "Tenzij Allah het wil. En gedenk uw Heer wanneer u het vergeet, en zeg: 'Moge mijn Heer mij leiden naar wat dichter dan dit bij het juiste is.'"
+  },
+  {
+   "n": 25,
+   "ar": "وَلَبِثُواْ فِي كَهۡفِهِمۡ ثَلَٰثَ مِاْئَةٖ سِنِينَ وَٱزۡدَادُواْ تِسۡعٗا",
+   "nl": "En zij verbleven in hun grot driehonderd jaar, en voegden er negen aan toe."
+  },
+  {
+   "n": 26,
+   "ar": "قُلِ ٱللَّهُ أَعۡلَمُ بِمَا لَبِثُواْۖ لَهُۥ غَيۡبُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ أَبۡصِرۡ بِهِۦ وَأَسۡمِعۡۚ مَا لَهُم مِّن دُونِهِۦ مِن وَلِيّٖ وَلَا يُشۡرِكُ فِي حُكۡمِهِۦٓ أَحَدٗا",
+   "nl": "Zeg: 'Allah weet het best hoe lang zij verbleven. Aan Hem behoort het verborgene van de hemelen en de aarde. Hoe goed ziet Hij en hoe goed hoort Hij! Zij hebben buiten Hem geen beschermer, en Hij laat niemand delen in Zijn oordeel.'"
+  },
+  {
+   "n": 27,
+   "ar": "وَٱتۡلُ مَآ أُوحِيَ إِلَيۡكَ مِن كِتَابِ رَبِّكَۖ لَا مُبَدِّلَ لِكَلِمَٰتِهِۦ وَلَن تَجِدَ مِن دُونِهِۦ مُلۡتَحَدٗا",
+   "nl": "En draag voor wat aan u is geopenbaard van het Boek van uw Heer. Niemand kan Zijn woorden veranderen, en u zult buiten Hem nooit een toevluchtsoord vinden."
+  },
+  {
+   "n": 28,
+   "ar": "وَٱصۡبِرۡ نَفۡسَكَ مَعَ ٱلَّذِينَ يَدۡعُونَ رَبَّهُم بِٱلۡغَدَوٰةِ وَٱلۡعَشِيِّ يُرِيدُونَ وَجۡهَهُۥۖ وَلَا تَعۡدُ عَيۡنَاكَ عَنۡهُمۡ تُرِيدُ زِينَةَ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ وَلَا تُطِعۡ مَنۡ أَغۡفَلۡنَا قَلۡبَهُۥ عَن ذِكۡرِنَا وَٱتَّبَعَ هَوَىٰهُ وَكَانَ أَمۡرُهُۥ فُرُطٗا",
+   "nl": "En blijf geduldig bij degenen die hun Heer in de ochtend en de avond aanroepen, verlangend naar Zijn aangezicht. En laat uw ogen niet van hen afdwalen, verlangend naar de pracht van het wereldse leven. En gehoorzaam niet degene wiens hart Wij achteloos hebben gemaakt voor Onze gedachtenis, die zijn begeerte volgt en wiens zaak alle maat te buiten gaat."
+  },
+  {
+   "n": 29,
+   "ar": "وَقُلِ ٱلۡحَقُّ مِن رَّبِّكُمۡۖ فَمَن شَآءَ فَلۡيُؤۡمِن وَمَن شَآءَ فَلۡيَكۡفُرۡۚ إِنَّآ أَعۡتَدۡنَا لِلظَّـٰلِمِينَ نَارًا أَحَاطَ بِهِمۡ سُرَادِقُهَاۚ وَإِن يَسۡتَغِيثُواْ يُغَاثُواْ بِمَآءٖ كَٱلۡمُهۡلِ يَشۡوِي ٱلۡوُجُوهَۚ بِئۡسَ ٱلشَّرَابُ وَسَآءَتۡ مُرۡتَفَقًا",
+   "nl": "En zeg: 'De waarheid komt van uw Heer. Wie dan wil, laat hem geloven, en wie wil, laat hem ongelovig zijn.' Waarlijk, Wij hebben voor de onrechtplegers een vuur bereid waarvan de wanden hen omsluiten. En als zij om hulp roepen, zullen zij geholpen worden met water als gesmolten metaal, dat de gezichten schroeit. Wat een ellendige drank, en wat een slechte rustplaats!"
+  },
+  {
+   "n": 30,
+   "ar": "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ إِنَّا لَا نُضِيعُ أَجۡرَ مَنۡ أَحۡسَنَ عَمَلًا",
+   "nl": "Waarlijk, degenen die geloven en goede daden verrichten — voorzeker, Wij laten de beloning niet verloren gaan van wie goed handelt."
+  },
+  {
+   "n": 31,
+   "ar": "أُوْلَـٰٓئِكَ لَهُمۡ جَنَّـٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهِمُ ٱلۡأَنۡهَٰرُ يُحَلَّوۡنَ فِيهَا مِنۡ أَسَاوِرَ مِن ذَهَبٖ وَيَلۡبَسُونَ ثِيَابًا خُضۡرٗا مِّن سُندُسٖ وَإِسۡتَبۡرَقٖ مُّتَّكِـِٔينَ فِيهَا عَلَى ٱلۡأَرَآئِكِۚ نِعۡمَ ٱلثَّوَابُ وَحَسُنَتۡ مُرۡتَفَقٗا",
+   "nl": "Zij zijn het voor wie er Tuinen van Eden zijn, waar de rivieren onder hen door stromen. Zij zullen daarin getooid worden met armbanden van goud en zij zullen groene gewaden dragen van fijne zijde en brokaat, daarin leunend op rustbanken. Wat een voortreffelijke beloning, en wat een schone rustplaats!"
+  },
+  {
+   "n": 32,
+   "ar": "۞وَٱضۡرِبۡ لَهُم مَّثَلٗا رَّجُلَيۡنِ جَعَلۡنَا لِأَحَدِهِمَا جَنَّتَيۡنِ مِنۡ أَعۡنَٰبٖ وَحَفَفۡنَٰهُمَا بِنَخۡلٖ وَجَعَلۡنَا بَيۡنَهُمَا زَرۡعٗا",
+   "nl": "En stel hun de gelijkenis voor van twee mannen: aan een van hen gaven Wij twee tuinen met druivenranken, en Wij omringden beide met dadelpalmen en plaatsten daartussen akkers."
+  },
+  {
+   "n": 33,
+   "ar": "كِلۡتَا ٱلۡجَنَّتَيۡنِ ءَاتَتۡ أُكُلَهَا وَلَمۡ تَظۡلِم مِّنۡهُ شَيۡـٔٗاۚ وَفَجَّرۡنَا خِلَٰلَهُمَا نَهَرٗا",
+   "nl": "Beide tuinen brachten hun vruchten voort en schoten daarin in niets tekort. En Wij deden tussen beide een rivier ontspringen."
+  },
+  {
+   "n": 34,
+   "ar": "وَكَانَ لَهُۥ ثَمَرٞ فَقَالَ لِصَٰحِبِهِۦ وَهُوَ يُحَاوِرُهُۥٓ أَنَا۠ أَكۡثَرُ مِنكَ مَالٗا وَأَعَزُّ نَفَرٗا",
+   "nl": "En hij had vruchten. Toen zei hij tot zijn metgezel, terwijl hij met hem in gesprek was: 'Ik heb meer bezit dan jij en ben machtiger in manschappen.'"
+  },
+  {
+   "n": 35,
+   "ar": "وَدَخَلَ جَنَّتَهُۥ وَهُوَ ظَالِمٞ لِّنَفۡسِهِۦ قَالَ مَآ أَظُنُّ أَن تَبِيدَ هَٰذِهِۦٓ أَبَدٗا",
+   "nl": "En hij ging zijn tuin binnen, terwijl hij zichzelf onrecht aandeed. Hij zei: 'Ik denk niet dat dit ooit zal vergaan.'"
+  },
+  {
+   "n": 36,
+   "ar": "وَمَآ أَظُنُّ ٱلسَّاعَةَ قَآئِمَةٗ وَلَئِن رُّدِدتُّ إِلَىٰ رَبِّي لَأَجِدَنَّ خَيۡرٗا مِّنۡهَا مُنقَلَبٗا",
+   "nl": "'En ik denk niet dat het Uur zal aanbreken. En als ik al tot mijn Heer word teruggebracht, zal ik zeker iets beters dan dit als bestemming vinden.'"
+  },
+  {
+   "n": 37,
+   "ar": "قَالَ لَهُۥ صَاحِبُهُۥ وَهُوَ يُحَاوِرُهُۥٓ أَكَفَرۡتَ بِٱلَّذِي خَلَقَكَ مِن تُرَابٖ ثُمَّ مِن نُّطۡفَةٖ ثُمَّ سَوَّىٰكَ رَجُلٗا",
+   "nl": "Zijn metgezel zei tot hem, terwijl hij met hem in gesprek was: 'Geloof jij niet in Degene Die jou uit stof heeft geschapen, daarna uit een druppel, en jou daarna tot een man heeft gevormd?'"
+  },
+  {
+   "n": 38,
+   "ar": "لَّـٰكِنَّا۠ هُوَ ٱللَّهُ رَبِّي وَلَآ أُشۡرِكُ بِرَبِّيٓ أَحَدٗا",
+   "nl": "'Maar wat mij betreft: Hij is Allah, mijn Heer, en ik ken aan mijn Heer niemand als deelgenoot toe.'"
+  },
+  {
+   "n": 39,
+   "ar": "وَلَوۡلَآ إِذۡ دَخَلۡتَ جَنَّتَكَ قُلۡتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِۚ إِن تَرَنِ أَنَا۠ أَقَلَّ مِنكَ مَالٗا وَوَلَدٗا",
+   "nl": "'Had jij maar, toen jij je tuin binnenging, gezegd: Wat Allah wil! Er is geen kracht dan bij Allah. Ook al zie jij dat ik minder bezit en kinderen heb dan jij.'"
+  },
+  {
+   "n": 40,
+   "ar": "فَعَسَىٰ رَبِّيٓ أَن يُؤۡتِيَنِ خَيۡرٗا مِّن جَنَّتِكَ وَيُرۡسِلَ عَلَيۡهَا حُسۡبَانٗا مِّنَ ٱلسَّمَآءِ فَتُصۡبِحَ صَعِيدٗا زَلَقًا",
+   "nl": "'Wellicht zal mijn Heer mij iets beters geven dan jouw tuin, en er een ramp uit de hemel over zenden, zodat hij een kale, gladde vlakte wordt.'"
+  },
+  {
+   "n": 41,
+   "ar": "أَوۡ يُصۡبِحَ مَآؤُهَا غَوۡرٗا فَلَن تَسۡتَطِيعَ لَهُۥ طَلَبٗا",
+   "nl": "'Of het water ervan zal diep wegzinken, zodat jij het nooit meer zult kunnen bereiken.'"
+  },
+  {
+   "n": 42,
+   "ar": "وَأُحِيطَ بِثَمَرِهِۦ فَأَصۡبَحَ يُقَلِّبُ كَفَّيۡهِ عَلَىٰ مَآ أَنفَقَ فِيهَا وَهِيَ خَاوِيَةٌ عَلَىٰ عُرُوشِهَا وَيَقُولُ يَٰلَيۡتَنِي لَمۡ أُشۡرِكۡ بِرَبِّيٓ أَحَدٗا",
+   "nl": "En zijn vruchten werden geheel vernietigd, en hij begon zijn handen te wringen over wat hij eraan had besteed, terwijl de tuin op zijn latwerk was ingestort, en hij zei: 'Ach, had ik maar niemand als deelgenoot aan mijn Heer toegekend!'"
+  },
+  {
+   "n": 43,
+   "ar": "وَلَمۡ تَكُن لَّهُۥ فِئَةٞ يَنصُرُونَهُۥ مِن دُونِ ٱللَّهِ وَمَا كَانَ مُنتَصِرًا",
+   "nl": "En hij had geen groep die hem buiten Allah kon helpen, en hij kon zichzelf niet helpen."
+  },
+  {
+   "n": 44,
+   "ar": "هُنَالِكَ ٱلۡوَلَٰيَةُ لِلَّهِ ٱلۡحَقِّۚ هُوَ خَيۡرٞ ثَوَابٗا وَخَيۡرٌ عُقۡبٗا",
+   "nl": "Daar behoort de bescherming aan Allah, de Ware. Hij is de beste in beloning en de beste in afloop."
+  },
+  {
+   "n": 45,
+   "ar": "وَٱضۡرِبۡ لَهُم مَّثَلَ ٱلۡحَيَوٰةِ ٱلدُّنۡيَا كَمَآءٍ أَنزَلۡنَٰهُ مِنَ ٱلسَّمَآءِ فَٱخۡتَلَطَ بِهِۦ نَبَاتُ ٱلۡأَرۡضِ فَأَصۡبَحَ هَشِيمٗا تَذۡرُوهُ ٱلرِّيَٰحُۗ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ مُّقۡتَدِرًا",
+   "nl": "En stel hun de gelijkenis van het wereldse leven voor: het is als water dat Wij uit de hemel doen neerdalen, waarmee de planten van de aarde zich vermengen, en dat dan verdord stro wordt dat de winden verstrooien. En Allah is tot alle dingen bij machte."
+  },
+  {
+   "n": 46,
+   "ar": "ٱلۡمَالُ وَٱلۡبَنُونَ زِينَةُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ وَٱلۡبَٰقِيَٰتُ ٱلصَّـٰلِحَٰتُ خَيۡرٌ عِندَ رَبِّكَ ثَوَابٗا وَخَيۡرٌ أَمَلٗا",
+   "nl": "Rijkdom en kinderen zijn de sieraad van het wereldse leven. Maar de blijvende goede daden zijn bij uw Heer beter in beloning en beter in hoop."
+  },
+  {
+   "n": 47,
+   "ar": "وَيَوۡمَ نُسَيِّرُ ٱلۡجِبَالَ وَتَرَى ٱلۡأَرۡضَ بَارِزَةٗ وَحَشَرۡنَٰهُمۡ فَلَمۡ نُغَادِرۡ مِنۡهُمۡ أَحَدٗا",
+   "nl": "En op de Dag waarop Wij de bergen in beweging zetten en u de aarde kaal zult zien liggen, en Wij hen verzamelen en niemand van hen achterlaten."
+  },
+  {
+   "n": 48,
+   "ar": "وَعُرِضُواْ عَلَىٰ رَبِّكَ صَفّٗا لَّقَدۡ جِئۡتُمُونَا كَمَا خَلَقۡنَٰكُمۡ أَوَّلَ مَرَّةِۭۚ بَلۡ زَعَمۡتُمۡ أَلَّن نَّجۡعَلَ لَكُم مَّوۡعِدٗا",
+   "nl": "En zij zullen in rijen aan uw Heer worden voorgeleid: 'Voorzeker, u bent tot Ons gekomen zoals Wij u de eerste keer hebben geschapen. Maar u beweerde dat Wij voor u nooit een afgesproken tijd zouden vaststellen.'"
+  },
+  {
+   "n": 49,
+   "ar": "وَوُضِعَ ٱلۡكِتَٰبُ فَتَرَى ٱلۡمُجۡرِمِينَ مُشۡفِقِينَ مِمَّا فِيهِ وَيَقُولُونَ يَٰوَيۡلَتَنَا مَالِ هَٰذَا ٱلۡكِتَٰبِ لَا يُغَادِرُ صَغِيرَةٗ وَلَا كَبِيرَةً إِلَّآ أَحۡصَىٰهَاۚ وَوَجَدُواْ مَا عَمِلُواْ حَاضِرٗاۗ وَلَا يَظۡلِمُ رَبُّكَ أَحَدٗا",
+   "nl": "En het boek zal worden neergelegd, en u zult de misdadigers bevreesd zien voor wat erin staat, en zij zullen zeggen: 'Wee ons! Wat is dit voor een boek, dat niets kleins en niets groots weglaat zonder het te hebben opgetekend?' En zij zullen wat zij hebben gedaan aanwezig vinden. En uw Heer doet niemand onrecht."
+  },
+  {
+   "n": 50,
+   "ar": "وَإِذۡ قُلۡنَا لِلۡمَلَـٰٓئِكَةِ ٱسۡجُدُواْ لِأٓدَمَ فَسَجَدُوٓاْ إِلَّآ إِبۡلِيسَ كَانَ مِنَ ٱلۡجِنِّ فَفَسَقَ عَنۡ أَمۡرِ رَبِّهِۦٓۗ أَفَتَتَّخِذُونَهُۥ وَذُرِّيَّتَهُۥٓ أَوۡلِيَآءَ مِن دُونِي وَهُمۡ لَكُمۡ عَدُوُّۢۚ بِئۡسَ لِلظَّـٰلِمِينَ بَدَلٗا",
+   "nl": "En toen Wij tot de engelen zeiden: 'Werp u neer voor Adam', en zij wierpen zich neer, behalve Iblis. Hij behoorde tot de djinn en was ongehoorzaam aan het bevel van zijn Heer. Neemt u dan hem en zijn nakomelingen tot beschermers in plaats van Mij, terwijl zij voor u een vijand zijn? Wat een ellendige ruil voor de onrechtplegers!"
+  },
+  {
+   "n": 51,
+   "ar": "۞مَّآ أَشۡهَدتُّهُمۡ خَلۡقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلَا خَلۡقَ أَنفُسِهِمۡ وَمَا كُنتُ مُتَّخِذَ ٱلۡمُضِلِّينَ عَضُدٗا",
+   "nl": "Ik heb hen geen getuige doen zijn van de schepping van de hemelen en de aarde, noch van hun eigen schepping, en Ik neem de misleiders niet tot helpers."
+  },
+  {
+   "n": 52,
+   "ar": "وَيَوۡمَ يَقُولُ نَادُواْ شُرَكَآءِيَ ٱلَّذِينَ زَعَمۡتُمۡ فَدَعَوۡهُمۡ فَلَمۡ يَسۡتَجِيبُواْ لَهُمۡ وَجَعَلۡنَا بَيۡنَهُم مَّوۡبِقٗا",
+   "nl": "En op de Dag waarop Hij zal zeggen: 'Roep Mijn deelgenoten aan, van wie u beweerde dat zij het waren.' Dan zullen zij hen aanroepen, maar zij zullen hun geen gehoor geven, en Wij zullen tussen hen een plaats van verderf plaatsen."
+  },
+  {
+   "n": 53,
+   "ar": "وَرَءَا ٱلۡمُجۡرِمُونَ ٱلنَّارَ فَظَنُّوٓاْ أَنَّهُم مُّوَاقِعُوهَا وَلَمۡ يَجِدُواْ عَنۡهَا مَصۡرِفٗا",
+   "nl": "En de misdadigers zullen het Vuur zien en beseffen dat zij erin zullen vallen, en zij zullen er geen uitweg uit vinden."
+  },
+  {
+   "n": 54,
+   "ar": "وَلَقَدۡ صَرَّفۡنَا فِي هَٰذَا ٱلۡقُرۡءَانِ لِلنَّاسِ مِن كُلِّ مَثَلٖۚ وَكَانَ ٱلۡإِنسَٰنُ أَكۡثَرَ شَيۡءٖ جَدَلٗا",
+   "nl": "En voorzeker, Wij hebben in deze Koran voor de mensen allerlei gelijkenissen op velerlei wijze uiteengezet; maar de mens is meer dan wat ook geneigd tot twisten."
+  },
+  {
+   "n": 55,
+   "ar": "وَمَا مَنَعَ ٱلنَّاسَ أَن يُؤۡمِنُوٓاْ إِذۡ جَآءَهُمُ ٱلۡهُدَىٰ وَيَسۡتَغۡفِرُواْ رَبَّهُمۡ إِلَّآ أَن تَأۡتِيَهُمۡ سُنَّةُ ٱلۡأَوَّلِينَ أَوۡ يَأۡتِيَهُمُ ٱلۡعَذَابُ قُبُلٗا",
+   "nl": "En niets weerhield de mensen ervan te geloven toen de leiding tot hen kwam, en hun Heer om vergeving te vragen, behalve dat het lot van de vroegeren hen moest treffen of dat de bestraffing hun voor ogen moest komen."
+  },
+  {
+   "n": 56,
+   "ar": "وَمَا نُرۡسِلُ ٱلۡمُرۡسَلِينَ إِلَّا مُبَشِّرِينَ وَمُنذِرِينَۚ وَيُجَٰدِلُ ٱلَّذِينَ كَفَرُواْ بِٱلۡبَٰطِلِ لِيُدۡحِضُواْ بِهِ ٱلۡحَقَّۖ وَٱتَّخَذُوٓاْ ءَايَٰتِي وَمَآ أُنذِرُواْ هُزُوٗا",
+   "nl": "En Wij zenden de gezanten slechts als verkondigers van blijde tijdingen en als waarschuwers. En degenen die ongelovig zijn, twisten met valsheid om daarmee de waarheid te weerleggen; en zij drijven de spot met Mijn tekenen en met datgene waarvoor zij gewaarschuwd zijn."
+  },
+  {
+   "n": 57,
+   "ar": "وَمَنۡ أَظۡلَمُ مِمَّن ذُكِّرَ بِـَٔايَٰتِ رَبِّهِۦ فَأَعۡرَضَ عَنۡهَا وَنَسِيَ مَا قَدَّمَتۡ يَدَاهُۚ إِنَّا جَعَلۡنَا عَلَىٰ قُلُوبِهِمۡ أَكِنَّةً أَن يَفۡقَهُوهُ وَفِيٓ ءَاذَانِهِمۡ وَقۡرٗاۖ وَإِن تَدۡعُهُمۡ إِلَى ٱلۡهُدَىٰ فَلَن يَهۡتَدُوٓاْ إِذًا أَبَدٗا",
+   "nl": "En wie is onrechtvaardiger dan degene die aan de tekenen van zijn Heer wordt herinnerd, maar zich ervan afwendt en vergeet wat zijn handen hebben vooruitgezonden? Waarlijk, Wij hebben sluiers over hun harten gelegd, zodat zij het niet begrijpen, en doofheid in hun oren. En als u hen tot de leiding roept, zullen zij dan nooit geleid worden."
+  },
+  {
+   "n": 58,
+   "ar": "وَرَبُّكَ ٱلۡغَفُورُ ذُو ٱلرَّحۡمَةِۖ لَوۡ يُؤَاخِذُهُم بِمَا كَسَبُواْ لَعَجَّلَ لَهُمُ ٱلۡعَذَابَۚ بَل لَّهُم مَّوۡعِدٞ لَّن يَجِدُواْ مِن دُونِهِۦ مَوۡئِلٗا",
+   "nl": "En uw Heer is de Vergevende, de Bezitter van barmhartigheid. Als Hij hen zou grijpen voor wat zij hebben verdiend, zou Hij de bestraffing voor hen zeker verhaasten. Maar er is voor hen een vastgesteld tijdstip, waartegen zij geen toevlucht zullen vinden."
+  },
+  {
+   "n": 59,
+   "ar": "وَتِلۡكَ ٱلۡقُرَىٰٓ أَهۡلَكۡنَٰهُمۡ لَمَّا ظَلَمُواْ وَجَعَلۡنَا لِمَهۡلِكِهِم مَّوۡعِدٗا",
+   "nl": "En die steden — Wij vernietigden hen toen zij onrecht pleegden, en Wij stelden voor hun vernietiging een tijdstip vast."
+  },
+  {
+   "n": 60,
+   "ar": "وَإِذۡ قَالَ مُوسَىٰ لِفَتَىٰهُ لَآ أَبۡرَحُ حَتَّىٰٓ أَبۡلُغَ مَجۡمَعَ ٱلۡبَحۡرَيۡنِ أَوۡ أَمۡضِيَ حُقُبٗا",
+   "nl": "En toen Musa tot zijn jonge dienaar zei: 'Ik zal niet ophouden totdat ik de samenvloeiing van de twee zeeën bereik, of ik zal jarenlang voortgaan.'"
+  },
+  {
+   "n": 61,
+   "ar": "فَلَمَّا بَلَغَا مَجۡمَعَ بَيۡنِهِمَا نَسِيَا حُوتَهُمَا فَٱتَّخَذَ سَبِيلَهُۥ فِي ٱلۡبَحۡرِ سَرَبٗا",
+   "nl": "Maar toen zij de samenvloeiing van beide bereikten, vergaten zij hun vis, en die nam zijn weg in de zee, wegglippend."
+  },
+  {
+   "n": 62,
+   "ar": "فَلَمَّا جَاوَزَا قَالَ لِفَتَىٰهُ ءَاتِنَا غَدَآءَنَا لَقَدۡ لَقِينَا مِن سَفَرِنَا هَٰذَا نَصَبٗا",
+   "nl": "En toen zij verder waren gegaan, zei hij tot zijn jonge dienaar: 'Breng ons ons ochtendmaal; waarlijk, wij hebben van deze reis van ons vermoeidheid ondervonden.'"
+  },
+  {
+   "n": 63,
+   "ar": "قَالَ أَرَءَيۡتَ إِذۡ أَوَيۡنَآ إِلَى ٱلصَّخۡرَةِ فَإِنِّي نَسِيتُ ٱلۡحُوتَ وَمَآ أَنسَىٰنِيهُ إِلَّا ٱلشَّيۡطَٰنُ أَنۡ أَذۡكُرَهُۥۚ وَٱتَّخَذَ سَبِيلَهُۥ فِي ٱلۡبَحۡرِ عَجَبٗا",
+   "nl": "Hij zei: 'Zag u het, toen wij bij de rots onze toevlucht zochten? Ik vergat toen de vis — en niemand dan de satan deed mij vergeten het te vermelden — en hij nam op wonderlijke wijze zijn weg in de zee.'"
+  },
+  {
+   "n": 64,
+   "ar": "قَالَ ذَٰلِكَ مَا كُنَّا نَبۡغِۚ فَٱرۡتَدَّا عَلَىٰٓ ءَاثَارِهِمَا قَصَصٗا",
+   "nl": "Hij zei: 'Dat is wat wij zochten.' Toen keerden zij terug, hun voetsporen volgend."
+  },
+  {
+   "n": 65,
+   "ar": "فَوَجَدَا عَبۡدٗا مِّنۡ عِبَادِنَآ ءَاتَيۡنَٰهُ رَحۡمَةٗ مِّنۡ عِندِنَا وَعَلَّمۡنَٰهُ مِن لَّدُنَّا عِلۡمٗا",
+   "nl": "Zij vonden een dienaar uit Onze dienaren aan wie Wij barmhartigheid hadden geschonken van Onze zijde en aan wie Wij kennis hadden onderwezen van bij Ons."
+  },
+  {
+   "n": 66,
+   "ar": "قَالَ لَهُۥ مُوسَىٰ هَلۡ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمۡتَ رُشۡدٗا",
+   "nl": "Musa zei tot hem: 'Mag ik u volgen, opdat u mij onderricht in de juiste leiding die u is onderwezen?'"
+  },
+  {
+   "n": 67,
+   "ar": "قَالَ إِنَّكَ لَن تَسۡتَطِيعَ مَعِيَ صَبۡرٗا",
+   "nl": "Hij zei: 'Waarlijk, u zult bij mij geen geduld kunnen opbrengen.'"
+  },
+  {
+   "n": 68,
+   "ar": "وَكَيۡفَ تَصۡبِرُ عَلَىٰ مَا لَمۡ تُحِطۡ بِهِۦ خُبۡرٗا",
+   "nl": "'En hoe zou u geduld kunnen hebben met iets waarvan u de kennis niet omvat?'"
+  },
+  {
+   "n": 69,
+   "ar": "قَالَ سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ صَابِرٗا وَلَآ أَعۡصِي لَكَ أَمۡرٗا",
+   "nl": "Hij zei: 'U zult mij, als Allah het wil, geduldig bevinden, en ik zal u in geen enkele zaak ongehoorzaam zijn.'"
+  },
+  {
+   "n": 70,
+   "ar": "قَالَ فَإِنِ ٱتَّبَعۡتَنِي فَلَا تَسۡـَٔلۡنِي عَن شَيۡءٍ حَتَّىٰٓ أُحۡدِثَ لَكَ مِنۡهُ ذِكۡرٗا",
+   "nl": "Hij zei: 'Als u mij dan volgt, vraag mij dan naar niets totdat ik er zelf met u over begin te spreken.'"
+  },
+  {
+   "n": 71,
+   "ar": "فَٱنطَلَقَا حَتَّىٰٓ إِذَا رَكِبَا فِي ٱلسَّفِينَةِ خَرَقَهَاۖ قَالَ أَخَرَقۡتَهَا لِتُغۡرِقَ أَهۡلَهَا لَقَدۡ جِئۡتَ شَيۡـًٔا إِمۡرٗا",
+   "nl": "Toen gingen zij beiden op weg, totdat hij, toen zij aan boord van het schip waren gegaan, er een gat in maakte. Hij zei: 'Hebt u er een gat in gemaakt om de opvarenden te doen verdrinken? Waarlijk, u hebt iets ergs gedaan.'"
+  },
+  {
+   "n": 72,
+   "ar": "قَالَ أَلَمۡ أَقُلۡ إِنَّكَ لَن تَسۡتَطِيعَ مَعِيَ صَبۡرٗا",
+   "nl": "Hij zei: 'Heb ik niet gezegd dat u bij mij geen geduld zou kunnen opbrengen?'"
+  },
+  {
+   "n": 73,
+   "ar": "قَالَ لَا تُؤَاخِذۡنِي بِمَا نَسِيتُ وَلَا تُرۡهِقۡنِي مِنۡ أَمۡرِي عُسۡرٗا",
+   "nl": "Hij zei: 'Reken mij niet aan wat ik vergat, en maak mijn zaak niet moeilijk voor mij.'"
+  },
+  {
+   "n": 74,
+   "ar": "فَٱنطَلَقَا حَتَّىٰٓ إِذَا لَقِيَا غُلَٰمٗا فَقَتَلَهُۥ قَالَ أَقَتَلۡتَ نَفۡسٗا زَكِيَّةَۢ بِغَيۡرِ نَفۡسٖ لَّقَدۡ جِئۡتَ شَيۡـٔٗا نُّكۡرٗا",
+   "nl": "Toen gingen zij beiden verder, totdat zij een jongen ontmoetten, en hij doodde hem. Hij zei: 'Hebt u een onschuldige ziel gedood, zonder dat het was vanwege een andere ziel? Waarlijk, u hebt iets verwerpelijks gedaan.'"
+  },
+  {
+   "n": 75,
+   "ar": "۞قَالَ أَلَمۡ أَقُل لَّكَ إِنَّكَ لَن تَسۡتَطِيعَ مَعِيَ صَبۡرٗا",
+   "nl": "Hij zei: 'Heb ik u niet gezegd dat u bij mij geen geduld zou kunnen opbrengen?'"
+  },
+  {
+   "n": 76,
+   "ar": "قَالَ إِن سَأَلۡتُكَ عَن شَيۡءِۭ بَعۡدَهَا فَلَا تُصَٰحِبۡنِيۖ قَدۡ بَلَغۡتَ مِن لَّدُنِّي عُذۡرٗا",
+   "nl": "Hij zei: 'Als ik u hierna nog naar iets vraag, houd mij dan niet langer als metgezel; u hebt van mijn kant dan een verontschuldiging verkregen.'"
+  },
+  {
+   "n": 77,
+   "ar": "فَٱنطَلَقَا حَتَّىٰٓ إِذَآ أَتَيَآ أَهۡلَ قَرۡيَةٍ ٱسۡتَطۡعَمَآ أَهۡلَهَا فَأَبَوۡاْ أَن يُضَيِّفُوهُمَا فَوَجَدَا فِيهَا جِدَارٗا يُرِيدُ أَن يَنقَضَّ فَأَقَامَهُۥۖ قَالَ لَوۡ شِئۡتَ لَتَّخَذۡتَ عَلَيۡهِ أَجۡرٗا",
+   "nl": "Toen gingen zij beiden verder, totdat zij bij de bewoners van een stad kwamen, aan wie zij om voedsel vroegen, maar die weigerden hen gastvrij te ontvangen. Toen vonden zij daar een muur die op instorten stond, en hij richtte hem weer op. Hij zei: 'Als u had gewild, had u daarvoor een beloning kunnen nemen.'"
+  },
+  {
+   "n": 78,
+   "ar": "قَالَ هَٰذَا فِرَاقُ بَيۡنِي وَبَيۡنِكَۚ سَأُنَبِّئُكَ بِتَأۡوِيلِ مَا لَمۡ تَسۡتَطِع عَّلَيۡهِ صَبۡرًا",
+   "nl": "Hij zei: 'Dit is de scheiding tussen mij en u. Ik zal u de uitleg geven van datgene waarmee u geen geduld kon hebben.'"
+  },
+  {
+   "n": 79,
+   "ar": "أَمَّا ٱلسَّفِينَةُ فَكَانَتۡ لِمَسَٰكِينَ يَعۡمَلُونَ فِي ٱلۡبَحۡرِ فَأَرَدتُّ أَنۡ أَعِيبَهَا وَكَانَ وَرَآءَهُم مَّلِكٞ يَأۡخُذُ كُلَّ سَفِينَةٍ غَصۡبٗا",
+   "nl": "'Wat het schip betreft: het behoorde aan armen die op zee werkten. Ik wilde het beschadigen, want achter hen was een koning die elk schip met geweld in beslag nam.'"
+  },
+  {
+   "n": 80,
+   "ar": "وَأَمَّا ٱلۡغُلَٰمُ فَكَانَ أَبَوَاهُ مُؤۡمِنَيۡنِ فَخَشِينَآ أَن يُرۡهِقَهُمَا طُغۡيَٰنٗا وَكُفۡرٗا",
+   "nl": "'En wat de jongen betreft: zijn ouders waren gelovigen, en wij vreesden dat hij hen zou overweldigen met overtreding en ongeloof.'"
+  },
+  {
+   "n": 81,
+   "ar": "فَأَرَدۡنَآ أَن يُبۡدِلَهُمَا رَبُّهُمَا خَيۡرٗا مِّنۡهُ زَكَوٰةٗ وَأَقۡرَبَ رُحۡمٗا",
+   "nl": "'Daarom wilden wij dat hun Heer hun in zijn plaats een betere zou geven, reiner en dichter bij barmhartigheid.'"
+  },
+  {
+   "n": 82,
+   "ar": "وَأَمَّا ٱلۡجِدَارُ فَكَانَ لِغُلَٰمَيۡنِ يَتِيمَيۡنِ فِي ٱلۡمَدِينَةِ وَكَانَ تَحۡتَهُۥ كَنزٞ لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحٗا فَأَرَادَ رَبُّكَ أَن يَبۡلُغَآ أَشُدَّهُمَا وَيَسۡتَخۡرِجَا كَنزَهُمَا رَحۡمَةٗ مِّن رَّبِّكَۚ وَمَا فَعَلۡتُهُۥ عَنۡ أَمۡرِيۚ ذَٰلِكَ تَأۡوِيلُ مَا لَمۡ تَسۡطِع عَّلَيۡهِ صَبۡرٗا",
+   "nl": "'En wat de muur betreft: die behoorde aan twee weesjongens in de stad, en daaronder lag een schat die van hen was, en hun vader was een rechtschapen man. Daarom wilde uw Heer dat zij hun volle kracht zouden bereiken en hun schat tevoorschijn zouden halen, als barmhartigheid van uw Heer. En ik deed het niet uit eigen beweging. Dat is de uitleg van datgene waarmee u geen geduld kon hebben.'"
+  },
+  {
+   "n": 83,
+   "ar": "وَيَسۡـَٔلُونَكَ عَن ذِي ٱلۡقَرۡنَيۡنِۖ قُلۡ سَأَتۡلُواْ عَلَيۡكُم مِّنۡهُ ذِكۡرًا",
+   "nl": "En zij vragen u naar Dhul-Qarnayn. Zeg: 'Ik zal u iets over hem verhalen.'"
+  },
+  {
+   "n": 84,
+   "ar": "إِنَّا مَكَّنَّا لَهُۥ فِي ٱلۡأَرۡضِ وَءَاتَيۡنَٰهُ مِن كُلِّ شَيۡءٖ سَبَبٗا",
+   "nl": "Waarlijk, Wij gaven hem macht op aarde en Wij gaven hem tot alle dingen een weg."
+  },
+  {
+   "n": 85,
+   "ar": "فَأَتۡبَعَ سَبَبًا",
+   "nl": "Toen volgde hij een weg."
+  },
+  {
+   "n": 86,
+   "ar": "حَتَّىٰٓ إِذَا بَلَغَ مَغۡرِبَ ٱلشَّمۡسِ وَجَدَهَا تَغۡرُبُ فِي عَيۡنٍ حَمِئَةٖ وَوَجَدَ عِندَهَا قَوۡمٗاۖ قُلۡنَا يَٰذَا ٱلۡقَرۡنَيۡنِ إِمَّآ أَن تُعَذِّبَ وَإِمَّآ أَن تَتَّخِذَ فِيهِمۡ حُسۡنٗا",
+   "nl": "Totdat hij, toen hij de plaats van de zonsondergang bereikte, haar zag ondergaan in een modderige bron, en hij trof daarbij een volk aan. Wij zeiden: 'O Dhul-Qarnayn, ofwel u bestraft hen, ofwel u behandelt hen met goedheid.'"
+  },
+  {
+   "n": 87,
+   "ar": "قَالَ أَمَّا مَن ظَلَمَ فَسَوۡفَ نُعَذِّبُهُۥ ثُمَّ يُرَدُّ إِلَىٰ رَبِّهِۦ فَيُعَذِّبُهُۥ عَذَابٗا نُّكۡرٗا",
+   "nl": "Hij zei: 'Wat degene betreft die onrecht pleegt: hem zullen wij bestraffen; daarna wordt hij tot zijn Heer teruggebracht en zal Hij hem bestraffen met een verschrikkelijke bestraffing.'"
+  },
+  {
+   "n": 88,
+   "ar": "وَأَمَّا مَنۡ ءَامَنَ وَعَمِلَ صَٰلِحٗا فَلَهُۥ جَزَآءً ٱلۡحُسۡنَىٰۖ وَسَنَقُولُ لَهُۥ مِنۡ أَمۡرِنَا يُسۡرٗا",
+   "nl": "'En wat degene betreft die gelooft en goed doet: voor hem is het beste als beloning, en wij zullen hem van ons bevel het gemakkelijke opdragen.'"
+  },
+  {
+   "n": 89,
+   "ar": "ثُمَّ أَتۡبَعَ سَبَبًا",
+   "nl": "Daarna volgde hij een weg."
+  },
+  {
+   "n": 90,
+   "ar": "حَتَّىٰٓ إِذَا بَلَغَ مَطۡلِعَ ٱلشَّمۡسِ وَجَدَهَا تَطۡلُعُ عَلَىٰ قَوۡمٖ لَّمۡ نَجۡعَل لَّهُم مِّن دُونِهَا سِتۡرٗا",
+   "nl": "Totdat hij, toen hij de plaats van de zonsopgang bereikte, haar zag opgaan boven een volk dat Wij geen beschutting tegen haar hadden gegeven."
+  },
+  {
+   "n": 91,
+   "ar": "كَذَٰلِكَۖ وَقَدۡ أَحَطۡنَا بِمَا لَدَيۡهِ خُبۡرٗا",
+   "nl": "Zo was het. En Wij omvatten met kennis wat bij hem was."
+  },
+  {
+   "n": 92,
+   "ar": "ثُمَّ أَتۡبَعَ سَبَبًا",
+   "nl": "Daarna volgde hij een weg."
+  },
+  {
+   "n": 93,
+   "ar": "حَتَّىٰٓ إِذَا بَلَغَ بَيۡنَ ٱلسَّدَّيۡنِ وَجَدَ مِن دُونِهِمَا قَوۡمٗا لَّا يَكَادُونَ يَفۡقَهُونَ قَوۡلٗا",
+   "nl": "Totdat hij, toen hij tussen de twee bergwanden kwam, daarvóór een volk aantrof dat nauwelijks een woord begreep."
+  },
+  {
+   "n": 94,
+   "ar": "قَالُواْ يَٰذَا ٱلۡقَرۡنَيۡنِ إِنَّ يَأۡجُوجَ وَمَأۡجُوجَ مُفۡسِدُونَ فِي ٱلۡأَرۡضِ فَهَلۡ نَجۡعَلُ لَكَ خَرۡجًا عَلَىٰٓ أَن تَجۡعَلَ بَيۡنَنَا وَبَيۡنَهُمۡ سَدّٗا",
+   "nl": "Zij zeiden: 'O Dhul-Qarnayn, waarlijk, Yajuj en Majuj zaaien verderf op aarde. Zullen wij u een schatting betalen, opdat u tussen ons en hen een dam opricht?'"
+  },
+  {
+   "n": 95,
+   "ar": "قَالَ مَا مَكَّنِّي فِيهِ رَبِّي خَيۡرٞ فَأَعِينُونِي بِقُوَّةٍ أَجۡعَلۡ بَيۡنَكُمۡ وَبَيۡنَهُمۡ رَدۡمًا",
+   "nl": "Hij zei: 'Waartoe mijn Heer mij in staat heeft gesteld is beter. Help mij dus met kracht, dan zal ik tussen jullie en hen een wal oprichten.'"
+  },
+  {
+   "n": 96,
+   "ar": "ءَاتُونِي زُبَرَ ٱلۡحَدِيدِۖ حَتَّىٰٓ إِذَا سَاوَىٰ بَيۡنَ ٱلصَّدَفَيۡنِ قَالَ ٱنفُخُواْۖ حَتَّىٰٓ إِذَا جَعَلَهُۥ نَارٗا قَالَ ءَاتُونِيٓ أُفۡرِغۡ عَلَيۡهِ قِطۡرٗا",
+   "nl": "'Breng mij blokken ijzer.' Totdat hij, toen hij de ruimte tussen de twee bergflanken had opgevuld, zei: 'Blaas!' Totdat hij, toen hij het tot vuur had gemaakt, zei: 'Breng mij gesmolten koper, opdat ik het erover giet.'"
+  },
+  {
+   "n": 97,
+   "ar": "فَمَا ٱسۡطَٰعُوٓاْ أَن يَظۡهَرُوهُ وَمَا ٱسۡتَطَٰعُواْ لَهُۥ نَقۡبٗا",
+   "nl": "Toen konden zij er niet overheen klimmen en konden zij er geen gat in slaan."
+  },
+  {
+   "n": 98,
+   "ar": "قَالَ هَٰذَا رَحۡمَةٞ مِّن رَّبِّيۖ فَإِذَا جَآءَ وَعۡدُ رَبِّي جَعَلَهُۥ دَكَّآءَۖ وَكَانَ وَعۡدُ رَبِّي حَقّٗا",
+   "nl": "Hij zei: 'Dit is een barmhartigheid van mijn Heer. Maar wanneer de belofte van mijn Heer komt, zal Hij hem met de grond gelijkmaken; en de belofte van mijn Heer is waar.'"
+  },
+  {
+   "n": 99,
+   "ar": "۞وَتَرَكۡنَا بَعۡضَهُمۡ يَوۡمَئِذٖ يَمُوجُ فِي بَعۡضٖۖ وَنُفِخَ فِي ٱلصُّورِ فَجَمَعۡنَٰهُمۡ جَمۡعٗا",
+   "nl": "En op die Dag zullen Wij hen als golven door elkaar laten deinen; en er zal op de bazuin worden geblazen, en Wij zullen hen allen bijeenbrengen."
+  },
+  {
+   "n": 100,
+   "ar": "وَعَرَضۡنَا جَهَنَّمَ يَوۡمَئِذٖ لِّلۡكَٰفِرِينَ عَرۡضًا",
+   "nl": "En op die Dag zullen Wij de Hel duidelijk aan de ongelovigen tonen."
+  },
+  {
+   "n": 101,
+   "ar": "ٱلَّذِينَ كَانَتۡ أَعۡيُنُهُمۡ فِي غِطَآءٍ عَن ذِكۡرِي وَكَانُواْ لَا يَسۡتَطِيعُونَ سَمۡعًا",
+   "nl": "Degenen wier ogen bedekt waren voor Mijn gedachtenis en die niet konden horen."
+  },
+  {
+   "n": 102,
+   "ar": "أَفَحَسِبَ ٱلَّذِينَ كَفَرُوٓاْ أَن يَتَّخِذُواْ عِبَادِي مِن دُونِيٓ أَوۡلِيَآءَۚ إِنَّآ أَعۡتَدۡنَا جَهَنَّمَ لِلۡكَٰفِرِينَ نُزُلٗا",
+   "nl": "Denken degenen die ongelovig zijn dan dat zij Mijn dienaren in plaats van Mij tot beschermers kunnen nemen? Waarlijk, Wij hebben de Hel als verblijf voor de ongelovigen bereid."
+  },
+  {
+   "n": 103,
+   "ar": "قُلۡ هَلۡ نُنَبِّئُكُم بِٱلۡأَخۡسَرِينَ أَعۡمَٰلًا",
+   "nl": "Zeg: 'Zullen wij u mededelen wie de grootste verliezers zijn in hun daden?'"
+  },
+  {
+   "n": 104,
+   "ar": "ٱلَّذِينَ ضَلَّ سَعۡيُهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَهُمۡ يَحۡسَبُونَ أَنَّهُمۡ يُحۡسِنُونَ صُنۡعًا",
+   "nl": "'Degenen wier streven in het wereldse leven verloren is gegaan, terwijl zij denken dat zij goed werk verrichten.'"
+  },
+  {
+   "n": 105,
+   "ar": "أُوْلَـٰٓئِكَ ٱلَّذِينَ كَفَرُواْ بِـَٔايَٰتِ رَبِّهِمۡ وَلِقَآئِهِۦ فَحَبِطَتۡ أَعۡمَٰلُهُمۡ فَلَا نُقِيمُ لَهُمۡ يَوۡمَ ٱلۡقِيَٰمَةِ وَزۡنٗا",
+   "nl": "Zij zijn degenen die de tekenen van hun Heer en de ontmoeting met Hem verwerpen; hun daden zijn dus vruchteloos geworden, en Wij zullen hun op de Dag der Opstanding geen gewicht toekennen."
+  },
+  {
+   "n": 106,
+   "ar": "ذَٰلِكَ جَزَآؤُهُمۡ جَهَنَّمُ بِمَا كَفَرُواْ وَٱتَّخَذُوٓاْ ءَايَٰتِي وَرُسُلِي هُزُوًا",
+   "nl": "Dat is hun vergelding: de Hel, omdat zij ongelovig waren en de spot dreven met Mijn tekenen en Mijn gezanten."
+  },
+  {
+   "n": 107,
+   "ar": "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ كَانَتۡ لَهُمۡ جَنَّـٰتُ ٱلۡفِرۡدَوۡسِ نُزُلًا",
+   "nl": "Waarlijk, degenen die geloven en goede daden verrichten, voor hen zijn de Tuinen van Firdaws als verblijf."
+  },
+  {
+   "n": 108,
+   "ar": "خَٰلِدِينَ فِيهَا لَا يَبۡغُونَ عَنۡهَا حِوَلٗا",
+   "nl": "Daarin zullen zij eeuwig verblijven; zij zullen er niet uit weg verlangen."
+  },
+  {
+   "n": 109,
+   "ar": "قُل لَّوۡ كَانَ ٱلۡبَحۡرُ مِدَادٗا لِّكَلِمَٰتِ رَبِّي لَنَفِدَ ٱلۡبَحۡرُ قَبۡلَ أَن تَنفَدَ كَلِمَٰتُ رَبِّي وَلَوۡ جِئۡنَا بِمِثۡلِهِۦ مَدَدٗا",
+   "nl": "Zeg: 'Als de zee inkt was voor de woorden van mijn Heer, dan zou de zee zeker uitgeput raken voordat de woorden van mijn Heer uitgeput raakten, ook al brachten Wij er nog eenzelfde als aanvulling bij.'"
+  },
+  {
+   "n": 110,
+   "ar": "قُلۡ إِنَّمَآ أَنَا۠ بَشَرٞ مِّثۡلُكُمۡ يُوحَىٰٓ إِلَيَّ أَنَّمَآ إِلَٰهُكُمۡ إِلَٰهٞ وَٰحِدٞۖ فَمَن كَانَ يَرۡجُواْ لِقَآءَ رَبِّهِۦ فَلۡيَعۡمَلۡ عَمَلٗا صَٰلِحٗا وَلَا يُشۡرِكۡ بِعِبَادَةِ رَبِّهِۦٓ أَحَدَۢا",
+   "nl": "Zeg: Ik ben slechts een mens zoals u, aan mij wordt geopenbaard dat uw god een Enige God is. Wie dan de ontmoeting met zijn Heer hoopt, laat hem dan goede daden verrichten en niemand in de aanbidding van zijn Heer als deelgenoot stellen."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Kahf wordt aanbevolen om elke vrijdag te lezen — de Profeet ﷺ zei dat wie de eerste tien verzen leest, beschermd is tegen de Dajjal (de valse messias). De vier verhalen beschermen respectievelijk tegen de fitan (beproevingen) van geloof, rijkdom, kennis en macht.",
+  "situatie": "De Joodse leiders van Medina suggereerden aan de Mekkanen drie testvragen voor de Profeet ﷺ: over de Grotslapers, over de man die de aarde doorkruiste (Dhul-Qarnain) en over de ziel. Al-Kahf beantwoordt twee van deze vragen volledig.",
+  "boodschap": "Vers 46 — rijkdom en kinderen zijn sieraad van het wereldse leven, maar de blijvende goede daden zijn beter — is een kompas voor prioriteiten. Investeringen in sadaqa, kennis en goede daden blijven bestaan na de dood; bezittingen en nageslacht niet.",
+  "moderne_les": "Lees Al-Kahf elke vrijdag — dit is een beproefde sunnah met diepe spirituele bescherming. Het verhaal van Musa en Khidr leert ook iets tijdloaars: soms lijkt iets slecht maar is het goed, en omgekeerd. Bescheidenheid in oordelen is een teken van wijsheid."
+ }
 }

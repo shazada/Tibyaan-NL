@@ -1,48 +1,273 @@
 {
-  "q": 69,
-  "name": "Al-Haqqa",
-  "desc": "De Onvermijdelijke — de Dag des Oordeels als absolute zekerheid; het lot van 'Ad, Thamud en Farao; de weging van de daden in de balans.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "الْحَاقَّةُ",
-      "nl": "De Onvermijdelijke."
-    },
-    {
-      "n": 2,
-      "ar": "مَا الْحَاقَّةُ",
-      "nl": "Wat is de Onvermijdelijke?"
-    },
-    {
-      "n": 3,
-      "ar": "وَمَا أَدْرَاكَ مَا الْحَاقَّةُ",
-      "nl": "En wat doet u weten wat de Onvermijdelijke is?"
-    },
-    {
-      "n": 19,
-      "ar": "فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ فَيَقُولُ هَاؤُمُ اقْرَءُوا كِتَابِيَهْ",
-      "nl": "Wat betreft degene die zijn Boek in zijn rechterhand krijgt — hij zal zeggen: 'Hier, leest mijn Boek!'"
-    },
-    {
-      "n": 25,
-      "ar": "وَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِشِمَالِهِ فَيَقُولُ يَا لَيْتَنِي لَمْ أُوتَ كِتَابِيَهْ",
-      "nl": "Maar wat betreft degene die zijn Boek in zijn linkerhand krijgt — hij zal zeggen: 'Had ik maar mijn Boek niet gekregen!'"
-    },
-    {
-      "n": 44,
-      "ar": "وَلَوْ تَقَوَّلَ عَلَيْنَا بَعْضَ الْأَقَاوِيلِ",
-      "nl": "En als hij bepaalde woorden over Ons had verzonnen."
-    },
-    {
-      "n": 45,
-      "ar": "لَأَخَذْنَا مِنْهُ بِالْيَمِينِ",
-      "nl": "Dan hadden Wij hem zeker bij de rechterhand gegrepen."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Haqqa werd geopenbaard in de late Mekkaanse periode. De naam — de Onvermijdelijke — is een van de namen van de Dag des Oordeels. De soera opent met een retorische drievoudige vraag die de geweldigheid van die Dag benadrukt: wat is zij, en wat doet u weten wat zij is?",
-    "situatie": "De beschrijving van het ontvangen van het Boek is een van de meest beeldende passages van de Koran: de gelovige roept zijn omgeving op: 'Leest mijn Boek!' — vol trots en blijdschap. De ongelovige wenst dat hij zijn Boek nooit had gekregen. Dit contrast motiveert het dagelijkse handelen.",
-    "boodschap": "Verzen 44-46 zijn een bewijs van de waarheid van de profeetschap: als de Profeet ﷺ had gelogen over Allah, zou Allah hem vernietigd hebben. Maar hij leefde, verkondigde en ontving Allah's bescherming. Dit is een onweerlegbaar argument voor de authenticiteit van zijn missie.",
-    "moderne_les": "Vers 19 — 'Leest mijn Boek!' — is het doel. Stel je voor dat je op de Dag des Oordeels je Boek met blijdschap en trots ontvangt en uitnodigt anderen te lezen. Dat is het einddoel van elk gebed, elke goede daad, elke onderdrompeling van de ego. Leef zo dat je Boek het waard is te delen."
+ "q": 69,
+ "name": "Al-Haqqa",
+ "desc": "De Onvermijdelijke — de Dag des Oordeels als absolute zekerheid; het lot van 'Ad, Thamud en Farao; de weging van de daden in de balans.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "ٱلۡحَآقَّةُ",
+   "nl": "De Onvermijdelijke."
+  },
+  {
+   "n": 2,
+   "ar": "مَا ٱلۡحَآقَّةُ",
+   "nl": "Wat is de Onvermijdelijke?"
+  },
+  {
+   "n": 3,
+   "ar": "وَمَآ أَدۡرَىٰكَ مَا ٱلۡحَآقَّةُ",
+   "nl": "En wat doet u weten wat de Onvermijdelijke is?"
+  },
+  {
+   "n": 4,
+   "ar": "كَذَّبَتۡ ثَمُودُ وَعَادُۢ بِٱلۡقَارِعَةِ",
+   "nl": "Thamud en 'Ad loochenden de Verpletterende Ramp."
+  },
+  {
+   "n": 5,
+   "ar": "فَأَمَّا ثَمُودُ فَأُهۡلِكُواْ بِٱلطَّاغِيَةِ",
+   "nl": "Wat Thamud betreft, zij werden vernietigd door de allesoverweldigende slag."
+  },
+  {
+   "n": 6,
+   "ar": "وَأَمَّا عَادٞ فَأُهۡلِكُواْ بِرِيحٖ صَرۡصَرٍ عَاتِيَةٖ",
+   "nl": "En wat 'Ad betreft, zij werden vernietigd door een gierende, razende wind."
+  },
+  {
+   "n": 7,
+   "ar": "سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالٖ وَثَمَٰنِيَةَ أَيَّامٍ حُسُومٗاۖ فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةٖ",
+   "nl": "Die Hij zeven nachten en acht dagen onafgebroken over hen liet woeden, zodat u het volk daarin geveld zou zien liggen, alsof zij holle stammen van dadelpalmen waren."
+  },
+  {
+   "n": 8,
+   "ar": "فَهَلۡ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٖ",
+   "nl": "Ziet u dan nog enig overblijfsel van hen?"
+  },
+  {
+   "n": 9,
+   "ar": "وَجَآءَ فِرۡعَوۡنُ وَمَن قَبۡلَهُۥ وَٱلۡمُؤۡتَفِكَٰتُ بِٱلۡخَاطِئَةِ",
+   "nl": "En Firawn, en degenen vóór hem, en de omgekeerde steden begingen de zonde."
+  },
+  {
+   "n": 10,
+   "ar": "فَعَصَوۡاْ رَسُولَ رَبِّهِمۡ فَأَخَذَهُمۡ أَخۡذَةٗ رَّابِيَةً",
+   "nl": "Zij waren ongehoorzaam aan de boodschapper van hun Heer, waarop Hij hen greep met een overstelpende greep."
+  },
+  {
+   "n": 11,
+   "ar": "إِنَّا لَمَّا طَغَا ٱلۡمَآءُ حَمَلۡنَٰكُمۡ فِي ٱلۡجَارِيَةِ",
+   "nl": "Waarlijk, toen het water buiten zijn oevers trad, droegen Wij u in het varende schip."
+  },
+  {
+   "n": 12,
+   "ar": "لِنَجۡعَلَهَا لَكُمۡ تَذۡكِرَةٗ وَتَعِيَهَآ أُذُنٞ وَٰعِيَةٞ",
+   "nl": "Opdat Wij het voor u tot een vermaning zouden maken en een opmerkzaam oor het zou onthouden."
+  },
+  {
+   "n": 13,
+   "ar": "فَإِذَا نُفِخَ فِي ٱلصُّورِ نَفۡخَةٞ وَٰحِدَةٞ",
+   "nl": "Wanneer dan op de bazuin wordt geblazen met één enkele stoot,"
+  },
+  {
+   "n": 14,
+   "ar": "وَحُمِلَتِ ٱلۡأَرۡضُ وَٱلۡجِبَالُ فَدُكَّتَا دَكَّةٗ وَٰحِدَةٗ",
+   "nl": "En de aarde en de bergen worden opgetild en met één enkele slag worden verbrijzeld,"
+  },
+  {
+   "n": 15,
+   "ar": "فَيَوۡمَئِذٖ وَقَعَتِ ٱلۡوَاقِعَةُ",
+   "nl": "Dan zal op die Dag de Onvermijdelijke plaatsvinden."
+  },
+  {
+   "n": 16,
+   "ar": "وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِيَ يَوۡمَئِذٖ وَاهِيَةٞ",
+   "nl": "En de hemel zal splijten, want hij is op die Dag broos."
+  },
+  {
+   "n": 17,
+   "ar": "وَٱلۡمَلَكُ عَلَىٰٓ أَرۡجَآئِهَاۚ وَيَحۡمِلُ عَرۡشَ رَبِّكَ فَوۡقَهُمۡ يَوۡمَئِذٖ ثَمَٰنِيَةٞ",
+   "nl": "En de engelen staan aan zijn randen, en op die Dag dragen acht de Troon van uw Heer boven zich."
+  },
+  {
+   "n": 18,
+   "ar": "يَوۡمَئِذٖ تُعۡرَضُونَ لَا تَخۡفَىٰ مِنكُمۡ خَافِيَةٞ",
+   "nl": "Op die Dag wordt u voorgeleid; geen geheim van u blijft verborgen."
+  },
+  {
+   "n": 19,
+   "ar": "فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُواْ كِتَٰبِيَهۡ",
+   "nl": "Wat betreft degene die zijn Boek in zijn rechterhand krijgt — hij zal zeggen: 'Hier, leest mijn Boek!'"
+  },
+  {
+   "n": 20,
+   "ar": "إِنِّي ظَنَنتُ أَنِّي مُلَٰقٍ حِسَابِيَهۡ",
+   "nl": "'Waarlijk, ik was ervan overtuigd dat ik mijn afrekening zou ontmoeten.'"
+  },
+  {
+   "n": 21,
+   "ar": "فَهُوَ فِي عِيشَةٖ رَّاضِيَةٖ",
+   "nl": "Hij zal dan in een welbehaaglijk leven verkeren."
+  },
+  {
+   "n": 22,
+   "ar": "فِي جَنَّةٍ عَالِيَةٖ",
+   "nl": "In een verheven Tuin."
+  },
+  {
+   "n": 23,
+   "ar": "قُطُوفُهَا دَانِيَةٞ",
+   "nl": "Waarvan de vruchten binnen handbereik hangen."
+  },
+  {
+   "n": 24,
+   "ar": "كُلُواْ وَٱشۡرَبُواْ هَنِيٓـَٔۢا بِمَآ أَسۡلَفۡتُمۡ فِي ٱلۡأَيَّامِ ٱلۡخَالِيَةِ",
+   "nl": "'Eet en drinkt naar hartenlust, om wat u in de voorbije dagen hebt vooruitgezonden.'"
+  },
+  {
+   "n": 25,
+   "ar": "وَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَٰلَيۡتَنِي لَمۡ أُوتَ كِتَٰبِيَهۡ",
+   "nl": "Maar wat betreft degene die zijn Boek in zijn linkerhand krijgt — hij zal zeggen: 'Had ik maar mijn Boek niet gekregen!'"
+  },
+  {
+   "n": 26,
+   "ar": "وَلَمۡ أَدۡرِ مَا حِسَابِيَهۡ",
+   "nl": "'En had ik maar niet geweten wat mijn afrekening is."
+  },
+  {
+   "n": 27,
+   "ar": "يَٰلَيۡتَهَا كَانَتِ ٱلۡقَاضِيَةَ",
+   "nl": "Ach, was zij maar het einde geweest."
+  },
+  {
+   "n": 28,
+   "ar": "مَآ أَغۡنَىٰ عَنِّي مَالِيَهۡۜ",
+   "nl": "Mijn bezit heeft mij niet gebaat."
+  },
+  {
+   "n": 29,
+   "ar": "هَلَكَ عَنِّي سُلۡطَٰنِيَهۡ",
+   "nl": "Mijn macht is van mij heengegaan.'"
+  },
+  {
+   "n": 30,
+   "ar": "خُذُوهُ فَغُلُّوهُ",
+   "nl": "'Grijpt hem en ketent hem."
+  },
+  {
+   "n": 31,
+   "ar": "ثُمَّ ٱلۡجَحِيمَ صَلُّوهُ",
+   "nl": "Laat hem vervolgens in het Hellevuur branden."
+  },
+  {
+   "n": 32,
+   "ar": "ثُمَّ فِي سِلۡسِلَةٖ ذَرۡعُهَا سَبۡعُونَ ذِرَاعٗا فَٱسۡلُكُوهُ",
+   "nl": "Rijgt hem vervolgens aan een ketting waarvan de lengte zeventig el is."
+  },
+  {
+   "n": 33,
+   "ar": "إِنَّهُۥ كَانَ لَا يُؤۡمِنُ بِٱللَّهِ ٱلۡعَظِيمِ",
+   "nl": "Waarlijk, hij geloofde niet in Allah, de Geweldige."
+  },
+  {
+   "n": 34,
+   "ar": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ",
+   "nl": "En hij spoorde niet aan tot het voeden van de behoeftige."
+  },
+  {
+   "n": 35,
+   "ar": "فَلَيۡسَ لَهُ ٱلۡيَوۡمَ هَٰهُنَا حَمِيمٞ",
+   "nl": "Daarom heeft hij hier vandaag geen toegewijde vriend."
+  },
+  {
+   "n": 36,
+   "ar": "وَلَا طَعَامٌ إِلَّا مِنۡ غِسۡلِينٖ",
+   "nl": "En geen voedsel dan etter."
+  },
+  {
+   "n": 37,
+   "ar": "لَّا يَأۡكُلُهُۥٓ إِلَّا ٱلۡخَٰطِـُٔونَ",
+   "nl": "Dat alleen de zondaren eten.'"
+  },
+  {
+   "n": 38,
+   "ar": "فَلَآ أُقۡسِمُ بِمَا تُبۡصِرُونَ",
+   "nl": "Nee, Ik zweer bij wat u ziet,"
+  },
+  {
+   "n": 39,
+   "ar": "وَمَا لَا تُبۡصِرُونَ",
+   "nl": "En bij wat u niet ziet."
+  },
+  {
+   "n": 40,
+   "ar": "إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+   "nl": "Waarlijk, het is het woord van een edele Boodschapper."
+  },
+  {
+   "n": 41,
+   "ar": "وَمَا هُوَ بِقَوۡلِ شَاعِرٖۚ قَلِيلٗا مَّا تُؤۡمِنُونَ",
+   "nl": "En het is niet het woord van een dichter; weinig is het wat u gelooft."
+  },
+  {
+   "n": 42,
+   "ar": "وَلَا بِقَوۡلِ كَاهِنٖۚ قَلِيلٗا مَّا تَذَكَّرُونَ",
+   "nl": "Noch het woord van een waarzegger; weinig is het wat u ter harte neemt."
+  },
+  {
+   "n": 43,
+   "ar": "تَنزِيلٞ مِّن رَّبِّ ٱلۡعَٰلَمِينَ",
+   "nl": "Een neerzending van de Heer der werelden."
+  },
+  {
+   "n": 44,
+   "ar": "وَلَوۡ تَقَوَّلَ عَلَيۡنَا بَعۡضَ ٱلۡأَقَاوِيلِ",
+   "nl": "En als hij bepaalde woorden over Ons had verzonnen."
+  },
+  {
+   "n": 45,
+   "ar": "لَأَخَذۡنَا مِنۡهُ بِٱلۡيَمِينِ",
+   "nl": "Dan hadden Wij hem zeker bij de rechterhand gegrepen."
+  },
+  {
+   "n": 46,
+   "ar": "ثُمَّ لَقَطَعۡنَا مِنۡهُ ٱلۡوَتِينَ",
+   "nl": "En daarna zouden Wij zijn levensader hebben doorgesneden."
+  },
+  {
+   "n": 47,
+   "ar": "فَمَا مِنكُم مِّنۡ أَحَدٍ عَنۡهُ حَٰجِزِينَ",
+   "nl": "En niemand van u had hem daarvoor kunnen behoeden."
+  },
+  {
+   "n": 48,
+   "ar": "وَإِنَّهُۥ لَتَذۡكِرَةٞ لِّلۡمُتَّقِينَ",
+   "nl": "En waarlijk, het is een vermaning voor de godvrezenden."
+  },
+  {
+   "n": 49,
+   "ar": "وَإِنَّا لَنَعۡلَمُ أَنَّ مِنكُم مُّكَذِّبِينَ",
+   "nl": "En waarlijk, Wij weten dat er onder u loochenaars zijn."
+  },
+  {
+   "n": 50,
+   "ar": "وَإِنَّهُۥ لَحَسۡرَةٌ عَلَى ٱلۡكَٰفِرِينَ",
+   "nl": "En waarlijk, het is een bron van spijt voor de ongelovigen."
+  },
+  {
+   "n": 51,
+   "ar": "وَإِنَّهُۥ لَحَقُّ ٱلۡيَقِينِ",
+   "nl": "En waarlijk, het is de zekere waarheid."
+  },
+  {
+   "n": 52,
+   "ar": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+   "nl": "Verheerlijk dan de naam van uw Heer, de Geweldige."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Haqqa werd geopenbaard in de late Mekkaanse periode. De naam — de Onvermijdelijke — is een van de namen van de Dag des Oordeels. De soera opent met een retorische drievoudige vraag die de geweldigheid van die Dag benadrukt: wat is zij, en wat doet u weten wat zij is?",
+  "situatie": "De beschrijving van het ontvangen van het Boek is een van de meest beeldende passages van de Koran: de gelovige roept zijn omgeving op: 'Leest mijn Boek!' — vol trots en blijdschap. De ongelovige wenst dat hij zijn Boek nooit had gekregen. Dit contrast motiveert het dagelijkse handelen.",
+  "boodschap": "Verzen 44-46 zijn een bewijs van de waarheid van de profeetschap: als de Profeet ﷺ had gelogen over Allah, zou Allah hem vernietigd hebben. Maar hij leefde, verkondigde en ontving Allah's bescherming. Dit is een onweerlegbaar argument voor de authenticiteit van zijn missie.",
+  "moderne_les": "Vers 19 — 'Leest mijn Boek!' — is het doel. Stel je voor dat je op de Dag des Oordeels je Boek met blijdschap en trots ontvangt en uitnodigt anderen te lezen. Dat is het einddoel van elk gebed, elke goede daad, elke onderdrompeling van de ego. Leef zo dat je Boek het waard is te delen."
+ }
 }

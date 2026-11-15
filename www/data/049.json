@@ -1,53 +1,103 @@
 {
-  "q": 49,
-  "name": "Al-Hujurat",
-  "desc": "De Kamers — Medinaans. Etiquette met de Profeet ﷺ: geen stemverheffing (1-2); verifieer berichten (6); geen spot met elkaar (11); geen achterdocht en roddel (12); de mensheid geschapen uit één paar (13); het geloof dat nog niet het hart is ingegaan (14).",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُقَدِّمُوا بَيْنَ يَدَيِ اللَّهِ وَرَسُولِهِ ۖ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ سَمِيعٌ عَلِيمٌ",
-      "nl": "O gij die gelooft! Gaat niet voor Allah en Zijn boodschapper uit, en vreest Allah. Waarlijk, Allah is Alhorend, Alwetend."
-    },
-    {
-      "n": 2,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ وَلَا تَجْهَرُوا لَهُ بِالْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ أَن تَحْبَطَ أَعْمَالُكُمْ وَأَنتُمْ لَا تَشْعُرُونَ",
-      "nl": "O gij die gelooft! Verheft uw stemmen niet boven de stem van de Profeet, en spreekt niet luid tot hem zoals gij luid tot elkander spreekt, opdat uw daden niet teniet worden gedaan zonder dat gij het beseft."
-    },
-    {
-      "n": 6,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ",
-      "nl": "O gij die gelooft! Als een verdorven persoon u een bericht brengt, verifieer het dan, opdat gij niet uit onwetendheid een volk schaadt en berouw krijgt over wat gij hebt gedaan."
-    },
-    {
-      "n": 10,
-      "ar": "إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ ۚ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
-      "nl": "De gelovigen zijn slechts broeders. Stelt vrede tussen uw twee broers. En vreest Allah opdat gij barmhartigheid ontvangt."
-    },
-    {
-      "n": 11,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰ أَن يَكُونُوا خَيْرًا مِّنْهُمْ وَلَا نِسَاءٌ مِّن نِّسَاءٍ عَسَىٰ أَن يَكُنَّ خَيْرًا مِّنْهُنَّ ۖ وَلَا تَلْمِزُوا أَنفُسَكُمْ وَلَا تَنَابَزُوا بِالْأَلْقَابِ",
-      "nl": "O gij die gelooft! Laat geen volk spotten met een ander volk — misschien zijn zij beter dan zij; en geen vrouwen met andere vrouwen — misschien zijn zij beter dan zij. En lastert elkander niet, en geeft elkander geen scheldnamen."
-    },
-    {
-      "n": 12,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِّنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ ۖ وَلَا تَجَسَّسُوا وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ ۚ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ تَوَّابٌ رَّحِيمٌ",
-      "nl": "O gij die gelooft! Vermijdt veel van de vermoedens, want waarlijk, sommige vermoedens zijn een zonde. En bespioneer niet, en roddel niet over elkaar. Wil een van u het vlees van zijn dode broeder eten? Gij verafschuwt het. En vreest Allah. Waarlijk, Allah is Vergevend, Barmhartig."
-    },
-    {
-      "n": 13,
-      "ar": "يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ",
-      "nl": "O mensen! Waarlijk, Wij hebben u geschapen uit een man en een vrouw en Wij hebben u gemaakt tot volken en stammen opdat gij elkaar leert kennen. Waarlijk, de meest edele van u bij Allah is de meest godvrezende van u. Waarlijk, Allah is Alwetend, Alkennend."
-    },
-    {
-      "n": 14,
-      "ar": "قَالَتِ الْأَعْرَابُ آمَنَّا ۖ قُل لَّمْ تُؤْمِنُوا وَلَٰكِن قُولُوا أَسْلَمْنَا وَلَمَّا يَدْخُلِ الْإِيمَانُ فِي قُلُوبِكُمْ",
-      "nl": "De Bedoeïenen zeggen: 'Wij geloven.' Zeg: 'Gij gelooft niet, maar zegt: wij hebben ons overgegeven, want het geloof is nog niet in uw harten ingegaan.'"
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Hujurat werd geopenbaard in de Medinaanse periode en bevat de meest geconcentreerde islamitische sociale ethiek van de Koran. In slechts achttien verzen worden roddel, achterdocht, bespotting, naamsbelastering en rassendiscriminatie verboden en vervangen door broederschap, verificatie en taqwa.",
-    "situatie": "De islamitische gemeenschap in Medina was divers — Arabieren, voormalige slaven, nieuwe moslims. Sociale spanningen waren onvermijdelijk. Allah geeft directe gedragsregels: verifieer nieuws (vers 6), maak vrede (vers 10), spot niet (vers 11), vermijd achterdocht en roddel (vers 12).",
-    "boodschap": "Vers 13 is de islamitische anti-racismeverklaring: volken en stammen bestaan om elkaar te leren kennen, niet om zich boven elkaar te verheffen. De maatstaf bij Allah is niet ras, kleur, taal of nationaliteit — maar taqwa. Vers 14 maakt het subtiele maar cruciale onderscheid: islaam (uiterlijke overgave) en imaan (innerlijk geloof) zijn niet hetzelfde.",
-    "moderne_les": "Vers 6 — verifieer nieuws — is de islamitische media-ethiek. In het tijdperk van WhatsApp en sociale media is dit urgenter dan ooit. Deel geen nieuws zonder verificatie. De verspreider van valse berichten draagt de last van iedereen die het gelooft."
+ "q": 49,
+ "name": "Al-Hujurat",
+ "desc": "De Kamers — Medinaans. Etiquette met de Profeet ﷺ: geen stemverheffing (1-2); verifieer berichten (6); geen spot met elkaar (11); geen achterdocht en roddel (12); de mensheid geschapen uit één paar (13); het geloof dat nog niet het hart is ingegaan (14).",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٞ",
+   "nl": "O gij die gelooft! Gaat niet voor Allah en Zijn boodschapper uit, en vreest Allah. Waarlijk, Allah is Alhorend, Alwetend."
+  },
+  {
+   "n": 2,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ وَلَا تَجۡهَرُواْ لَهُۥ بِٱلۡقَوۡلِ كَجَهۡرِ بَعۡضِكُمۡ لِبَعۡضٍ أَن تَحۡبَطَ أَعۡمَٰلُكُمۡ وَأَنتُمۡ لَا تَشۡعُرُونَ",
+   "nl": "O gij die gelooft! Verheft uw stemmen niet boven de stem van de Profeet, en spreekt niet luid tot hem zoals gij luid tot elkander spreekt, opdat uw daden niet teniet worden gedaan zonder dat gij het beseft."
+  },
+  {
+   "n": 3,
+   "ar": "إِنَّ ٱلَّذِينَ يَغُضُّونَ أَصۡوَٰتَهُمۡ عِندَ رَسُولِ ٱللَّهِ أُوْلَـٰٓئِكَ ٱلَّذِينَ ٱمۡتَحَنَ ٱللَّهُ قُلُوبَهُمۡ لِلتَّقۡوَىٰۚ لَهُم مَّغۡفِرَةٞ وَأَجۡرٌ عَظِيمٌ",
+   "nl": "Voorwaar, degenen die hun stemmen dempen bij de Boodschapper van Allah, zij zijn het wier harten Allah heeft beproefd voor de godsvrucht. Voor hen is er vergeving en een geweldige beloning."
+  },
+  {
+   "n": 4,
+   "ar": "إِنَّ ٱلَّذِينَ يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ أَكۡثَرُهُمۡ لَا يَعۡقِلُونَ",
+   "nl": "Voorwaar, degenen die u van achter de vertrekken roepen, de meesten van hen gebruiken hun verstand niet."
+  },
+  {
+   "n": 5,
+   "ar": "وَلَوۡ أَنَّهُمۡ صَبَرُواْ حَتَّىٰ تَخۡرُجَ إِلَيۡهِمۡ لَكَانَ خَيۡرٗا لَّهُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ",
+   "nl": "En als zij geduld hadden gehad totdat u naar hen naar buiten kwam, zou het beter voor hen zijn geweest. En Allah is Vergevensgezind, Genadevol."
+  },
+  {
+   "n": 6,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِن جَآءَكُمۡ فَاسِقُۢ بِنَبَإٖ فَتَبَيَّنُوٓاْ أَن تُصِيبُواْ قَوۡمَۢا بِجَهَٰلَةٖ فَتُصۡبِحُواْ عَلَىٰ مَا فَعَلۡتُمۡ نَٰدِمِينَ",
+   "nl": "O gij die gelooft! Als een verdorven persoon u een bericht brengt, verifieer het dan, opdat gij niet uit onwetendheid een volk schaadt en berouw krijgt over wat gij hebt gedaan."
+  },
+  {
+   "n": 7,
+   "ar": "وَٱعۡلَمُوٓاْ أَنَّ فِيكُمۡ رَسُولَ ٱللَّهِۚ لَوۡ يُطِيعُكُمۡ فِي كَثِيرٖ مِّنَ ٱلۡأَمۡرِ لَعَنِتُّمۡ وَلَٰكِنَّ ٱللَّهَ حَبَّبَ إِلَيۡكُمُ ٱلۡإِيمَٰنَ وَزَيَّنَهُۥ فِي قُلُوبِكُمۡ وَكَرَّهَ إِلَيۡكُمُ ٱلۡكُفۡرَ وَٱلۡفُسُوقَ وَٱلۡعِصۡيَانَۚ أُوْلَـٰٓئِكَ هُمُ ٱلرَّـٰشِدُونَ",
+   "nl": "En weet dat de Boodschapper van Allah onder u is. Als hij u in veel zaken zou gehoorzamen, zou u in moeilijkheden raken. Maar Allah heeft u het geloof lief gemaakt en het schoon doen schijnen in uw harten, en Hij heeft u een afkeer gegeven van ongeloof, zwaar zondigen en ongehoorzaamheid. Zij zijn het die de juiste weg volgen."
+  },
+  {
+   "n": 8,
+   "ar": "فَضۡلٗا مِّنَ ٱللَّهِ وَنِعۡمَةٗۚ وَٱللَّهُ عَلِيمٌ حَكِيمٞ",
+   "nl": "Als een gunst van Allah en een genade. En Allah is Alwetend, Alwijs."
+  },
+  {
+   "n": 9,
+   "ar": "وَإِن طَآئِفَتَانِ مِنَ ٱلۡمُؤۡمِنِينَ ٱقۡتَتَلُواْ فَأَصۡلِحُواْ بَيۡنَهُمَاۖ فَإِنۢ بَغَتۡ إِحۡدَىٰهُمَا عَلَى ٱلۡأُخۡرَىٰ فَقَٰتِلُواْ ٱلَّتِي تَبۡغِي حَتَّىٰ تَفِيٓءَ إِلَىٰٓ أَمۡرِ ٱللَّهِۚ فَإِن فَآءَتۡ فَأَصۡلِحُواْ بَيۡنَهُمَا بِٱلۡعَدۡلِ وَأَقۡسِطُوٓاْۖ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُقۡسِطِينَ",
+   "nl": "En als twee groepen van de gelovigen elkaar bestrijden, sticht dan vrede tussen beide. Maar als een van beide de andere onrecht aandoet, bestrijd dan de groep die onrecht doet totdat zij terugkeert tot het bevel van Allah. Als zij dan terugkeert, sticht dan vrede tussen beide met rechtvaardigheid en wees billijk. Voorwaar, Allah heeft de billijken lief."
+  },
+  {
+   "n": 10,
+   "ar": "إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُرۡحَمُونَ",
+   "nl": "De gelovigen zijn slechts broeders. Stelt vrede tussen uw twee broers. En vreest Allah opdat gij barmhartigheid ontvangt."
+  },
+  {
+   "n": 11,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا يَسۡخَرۡ قَوۡمٞ مِّن قَوۡمٍ عَسَىٰٓ أَن يَكُونُواْ خَيۡرٗا مِّنۡهُمۡ وَلَا نِسَآءٞ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيۡرٗا مِّنۡهُنَّۖ وَلَا تَلۡمِزُوٓاْ أَنفُسَكُمۡ وَلَا تَنَابَزُواْ بِٱلۡأَلۡقَٰبِۖ بِئۡسَ ٱلِٱسۡمُ ٱلۡفُسُوقُ بَعۡدَ ٱلۡإِيمَٰنِۚ وَمَن لَّمۡ يَتُبۡ فَأُوْلَـٰٓئِكَ هُمُ ٱلظَّـٰلِمُونَ",
+   "nl": "O gij die gelooft! Laat geen volk spotten met een ander volk — misschien zijn zij beter dan zij; en geen vrouwen met andere vrouwen — misschien zijn zij beter dan zij. En lastert elkander niet, en geeft elkander geen scheldnamen."
+  },
+  {
+   "n": 12,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱجۡتَنِبُواْ كَثِيرٗا مِّنَ ٱلظَّنِّ إِنَّ بَعۡضَ ٱلظَّنِّ إِثۡمٞۖ وَلَا تَجَسَّسُواْ وَلَا يَغۡتَب بَّعۡضُكُم بَعۡضًاۚ أَيُحِبُّ أَحَدُكُمۡ أَن يَأۡكُلَ لَحۡمَ أَخِيهِ مَيۡتٗا فَكَرِهۡتُمُوهُۚ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ تَوَّابٞ رَّحِيمٞ",
+   "nl": "O gij die gelooft! Vermijdt veel van de vermoedens, want waarlijk, sommige vermoedens zijn een zonde. En bespioneer niet, en roddel niet over elkaar. Wil een van u het vlees van zijn dode broeder eten? Gij verafschuwt het. En vreest Allah. Waarlijk, Allah is Vergevend, Barmhartig."
+  },
+  {
+   "n": 13,
+   "ar": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقۡنَٰكُم مِّن ذَكَرٖ وَأُنثَىٰ وَجَعَلۡنَٰكُمۡ شُعُوبٗا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكۡرَمَكُمۡ عِندَ ٱللَّهِ أَتۡقَىٰكُمۡۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٞ",
+   "nl": "O mensen! Waarlijk, Wij hebben u geschapen uit een man en een vrouw en Wij hebben u gemaakt tot volken en stammen opdat gij elkaar leert kennen. Waarlijk, de meest edele van u bij Allah is de meest godvrezende van u. Waarlijk, Allah is Alwetend, Alkennend."
+  },
+  {
+   "n": 14,
+   "ar": "۞قَالَتِ ٱلۡأَعۡرَابُ ءَامَنَّاۖ قُل لَّمۡ تُؤۡمِنُواْ وَلَٰكِن قُولُوٓاْ أَسۡلَمۡنَا وَلَمَّا يَدۡخُلِ ٱلۡإِيمَٰنُ فِي قُلُوبِكُمۡۖ وَإِن تُطِيعُواْ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتۡكُم مِّنۡ أَعۡمَٰلِكُمۡ شَيۡـًٔاۚ إِنَّ ٱللَّهَ غَفُورٞ رَّحِيمٌ",
+   "nl": "De Bedoeïenen zeggen: 'Wij geloven.' Zeg: 'Gij gelooft niet, maar zegt: wij hebben ons overgegeven, want het geloof is nog niet in uw harten ingegaan.'"
+  },
+  {
+   "n": 15,
+   "ar": "إِنَّمَا ٱلۡمُؤۡمِنُونَ ٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرَسُولِهِۦ ثُمَّ لَمۡ يَرۡتَابُواْ وَجَٰهَدُواْ بِأَمۡوَٰلِهِمۡ وَأَنفُسِهِمۡ فِي سَبِيلِ ٱللَّهِۚ أُوْلَـٰٓئِكَ هُمُ ٱلصَّـٰدِقُونَ",
+   "nl": "De gelovigen zijn slechts degenen die in Allah en Zijn Boodschapper geloven en vervolgens niet twijfelen, en die zich met hun bezittingen en hun levens inspannen op de weg van Allah. Zij zijn het die waarachtig zijn."
+  },
+  {
+   "n": 16,
+   "ar": "قُلۡ أَتُعَلِّمُونَ ٱللَّهَ بِدِينِكُمۡ وَٱللَّهُ يَعۡلَمُ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۚ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+   "nl": "Zeg: 'Wilt u Allah over uw godsdienst inlichten, terwijl Allah weet wat in de hemelen en wat op de aarde is? En Allah is Alwetend over alle dingen.'"
+  },
+  {
+   "n": 17,
+   "ar": "يَمُنُّونَ عَلَيۡكَ أَنۡ أَسۡلَمُواْۖ قُل لَّا تَمُنُّواْ عَلَيَّ إِسۡلَٰمَكُمۖ بَلِ ٱللَّهُ يَمُنُّ عَلَيۡكُمۡ أَنۡ هَدَىٰكُمۡ لِلۡإِيمَٰنِ إِن كُنتُمۡ صَٰدِقِينَ",
+   "nl": "Zij rekenen het u als een gunst aan dat zij zich hebben overgegeven. Zeg: 'Reken mij uw overgave niet als een gunst aan. Nee, Allah bewijst u een gunst doordat Hij u naar het geloof heeft geleid, als u waarachtig bent.'"
+  },
+  {
+   "n": 18,
+   "ar": "إِنَّ ٱللَّهَ يَعۡلَمُ غَيۡبَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَٱللَّهُ بَصِيرُۢ بِمَا تَعۡمَلُونَ",
+   "nl": "Voorwaar, Allah kent het onwaarneembare van de hemelen en de aarde. En Allah is Alziend over wat u doet."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Hujurat werd geopenbaard in de Medinaanse periode en bevat de meest geconcentreerde islamitische sociale ethiek van de Koran. In slechts achttien verzen worden roddel, achterdocht, bespotting, naamsbelastering en rassendiscriminatie verboden en vervangen door broederschap, verificatie en taqwa.",
+  "situatie": "De islamitische gemeenschap in Medina was divers — Arabieren, voormalige slaven, nieuwe moslims. Sociale spanningen waren onvermijdelijk. Allah geeft directe gedragsregels: verifieer nieuws (vers 6), maak vrede (vers 10), spot niet (vers 11), vermijd achterdocht en roddel (vers 12).",
+  "boodschap": "Vers 13 is de islamitische anti-racismeverklaring: volken en stammen bestaan om elkaar te leren kennen, niet om zich boven elkaar te verheffen. De maatstaf bij Allah is niet ras, kleur, taal of nationaliteit — maar taqwa. Vers 14 maakt het subtiele maar cruciale onderscheid: islaam (uiterlijke overgave) en imaan (innerlijk geloof) zijn niet hetzelfde.",
+  "moderne_les": "Vers 6 — verifieer nieuws — is de islamitische media-ethiek. In het tijdperk van WhatsApp en sociale media is dit urgenter dan ooit. Deel geen nieuws zonder verificatie. De verspreider van valse berichten draagt de last van iedereen die het gelooft."
+ }
 }

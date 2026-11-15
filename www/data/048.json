@@ -1,43 +1,158 @@
 {
-  "q": 48,
-  "name": "Al-Fath",
-  "desc": "De Overwinning — Medinaans. Het Verdrag van Hudaybiyyah als duidelijke overwinning (1-2); de trouwbelofte aan Allah (10); de Bay'at al-Ridwan onder de boom (18); de profetie van de verovering van Mekka (27); de kenmerken van de Sahaba (29).",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا",
-      "nl": "Waarlijk, Wij hebben u een duidelijke overwinning gegeven."
-    },
-    {
-      "n": 2,
-      "ar": "لِّيَغْفِرَ لَكَ اللَّهُ مَا تَقَدَّمَ مِن ذَنبِكَ وَمَا تَأَخَّرَ وَيُتِمَّ نِعْمَتَهُ عَلَيْكَ وَيَهْدِيَكَ صِرَاطًا مُّسْتَقِيمًا",
-      "nl": "Opdat Allah u vergeeft wat er eerder en later van uw zonde was, en Zijn gunst aan u voltooit, en u leidt op het rechte pad."
-    },
-    {
-      "n": 10,
-      "ar": "إِنَّ الَّذِينَ يُبَايِعُونَكَ إِنَّمَا يُبَايِعُونَ اللَّهَ ۚ يَدُ اللَّهِ فَوْقَ أَيْدِيهِمْ ۚ فَمَن نَّكَثَ فَإِنَّمَا يَنكُثُ عَلَىٰ نَفْسِهِ ۖ وَمَنْ أَوْفَىٰ بِمَا عَاهَدَ عَلَيْهُ اللَّهَ فَسَيُؤْتِيهِ أَجْرًا عَظِيمًا",
-      "nl": "Waarlijk, degenen die u de trouwbelofte geven, geven slechts Allah de trouwbelofte. De hand van Allah is boven hun handen. Wie dan zijn belofte verbreekt, verbreekt haar slechts tegen zichzelf. En wie zijn belofte nakomt die hij Allah heeft gegeven, die zal Hij een geweldig loon geven."
-    },
-    {
-      "n": 18,
-      "ar": "لَّقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ فَأَنزَلَ السَّكِينَةَ عَلَيْهِمْ وَأَثَابَهُمْ فَتْحًا قَرِيبًا",
-      "nl": "Voorzeker, Allah was tevreden over de gelovigen toen zij u de trouwbelofte gaven onder de boom. Hij kende wat in hun harten was, en zond Zijn rust over hen neer, en beloonde hen met een spoedige overwinning."
-    },
-    {
-      "n": 27,
-      "ar": "لَّقَدْ صَدَقَ اللَّهُ رَسُولَهُ الرُّؤْيَا بِالْحَقِّ ۖ لَتَدْخُلُنَّ الْمَسْجِدَ الْحَرَامَ إِن شَاءَ اللَّهُ آمِنِينَ مُحَلِّقِينَ رُءُوسَكُمْ وَمُقَصِّرِينَ لَا تَخَافُونَ",
-      "nl": "Voorzeker, Allah heeft Zijn boodschapper de visie in waarheid bevestigd: gij zult de Heilige Moskee binnengaan — zo Allah het wil — in veiligheid, met geschoren of geknipte hoofden, zonder vrees."
-    },
-    {
-      "n": 29,
-      "ar": "مُّحَمَّدٌ رَّسُولُ اللَّهِ ۚ وَالَّذِينَ مَعَهُ أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ ۖ تَرَاهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلًا مِّنَ اللَّهِ وَرِضْوَانًا",
-      "nl": "Muhammad is de boodschapper van Allah, en degenen die met hem zijn zijn streng tegen de ongelovigen, barmhartig onder elkaar. Gij ziet hen buigend en neergeworpen, zoekend naar gunst van Allah en Zijn welgevallen."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Fath werd geopenbaard na het Verdrag van Hudaybiyya in het zesde jaar van de Hidjra. De moslims waren op weg naar Mekka voor de umra maar werden tegengehouden. Het resulterende verdrag leek een nederlaag — Umar ؓ was woedend. Maar Allah noemde het: een duidelijke overwinning. Twee jaar later was Mekka veroverd.",
-    "situatie": "De Bay'at ar-Ridwan — de trouwbelofte onder de boom — vond hier plaats. Duizend vierhonderd Sahaba beloofden trouw tot de dood. Vers 18 zegt: Allah was tevreden over de gelovigen — dit is een van de grootste eerbewijzen aan de Sahaba in de Koran. En vers 10 herinnert: wie trouw zweert aan de Profeet ﷺ, zweert trouw aan Allah Zelf.",
-    "boodschap": "Vers 1 — Wij hebben u een duidelijke overwinning gegeven — leerde de Sahaba dat Allah's definitie van overwinning anders is dan de menselijke. Wat als verlies lijkt, kan een overwinning zijn. Geduld en vertrouwen onthullen later wat Allah bedoelde.",
-    "moderne_les": "Het Verdrag van Hudaybiyya leert ons: niet elke tegenslag is een mislukking. Soms is wat wij als verlies zien, de opening voor een grotere overwinning. Vertrouw op Allah's plan, ook als je het nu niet begrijpt. Umar ؓ begreep het pas later — en erkende zijn ongelijk."
+ "q": 48,
+ "name": "Al-Fath",
+ "desc": "De Overwinning — Medinaans. Het Verdrag van Hudaybiyyah als duidelijke overwinning (1-2); de trouwbelofte aan Allah (10); de Bay'at al-Ridwan onder de boom (18); de profetie van de verovering van Mekka (27); de kenmerken van de Sahaba (29).",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "إِنَّا فَتَحۡنَا لَكَ فَتۡحٗا مُّبِينٗا",
+   "nl": "Waarlijk, Wij hebben u een duidelijke overwinning gegeven."
+  },
+  {
+   "n": 2,
+   "ar": "لِّيَغۡفِرَ لَكَ ٱللَّهُ مَا تَقَدَّمَ مِن ذَنۢبِكَ وَمَا تَأَخَّرَ وَيُتِمَّ نِعۡمَتَهُۥ عَلَيۡكَ وَيَهۡدِيَكَ صِرَٰطٗا مُّسۡتَقِيمٗا",
+   "nl": "Opdat Allah u vergeeft wat er eerder en later van uw zonde was, en Zijn gunst aan u voltooit, en u leidt op het rechte pad."
+  },
+  {
+   "n": 3,
+   "ar": "وَيَنصُرَكَ ٱللَّهُ نَصۡرًا عَزِيزًا",
+   "nl": "En opdat Allah u helpt met een machtige hulp."
+  },
+  {
+   "n": 4,
+   "ar": "هُوَ ٱلَّذِيٓ أَنزَلَ ٱلسَّكِينَةَ فِي قُلُوبِ ٱلۡمُؤۡمِنِينَ لِيَزۡدَادُوٓاْ إِيمَٰنٗا مَّعَ إِيمَٰنِهِمۡۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا",
+   "nl": "Hij is het Die de innerlijke rust heeft neergezonden in de harten van de gelovigen, opdat zij in geloof toenemen bovenop hun geloof. En aan Allah behoren de legers van de hemelen en de aarde, en Allah is Alwetend, Alwijs."
+  },
+  {
+   "n": 5,
+   "ar": "لِّيُدۡخِلَ ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ جَنَّـٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَا وَيُكَفِّرَ عَنۡهُمۡ سَيِّـَٔاتِهِمۡۚ وَكَانَ ذَٰلِكَ عِندَ ٱللَّهِ فَوۡزًا عَظِيمٗا",
+   "nl": "Opdat Hij de gelovige mannen en de gelovige vrouwen tuinen doet binnengaan waar de rivieren onderdoor stromen, om daarin eeuwig te verblijven, en hun slechte daden van hen uitwist. En dat is bij Allah een geweldige overwinning."
+  },
+  {
+   "n": 6,
+   "ar": "وَيُعَذِّبَ ٱلۡمُنَٰفِقِينَ وَٱلۡمُنَٰفِقَٰتِ وَٱلۡمُشۡرِكِينَ وَٱلۡمُشۡرِكَٰتِ ٱلظَّآنِّينَ بِٱللَّهِ ظَنَّ ٱلسَّوۡءِۚ عَلَيۡهِمۡ دَآئِرَةُ ٱلسَّوۡءِۖ وَغَضِبَ ٱللَّهُ عَلَيۡهِمۡ وَلَعَنَهُمۡ وَأَعَدَّ لَهُمۡ جَهَنَّمَۖ وَسَآءَتۡ مَصِيرٗا",
+   "nl": "En opdat Hij de huichelaars en de huichelaarsters en de afgodendienaars en de afgodendienaressen straft, die kwade gedachten over Allah koesteren. Over hen komt de kwade wending. En Allah is toornig op hen en heeft hen vervloekt en de Hel voor hen bereid, en dat is een slechte eindbestemming."
+  },
+  {
+   "n": 7,
+   "ar": "وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًا",
+   "nl": "En aan Allah behoren de legers van de hemelen en de aarde, en Allah is Almachtig, Alwijs."
+  },
+  {
+   "n": 8,
+   "ar": "إِنَّآ أَرۡسَلۡنَٰكَ شَٰهِدٗا وَمُبَشِّرٗا وَنَذِيرٗا",
+   "nl": "Voorwaar, Wij hebben u gezonden als getuige, als verkondiger van goed nieuws en als waarschuwer."
+  },
+  {
+   "n": 9,
+   "ar": "لِّتُؤۡمِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَتُعَزِّرُوهُ وَتُوَقِّرُوهُۚ وَتُسَبِّحُوهُ بُكۡرَةٗ وَأَصِيلًا",
+   "nl": "Opdat u in Allah en Zijn Boodschapper gelooft en hem bijstaat en hem eert, en Hem verheerlijkt in de ochtend en de avond."
+  },
+  {
+   "n": 10,
+   "ar": "إِنَّ ٱلَّذِينَ يُبَايِعُونَكَ إِنَّمَا يُبَايِعُونَ ٱللَّهَ يَدُ ٱللَّهِ فَوۡقَ أَيۡدِيهِمۡۚ فَمَن نَّكَثَ فَإِنَّمَا يَنكُثُ عَلَىٰ نَفۡسِهِۦۖ وَمَنۡ أَوۡفَىٰ بِمَا عَٰهَدَ عَلَيۡهُ ٱللَّهَ فَسَيُؤۡتِيهِ أَجۡرًا عَظِيمٗا",
+   "nl": "Waarlijk, degenen die u de trouwbelofte geven, geven slechts Allah de trouwbelofte. De hand van Allah is boven hun handen. Wie dan zijn belofte verbreekt, verbreekt haar slechts tegen zichzelf. En wie zijn belofte nakomt die hij Allah heeft gegeven, die zal Hij een geweldig loon geven."
+  },
+  {
+   "n": 11,
+   "ar": "سَيَقُولُ لَكَ ٱلۡمُخَلَّفُونَ مِنَ ٱلۡأَعۡرَابِ شَغَلَتۡنَآ أَمۡوَٰلُنَا وَأَهۡلُونَا فَٱسۡتَغۡفِرۡ لَنَاۚ يَقُولُونَ بِأَلۡسِنَتِهِم مَّا لَيۡسَ فِي قُلُوبِهِمۡۚ قُلۡ فَمَن يَمۡلِكُ لَكُم مِّنَ ٱللَّهِ شَيۡـًٔا إِنۡ أَرَادَ بِكُمۡ ضَرًّا أَوۡ أَرَادَ بِكُمۡ نَفۡعَۢاۚ بَلۡ كَانَ ٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرَۢا",
+   "nl": "De achterblijvers onder de bedoeïenen zullen tot u zeggen: 'Onze bezittingen en onze families hielden ons bezig, vraag dus vergeving voor ons.' Zij zeggen met hun tongen wat niet in hun harten is. Zeg: 'Wie vermag dan iets voor u tegen Allah, als Hij u schade wil toebrengen of u voordeel wil schenken? Nee, Allah is Alkennend over wat u doet.'"
+  },
+  {
+   "n": 12,
+   "ar": "بَلۡ ظَنَنتُمۡ أَن لَّن يَنقَلِبَ ٱلرَّسُولُ وَٱلۡمُؤۡمِنُونَ إِلَىٰٓ أَهۡلِيهِمۡ أَبَدٗا وَزُيِّنَ ذَٰلِكَ فِي قُلُوبِكُمۡ وَظَنَنتُمۡ ظَنَّ ٱلسَّوۡءِ وَكُنتُمۡ قَوۡمَۢا بُورٗا",
+   "nl": "Nee, u dacht dat de Boodschapper en de gelovigen nooit meer naar hun families zouden terugkeren, en dat werd schoonschijnend gemaakt in uw harten. En u koesterde kwade gedachten en u was een verloren volk."
+  },
+  {
+   "n": 13,
+   "ar": "وَمَن لَّمۡ يُؤۡمِنۢ بِٱللَّهِ وَرَسُولِهِۦ فَإِنَّآ أَعۡتَدۡنَا لِلۡكَٰفِرِينَ سَعِيرٗا",
+   "nl": "En wie niet in Allah en Zijn Boodschapper gelooft, voorwaar, Wij hebben voor de ongelovigen een laaiend Vuur bereid."
+  },
+  {
+   "n": 14,
+   "ar": "وَلِلَّهِ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ يَغۡفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۚ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا",
+   "nl": "En aan Allah behoort de heerschappij over de hemelen en de aarde. Hij vergeeft wie Hij wil en Hij straft wie Hij wil. En Allah is Vergevensgezind, Genadevol."
+  },
+  {
+   "n": 15,
+   "ar": "سَيَقُولُ ٱلۡمُخَلَّفُونَ إِذَا ٱنطَلَقۡتُمۡ إِلَىٰ مَغَانِمَ لِتَأۡخُذُوهَا ذَرُونَا نَتَّبِعۡكُمۡۖ يُرِيدُونَ أَن يُبَدِّلُواْ كَلَٰمَ ٱللَّهِۚ قُل لَّن تَتَّبِعُونَا كَذَٰلِكُمۡ قَالَ ٱللَّهُ مِن قَبۡلُۖ فَسَيَقُولُونَ بَلۡ تَحۡسُدُونَنَاۚ بَلۡ كَانُواْ لَا يَفۡقَهُونَ إِلَّا قَلِيلٗا",
+   "nl": "De achterblijvers zullen, wanneer u uittrekt om oorlogsbuit te nemen, zeggen: 'Laat ons u volgen.' Zij willen het woord van Allah veranderen. Zeg: 'U zult ons niet volgen. Zo heeft Allah het voorheen gezegd.' Dan zullen zij zeggen: 'Nee, u benijdt ons.' Nee, zij begrijpen slechts weinig."
+  },
+  {
+   "n": 16,
+   "ar": "قُل لِّلۡمُخَلَّفِينَ مِنَ ٱلۡأَعۡرَابِ سَتُدۡعَوۡنَ إِلَىٰ قَوۡمٍ أُوْلِي بَأۡسٖ شَدِيدٖ تُقَٰتِلُونَهُمۡ أَوۡ يُسۡلِمُونَۖ فَإِن تُطِيعُواْ يُؤۡتِكُمُ ٱللَّهُ أَجۡرًا حَسَنٗاۖ وَإِن تَتَوَلَّوۡاْ كَمَا تَوَلَّيۡتُم مِّن قَبۡلُ يُعَذِّبۡكُمۡ عَذَابًا أَلِيمٗا",
+   "nl": "Zeg tot de achterblijvers onder de bedoeïenen: 'U zult worden opgeroepen tegen een volk met geweldige strijdkracht, dat u zult bestrijden, tenzij zij zich overgeven. Als u dan gehoorzaamt, zal Allah u een goede beloning geven. Maar als u zich afwendt zoals u zich voorheen hebt afgewend, zal Hij u met een pijnlijke bestraffing straffen.'"
+  },
+  {
+   "n": 17,
+   "ar": "لَّيۡسَ عَلَى ٱلۡأَعۡمَىٰ حَرَجٞ وَلَا عَلَى ٱلۡأَعۡرَجِ حَرَجٞ وَلَا عَلَى ٱلۡمَرِيضِ حَرَجٞۗ وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ يُدۡخِلۡهُ جَنَّـٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُۖ وَمَن يَتَوَلَّ يُعَذِّبۡهُ عَذَابًا أَلِيمٗا",
+   "nl": "Er rust geen blaam op de blinde, noch rust er blaam op de kreupele, noch rust er blaam op de zieke. En wie Allah en Zijn Boodschapper gehoorzaamt, hem doet Hij tuinen binnengaan waar de rivieren onderdoor stromen. En wie zich afwendt, hem straft Hij met een pijnlijke bestraffing."
+  },
+  {
+   "n": 18,
+   "ar": "۞لَّقَدۡ رَضِيَ ٱللَّهُ عَنِ ٱلۡمُؤۡمِنِينَ إِذۡ يُبَايِعُونَكَ تَحۡتَ ٱلشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمۡ فَأَنزَلَ ٱلسَّكِينَةَ عَلَيۡهِمۡ وَأَثَٰبَهُمۡ فَتۡحٗا قَرِيبٗا",
+   "nl": "Voorzeker, Allah was tevreden over de gelovigen toen zij u de trouwbelofte gaven onder de boom. Hij kende wat in hun harten was, en zond Zijn rust over hen neer, en beloonde hen met een spoedige overwinning."
+  },
+  {
+   "n": 19,
+   "ar": "وَمَغَانِمَ كَثِيرَةٗ يَأۡخُذُونَهَاۗ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمٗا",
+   "nl": "En veel oorlogsbuit die zij zullen nemen. En Allah is Almachtig, Alwijs."
+  },
+  {
+   "n": 20,
+   "ar": "وَعَدَكُمُ ٱللَّهُ مَغَانِمَ كَثِيرَةٗ تَأۡخُذُونَهَا فَعَجَّلَ لَكُمۡ هَٰذِهِۦ وَكَفَّ أَيۡدِيَ ٱلنَّاسِ عَنكُمۡ وَلِتَكُونَ ءَايَةٗ لِّلۡمُؤۡمِنِينَ وَيَهۡدِيَكُمۡ صِرَٰطٗا مُّسۡتَقِيمٗا",
+   "nl": "Allah heeft u veel oorlogsbuit beloofd die u zult nemen, en Hij heeft u deze alvast gegeven en de handen van de mensen van u afgehouden, opdat het een teken is voor de gelovigen en Hij u leidt op een recht pad."
+  },
+  {
+   "n": 21,
+   "ar": "وَأُخۡرَىٰ لَمۡ تَقۡدِرُواْ عَلَيۡهَا قَدۡ أَحَاطَ ٱللَّهُ بِهَاۚ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٗا",
+   "nl": "En andere, waartoe u niet in staat was, die Allah reeds heeft omvat. En Allah is tot alle dingen in staat."
+  },
+  {
+   "n": 22,
+   "ar": "وَلَوۡ قَٰتَلَكُمُ ٱلَّذِينَ كَفَرُواْ لَوَلَّوُاْ ٱلۡأَدۡبَٰرَ ثُمَّ لَا يَجِدُونَ وَلِيّٗا وَلَا نَصِيرٗا",
+   "nl": "En als degenen die ongelovig zijn u hadden bestreden, zouden zij de rug hebben toegekeerd. Vervolgens zouden zij geen beschermer en geen helper vinden."
+  },
+  {
+   "n": 23,
+   "ar": "سُنَّةَ ٱللَّهِ ٱلَّتِي قَدۡ خَلَتۡ مِن قَبۡلُۖ وَلَن تَجِدَ لِسُنَّةِ ٱللَّهِ تَبۡدِيلٗا",
+   "nl": "De handelwijze van Allah, die reeds voorheen heeft gegolden. En u zult in de handelwijze van Allah geen verandering vinden."
+  },
+  {
+   "n": 24,
+   "ar": "وَهُوَ ٱلَّذِي كَفَّ أَيۡدِيَهُمۡ عَنكُمۡ وَأَيۡدِيَكُمۡ عَنۡهُم بِبَطۡنِ مَكَّةَ مِنۢ بَعۡدِ أَنۡ أَظۡفَرَكُمۡ عَلَيۡهِمۡۚ وَكَانَ ٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرًا",
+   "nl": "En Hij is het Die hun handen van u en uw handen van hen heeft afgehouden in het dal van Mekka, nadat Hij u over hen had doen zegevieren. En Allah is Alziend over wat u doet."
+  },
+  {
+   "n": 25,
+   "ar": "هُمُ ٱلَّذِينَ كَفَرُواْ وَصَدُّوكُمۡ عَنِ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ وَٱلۡهَدۡيَ مَعۡكُوفًا أَن يَبۡلُغَ مَحِلَّهُۥۚ وَلَوۡلَا رِجَالٞ مُّؤۡمِنُونَ وَنِسَآءٞ مُّؤۡمِنَٰتٞ لَّمۡ تَعۡلَمُوهُمۡ أَن تَطَـُٔوهُمۡ فَتُصِيبَكُم مِّنۡهُم مَّعَرَّةُۢ بِغَيۡرِ عِلۡمٖۖ لِّيُدۡخِلَ ٱللَّهُ فِي رَحۡمَتِهِۦ مَن يَشَآءُۚ لَوۡ تَزَيَّلُواْ لَعَذَّبۡنَا ٱلَّذِينَ كَفَرُواْ مِنۡهُمۡ عَذَابًا أَلِيمًا",
+   "nl": "Zij zijn het die ongelovig zijn en u hebben afgehouden van de Heilige Moskee, en het offerdier, dat werd tegengehouden, ervan hebben weerhouden zijn bestemming te bereiken. En waren er niet gelovige mannen en gelovige vrouwen geweest die u niet kende, zodat u hen zou vertrappen en u vanwege hen zonder het te weten blaam zou treffen. Opdat Allah in Zijn barmhartigheid doet binnengaan wie Hij wil. Hadden zij zich afgescheiden, dan zouden Wij de ongelovigen onder hen met een pijnlijke bestraffing hebben gestraft."
+  },
+  {
+   "n": 26,
+   "ar": "إِذۡ جَعَلَ ٱلَّذِينَ كَفَرُواْ فِي قُلُوبِهِمُ ٱلۡحَمِيَّةَ حَمِيَّةَ ٱلۡجَٰهِلِيَّةِ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَىٰ رَسُولِهِۦ وَعَلَى ٱلۡمُؤۡمِنِينَ وَأَلۡزَمَهُمۡ كَلِمَةَ ٱلتَّقۡوَىٰ وَكَانُوٓاْ أَحَقَّ بِهَا وَأَهۡلَهَاۚ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا",
+   "nl": "Toen degenen die ongelovig zijn in hun harten de hooghartigheid plaatsten, de hooghartigheid van de tijd der onwetendheid, waarop Allah Zijn innerlijke rust neerzond op Zijn Boodschapper en op de gelovigen en hen deed vasthouden aan het woord van godsvrucht, en zij hadden er het meeste recht op en waren het waardig. En Allah is Alwetend over alle dingen."
+  },
+  {
+   "n": 27,
+   "ar": "لَّقَدۡ صَدَقَ ٱللَّهُ رَسُولَهُ ٱلرُّءۡيَا بِٱلۡحَقِّۖ لَتَدۡخُلُنَّ ٱلۡمَسۡجِدَ ٱلۡحَرَامَ إِن شَآءَ ٱللَّهُ ءَامِنِينَ مُحَلِّقِينَ رُءُوسَكُمۡ وَمُقَصِّرِينَ لَا تَخَافُونَۖ فَعَلِمَ مَا لَمۡ تَعۡلَمُواْ فَجَعَلَ مِن دُونِ ذَٰلِكَ فَتۡحٗا قَرِيبًا",
+   "nl": "Voorzeker, Allah heeft Zijn boodschapper de visie in waarheid bevestigd: gij zult de Heilige Moskee binnengaan — zo Allah het wil — in veiligheid, met geschoren of geknipte hoofden, zonder vrees."
+  },
+  {
+   "n": 28,
+   "ar": "هُوَ ٱلَّذِيٓ أَرۡسَلَ رَسُولَهُۥ بِٱلۡهُدَىٰ وَدِينِ ٱلۡحَقِّ لِيُظۡهِرَهُۥ عَلَى ٱلدِّينِ كُلِّهِۦۚ وَكَفَىٰ بِٱللَّهِ شَهِيدٗا",
+   "nl": "Hij is het Die Zijn Boodschapper heeft gezonden met de leiding en de godsdienst der waarheid, om deze te doen zegevieren over alle godsdienst. En Allah volstaat als Getuige."
+  },
+  {
+   "n": 29,
+   "ar": "مُّحَمَّدٞ رَّسُولُ ٱللَّهِۚ وَٱلَّذِينَ مَعَهُۥٓ أَشِدَّآءُ عَلَى ٱلۡكُفَّارِ رُحَمَآءُ بَيۡنَهُمۡۖ تَرَىٰهُمۡ رُكَّعٗا سُجَّدٗا يَبۡتَغُونَ فَضۡلٗا مِّنَ ٱللَّهِ وَرِضۡوَٰنٗاۖ سِيمَاهُمۡ فِي وُجُوهِهِم مِّنۡ أَثَرِ ٱلسُّجُودِۚ ذَٰلِكَ مَثَلُهُمۡ فِي ٱلتَّوۡرَىٰةِۚ وَمَثَلُهُمۡ فِي ٱلۡإِنجِيلِ كَزَرۡعٍ أَخۡرَجَ شَطۡـَٔهُۥ فَـَٔازَرَهُۥ فَٱسۡتَغۡلَظَ فَٱسۡتَوَىٰ عَلَىٰ سُوقِهِۦ يُعۡجِبُ ٱلزُّرَّاعَ لِيَغِيظَ بِهِمُ ٱلۡكُفَّارَۗ وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ مِنۡهُم مَّغۡفِرَةٗ وَأَجۡرًا عَظِيمَۢا",
+   "nl": "Muhammad is de boodschapper van Allah, en degenen die met hem zijn zijn streng tegen de ongelovigen, barmhartig onder elkaar. Gij ziet hen buigend en neergeworpen, zoekend naar gunst van Allah en Zijn welgevallen."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Fath werd geopenbaard na het Verdrag van Hudaybiyya in het zesde jaar van de Hidjra. De moslims waren op weg naar Mekka voor de umra maar werden tegengehouden. Het resulterende verdrag leek een nederlaag — Umar ؓ was woedend. Maar Allah noemde het: een duidelijke overwinning. Twee jaar later was Mekka veroverd.",
+  "situatie": "De Bay'at ar-Ridwan — de trouwbelofte onder de boom — vond hier plaats. Duizend vierhonderd Sahaba beloofden trouw tot de dood. Vers 18 zegt: Allah was tevreden over de gelovigen — dit is een van de grootste eerbewijzen aan de Sahaba in de Koran. En vers 10 herinnert: wie trouw zweert aan de Profeet ﷺ, zweert trouw aan Allah Zelf.",
+  "boodschap": "Vers 1 — Wij hebben u een duidelijke overwinning gegeven — leerde de Sahaba dat Allah's definitie van overwinning anders is dan de menselijke. Wat als verlies lijkt, kan een overwinning zijn. Geduld en vertrouwen onthullen later wat Allah bedoelde.",
+  "moderne_les": "Het Verdrag van Hudaybiyya leert ons: niet elke tegenslag is een mislukking. Soms is wat wij als verlies zien, de opening voor een grotere overwinning. Vertrouw op Allah's plan, ook als je het nu niet begrijpt. Umar ؓ begreep het pas later — en erkende zijn ongelijk."
+ }
 }

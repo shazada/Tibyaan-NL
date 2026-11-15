@@ -1,43 +1,568 @@
 {
-  "q": 12,
-  "name": "Yusuf",
-  "desc": "Jozef — het mooiste verhaal van de Koran; het volledige leven van de profeet Yusuf van de put tot de troon van Egypte.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "الر ۚ تِلْكَ آيَاتُ الْكِتَابِ الْمُبِينِ",
-      "nl": "Alif, Lam, Ra. Dit zijn de verzen van het duidelijke Boek."
-    },
-    {
-      "n": 2,
-      "ar": "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ",
-      "nl": "Waarlijk, Wij hebben hem neergezonden als een Arabische Koran, opdat u begrijpt."
-    },
-    {
-      "n": 3,
-      "ar": "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ بِمَا أَوْحَيْنَا إِلَيْكَ هَٰذَا الْقُرْآنَ وَإِن كُنتَ مِن قَبْلِهِ لَمِنَ الْغَافِلِينَ",
-      "nl": "Wij vertellen u het mooiste der verhalen, door middel van wat Wij aan u in deze Koran hebben geopenbaard, hoewel u daarvóór zeker tot de onkundigen behoorde."
-    },
-    {
-      "n": 18,
-      "ar": "وَجَاءُوا عَلَىٰ قَمِيصِهِ بِدَمٍ كَذِبٍ ۚ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا ۖ فَصَبْرٌ جَمِيلٌ ۖ وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
-      "nl": "En zij kwamen met zijn hemd, met vals bloed besmeurd. Hij zei: 'Neen, uw zielen hebben u tot iets verleid. Dus schone geduld. En Allah is Degene om hulp te vragen tegen wat u beschrijft.'"
-    },
-    {
-      "n": 87,
-      "ar": "يَا بَنِيَّ اذْهَبُوا فَتَحَسَّسُوا مِن يُوسُفَ وَأَخِيهِ وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ ۖ إِنَّهُ لَا يَيْأَسُ مِن رَّوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ",
-      "nl": "O mijn zonen, gaat en zoekt naar Yusuf en zijn broer, en wanhoopt niet aan de genade van Allah. Waarlijk, alleen het ongelovige volk wanhoopt aan de genade van Allah."
-    },
-    {
-      "n": 101,
-      "ar": "رَبِّ قَدْ آتَيْتَنِي مِنَ الْمُلْكِ وَعَلَّمْتَنِي مِن تَأْوِيلِ الْأَحَادِيثِ ۚ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
-      "nl": "Mijn Heer, U hebt mij gegeven van de heerschappij en mij geleerd van de uitleg van dromen. O Schepper van de hemelen en de aarde, U bent mijn beschermer in deze wereld en het Hiernamaals. Doe mij sterven als een moslim en voeg mij bij de rechtvaardigen."
-    }
-  ],
-  "uitleg": {
-    "context": "Soera Yusuf werd geopenbaard in het Jaar van Droefenis als directe troost voor de Profeet ﷺ. De Joodse leiders hadden de Mekkanen aangeraden de Profeet ﷺ te vragen naar Yusuf — een verhaal dat de Arabieren niet kenden. De volledige, coherente kennis van het verhaal was zelf een bewijs van profeetschap.",
-    "situatie": "Yusuf werd door zijn broers verraden, in een put gegooid, als slaaf verkocht, valselijk beschuldigd en jarenlang gevangengezet. Toch klaagde hij nooit. Zijn geduld, zijn weigering van de vrouw van de minister, en zijn vergiffenis aan zijn broers — dit alles maakte hem tot de meest nobelste profeet in karaktervorming.",
-    "boodschap": "Vers 87 — wanhoopt nooit aan de genade van Allah — is de kern van het verhaal. Van de put tot de troon van Egypte: Allah's plan overstijgt het menselijk begrip. Sabr (geduld) en tawakkul (vertrouwen) zijn de sleutels.",
-    "moderne_les": "Het gebed van Yusuf aan het einde (vers 101) — laat mij sterven als moslim — is het mooiste gebed van iemand op het hoogtepunt van zijn succes. Rijkdom en macht verleidden hem niet. De kroon van zijn leven was zijn overgave aan Allah."
+ "q": 12,
+ "name": "Yusuf",
+ "desc": "Jozef — het mooiste verhaal van de Koran; het volledige leven van de profeet Yusuf van de put tot de troon van Egypte.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "الٓرۚ تِلۡكَ ءَايَٰتُ ٱلۡكِتَٰبِ ٱلۡمُبِينِ",
+   "nl": "Alif, Lam, Ra. Dit zijn de verzen van het duidelijke Boek."
+  },
+  {
+   "n": 2,
+   "ar": "إِنَّآ أَنزَلۡنَٰهُ قُرۡءَٰنًا عَرَبِيّٗا لَّعَلَّكُمۡ تَعۡقِلُونَ",
+   "nl": "Waarlijk, Wij hebben hem neergezonden als een Arabische Koran, opdat u begrijpt."
+  },
+  {
+   "n": 3,
+   "ar": "نَحۡنُ نَقُصُّ عَلَيۡكَ أَحۡسَنَ ٱلۡقَصَصِ بِمَآ أَوۡحَيۡنَآ إِلَيۡكَ هَٰذَا ٱلۡقُرۡءَانَ وَإِن كُنتَ مِن قَبۡلِهِۦ لَمِنَ ٱلۡغَٰفِلِينَ",
+   "nl": "Wij vertellen u het mooiste der verhalen, door middel van wat Wij aan u in deze Koran hebben geopenbaard, hoewel u daarvóór zeker tot de onkundigen behoorde."
+  },
+  {
+   "n": 4,
+   "ar": "إِذۡ قَالَ يُوسُفُ لِأَبِيهِ يَـٰٓأَبَتِ إِنِّي رَأَيۡتُ أَحَدَ عَشَرَ كَوۡكَبٗا وَٱلشَّمۡسَ وَٱلۡقَمَرَ رَأَيۡتُهُمۡ لِي سَٰجِدِينَ",
+   "nl": "Toen Yusuf tot zijn vader zei: 'O mijn vader, waarlijk, ik heb elf sterren en de zon en de maan gezien; ik zag hen zich voor mij neerwerpen.'"
+  },
+  {
+   "n": 5,
+   "ar": "قَالَ يَٰبُنَيَّ لَا تَقۡصُصۡ رُءۡيَاكَ عَلَىٰٓ إِخۡوَتِكَ فَيَكِيدُواْ لَكَ كَيۡدًاۖ إِنَّ ٱلشَّيۡطَٰنَ لِلۡإِنسَٰنِ عَدُوّٞ مُّبِينٞ",
+   "nl": "Hij zei: 'O mijn lieve zoon, vertel je droom niet aan je broers, want dan zullen zij een list tegen je beramen. Waarlijk, de satan is voor de mens een duidelijke vijand.'"
+  },
+  {
+   "n": 6,
+   "ar": "وَكَذَٰلِكَ يَجۡتَبِيكَ رَبُّكَ وَيُعَلِّمُكَ مِن تَأۡوِيلِ ٱلۡأَحَادِيثِ وَيُتِمُّ نِعۡمَتَهُۥ عَلَيۡكَ وَعَلَىٰٓ ءَالِ يَعۡقُوبَ كَمَآ أَتَمَّهَا عَلَىٰٓ أَبَوَيۡكَ مِن قَبۡلُ إِبۡرَٰهِيمَ وَإِسۡحَٰقَۚ إِنَّ رَبَّكَ عَلِيمٌ حَكِيمٞ",
+   "nl": "'En zo zal je Heer je uitverkiezen en je de uitleg van de gebeurtenissen onderwijzen en Zijn gunst aan jou en aan het geslacht van Yaqub voltooien, zoals Hij haar voorheen heeft voltooid aan je beide voorvaderen, Ibrahim en Ishaq. Waarlijk, je Heer is Alwetend, Alwijs.'"
+  },
+  {
+   "n": 7,
+   "ar": "۞لَّقَدۡ كَانَ فِي يُوسُفَ وَإِخۡوَتِهِۦٓ ءَايَٰتٞ لِّلسَّآئِلِينَ",
+   "nl": "Voorzeker, in Yusuf en zijn broers zijn tekenen voor de vragenden."
+  },
+  {
+   "n": 8,
+   "ar": "إِذۡ قَالُواْ لَيُوسُفُ وَأَخُوهُ أَحَبُّ إِلَىٰٓ أَبِينَا مِنَّا وَنَحۡنُ عُصۡبَةٌ إِنَّ أَبَانَا لَفِي ضَلَٰلٖ مُّبِينٍ",
+   "nl": "Toen zij zeiden: 'Yusuf en zijn broer zijn onze vader waarlijk liever dan wij, terwijl wij een hechte groep zijn. Waarlijk, onze vader verkeert in duidelijke dwaling.'"
+  },
+  {
+   "n": 9,
+   "ar": "ٱقۡتُلُواْ يُوسُفَ أَوِ ٱطۡرَحُوهُ أَرۡضٗا يَخۡلُ لَكُمۡ وَجۡهُ أَبِيكُمۡ وَتَكُونُواْ مِنۢ بَعۡدِهِۦ قَوۡمٗا صَٰلِحِينَ",
+   "nl": "'Dood Yusuf of verdrijf hem naar een ander land, dan zal het aangezicht van jullie vader alleen voor jullie zijn, en daarna zullen jullie een rechtschapen volk zijn.'"
+  },
+  {
+   "n": 10,
+   "ar": "قَالَ قَآئِلٞ مِّنۡهُمۡ لَا تَقۡتُلُواْ يُوسُفَ وَأَلۡقُوهُ فِي غَيَٰبَتِ ٱلۡجُبِّ يَلۡتَقِطۡهُ بَعۡضُ ٱلسَّيَّارَةِ إِن كُنتُمۡ فَٰعِلِينَ",
+   "nl": "Een van hen zei: 'Dood Yusuf niet, maar werp hem in de diepte van de put, dan zal een of andere karavaan hem oppikken, als jullie toch iets willen doen.'"
+  },
+  {
+   "n": 11,
+   "ar": "قَالُواْ يَـٰٓأَبَانَا مَا لَكَ لَا تَأۡمَ۬نَّا عَلَىٰ يُوسُفَ وَإِنَّا لَهُۥ لَنَٰصِحُونَ",
+   "nl": "Zij zeiden: 'O onze vader, wat is er met u dat u Yusuf niet aan ons toevertrouwt, terwijl wij hem waarlijk goedgezind zijn?'"
+  },
+  {
+   "n": 12,
+   "ar": "أَرۡسِلۡهُ مَعَنَا غَدٗا يَرۡتَعۡ وَيَلۡعَبۡ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+   "nl": "'Zend hem morgen met ons mee, dan kan hij zich te goed doen en spelen, en waarlijk, wij zullen hem zeker beschermen.'"
+  },
+  {
+   "n": 13,
+   "ar": "قَالَ إِنِّي لَيَحۡزُنُنِيٓ أَن تَذۡهَبُواْ بِهِۦ وَأَخَافُ أَن يَأۡكُلَهُ ٱلذِّئۡبُ وَأَنتُمۡ عَنۡهُ غَٰفِلُونَ",
+   "nl": "Hij zei: 'Waarlijk, het bedroeft mij dat jullie hem meenemen, en ik vrees dat de wolf hem opeet terwijl jullie niet op hem letten.'"
+  },
+  {
+   "n": 14,
+   "ar": "قَالُواْ لَئِنۡ أَكَلَهُ ٱلذِّئۡبُ وَنَحۡنُ عُصۡبَةٌ إِنَّآ إِذٗا لَّخَٰسِرُونَ",
+   "nl": "Zij zeiden: 'Als de wolf hem zou opeten terwijl wij een hechte groep zijn, dan zouden wij waarlijk verliezers zijn.'"
+  },
+  {
+   "n": 15,
+   "ar": "فَلَمَّا ذَهَبُواْ بِهِۦ وَأَجۡمَعُوٓاْ أَن يَجۡعَلُوهُ فِي غَيَٰبَتِ ٱلۡجُبِّۚ وَأَوۡحَيۡنَآ إِلَيۡهِ لَتُنَبِّئَنَّهُم بِأَمۡرِهِمۡ هَٰذَا وَهُمۡ لَا يَشۡعُرُونَ",
+   "nl": "Toen zij hem dan meenamen en het erover eens werden hem in de diepte van de put te plaatsen. En Wij openbaarden hem: 'Jij zult hun zeker van deze daad van hen berichten, terwijl zij het niet beseffen.'"
+  },
+  {
+   "n": 16,
+   "ar": "وَجَآءُوٓ أَبَاهُمۡ عِشَآءٗ يَبۡكُونَ",
+   "nl": "En zij kwamen in de avond wenend tot hun vader."
+  },
+  {
+   "n": 17,
+   "ar": "قَالُواْ يَـٰٓأَبَانَآ إِنَّا ذَهَبۡنَا نَسۡتَبِقُ وَتَرَكۡنَا يُوسُفَ عِندَ مَتَٰعِنَا فَأَكَلَهُ ٱلذِّئۡبُۖ وَمَآ أَنتَ بِمُؤۡمِنٖ لَّنَا وَلَوۡ كُنَّا صَٰدِقِينَ",
+   "nl": "Zij zeiden: 'O onze vader, waarlijk, wij gingen een wedloop houden en lieten Yusuf achter bij onze spullen, en toen heeft de wolf hem opgegeten. Maar u zult ons niet geloven, ook al spreken wij de waarheid.'"
+  },
+  {
+   "n": 18,
+   "ar": "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٖ كَذِبٖۚ قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+   "nl": "En zij kwamen met zijn hemd, met vals bloed besmeurd. Hij zei: 'Neen, uw zielen hebben u tot iets verleid. Dus schone geduld. En Allah is Degene om hulp te vragen tegen wat u beschrijft.'"
+  },
+  {
+   "n": 19,
+   "ar": "وَجَآءَتۡ سَيَّارَةٞ فَأَرۡسَلُواْ وَارِدَهُمۡ فَأَدۡلَىٰ دَلۡوَهُۥۖ قَالَ يَٰبُشۡرَىٰ هَٰذَا غُلَٰمٞۚ وَأَسَرُّوهُ بِضَٰعَةٗۚ وَٱللَّهُ عَلِيمُۢ بِمَا يَعۡمَلُونَ",
+   "nl": "En er kwam een karavaan, en zij zonden hun waterhaler, en hij liet zijn emmer neer. Hij zei: 'Wat een goed nieuws! Dit is een jongen.' En zij verborgen hem als koopwaar. En Allah is Alwetend over wat zij doen."
+  },
+  {
+   "n": 20,
+   "ar": "وَشَرَوۡهُ بِثَمَنِۭ بَخۡسٖ دَرَٰهِمَ مَعۡدُودَةٖ وَكَانُواْ فِيهِ مِنَ ٱلزَّـٰهِدِينَ",
+   "nl": "En zij verkochten hem voor een geringe prijs, een paar dirhams, en zij hechtten weinig waarde aan hem."
+  },
+  {
+   "n": 21,
+   "ar": "وَقَالَ ٱلَّذِي ٱشۡتَرَىٰهُ مِن مِّصۡرَ لِٱمۡرَأَتِهِۦٓ أَكۡرِمِي مَثۡوَىٰهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوۡ نَتَّخِذَهُۥ وَلَدٗاۚ وَكَذَٰلِكَ مَكَّنَّا لِيُوسُفَ فِي ٱلۡأَرۡضِ وَلِنُعَلِّمَهُۥ مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ وَٱللَّهُ غَالِبٌ عَلَىٰٓ أَمۡرِهِۦ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+   "nl": "En degene uit Egypte die hem kocht, zei tot zijn vrouw: 'Maak zijn verblijf eervol. Wellicht zal hij ons van nut zijn, of nemen wij hem aan als zoon.' En zo gaven Wij Yusuf een plaats in het land, en opdat Wij hem de uitleg van de gebeurtenissen zouden onderwijzen. En Allah heeft de overhand in Zijn zaak, maar de meeste mensen weten het niet."
+  },
+  {
+   "n": 22,
+   "ar": "وَلَمَّا بَلَغَ أَشُدَّهُۥٓ ءَاتَيۡنَٰهُ حُكۡمٗا وَعِلۡمٗاۚ وَكَذَٰلِكَ نَجۡزِي ٱلۡمُحۡسِنِينَ",
+   "nl": "En toen hij zijn volle kracht bereikte, schonken Wij hem oordeelsvermogen en kennis. En zo belonen Wij de weldoeners."
+  },
+  {
+   "n": 23,
+   "ar": "وَرَٰوَدَتۡهُ ٱلَّتِي هُوَ فِي بَيۡتِهَا عَن نَّفۡسِهِۦ وَغَلَّقَتِ ٱلۡأَبۡوَٰبَ وَقَالَتۡ هَيۡتَ لَكَۚ قَالَ مَعَاذَ ٱللَّهِۖ إِنَّهُۥ رَبِّيٓ أَحۡسَنَ مَثۡوَايَۖ إِنَّهُۥ لَا يُفۡلِحُ ٱلظَّـٰلِمُونَ",
+   "nl": "En zij in wier huis hij was, trachtte hem te verleiden. Zij sloot de deuren en zei: 'Kom hier, jij!' Hij zei: 'Ik zoek mijn toevlucht bij Allah! Waarlijk, hij is mijn heer; hij heeft mijn verblijf goed gemaakt. Waarlijk, de onrechtplegers zullen niet slagen.'"
+  },
+  {
+   "n": 24,
+   "ar": "وَلَقَدۡ هَمَّتۡ بِهِۦۖ وَهَمَّ بِهَا لَوۡلَآ أَن رَّءَا بُرۡهَٰنَ رَبِّهِۦۚ كَذَٰلِكَ لِنَصۡرِفَ عَنۡهُ ٱلسُّوٓءَ وَٱلۡفَحۡشَآءَۚ إِنَّهُۥ مِنۡ عِبَادِنَا ٱلۡمُخۡلَصِينَ",
+   "nl": "En voorzeker, zij begeerde hem, en hij zou haar hebben begeerd, als hij niet het bewijs van zijn Heer had gezien. Zo was het, opdat Wij het kwaad en de zedeloosheid van hem zouden afwenden. Waarlijk, hij behoort tot Onze uitverkoren dienaren."
+  },
+  {
+   "n": 25,
+   "ar": "وَٱسۡتَبَقَا ٱلۡبَابَ وَقَدَّتۡ قَمِيصَهُۥ مِن دُبُرٖ وَأَلۡفَيَا سَيِّدَهَا لَدَا ٱلۡبَابِۚ قَالَتۡ مَا جَزَآءُ مَنۡ أَرَادَ بِأَهۡلِكَ سُوٓءًا إِلَّآ أَن يُسۡجَنَ أَوۡ عَذَابٌ أَلِيمٞ",
+   "nl": "En zij renden beiden naar de deur, en zij scheurde zijn hemd van achteren, en zij troffen haar echtgenoot bij de deur aan. Zij zei: 'Wat is de vergelding voor iemand die kwaad wilde met uw vrouw, anders dan dat hij gevangen wordt gezet, of een pijnlijke bestraffing?'"
+  },
+  {
+   "n": 26,
+   "ar": "قَالَ هِيَ رَٰوَدَتۡنِي عَن نَّفۡسِيۚ وَشَهِدَ شَاهِدٞ مِّنۡ أَهۡلِهَآ إِن كَانَ قَمِيصُهُۥ قُدَّ مِن قُبُلٖ فَصَدَقَتۡ وَهُوَ مِنَ ٱلۡكَٰذِبِينَ",
+   "nl": "Hij zei: 'Zij was het die mij trachtte te verleiden.' En een getuige uit haar familie getuigde: 'Als zijn hemd van voren is gescheurd, dan heeft zij de waarheid gesproken en behoort hij tot de leugenaars.'"
+  },
+  {
+   "n": 27,
+   "ar": "وَإِن كَانَ قَمِيصُهُۥ قُدَّ مِن دُبُرٖ فَكَذَبَتۡ وَهُوَ مِنَ ٱلصَّـٰدِقِينَ",
+   "nl": "'Maar als zijn hemd van achteren is gescheurd, dan heeft zij gelogen en behoort hij tot de waarachtigen.'"
+  },
+  {
+   "n": 28,
+   "ar": "فَلَمَّا رَءَا قَمِيصَهُۥ قُدَّ مِن دُبُرٖ قَالَ إِنَّهُۥ مِن كَيۡدِكُنَّۖ إِنَّ كَيۡدَكُنَّ عَظِيمٞ",
+   "nl": "Toen hij dan zag dat zijn hemd van achteren was gescheurd, zei hij: 'Waarlijk, dit is een van jullie vrouwenlisten. Waarlijk, jullie list is groot.'"
+  },
+  {
+   "n": 29,
+   "ar": "يُوسُفُ أَعۡرِضۡ عَنۡ هَٰذَاۚ وَٱسۡتَغۡفِرِي لِذَنۢبِكِۖ إِنَّكِ كُنتِ مِنَ ٱلۡخَاطِـِٔينَ",
+   "nl": "'Yusuf, laat dit rusten. En jij, vraag vergeving voor je zonde. Waarlijk, jij behoort tot de schuldigen.'"
+  },
+  {
+   "n": 30,
+   "ar": "۞وَقَالَ نِسۡوَةٞ فِي ٱلۡمَدِينَةِ ٱمۡرَأَتُ ٱلۡعَزِيزِ تُرَٰوِدُ فَتَىٰهَا عَن نَّفۡسِهِۦۖ قَدۡ شَغَفَهَا حُبًّاۖ إِنَّا لَنَرَىٰهَا فِي ضَلَٰلٖ مُّبِينٖ",
+   "nl": "En vrouwen in de stad zeiden: 'De vrouw van de Aziz tracht haar slaaf te verleiden. Hij heeft haar hart met liefde vervuld. Waarlijk, wij zien dat zij in duidelijke dwaling verkeert.'"
+  },
+  {
+   "n": 31,
+   "ar": "فَلَمَّا سَمِعَتۡ بِمَكۡرِهِنَّ أَرۡسَلَتۡ إِلَيۡهِنَّ وَأَعۡتَدَتۡ لَهُنَّ مُتَّكَـٔٗا وَءَاتَتۡ كُلَّ وَٰحِدَةٖ مِّنۡهُنَّ سِكِّينٗا وَقَالَتِ ٱخۡرُجۡ عَلَيۡهِنَّۖ فَلَمَّا رَأَيۡنَهُۥٓ أَكۡبَرۡنَهُۥ وَقَطَّعۡنَ أَيۡدِيَهُنَّ وَقُلۡنَ حَٰشَ لِلَّهِ مَا هَٰذَا بَشَرًا إِنۡ هَٰذَآ إِلَّا مَلَكٞ كَرِيمٞ",
+   "nl": "Toen zij dan van hun geroddel hoorde, liet zij hen uitnodigen en bereidde zij voor hen een feestmaal, en zij gaf ieder van hen een mes en zei: 'Kom naar buiten, voor hen.' Toen zij hem dan zagen, waren zij zeer van hem onder de indruk en sneden zij in hun handen, en zij zeiden: 'Allah behoede! Dit is geen mens. Dit is niets dan een edele engel.'"
+  },
+  {
+   "n": 32,
+   "ar": "قَالَتۡ فَذَٰلِكُنَّ ٱلَّذِي لُمۡتُنَّنِي فِيهِۖ وَلَقَدۡ رَٰوَدتُّهُۥ عَن نَّفۡسِهِۦ فَٱسۡتَعۡصَمَۖ وَلَئِن لَّمۡ يَفۡعَلۡ مَآ ءَامُرُهُۥ لَيُسۡجَنَنَّ وَلَيَكُونٗا مِّنَ ٱلصَّـٰغِرِينَ",
+   "nl": "Zij zei: 'Dat is nu degene om wie jullie mij hebben berispt. En voorzeker, ik heb getracht hem te verleiden, maar hij bleef standvastig. En als hij niet doet wat ik hem beveel, zal hij zeker gevangen worden gezet en zal hij zeker tot de vernederden behoren.'"
+  },
+  {
+   "n": 33,
+   "ar": "قَالَ رَبِّ ٱلسِّجۡنُ أَحَبُّ إِلَيَّ مِمَّا يَدۡعُونَنِيٓ إِلَيۡهِۖ وَإِلَّا تَصۡرِفۡ عَنِّي كَيۡدَهُنَّ أَصۡبُ إِلَيۡهِنَّ وَأَكُن مِّنَ ٱلۡجَٰهِلِينَ",
+   "nl": "Hij zei: 'Mijn Heer, de gevangenis is mij liever dan datgene waartoe zij mij uitnodigen. En als U hun list niet van mij afwendt, zal ik mij tot hen aangetrokken voelen en tot de onwetenden behoren.'"
+  },
+  {
+   "n": 34,
+   "ar": "فَٱسۡتَجَابَ لَهُۥ رَبُّهُۥ فَصَرَفَ عَنۡهُ كَيۡدَهُنَّۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+   "nl": "Toen verhoorde zijn Heer hem en wendde Hij hun list van hem af. Waarlijk, Hij is de Alhorende, de Alwetende."
+  },
+  {
+   "n": 35,
+   "ar": "ثُمَّ بَدَا لَهُم مِّنۢ بَعۡدِ مَا رَأَوُاْ ٱلۡأٓيَٰتِ لَيَسۡجُنُنَّهُۥ حَتَّىٰ حِينٖ",
+   "nl": "Daarna leek het hun, nadat zij de tekenen hadden gezien, goed toe hem zeker voor enige tijd gevangen te zetten."
+  },
+  {
+   "n": 36,
+   "ar": "وَدَخَلَ مَعَهُ ٱلسِّجۡنَ فَتَيَانِۖ قَالَ أَحَدُهُمَآ إِنِّيٓ أَرَىٰنِيٓ أَعۡصِرُ خَمۡرٗاۖ وَقَالَ ٱلۡأٓخَرُ إِنِّيٓ أَرَىٰنِيٓ أَحۡمِلُ فَوۡقَ رَأۡسِي خُبۡزٗا تَأۡكُلُ ٱلطَّيۡرُ مِنۡهُۖ نَبِّئۡنَا بِتَأۡوِيلِهِۦٓۖ إِنَّا نَرَىٰكَ مِنَ ٱلۡمُحۡسِنِينَ",
+   "nl": "En met hem gingen twee jongemannen de gevangenis binnen. Een van hen zei: 'Waarlijk, ik zag mijzelf wijn persen.' En de ander zei: 'Waarlijk, ik zag mijzelf op mijn hoofd brood dragen waarvan de vogels aten. Bericht ons over de uitleg ervan. Waarlijk, wij zien dat u tot de weldoeners behoort.'"
+  },
+  {
+   "n": 37,
+   "ar": "قَالَ لَا يَأۡتِيكُمَا طَعَامٞ تُرۡزَقَانِهِۦٓ إِلَّا نَبَّأۡتُكُمَا بِتَأۡوِيلِهِۦ قَبۡلَ أَن يَأۡتِيَكُمَاۚ ذَٰلِكُمَا مِمَّا عَلَّمَنِي رَبِّيٓۚ إِنِّي تَرَكۡتُ مِلَّةَ قَوۡمٖ لَّا يُؤۡمِنُونَ بِٱللَّهِ وَهُم بِٱلۡأٓخِرَةِ هُمۡ كَٰفِرُونَ",
+   "nl": "Hij zei: 'Er zal geen voedsel tot u beiden komen waarmee u wordt voorzien, of ik heb u over de uitleg ervan bericht voordat het tot u komt. Dat behoort tot wat mijn Heer mij heeft onderwezen. Waarlijk, ik heb de godsdienst verlaten van een volk dat niet in Allah gelooft en dat het Hiernamaals verwerpt.'"
+  },
+  {
+   "n": 38,
+   "ar": "وَٱتَّبَعۡتُ مِلَّةَ ءَابَآءِيٓ إِبۡرَٰهِيمَ وَإِسۡحَٰقَ وَيَعۡقُوبَۚ مَا كَانَ لَنَآ أَن نُّشۡرِكَ بِٱللَّهِ مِن شَيۡءٖۚ ذَٰلِكَ مِن فَضۡلِ ٱللَّهِ عَلَيۡنَا وَعَلَى ٱلنَّاسِ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَشۡكُرُونَ",
+   "nl": "'En ik volg de godsdienst van mijn voorvaderen, Ibrahim en Ishaq en Yaqub. Het past ons niet iets met Allah te associëren. Dat behoort tot de gunst van Allah aan ons en aan de mensen, maar de meeste mensen zijn niet dankbaar.'"
+  },
+  {
+   "n": 39,
+   "ar": "يَٰصَٰحِبَيِ ٱلسِّجۡنِ ءَأَرۡبَابٞ مُّتَفَرِّقُونَ خَيۡرٌ أَمِ ٱللَّهُ ٱلۡوَٰحِدُ ٱلۡقَهَّارُ",
+   "nl": "'O mijn twee medegevangenen, zijn verschillende heren beter, of Allah, de Ene, de Albedwinger?'"
+  },
+  {
+   "n": 40,
+   "ar": "مَا تَعۡبُدُونَ مِن دُونِهِۦٓ إِلَّآ أَسۡمَآءٗ سَمَّيۡتُمُوهَآ أَنتُمۡ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلۡطَٰنٍۚ إِنِ ٱلۡحُكۡمُ إِلَّا لِلَّهِ أَمَرَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُۚ ذَٰلِكَ ٱلدِّينُ ٱلۡقَيِّمُ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+   "nl": "'U aanbidt buiten Hem niets dan namen die u hebt bedacht, u en uw vaderen; Allah heeft daarvoor geen enkel gezag neergezonden. Het oordeel behoort alleen aan Allah. Hij heeft bevolen dat u niets aanbidt dan Hem. Dat is de rechte godsdienst, maar de meeste mensen weten het niet.'"
+  },
+  {
+   "n": 41,
+   "ar": "يَٰصَٰحِبَيِ ٱلسِّجۡنِ أَمَّآ أَحَدُكُمَا فَيَسۡقِي رَبَّهُۥ خَمۡرٗاۖ وَأَمَّا ٱلۡأٓخَرُ فَيُصۡلَبُ فَتَأۡكُلُ ٱلطَّيۡرُ مِن رَّأۡسِهِۦۚ قُضِيَ ٱلۡأَمۡرُ ٱلَّذِي فِيهِ تَسۡتَفۡتِيَانِ",
+   "nl": "'O mijn twee medegevangenen, wat een van u beiden betreft, hij zal zijn heer wijn schenken. En wat de ander betreft, hij zal worden gekruisigd, en de vogels zullen van zijn hoofd eten. De zaak waarover u beiden uitleg vraagt, is beslist.'"
+  },
+  {
+   "n": 42,
+   "ar": "وَقَالَ لِلَّذِي ظَنَّ أَنَّهُۥ نَاجٖ مِّنۡهُمَا ٱذۡكُرۡنِي عِندَ رَبِّكَ فَأَنسَىٰهُ ٱلشَّيۡطَٰنُ ذِكۡرَ رَبِّهِۦ فَلَبِثَ فِي ٱلسِّجۡنِ بِضۡعَ سِنِينَ",
+   "nl": "En hij zei tot degene van hen beiden van wie hij dacht dat hij gered zou worden: 'Noem mij bij uw heer.' Maar de satan deed hem vergeten het bij zijn heer te noemen, zodat hij nog enkele jaren in de gevangenis bleef."
+  },
+  {
+   "n": 43,
+   "ar": "وَقَالَ ٱلۡمَلِكُ إِنِّيٓ أَرَىٰ سَبۡعَ بَقَرَٰتٖ سِمَانٖ يَأۡكُلُهُنَّ سَبۡعٌ عِجَافٞ وَسَبۡعَ سُنۢبُلَٰتٍ خُضۡرٖ وَأُخَرَ يَابِسَٰتٖۖ يَـٰٓأَيُّهَا ٱلۡمَلَأُ أَفۡتُونِي فِي رُءۡيَٰيَ إِن كُنتُمۡ لِلرُّءۡيَا تَعۡبُرُونَ",
+   "nl": "En de koning zei: 'Waarlijk, ik zie zeven vette koeien die door zeven magere worden opgegeten, en zeven groene aren en andere, verdorde. O vooraanstaanden, geef mij uitleg over mijn droom, als u dromen kunt uitleggen.'"
+  },
+  {
+   "n": 44,
+   "ar": "قَالُوٓاْ أَضۡغَٰثُ أَحۡلَٰمٖۖ وَمَا نَحۡنُ بِتَأۡوِيلِ ٱلۡأَحۡلَٰمِ بِعَٰلِمِينَ",
+   "nl": "Zij zeiden: 'Verwarde dromen! En wij zijn niet kundig in de uitleg van dromen.'"
+  },
+  {
+   "n": 45,
+   "ar": "وَقَالَ ٱلَّذِي نَجَا مِنۡهُمَا وَٱدَّكَرَ بَعۡدَ أُمَّةٍ أَنَا۠ أُنَبِّئُكُم بِتَأۡوِيلِهِۦ فَأَرۡسِلُونِ",
+   "nl": "En degene van hen beiden die was gered, en die het zich na een tijd herinnerde, zei: 'Ik zal u over de uitleg ervan berichten; zend mij dus.'"
+  },
+  {
+   "n": 46,
+   "ar": "يُوسُفُ أَيُّهَا ٱلصِّدِّيقُ أَفۡتِنَا فِي سَبۡعِ بَقَرَٰتٖ سِمَانٖ يَأۡكُلُهُنَّ سَبۡعٌ عِجَافٞ وَسَبۡعِ سُنۢبُلَٰتٍ خُضۡرٖ وَأُخَرَ يَابِسَٰتٖ لَّعَلِّيٓ أَرۡجِعُ إِلَى ٱلنَّاسِ لَعَلَّهُمۡ يَعۡلَمُونَ",
+   "nl": "'Yusuf, o waarachtige, geef ons uitleg over zeven vette koeien die door zeven magere worden opgegeten, en zeven groene aren en andere, verdorde, opdat ik tot de mensen terugkeer, opdat zij het zullen weten.'"
+  },
+  {
+   "n": 47,
+   "ar": "قَالَ تَزۡرَعُونَ سَبۡعَ سِنِينَ دَأَبٗا فَمَا حَصَدتُّمۡ فَذَرُوهُ فِي سُنۢبُلِهِۦٓ إِلَّا قَلِيلٗا مِّمَّا تَأۡكُلُونَ",
+   "nl": "Hij zei: 'Jullie zullen zeven jaren achtereen zaaien. Laat wat jullie oogsten in de aar, behalve een weinig waarvan jullie eten.'"
+  },
+  {
+   "n": 48,
+   "ar": "ثُمَّ يَأۡتِي مِنۢ بَعۡدِ ذَٰلِكَ سَبۡعٞ شِدَادٞ يَأۡكُلۡنَ مَا قَدَّمۡتُمۡ لَهُنَّ إِلَّا قَلِيلٗا مِّمَّا تُحۡصِنُونَ",
+   "nl": "'Daarna zullen er zeven zware jaren komen, die zullen verteren wat jullie ervoor hebben opgespaard, behalve een weinig van wat jullie bewaren.'"
+  },
+  {
+   "n": 49,
+   "ar": "ثُمَّ يَأۡتِي مِنۢ بَعۡدِ ذَٰلِكَ عَامٞ فِيهِ يُغَاثُ ٱلنَّاسُ وَفِيهِ يَعۡصِرُونَ",
+   "nl": "'Daarna zal er een jaar komen waarin de mensen regen zullen krijgen en waarin zij zullen persen.'"
+  },
+  {
+   "n": 50,
+   "ar": "وَقَالَ ٱلۡمَلِكُ ٱئۡتُونِي بِهِۦۖ فَلَمَّا جَآءَهُ ٱلرَّسُولُ قَالَ ٱرۡجِعۡ إِلَىٰ رَبِّكَ فَسۡـَٔلۡهُ مَا بَالُ ٱلنِّسۡوَةِ ٱلَّـٰتِي قَطَّعۡنَ أَيۡدِيَهُنَّۚ إِنَّ رَبِّي بِكَيۡدِهِنَّ عَلِيمٞ",
+   "nl": "En de koning zei: 'Breng hem bij mij.' Maar toen de bode bij hem kwam, zei hij: 'Keer terug naar je heer en vraag hem hoe het staat met de vrouwen die zich in de handen sneden. Waarlijk, mijn Heer is op de hoogte van hun list.'"
+  },
+  {
+   "n": 51,
+   "ar": "قَالَ مَا خَطۡبُكُنَّ إِذۡ رَٰوَدتُّنَّ يُوسُفَ عَن نَّفۡسِهِۦۚ قُلۡنَ حَٰشَ لِلَّهِ مَا عَلِمۡنَا عَلَيۡهِ مِن سُوٓءٖۚ قَالَتِ ٱمۡرَأَتُ ٱلۡعَزِيزِ ٱلۡـَٰٔنَ حَصۡحَصَ ٱلۡحَقُّ أَنَا۠ رَٰوَدتُّهُۥ عَن نَّفۡسِهِۦ وَإِنَّهُۥ لَمِنَ ٱلصَّـٰدِقِينَ",
+   "nl": "Hij zei: 'Wat was er met jullie toen jullie Yusuf trachtten te verleiden?' Zij zeiden: 'Allah behoede! Wij weten geen kwaad van hem.' De vrouw van de machthebber zei: 'Nu is de waarheid aan het licht gekomen. Ik was het die hem trachtte te verleiden, en waarlijk, hij behoort tot de waarachtigen.'"
+  },
+  {
+   "n": 52,
+   "ar": "ذَٰلِكَ لِيَعۡلَمَ أَنِّي لَمۡ أَخُنۡهُ بِٱلۡغَيۡبِ وَأَنَّ ٱللَّهَ لَا يَهۡدِي كَيۡدَ ٱلۡخَآئِنِينَ",
+   "nl": "'Dit is opdat hij weet dat ik hem niet in het verborgene heb verraden, en dat Allah de list van de verraders niet leidt.'"
+  },
+  {
+   "n": 53,
+   "ar": "۞وَمَآ أُبَرِّئُ نَفۡسِيٓۚ إِنَّ ٱلنَّفۡسَ لَأَمَّارَةُۢ بِٱلسُّوٓءِ إِلَّا مَا رَحِمَ رَبِّيٓۚ إِنَّ رَبِّي غَفُورٞ رَّحِيمٞ",
+   "nl": "'En ik pleit mijzelf niet vrij. Waarlijk, de ziel spoort voortdurend aan tot het kwade, behalve die waarover mijn Heer Zich ontfermt. Waarlijk, mijn Heer is Vergevensgezind, Genadevol.'"
+  },
+  {
+   "n": 54,
+   "ar": "وَقَالَ ٱلۡمَلِكُ ٱئۡتُونِي بِهِۦٓ أَسۡتَخۡلِصۡهُ لِنَفۡسِيۖ فَلَمَّا كَلَّمَهُۥ قَالَ إِنَّكَ ٱلۡيَوۡمَ لَدَيۡنَا مَكِينٌ أَمِينٞ",
+   "nl": "En de koning zei: 'Breng hem bij mij, ik wil hem geheel voor mijzelf nemen.' En toen hij met hem had gesproken, zei hij: 'Waarlijk, vanaf heden bent u bij ons in aanzien en vertrouwd.'"
+  },
+  {
+   "n": 55,
+   "ar": "قَالَ ٱجۡعَلۡنِي عَلَىٰ خَزَآئِنِ ٱلۡأَرۡضِۖ إِنِّي حَفِيظٌ عَلِيمٞ",
+   "nl": "Hij zei: 'Stel mij aan over de voorraadschuren van het land. Waarlijk, ik ben een goede bewaarder, een kundige.'"
+  },
+  {
+   "n": 56,
+   "ar": "وَكَذَٰلِكَ مَكَّنَّا لِيُوسُفَ فِي ٱلۡأَرۡضِ يَتَبَوَّأُ مِنۡهَا حَيۡثُ يَشَآءُۚ نُصِيبُ بِرَحۡمَتِنَا مَن نَّشَآءُۖ وَلَا نُضِيعُ أَجۡرَ ٱلۡمُحۡسِنِينَ",
+   "nl": "En zo gaven Wij Yusuf macht in het land, zodat hij zich daarin kon vestigen waar hij wilde. Wij treffen met Onze barmhartigheid wie Wij willen, en Wij laten de beloning van de weldoeners niet verloren gaan."
+  },
+  {
+   "n": 57,
+   "ar": "وَلَأَجۡرُ ٱلۡأٓخِرَةِ خَيۡرٞ لِّلَّذِينَ ءَامَنُواْ وَكَانُواْ يَتَّقُونَ",
+   "nl": "En de beloning van het Hiernamaals is zeker beter voor degenen die geloven en godvrezend zijn."
+  },
+  {
+   "n": 58,
+   "ar": "وَجَآءَ إِخۡوَةُ يُوسُفَ فَدَخَلُواْ عَلَيۡهِ فَعَرَفَهُمۡ وَهُمۡ لَهُۥ مُنكِرُونَ",
+   "nl": "En de broers van Yusuf kwamen en traden bij hem binnen. Hij herkende hen, maar zij herkenden hem niet."
+  },
+  {
+   "n": 59,
+   "ar": "وَلَمَّا جَهَّزَهُم بِجَهَازِهِمۡ قَالَ ٱئۡتُونِي بِأَخٖ لَّكُم مِّنۡ أَبِيكُمۡۚ أَلَا تَرَوۡنَ أَنِّيٓ أُوفِي ٱلۡكَيۡلَ وَأَنَا۠ خَيۡرُ ٱلۡمُنزِلِينَ",
+   "nl": "En toen hij hen van hun voorraad had voorzien, zei hij: 'Breng mij een broer van jullie van vaderszijde. Zien jullie niet dat ik de volle maat geef en dat ik de beste gastheer ben?'"
+  },
+  {
+   "n": 60,
+   "ar": "فَإِن لَّمۡ تَأۡتُونِي بِهِۦ فَلَا كَيۡلَ لَكُمۡ عِندِي وَلَا تَقۡرَبُونِ",
+   "nl": "'Maar als jullie hem niet bij mij brengen, dan is er voor jullie bij mij geen maat meer, en nadert mij dan niet.'"
+  },
+  {
+   "n": 61,
+   "ar": "قَالُواْ سَنُرَٰوِدُ عَنۡهُ أَبَاهُ وَإِنَّا لَفَٰعِلُونَ",
+   "nl": "Zij zeiden: 'Wij zullen trachten zijn vader over te halen hem te laten gaan, en waarlijk, wij zullen het zeker doen.'"
+  },
+  {
+   "n": 62,
+   "ar": "وَقَالَ لِفِتۡيَٰنِهِ ٱجۡعَلُواْ بِضَٰعَتَهُمۡ فِي رِحَالِهِمۡ لَعَلَّهُمۡ يَعۡرِفُونَهَآ إِذَا ٱنقَلَبُوٓاْ إِلَىٰٓ أَهۡلِهِمۡ لَعَلَّهُمۡ يَرۡجِعُونَ",
+   "nl": "En hij zei tot zijn dienaren: 'Leg hun handelswaar in hun zadeltassen, opdat zij die herkennen wanneer zij naar hun familie zijn teruggekeerd; wellicht zullen zij terugkomen.'"
+  },
+  {
+   "n": 63,
+   "ar": "فَلَمَّا رَجَعُوٓاْ إِلَىٰٓ أَبِيهِمۡ قَالُواْ يَـٰٓأَبَانَا مُنِعَ مِنَّا ٱلۡكَيۡلُ فَأَرۡسِلۡ مَعَنَآ أَخَانَا نَكۡتَلۡ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+   "nl": "En toen zij bij hun vader waren teruggekeerd, zeiden zij: 'O onze vader, de maat is ons ontzegd. Stuur daarom onze broer met ons mee, dan krijgen wij onze maat. En waarlijk, wij zullen zeker over hem waken.'"
+  },
+  {
+   "n": 64,
+   "ar": "قَالَ هَلۡ ءَامَنُكُمۡ عَلَيۡهِ إِلَّا كَمَآ أَمِنتُكُمۡ عَلَىٰٓ أَخِيهِ مِن قَبۡلُ فَٱللَّهُ خَيۡرٌ حَٰفِظٗاۖ وَهُوَ أَرۡحَمُ ٱلرَّـٰحِمِينَ",
+   "nl": "Hij zei: 'Zou ik hem aan jullie anders toevertrouwen dan zoals ik jullie voorheen zijn broer toevertrouwde? Maar Allah is de beste Beschermer, en Hij is de Barmhartigste der barmhartigen.'"
+  },
+  {
+   "n": 65,
+   "ar": "وَلَمَّا فَتَحُواْ مَتَٰعَهُمۡ وَجَدُواْ بِضَٰعَتَهُمۡ رُدَّتۡ إِلَيۡهِمۡۖ قَالُواْ يَـٰٓأَبَانَا مَا نَبۡغِيۖ هَٰذِهِۦ بِضَٰعَتُنَا رُدَّتۡ إِلَيۡنَاۖ وَنَمِيرُ أَهۡلَنَا وَنَحۡفَظُ أَخَانَا وَنَزۡدَادُ كَيۡلَ بَعِيرٖۖ ذَٰلِكَ كَيۡلٞ يَسِيرٞ",
+   "nl": "En toen zij hun bagage openden, vonden zij dat hun handelswaar aan hen was teruggegeven. Zij zeiden: 'O onze vader, wat zouden wij nog meer wensen? Dit is onze handelswaar, ze is aan ons teruggegeven. Wij zullen onze familie van voedsel voorzien, over onze broer waken en er een kameellast aan maat bij krijgen. Dat is een gemakkelijke maat.'"
+  },
+  {
+   "n": 66,
+   "ar": "قَالَ لَنۡ أُرۡسِلَهُۥ مَعَكُمۡ حَتَّىٰ تُؤۡتُونِ مَوۡثِقٗا مِّنَ ٱللَّهِ لَتَأۡتُنَّنِي بِهِۦٓ إِلَّآ أَن يُحَاطَ بِكُمۡۖ فَلَمَّآ ءَاتَوۡهُ مَوۡثِقَهُمۡ قَالَ ٱللَّهُ عَلَىٰ مَا نَقُولُ وَكِيلٞ",
+   "nl": "Hij zei: 'Ik zal hem niet met jullie meesturen totdat jullie mij een plechtige belofte bij Allah geven dat jullie hem zeker bij mij terug zullen brengen, tenzij jullie worden omsingeld.' En toen zij hem hun plechtige belofte hadden gegeven, zei hij: 'Allah is Toezichthouder over wat wij zeggen.'"
+  },
+  {
+   "n": 67,
+   "ar": "وَقَالَ يَٰبَنِيَّ لَا تَدۡخُلُواْ مِنۢ بَابٖ وَٰحِدٖ وَٱدۡخُلُواْ مِنۡ أَبۡوَٰبٖ مُّتَفَرِّقَةٖۖ وَمَآ أُغۡنِي عَنكُم مِّنَ ٱللَّهِ مِن شَيۡءٍۖ إِنِ ٱلۡحُكۡمُ إِلَّا لِلَّهِۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَعَلَيۡهِ فَلۡيَتَوَكَّلِ ٱلۡمُتَوَكِّلُونَ",
+   "nl": "En hij zei: 'O mijn zonen, ga niet door één poort naar binnen, maar ga door verschillende poorten naar binnen. Ik kan jullie echter in niets baten tegen Allah. Het oordeel behoort slechts aan Allah. Op Hem vertrouw ik, en laten zij die vertrouwen, op Hem vertrouwen.'"
+  },
+  {
+   "n": 68,
+   "ar": "وَلَمَّا دَخَلُواْ مِنۡ حَيۡثُ أَمَرَهُمۡ أَبُوهُم مَّا كَانَ يُغۡنِي عَنۡهُم مِّنَ ٱللَّهِ مِن شَيۡءٍ إِلَّا حَاجَةٗ فِي نَفۡسِ يَعۡقُوبَ قَضَىٰهَاۚ وَإِنَّهُۥ لَذُو عِلۡمٖ لِّمَا عَلَّمۡنَٰهُ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+   "nl": "En toen zij binnengingen zoals hun vader hun had opgedragen, baatte het hun niets tegen Allah; het was slechts een behoefte in de ziel van Yaqub, waaraan hij voldeed. En waarlijk, hij bezat kennis omdat Wij hem hadden onderwezen, maar de meeste mensen weten het niet."
+  },
+  {
+   "n": 69,
+   "ar": "وَلَمَّا دَخَلُواْ عَلَىٰ يُوسُفَ ءَاوَىٰٓ إِلَيۡهِ أَخَاهُۖ قَالَ إِنِّيٓ أَنَا۠ أَخُوكَ فَلَا تَبۡتَئِسۡ بِمَا كَانُواْ يَعۡمَلُونَ",
+   "nl": "En toen zij bij Yusuf binnentraden, nam hij zijn broer bij zich. Hij zei: 'Waarlijk, ik ben je broer, wees dus niet bedroefd over wat zij plachten te doen.'"
+  },
+  {
+   "n": 70,
+   "ar": "فَلَمَّا جَهَّزَهُم بِجَهَازِهِمۡ جَعَلَ ٱلسِّقَايَةَ فِي رَحۡلِ أَخِيهِ ثُمَّ أَذَّنَ مُؤَذِّنٌ أَيَّتُهَا ٱلۡعِيرُ إِنَّكُمۡ لَسَٰرِقُونَ",
+   "nl": "En toen hij hen van hun voorraad had voorzien, legde hij de drinkbeker in de zadeltas van zijn broer. Daarna riep een omroeper: 'O karavaan, waarlijk, jullie zijn dieven!'"
+  },
+  {
+   "n": 71,
+   "ar": "قَالُواْ وَأَقۡبَلُواْ عَلَيۡهِم مَّاذَا تَفۡقِدُونَ",
+   "nl": "Zij zeiden, terwijl zij zich naar hen toewendden: 'Wat missen jullie?'"
+  },
+  {
+   "n": 72,
+   "ar": "قَالُواْ نَفۡقِدُ صُوَاعَ ٱلۡمَلِكِ وَلِمَن جَآءَ بِهِۦ حِمۡلُ بَعِيرٖ وَأَنَا۠ بِهِۦ زَعِيمٞ",
+   "nl": "Zij zeiden: 'Wij missen de maatbeker van de koning. Wie hem brengt, krijgt een kameellast, en ik sta daarvoor borg.'"
+  },
+  {
+   "n": 73,
+   "ar": "قَالُواْ تَٱللَّهِ لَقَدۡ عَلِمۡتُم مَّا جِئۡنَا لِنُفۡسِدَ فِي ٱلۡأَرۡضِ وَمَا كُنَّا سَٰرِقِينَ",
+   "nl": "Zij zeiden: 'Bij Allah, jullie weten zeker dat wij niet zijn gekomen om verderf te zaaien in het land, en wij zijn geen dieven.'"
+  },
+  {
+   "n": 74,
+   "ar": "قَالُواْ فَمَا جَزَـٰٓؤُهُۥٓ إِن كُنتُمۡ كَٰذِبِينَ",
+   "nl": "Zij zeiden: 'Wat is dan de vergelding ervoor, als jullie leugenaars zijn?'"
+  },
+  {
+   "n": 75,
+   "ar": "قَالُواْ جَزَـٰٓؤُهُۥ مَن وُجِدَ فِي رَحۡلِهِۦ فَهُوَ جَزَـٰٓؤُهُۥۚ كَذَٰلِكَ نَجۡزِي ٱلظَّـٰلِمِينَ",
+   "nl": "Zij zeiden: 'De vergelding ervoor is dat hij in wiens zadeltas hij wordt gevonden, zelf de vergelding ervoor is. Zo vergelden wij de onrechtplegers.'"
+  },
+  {
+   "n": 76,
+   "ar": "فَبَدَأَ بِأَوۡعِيَتِهِمۡ قَبۡلَ وِعَآءِ أَخِيهِ ثُمَّ ٱسۡتَخۡرَجَهَا مِن وِعَآءِ أَخِيهِۚ كَذَٰلِكَ كِدۡنَا لِيُوسُفَۖ مَا كَانَ لِيَأۡخُذَ أَخَاهُ فِي دِينِ ٱلۡمَلِكِ إِلَّآ أَن يَشَآءَ ٱللَّهُۚ نَرۡفَعُ دَرَجَٰتٖ مَّن نَّشَآءُۗ وَفَوۡقَ كُلِّ ذِي عِلۡمٍ عَلِيمٞ",
+   "nl": "Toen begon hij met hun tassen, vóór de tas van zijn broer; daarna haalde hij hem uit de tas van zijn broer tevoorschijn. Zo beraamden Wij een plan voor Yusuf. Hij had zijn broer volgens de wet van de koning niet kunnen vasthouden, tenzij Allah het wilde. Wij verheffen in rangen wie Wij willen, en boven iedere bezitter van kennis staat een Alwetende."
+  },
+  {
+   "n": 77,
+   "ar": "۞قَالُوٓاْ إِن يَسۡرِقۡ فَقَدۡ سَرَقَ أَخٞ لَّهُۥ مِن قَبۡلُۚ فَأَسَرَّهَا يُوسُفُ فِي نَفۡسِهِۦ وَلَمۡ يُبۡدِهَا لَهُمۡۚ قَالَ أَنتُمۡ شَرّٞ مَّكَانٗاۖ وَٱللَّهُ أَعۡلَمُ بِمَا تَصِفُونَ",
+   "nl": "Zij zeiden: 'Als hij steelt, dan heeft een broer van hem voorheen ook gestolen.' Maar Yusuf hield het in zichzelf verborgen en liet het hun niet blijken. Hij zei: 'Jullie zijn er slechter aan toe, en Allah weet het beste wat jullie beweren.'"
+  },
+  {
+   "n": 78,
+   "ar": "قَالُواْ يَـٰٓأَيُّهَا ٱلۡعَزِيزُ إِنَّ لَهُۥٓ أَبٗا شَيۡخٗا كَبِيرٗا فَخُذۡ أَحَدَنَا مَكَانَهُۥٓۖ إِنَّا نَرَىٰكَ مِنَ ٱلۡمُحۡسِنِينَ",
+   "nl": "Zij zeiden: 'O machthebber, waarlijk, hij heeft een vader, een hoogbejaarde man. Neem daarom een van ons in zijn plaats. Waarlijk, wij zien dat u tot de weldoeners behoort.'"
+  },
+  {
+   "n": 79,
+   "ar": "قَالَ مَعَاذَ ٱللَّهِ أَن نَّأۡخُذَ إِلَّا مَن وَجَدۡنَا مَتَٰعَنَا عِندَهُۥٓ إِنَّآ إِذٗا لَّظَٰلِمُونَ",
+   "nl": "Hij zei: 'Allah behoede ons ervoor dat wij een ander nemen dan degene bij wie wij ons eigendom hebben gevonden. Waarlijk, dan zouden wij zeker onrechtplegers zijn.'"
+  },
+  {
+   "n": 80,
+   "ar": "فَلَمَّا ٱسۡتَيۡـَٔسُواْ مِنۡهُ خَلَصُواْ نَجِيّٗاۖ قَالَ كَبِيرُهُمۡ أَلَمۡ تَعۡلَمُوٓاْ أَنَّ أَبَاكُمۡ قَدۡ أَخَذَ عَلَيۡكُم مَّوۡثِقٗا مِّنَ ٱللَّهِ وَمِن قَبۡلُ مَا فَرَّطتُمۡ فِي يُوسُفَۖ فَلَنۡ أَبۡرَحَ ٱلۡأَرۡضَ حَتَّىٰ يَأۡذَنَ لِيٓ أَبِيٓ أَوۡ يَحۡكُمَ ٱللَّهُ لِيۖ وَهُوَ خَيۡرُ ٱلۡحَٰكِمِينَ",
+   "nl": "En toen zij aan hem wanhoopten, zonderden zij zich af om te beraadslagen. De oudste van hen zei: 'Weten jullie niet dat jullie vader jullie een plechtige belofte bij Allah heeft afgenomen, en dat jullie voorheen tekort zijn geschoten jegens Yusuf? Ik zal dit land daarom niet verlaten totdat mijn vader mij toestemming geeft of Allah voor mij oordeelt, en Hij is de beste der oordelenden.'"
+  },
+  {
+   "n": 81,
+   "ar": "ٱرۡجِعُوٓاْ إِلَىٰٓ أَبِيكُمۡ فَقُولُواْ يَـٰٓأَبَانَآ إِنَّ ٱبۡنَكَ سَرَقَ وَمَا شَهِدۡنَآ إِلَّا بِمَا عَلِمۡنَا وَمَا كُنَّا لِلۡغَيۡبِ حَٰفِظِينَ",
+   "nl": "'Keer terug naar jullie vader en zeg: O onze vader, waarlijk, uw zoon heeft gestolen. Wij getuigen slechts van wat wij weten, en over het verborgene konden wij niet waken.'"
+  },
+  {
+   "n": 82,
+   "ar": "وَسۡـَٔلِ ٱلۡقَرۡيَةَ ٱلَّتِي كُنَّا فِيهَا وَٱلۡعِيرَ ٱلَّتِيٓ أَقۡبَلۡنَا فِيهَاۖ وَإِنَّا لَصَٰدِقُونَ",
+   "nl": "'En vraag het de stad waarin wij waren en de karavaan waarmee wij zijn gekomen. En waarlijk, wij spreken zeker de waarheid.'"
+  },
+  {
+   "n": 83,
+   "ar": "قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٌۖ عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ",
+   "nl": "Hij zei: 'Nee, jullie zielen hebben jullie iets aantrekkelijk voorgespiegeld. Dus schoon geduld. Wellicht brengt Allah hen allen bij mij. Waarlijk, Hij is de Alwetende, de Alwijze.'"
+  },
+  {
+   "n": 84,
+   "ar": "وَتَوَلَّىٰ عَنۡهُمۡ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبۡيَضَّتۡ عَيۡنَاهُ مِنَ ٱلۡحُزۡنِ فَهُوَ كَظِيمٞ",
+   "nl": "En hij wendde zich van hen af en zei: 'O, mijn verdriet om Yusuf!' En zijn ogen werden wit van droefheid, terwijl hij zijn smart verkropte."
+  },
+  {
+   "n": 85,
+   "ar": "قَالُواْ تَٱللَّهِ تَفۡتَؤُاْ تَذۡكُرُ يُوسُفَ حَتَّىٰ تَكُونَ حَرَضًا أَوۡ تَكُونَ مِنَ ٱلۡهَٰلِكِينَ",
+   "nl": "Zij zeiden: 'Bij Allah, u zult niet ophouden Yusuf te gedenken totdat u wegkwijnt of tot degenen behoort die te gronde gaan.'"
+  },
+  {
+   "n": 86,
+   "ar": "قَالَ إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ وَأَعۡلَمُ مِنَ ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+   "nl": "Hij zei: 'Ik klaag mijn smart en mijn verdriet slechts tot Allah, en ik weet van Allah wat jullie niet weten.'"
+  },
+  {
+   "n": 87,
+   "ar": "يَٰبَنِيَّ ٱذۡهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِۖ إِنَّهُۥ لَا يَاْيۡـَٔسُ مِن رَّوۡحِ ٱللَّهِ إِلَّا ٱلۡقَوۡمُ ٱلۡكَٰفِرُونَ",
+   "nl": "O mijn zonen, gaat en zoekt naar Yusuf en zijn broer, en wanhoopt niet aan de genade van Allah. Waarlijk, alleen het ongelovige volk wanhoopt aan de genade van Allah."
+  },
+  {
+   "n": 88,
+   "ar": "فَلَمَّا دَخَلُواْ عَلَيۡهِ قَالُواْ يَـٰٓأَيُّهَا ٱلۡعَزِيزُ مَسَّنَا وَأَهۡلَنَا ٱلضُّرُّ وَجِئۡنَا بِبِضَٰعَةٖ مُّزۡجَىٰةٖ فَأَوۡفِ لَنَا ٱلۡكَيۡلَ وَتَصَدَّقۡ عَلَيۡنَآۖ إِنَّ ٱللَّهَ يَجۡزِي ٱلۡمُتَصَدِّقِينَ",
+   "nl": "En toen zij bij hem binnentraden, zeiden zij: 'O machthebber, tegenspoed heeft ons en onze familie getroffen, en wij zijn gekomen met geringe handelswaar. Geef ons toch de volle maat en wees liefdadig jegens ons. Waarlijk, Allah beloont de liefdadigen.'"
+  },
+  {
+   "n": 89,
+   "ar": "قَالَ هَلۡ عَلِمۡتُم مَّا فَعَلۡتُم بِيُوسُفَ وَأَخِيهِ إِذۡ أَنتُمۡ جَٰهِلُونَ",
+   "nl": "Hij zei: 'Weten jullie wat jullie Yusuf en zijn broer hebben aangedaan, toen jullie onwetend waren?'"
+  },
+  {
+   "n": 90,
+   "ar": "قَالُوٓاْ أَءِنَّكَ لَأَنتَ يُوسُفُۖ قَالَ أَنَا۠ يُوسُفُ وَهَٰذَآ أَخِيۖ قَدۡ مَنَّ ٱللَّهُ عَلَيۡنَآۖ إِنَّهُۥ مَن يَتَّقِ وَيَصۡبِرۡ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجۡرَ ٱلۡمُحۡسِنِينَ",
+   "nl": "Zij zeiden: 'Bent u dan werkelijk Yusuf?' Hij zei: 'Ik ben Yusuf, en dit is mijn broer. Allah heeft ons waarlijk begunstigd. Waarlijk, wie godvrezend is en geduldig volhardt: Allah laat de beloning van de weldoeners niet verloren gaan.'"
+  },
+  {
+   "n": 91,
+   "ar": "قَالُواْ تَٱللَّهِ لَقَدۡ ءَاثَرَكَ ٱللَّهُ عَلَيۡنَا وَإِن كُنَّا لَخَٰطِـِٔينَ",
+   "nl": "Zij zeiden: 'Bij Allah, Allah heeft u zeker boven ons verkozen, en wij waren waarlijk zondaars.'"
+  },
+  {
+   "n": 92,
+   "ar": "قَالَ لَا تَثۡرِيبَ عَلَيۡكُمُ ٱلۡيَوۡمَۖ يَغۡفِرُ ٱللَّهُ لَكُمۡۖ وَهُوَ أَرۡحَمُ ٱلرَّـٰحِمِينَ",
+   "nl": "Hij zei: 'Heden rust er geen verwijt op jullie. Moge Allah jullie vergeven, en Hij is de Barmhartigste der barmhartigen.'"
+  },
+  {
+   "n": 93,
+   "ar": "ٱذۡهَبُواْ بِقَمِيصِي هَٰذَا فَأَلۡقُوهُ عَلَىٰ وَجۡهِ أَبِي يَأۡتِ بَصِيرٗا وَأۡتُونِي بِأَهۡلِكُمۡ أَجۡمَعِينَ",
+   "nl": "'Ga met dit hemd van mij en leg het over het gezicht van mijn vader; hij zal weer kunnen zien. En breng jullie hele familie bij mij.'"
+  },
+  {
+   "n": 94,
+   "ar": "وَلَمَّا فَصَلَتِ ٱلۡعِيرُ قَالَ أَبُوهُمۡ إِنِّي لَأَجِدُ رِيحَ يُوسُفَۖ لَوۡلَآ أَن تُفَنِّدُونِ",
+   "nl": "En toen de karavaan vertrok, zei hun vader: 'Waarlijk, ik bespeur de geur van Yusuf, al zouden jullie mij voor kinds houden.'"
+  },
+  {
+   "n": 95,
+   "ar": "قَالُواْ تَٱللَّهِ إِنَّكَ لَفِي ضَلَٰلِكَ ٱلۡقَدِيمِ",
+   "nl": "Zij zeiden: 'Bij Allah, waarlijk, u verkeert nog in uw oude dwaling.'"
+  },
+  {
+   "n": 96,
+   "ar": "فَلَمَّآ أَن جَآءَ ٱلۡبَشِيرُ أَلۡقَىٰهُ عَلَىٰ وَجۡهِهِۦ فَٱرۡتَدَّ بَصِيرٗاۖ قَالَ أَلَمۡ أَقُل لَّكُمۡ إِنِّيٓ أَعۡلَمُ مِنَ ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+   "nl": "En toen de brenger van de blijde tijding kwam, legde hij het over zijn gezicht en hij kon weer zien. Hij zei: 'Heb ik jullie niet gezegd dat ik van Allah weet wat jullie niet weten?'"
+  },
+  {
+   "n": 97,
+   "ar": "قَالُواْ يَـٰٓأَبَانَا ٱسۡتَغۡفِرۡ لَنَا ذُنُوبَنَآ إِنَّا كُنَّا خَٰطِـِٔينَ",
+   "nl": "Zij zeiden: 'O onze vader, vraag vergeving voor ons voor onze zonden. Waarlijk, wij waren zondaars.'"
+  },
+  {
+   "n": 98,
+   "ar": "قَالَ سَوۡفَ أَسۡتَغۡفِرُ لَكُمۡ رَبِّيٓۖ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+   "nl": "Hij zei: 'Ik zal mijn Heer om vergeving voor jullie vragen. Waarlijk, Hij is de Vergevensgezinde, de Genadevolle.'"
+  },
+  {
+   "n": 99,
+   "ar": "فَلَمَّا دَخَلُواْ عَلَىٰ يُوسُفَ ءَاوَىٰٓ إِلَيۡهِ أَبَوَيۡهِ وَقَالَ ٱدۡخُلُواْ مِصۡرَ إِن شَآءَ ٱللَّهُ ءَامِنِينَ",
+   "nl": "En toen zij bij Yusuf binnentraden, nam hij zijn ouders bij zich en zei: 'Ga Egypte binnen, als Allah het wil, in veiligheid.'"
+  },
+  {
+   "n": 100,
+   "ar": "وَرَفَعَ أَبَوَيۡهِ عَلَى ٱلۡعَرۡشِ وَخَرُّواْ لَهُۥ سُجَّدٗاۖ وَقَالَ يَـٰٓأَبَتِ هَٰذَا تَأۡوِيلُ رُءۡيَٰيَ مِن قَبۡلُ قَدۡ جَعَلَهَا رَبِّي حَقّٗاۖ وَقَدۡ أَحۡسَنَ بِيٓ إِذۡ أَخۡرَجَنِي مِنَ ٱلسِّجۡنِ وَجَآءَ بِكُم مِّنَ ٱلۡبَدۡوِ مِنۢ بَعۡدِ أَن نَّزَغَ ٱلشَّيۡطَٰنُ بَيۡنِي وَبَيۡنَ إِخۡوَتِيٓۚ إِنَّ رَبِّي لَطِيفٞ لِّمَا يَشَآءُۚ إِنَّهُۥ هُوَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ",
+   "nl": "En hij verhief zijn ouders op de troon, en zij vielen voor hem neer in nederknieling. En hij zei: 'O mijn vader, dit is de uitleg van mijn droom van voorheen. Mijn Heer heeft hem bewaarheid. En Hij is goed voor mij geweest toen Hij mij uit de gevangenis haalde en jullie uit de woestijn hierheen bracht, nadat de satan tweedracht had gezaaid tussen mij en mijn broers. Waarlijk, mijn Heer is Fijnzinnig in wat Hij wil. Waarlijk, Hij is de Alwetende, de Alwijze.'"
+  },
+  {
+   "n": 101,
+   "ar": "۞رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّـٰلِحِينَ",
+   "nl": "Mijn Heer, U hebt mij gegeven van de heerschappij en mij geleerd van de uitleg van dromen. O Schepper van de hemelen en de aarde, U bent mijn beschermer in deze wereld en het Hiernamaals. Doe mij sterven als een moslim en voeg mij bij de rechtvaardigen."
+  },
+  {
+   "n": 102,
+   "ar": "ذَٰلِكَ مِنۡ أَنۢبَآءِ ٱلۡغَيۡبِ نُوحِيهِ إِلَيۡكَۖ وَمَا كُنتَ لَدَيۡهِمۡ إِذۡ أَجۡمَعُوٓاْ أَمۡرَهُمۡ وَهُمۡ يَمۡكُرُونَ",
+   "nl": "Dat behoort tot de berichten van het verborgene, die Wij aan u openbaren. En u was niet bij hen toen zij het eens werden over hun zaak, terwijl zij hun list smeedden."
+  },
+  {
+   "n": 103,
+   "ar": "وَمَآ أَكۡثَرُ ٱلنَّاسِ وَلَوۡ حَرَصۡتَ بِمُؤۡمِنِينَ",
+   "nl": "En de meeste mensen zijn, hoezeer u het ook verlangt, geen gelovigen."
+  },
+  {
+   "n": 104,
+   "ar": "وَمَا تَسۡـَٔلُهُمۡ عَلَيۡهِ مِنۡ أَجۡرٍۚ إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+   "nl": "En u vraagt hun er geen beloning voor. Het is slechts een vermaning voor de werelden."
+  },
+  {
+   "n": 105,
+   "ar": "وَكَأَيِّن مِّنۡ ءَايَةٖ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ يَمُرُّونَ عَلَيۡهَا وَهُمۡ عَنۡهَا مُعۡرِضُونَ",
+   "nl": "En hoeveel tekenen zijn er niet in de hemelen en op de aarde waaraan zij voorbijgaan, terwijl zij zich ervan afwenden."
+  },
+  {
+   "n": 106,
+   "ar": "وَمَا يُؤۡمِنُ أَكۡثَرُهُم بِٱللَّهِ إِلَّا وَهُم مُّشۡرِكُونَ",
+   "nl": "En de meesten van hen geloven niet in Allah zonder Hem deelgenoten toe te kennen."
+  },
+  {
+   "n": 107,
+   "ar": "أَفَأَمِنُوٓاْ أَن تَأۡتِيَهُمۡ غَٰشِيَةٞ مِّنۡ عَذَابِ ٱللَّهِ أَوۡ تَأۡتِيَهُمُ ٱلسَّاعَةُ بَغۡتَةٗ وَهُمۡ لَا يَشۡعُرُونَ",
+   "nl": "Wanen zij zich dan veilig ervoor dat een allesbedekkende bestraffing van Allah tot hen komt, of dat het Uur plotseling tot hen komt terwijl zij het niet beseffen?"
+  },
+  {
+   "n": 108,
+   "ar": "قُلۡ هَٰذِهِۦ سَبِيلِيٓ أَدۡعُوٓاْ إِلَى ٱللَّهِۚ عَلَىٰ بَصِيرَةٍ أَنَا۠ وَمَنِ ٱتَّبَعَنِيۖ وَسُبۡحَٰنَ ٱللَّهِ وَمَآ أَنَا۠ مِنَ ٱلۡمُشۡرِكِينَ",
+   "nl": "Zeg: 'Dit is mijn weg. Ik roep op tot Allah, op grond van duidelijk inzicht, ik en wie mij volgen. En heilig is Allah, en ik behoor niet tot degenen die deelgenoten toekennen.'"
+  },
+  {
+   "n": 109,
+   "ar": "وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ إِلَّا رِجَالٗا نُّوحِيٓ إِلَيۡهِم مِّنۡ أَهۡلِ ٱلۡقُرَىٰٓۗ أَفَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۗ وَلَدَارُ ٱلۡأٓخِرَةِ خَيۡرٞ لِّلَّذِينَ ٱتَّقَوۡاْۚ أَفَلَا تَعۡقِلُونَ",
+   "nl": "En Wij hebben vóór u slechts mannen gezonden aan wie Wij openbaarden, uit de bewoners van de steden. Hebben zij dan niet over de aarde gereisd, zodat zij zagen hoe het einde was van degenen die vóór hen waren? En het verblijf van het Hiernamaals is zeker beter voor degenen die godvrezend zijn. Begrijpen jullie dan niet?"
+  },
+  {
+   "n": 110,
+   "ar": "حَتَّىٰٓ إِذَا ٱسۡتَيۡـَٔسَ ٱلرُّسُلُ وَظَنُّوٓاْ أَنَّهُمۡ قَدۡ كُذِبُواْ جَآءَهُمۡ نَصۡرُنَا فَنُجِّيَ مَن نَّشَآءُۖ وَلَا يُرَدُّ بَأۡسُنَا عَنِ ٱلۡقَوۡمِ ٱلۡمُجۡرِمِينَ",
+   "nl": "Totdat, toen de boodschappers wanhoopten en meenden dat zij voor leugenaars werden gehouden, Onze hulp tot hen kwam, en gered werd wie Wij wilden. En Onze bestraffing wordt niet afgewend van het misdadige volk."
+  },
+  {
+   "n": 111,
+   "ar": "لَقَدۡ كَانَ فِي قَصَصِهِمۡ عِبۡرَةٞ لِّأُوْلِي ٱلۡأَلۡبَٰبِۗ مَا كَانَ حَدِيثٗا يُفۡتَرَىٰ وَلَٰكِن تَصۡدِيقَ ٱلَّذِي بَيۡنَ يَدَيۡهِ وَتَفۡصِيلَ كُلِّ شَيۡءٖ وَهُدٗى وَرَحۡمَةٗ لِّقَوۡمٖ يُؤۡمِنُونَ",
+   "nl": "Waarlijk, in hun verhalen is een les voor de bezitters van verstand. Het is geen verzonnen vertelling, maar een bevestiging van wat eraan voorafging, een uiteenzetting van alle dingen, en een leiding en barmhartigheid voor een volk dat gelooft."
   }
+ ],
+ "uitleg": {
+  "context": "Soera Yusuf werd geopenbaard in het Jaar van Droefenis als directe troost voor de Profeet ﷺ. De Joodse leiders hadden de Mekkanen aangeraden de Profeet ﷺ te vragen naar Yusuf — een verhaal dat de Arabieren niet kenden. De volledige, coherente kennis van het verhaal was zelf een bewijs van profeetschap.",
+  "situatie": "Yusuf werd door zijn broers verraden, in een put gegooid, als slaaf verkocht, valselijk beschuldigd en jarenlang gevangengezet. Toch klaagde hij nooit. Zijn geduld, zijn weigering van de vrouw van de minister, en zijn vergiffenis aan zijn broers — dit alles maakte hem tot de meest nobelste profeet in karaktervorming.",
+  "boodschap": "Vers 87 — wanhoopt nooit aan de genade van Allah — is de kern van het verhaal. Van de put tot de troon van Egypte: Allah's plan overstijgt het menselijk begrip. Sabr (geduld) en tawakkul (vertrouwen) zijn de sleutels.",
+  "moderne_les": "Het gebed van Yusuf aan het einde (vers 101) — laat mij sterven als moslim — is het mooiste gebed van iemand op het hoogtepunt van zijn succes. Rijkdom en macht verleidden hem niet. De kroon van zijn leven was zijn overgave aan Allah."
+ }
 }

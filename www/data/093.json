@@ -1,24 +1,68 @@
 {
-  "q": 93,
-  "name": "Ad-Duha",
-  "desc": "De Voormiddag — troost voor de Profeet ﷺ na een pijnlijke pauze in de openbaring; herinneringen aan Allah's gunsten en opdrachten tot dankbaarheid.",
-  "ayahs": [
-    {"n": 1, "ar": "وَالضُّحَىٰ", "nl": "Bij de voormiddag."},
-    {"n": 2, "ar": "وَاللَّيْلِ إِذَا سَجَىٰ", "nl": "En bij de nacht wanneer zij stil wordt."},
-    {"n": 3, "ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ", "nl": "Uw Heer heeft u niet verlaten en Hij heeft u niet de rug toegekeerd."},
-    {"n": 4, "ar": "وَلَلْآخِرَةُ خَيْرٌ لَّكَ مِنَ الْأُولَىٰ", "nl": "En het Hiernamaals is beter voor u dan het eerste."},
-    {"n": 5, "ar": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ", "nl": "En uw Heer zal u zeker geven totdat u tevreden bent."},
-    {"n": 6, "ar": "أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ", "nl": "Heeft Hij u niet als wees gevonden en u beschermd?"},
-    {"n": 7, "ar": "وَوَجَدَكَ ضَالًّا فَهَدَىٰ", "nl": "En u als verdwaalde gevonden en u geleid?"},
-    {"n": 8, "ar": "وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ", "nl": "En u als behoeftige gevonden en u welgesteld gemaakt?"},
-    {"n": 9, "ar": "فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ", "nl": "Behandel de wees dan niet met hardheid."},
-    {"n": 10, "ar": "وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ", "nl": "En wijs de smekende niet af."},
-    {"n": 11, "ar": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ", "nl": "En spreek over de gunst van uw Heer."}
-  ],
-  "uitleg": {
-    "context": "Ad-Duha werd geopenbaard na een lange pauze in de openbaring — sommige overleveringen zeggen veertig dagen, anderen minder. De Profeet ﷺ was diepbedroefd. De Mekkanen spotten: 'Zijn god heeft hem verlaten!' Allah antwoordde met Ad-Duha — een vers van de zuiverste troost in de hele Koran.",
-    "situatie": "Vers 3 — Uw Heer heeft u niet verlaten — is directe tegenspreking van de aanvallen. Allah spreekt de Profeet ﷺ persoonlijk aan: Ik ben hier, Ik ben niet boos, Ik heb je niet vergeten. Dit is het prototype van alle troost: de zekerheid van Allah's aanwezigheid in de stilte.",
-    "boodschap": "Vers 5 — uw Heer zal u geven totdat u tevreden bent — is een belofte zonder grens. Allah zal blijven geven totdat de tevredenheid volledig is. Vers 11 — spreek over de gunsten van uw Heer — is de islamitische opdracht tot positief denken en dankbaarheid: deel je zegeningen, erken ze, verspreid ze.",
-    "moderne_les": "Ad-Duha is de soera voor iedereen die zich verlaten, vergeten of afgewezen voelt. Lees het in je donkerste uur: 'Uw Heer heeft u niet verlaten.' De stilte van Allah is geen afwijzing — soms is het de rijping van iets groters. Elke wees die Allah beschermde (vers 6), elke verdwaalde die Allah leidde (vers 7) — dat kan jij zijn."
+ "q": 93,
+ "name": "Ad-Duha",
+ "desc": "De Voormiddag — troost voor de Profeet ﷺ na een pijnlijke pauze in de openbaring; herinneringen aan Allah's gunsten en opdrachten tot dankbaarheid.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "وَٱلضُّحَىٰ",
+   "nl": "Bij de voormiddag."
+  },
+  {
+   "n": 2,
+   "ar": "وَٱلَّيۡلِ إِذَا سَجَىٰ",
+   "nl": "En bij de nacht wanneer zij stil wordt."
+  },
+  {
+   "n": 3,
+   "ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+   "nl": "Uw Heer heeft u niet verlaten en Hij heeft u niet de rug toegekeerd."
+  },
+  {
+   "n": 4,
+   "ar": "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+   "nl": "En het Hiernamaals is beter voor u dan het eerste."
+  },
+  {
+   "n": 5,
+   "ar": "وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ",
+   "nl": "En uw Heer zal u zeker geven totdat u tevreden bent."
+  },
+  {
+   "n": 6,
+   "ar": "أَلَمۡ يَجِدۡكَ يَتِيمٗا فَـَٔاوَىٰ",
+   "nl": "Heeft Hij u niet als wees gevonden en u beschermd?"
+  },
+  {
+   "n": 7,
+   "ar": "وَوَجَدَكَ ضَآلّٗا فَهَدَىٰ",
+   "nl": "En u als verdwaalde gevonden en u geleid?"
+  },
+  {
+   "n": 8,
+   "ar": "وَوَجَدَكَ عَآئِلٗا فَأَغۡنَىٰ",
+   "nl": "En u als behoeftige gevonden en u welgesteld gemaakt?"
+  },
+  {
+   "n": 9,
+   "ar": "فَأَمَّا ٱلۡيَتِيمَ فَلَا تَقۡهَرۡ",
+   "nl": "Behandel de wees dan niet met hardheid."
+  },
+  {
+   "n": 10,
+   "ar": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنۡهَرۡ",
+   "nl": "En wijs de smekende niet af."
+  },
+  {
+   "n": 11,
+   "ar": "وَأَمَّا بِنِعۡمَةِ رَبِّكَ فَحَدِّثۡ",
+   "nl": "En spreek over de gunst van uw Heer."
   }
+ ],
+ "uitleg": {
+  "context": "Ad-Duha werd geopenbaard na een lange pauze in de openbaring — sommige overleveringen zeggen veertig dagen, anderen minder. De Profeet ﷺ was diepbedroefd. De Mekkanen spotten: 'Zijn god heeft hem verlaten!' Allah antwoordde met Ad-Duha — een vers van de zuiverste troost in de hele Koran.",
+  "situatie": "Vers 3 — Uw Heer heeft u niet verlaten — is directe tegenspreking van de aanvallen. Allah spreekt de Profeet ﷺ persoonlijk aan: Ik ben hier, Ik ben niet boos, Ik heb je niet vergeten. Dit is het prototype van alle troost: de zekerheid van Allah's aanwezigheid in de stilte.",
+  "boodschap": "Vers 5 — uw Heer zal u geven totdat u tevreden bent — is een belofte zonder grens. Allah zal blijven geven totdat de tevredenheid volledig is. Vers 11 — spreek over de gunsten van uw Heer — is de islamitische opdracht tot positief denken en dankbaarheid: deel je zegeningen, erken ze, verspreid ze.",
+  "moderne_les": "Ad-Duha is de soera voor iedereen die zich verlaten, vergeten of afgewezen voelt. Lees het in je donkerste uur: 'Uw Heer heeft u niet verlaten.' De stilte van Allah is geen afwijzing — soms is het de rijping van iets groters. Elke wees die Allah beschermde (vers 6), elke verdwaalde die Allah leidde (vers 7) — dat kan jij zijn."
+ }
 }

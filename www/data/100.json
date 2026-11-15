@@ -1,68 +1,68 @@
 {
-  "q": 100,
-  "name": "Al-'Adiyat",
-  "desc": "De Stormlopers — de oorlogspaarden als teken; de ondankbaarheid van de mens tegenover zijn Heer; de openbaring van wat in de harten verborgen is.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "وَالْعَادِيَاتِ ضَبْحًا",
-      "nl": "Bij de stormlopers die snuiven."
-    },
-    {
-      "n": 2,
-      "ar": "فَالْمُورِيَاتِ قَدْحًا",
-      "nl": "En bij degenen die vonken slaan met hun hoeven."
-    },
-    {
-      "n": 3,
-      "ar": "فَالْمُغِيرَاتِ صُبْحًا",
-      "nl": "En bij degenen die 's ochtends aanvallen."
-    },
-    {
-      "n": 4,
-      "ar": "فَأَثَرْنَ بِهِ نَقْعًا",
-      "nl": "En daarmee stofwolken opwerpen."
-    },
-    {
-      "n": 5,
-      "ar": "فَوَسَطْنَ بِهِ جَمْعًا",
-      "nl": "En daarmee midden in een menigte doordringen."
-    },
-    {
-      "n": 6,
-      "ar": "إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ",
-      "nl": "Waarlijk, de mens is jegens zijn Heer ondankbaar."
-    },
-    {
-      "n": 7,
-      "ar": "وَإِنَّهُ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ",
-      "nl": "En hij is daarvoor zeker een getuige."
-    },
-    {
-      "n": 8,
-      "ar": "وَإِنَّهُ لِحُبِّ الْخَيْرِ لَشَدِيدٌ",
-      "nl": "En hij is in de liefde voor het goed zeker hevig."
-    },
-    {
-      "n": 9,
-      "ar": "أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ",
-      "nl": "Weet hij dan niet wanneer wat in de graven is wordt opgestookt?"
-    },
-    {
-      "n": 10,
-      "ar": "وَحُصِّلَ مَا فِي الصُّدُورِ",
-      "nl": "En wat in de borsten is wordt onthuld?"
-    },
-    {
-      "n": 11,
-      "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌ",
-      "nl": "Waarlijk, hun Heer is die Dag zeker met hen op de hoogte."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-'Adiyat werd geopenbaard in de vroege Mekkaanse periode. De stormlopers zijn oorlogspaarden die 's nachts aanvallen — een eedaflegging die de intensiteit van de strijd en de energie van het leven beschrijft. Vers 6 — de mens is ondankbaar — is de centrale aanklacht: ondanks alle gunsten vergeet de mens zijn Heer.",
-    "situatie": "Het paard geeft alles — energie, loyaliteit, inspanning — voor zijn ruiter. De mens geeft niets aan zijn Heer, ondanks alles wat hij ontvangt. Dit contrast maakt de ondankbaarheid des te scherper. Vers 10 — wat in de borsten is wordt onthuld — herinnert dat intenties net zo worden beoordeeld als daden.",
-    "boodschap": "Vers 11 — Hun Heer is die Dag zeker met hen op de hoogte — is de afsluiting van de aanklacht. Allah weet alles: de uiterlijke daad én de verborgen intentie. Op de Dag des Oordeels wordt niets verborgen gehouden. Dit motiveert tot integriteit: handel altijd als Allah kijkt — want Hij kijkt altijd.",
-    "moderne_les": "Vers 6 is een dagelijkse spiegel: ben ik vandaag dankbaar geweest? De mens vergeet zijn Schepper niet vanuit haat maar vanuit nalatigheid — drukte, comfort, gewoonten. Dhikr is het antwoord op kanud: actieve dankbaarheid die de nalatigheid doorbreekt."
+ "q": 100,
+ "name": "Al-'Adiyat",
+ "desc": "De Stormlopers — de oorlogspaarden als teken; de ondankbaarheid van de mens tegenover zijn Heer; de openbaring van wat in de harten verborgen is.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "وَٱلۡعَٰدِيَٰتِ ضَبۡحٗا",
+   "nl": "Bij de stormlopers die snuiven."
+  },
+  {
+   "n": 2,
+   "ar": "فَٱلۡمُورِيَٰتِ قَدۡحٗا",
+   "nl": "En bij degenen die vonken slaan met hun hoeven."
+  },
+  {
+   "n": 3,
+   "ar": "فَٱلۡمُغِيرَٰتِ صُبۡحٗا",
+   "nl": "En bij degenen die 's ochtends aanvallen."
+  },
+  {
+   "n": 4,
+   "ar": "فَأَثَرۡنَ بِهِۦ نَقۡعٗا",
+   "nl": "En daarmee stofwolken opwerpen."
+  },
+  {
+   "n": 5,
+   "ar": "فَوَسَطۡنَ بِهِۦ جَمۡعًا",
+   "nl": "En daarmee midden in een menigte doordringen."
+  },
+  {
+   "n": 6,
+   "ar": "إِنَّ ٱلۡإِنسَٰنَ لِرَبِّهِۦ لَكَنُودٞ",
+   "nl": "Waarlijk, de mens is jegens zijn Heer ondankbaar."
+  },
+  {
+   "n": 7,
+   "ar": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٞ",
+   "nl": "En hij is daarvoor zeker een getuige."
+  },
+  {
+   "n": 8,
+   "ar": "وَإِنَّهُۥ لِحُبِّ ٱلۡخَيۡرِ لَشَدِيدٌ",
+   "nl": "En hij is in de liefde voor het goed zeker hevig."
+  },
+  {
+   "n": 9,
+   "ar": "۞أَفَلَا يَعۡلَمُ إِذَا بُعۡثِرَ مَا فِي ٱلۡقُبُورِ",
+   "nl": "Weet hij dan niet wanneer wat in de graven is wordt opgestookt?"
+  },
+  {
+   "n": 10,
+   "ar": "وَحُصِّلَ مَا فِي ٱلصُّدُورِ",
+   "nl": "En wat in de borsten is wordt onthuld?"
+  },
+  {
+   "n": 11,
+   "ar": "إِنَّ رَبَّهُم بِهِمۡ يَوۡمَئِذٖ لَّخَبِيرُۢ",
+   "nl": "Waarlijk, hun Heer is die Dag zeker met hen op de hoogte."
   }
+ ],
+ "uitleg": {
+  "context": "Al-'Adiyat werd geopenbaard in de vroege Mekkaanse periode. De stormlopers zijn oorlogspaarden die 's nachts aanvallen — een eedaflegging die de intensiteit van de strijd en de energie van het leven beschrijft. Vers 6 — de mens is ondankbaar — is de centrale aanklacht: ondanks alle gunsten vergeet de mens zijn Heer.",
+  "situatie": "Het paard geeft alles — energie, loyaliteit, inspanning — voor zijn ruiter. De mens geeft niets aan zijn Heer, ondanks alles wat hij ontvangt. Dit contrast maakt de ondankbaarheid des te scherper. Vers 10 — wat in de borsten is wordt onthuld — herinnert dat intenties net zo worden beoordeeld als daden.",
+  "boodschap": "Vers 11 — Hun Heer is die Dag zeker met hen op de hoogte — is de afsluiting van de aanklacht. Allah weet alles: de uiterlijke daad én de verborgen intentie. Op de Dag des Oordeels wordt niets verborgen gehouden. Dit motiveert tot integriteit: handel altijd als Allah kijkt — want Hij kijkt altijd.",
+  "moderne_les": "Vers 6 is een dagelijkse spiegel: ben ik vandaag dankbaar geweest? De mens vergeet zijn Schepper niet vanuit haat maar vanuit nalatigheid — drukte, comfort, gewoonten. Dhikr is het antwoord op kanud: actieve dankbaarheid die de nalatigheid doorbreekt."
+ }
 }

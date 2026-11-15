@@ -1,43 +1,313 @@
 {
-  "q": 30,
-  "name": "Ar-Rum",
-  "desc": "De Byzantijnen — een profetische voorspelling van de Byzantijnse overwinning als teken van Allah's kennis van het onzichtbare; tekenen van Allah in de schepping.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "الم",
-      "nl": "Alif, Lam, Mim."
-    },
-    {
-      "n": 2,
-      "ar": "غُلِبَتِ الرُّومُ",
-      "nl": "De Byzantijnen zijn verslagen."
-    },
-    {
-      "n": 3,
-      "ar": "فِي أَدْنَى الْأَرْضِ وَهُم مِّن بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ",
-      "nl": "In het dichtstbijzijnde land, maar zij zullen na hun nederlaag overwinnen."
-    },
-    {
-      "n": 21,
-      "ar": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
-      "nl": "En van Zijn tekenen is dat Hij voor u uit uzelf echtgenotes heeft geschapen opdat u bij hen rust vindt, en Hij heeft genegenheid en barmhartigheid tussen u gesteld. Waarlijk, daarin zijn tekenen voor een volk dat nadenkt."
-    },
-    {
-      "n": 30,
-      "ar": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ",
-      "nl": "Richt uw gelaat dan rechtzinnig naar de godsdienst — de natuur van Allah waarmee Hij de mensen heeft geschapen. Er is geen verandering in de schepping van Allah. Dat is de juiste godsdienst."
-    },
-    {
-      "n": 60,
-      "ar": "فَاصْبِرْ إِنَّ وَعْدَ اللَّهِ حَقٌّ ۖ وَلَا يَسْتَخِفَّنَّكَ الَّذِينَ لَا يُوقِنُونَ",
-      "nl": "Wees dan geduldig, waarlijk de belofte van Allah is waar. En laat u niet ontmoedigen door degenen die geen overtuiging hebben."
-    }
-  ],
-  "uitleg": {
-    "context": "Ar-Rum opent met een van de meest opmerkelijke profetische voorspellingen van de Koran. In 613-614 CE versloegen de Perzen de Byzantijnen — de Mekkanen, als bondgenoten van Perzië, jubelden. De Koran voorspelde: de Byzantijnen zullen binnen tien jaar terugwinnen. In 622-628 CE — precies zoals voorspeld — versloegen de Byzantijnen de Perzen volledig.",
-    "situatie": "De moslims in Mekka waren bedroefd: de christelijke Byzantijnen (Ahl al-Kitab) hadden verloren van de Perzische polytheïsten. Allah troost: dit is tijdelijk. Zijn plan overstijgt politieke schommelingen. De voorspelling en haar vervulling waren een bewijs van profeetschap.",
-    "boodschap": "Vers 21 — genegenheid en barmhartigheid in het huwelijk — is de islamitische definitie van een goed huwelijk. Niet slechts een contract, maar een teken van Allah: mawadda (liefde en genegenheid) en rahma (barmhartigheid en medeleven). Vers 30 introduceert de fitra: elke mens wordt geboren met een aangeboren neiging tot Allah.",
-    "moderne_les": "Vers 30 — de fitra — is de islamitische mensvisie: elk kind wordt geboren als moslim in de zin van overgave aan Allah. De omgeving vormt daarna de richting. Dit verklaart waarom mensen die de Koran voor het eerst horen soms zeggen: 'Dit wist ik al, diep vanbinnen.' De fitra herkent haar Schepper."
+ "q": 30,
+ "name": "Ar-Rum",
+ "desc": "De Byzantijnen — een profetische voorspelling van de Byzantijnse overwinning als teken van Allah's kennis van het onzichtbare; tekenen van Allah in de schepping.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "الٓمٓ",
+   "nl": "Alif, Lam, Mim."
+  },
+  {
+   "n": 2,
+   "ar": "غُلِبَتِ ٱلرُّومُ",
+   "nl": "De Byzantijnen zijn verslagen."
+  },
+  {
+   "n": 3,
+   "ar": "فِيٓ أَدۡنَى ٱلۡأَرۡضِ وَهُم مِّنۢ بَعۡدِ غَلَبِهِمۡ سَيَغۡلِبُونَ",
+   "nl": "In het dichtstbijzijnde land, maar zij zullen na hun nederlaag overwinnen."
+  },
+  {
+   "n": 4,
+   "ar": "فِي بِضۡعِ سِنِينَۗ لِلَّهِ ٱلۡأَمۡرُ مِن قَبۡلُ وَمِنۢ بَعۡدُۚ وَيَوۡمَئِذٖ يَفۡرَحُ ٱلۡمُؤۡمِنُونَ",
+   "nl": "Binnen enkele jaren. Aan Allah behoort de beschikking, voordien en nadien. En op die dag zullen de gelovigen zich verheugen"
+  },
+  {
+   "n": 5,
+   "ar": "بِنَصۡرِ ٱللَّهِۚ يَنصُرُ مَن يَشَآءُۖ وَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+   "nl": "over de hulp van Allah. Hij helpt wie Hij wil, en Hij is de Almachtige, de Meest Barmhartige."
+  },
+  {
+   "n": 6,
+   "ar": "وَعۡدَ ٱللَّهِۖ لَا يُخۡلِفُ ٱللَّهُ وَعۡدَهُۥ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+   "nl": "De belofte van Allah. Allah breekt Zijn belofte niet, maar de meeste mensen weten het niet."
+  },
+  {
+   "n": 7,
+   "ar": "يَعۡلَمُونَ ظَٰهِرٗا مِّنَ ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَهُمۡ عَنِ ٱلۡأٓخِرَةِ هُمۡ غَٰفِلُونَ",
+   "nl": "Zij kennen het uiterlijke van het wereldse leven, maar voor het Hiernamaals zijn zij achteloos."
+  },
+  {
+   "n": 8,
+   "ar": "أَوَلَمۡ يَتَفَكَّرُواْ فِيٓ أَنفُسِهِمۗ مَّا خَلَقَ ٱللَّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَآ إِلَّا بِٱلۡحَقِّ وَأَجَلٖ مُّسَمّٗىۗ وَإِنَّ كَثِيرٗا مِّنَ ٱلنَّاسِ بِلِقَآيِٕ رَبِّهِمۡ لَكَٰفِرُونَ",
+   "nl": "Denken zij dan niet bij zichzelf na? Allah heeft de hemelen en de aarde en wat daartussen is slechts in waarheid en voor een vastgestelde termijn geschapen. En waarlijk, velen van de mensen verwerpen de ontmoeting met hun Heer."
+  },
+  {
+   "n": 9,
+   "ar": "أَوَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَانُوٓاْ أَشَدَّ مِنۡهُمۡ قُوَّةٗ وَأَثَارُواْ ٱلۡأَرۡضَ وَعَمَرُوهَآ أَكۡثَرَ مِمَّا عَمَرُوهَا وَجَآءَتۡهُمۡ رُسُلُهُم بِٱلۡبَيِّنَٰتِۖ فَمَا كَانَ ٱللَّهُ لِيَظۡلِمَهُمۡ وَلَٰكِن كَانُوٓاْ أَنفُسَهُمۡ يَظۡلِمُونَ",
+   "nl": "Hebben zij dan niet door het land gereisd, zodat zij zien hoe het einde was van degenen vóór hen? Zij waren sterker in kracht dan zij, en zij bewerkten de aarde en bebouwden haar meer dan dezen haar hebben bebouwd. En hun boodschappers kwamen tot hen met de duidelijke bewijzen. Allah deed hun geen onrecht, maar zij deden zichzelf onrecht."
+  },
+  {
+   "n": 10,
+   "ar": "ثُمَّ كَانَ عَٰقِبَةَ ٱلَّذِينَ أَسَـٰٓـُٔواْ ٱلسُّوٓأَىٰٓ أَن كَذَّبُواْ بِـَٔايَٰتِ ٱللَّهِ وَكَانُواْ بِهَا يَسۡتَهۡزِءُونَ",
+   "nl": "Daarna was het einde van degenen die kwaad deden het ergste, omdat zij de tekenen van Allah loochenden en ermee plachten te spotten."
+  },
+  {
+   "n": 11,
+   "ar": "ٱللَّهُ يَبۡدَؤُاْ ٱلۡخَلۡقَ ثُمَّ يُعِيدُهُۥ ثُمَّ إِلَيۡهِ تُرۡجَعُونَ",
+   "nl": "Allah begint de schepping en herhaalt haar vervolgens; daarna zult u tot Hem worden teruggebracht."
+  },
+  {
+   "n": 12,
+   "ar": "وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ يُبۡلِسُ ٱلۡمُجۡرِمُونَ",
+   "nl": "En op de Dag dat het Uur aanbreekt, zullen de misdadigers wanhopig zijn."
+  },
+  {
+   "n": 13,
+   "ar": "وَلَمۡ يَكُن لَّهُم مِّن شُرَكَآئِهِمۡ شُفَعَـٰٓؤُاْ وَكَانُواْ بِشُرَكَآئِهِمۡ كَٰفِرِينَ",
+   "nl": "En zij zullen onder hun deelgenoten geen voorsprekers hebben, en zij zullen hun deelgenoten verloochenen."
+  },
+  {
+   "n": 14,
+   "ar": "وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ يَوۡمَئِذٖ يَتَفَرَّقُونَ",
+   "nl": "En op de Dag dat het Uur aanbreekt, op die Dag zullen zij van elkaar gescheiden worden."
+  },
+  {
+   "n": 15,
+   "ar": "فَأَمَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ فَهُمۡ فِي رَوۡضَةٖ يُحۡبَرُونَ",
+   "nl": "Wat dan degenen betreft die geloofden en goede daden verrichtten: zij zullen in een tuin verblijd worden."
+  },
+  {
+   "n": 16,
+   "ar": "وَأَمَّا ٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَا وَلِقَآيِٕ ٱلۡأٓخِرَةِ فَأُوْلَـٰٓئِكَ فِي ٱلۡعَذَابِ مُحۡضَرُونَ",
+   "nl": "En wat degenen betreft die ongelovig waren en Onze verzen en de ontmoeting van het Hiernamaals loochenden: zij zullen in de bestraffing worden voorgeleid."
+  },
+  {
+   "n": 17,
+   "ar": "فَسُبۡحَٰنَ ٱللَّهِ حِينَ تُمۡسُونَ وَحِينَ تُصۡبِحُونَ",
+   "nl": "Verheerlijk dan Allah wanneer u de avond ingaat en wanneer u de ochtend ingaat."
+  },
+  {
+   "n": 18,
+   "ar": "وَلَهُ ٱلۡحَمۡدُ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَعَشِيّٗا وَحِينَ تُظۡهِرُونَ",
+   "nl": "En aan Hem behoort de lof in de hemelen en op de aarde, en in de late namiddag en wanneer u de middag ingaat."
+  },
+  {
+   "n": 19,
+   "ar": "يُخۡرِجُ ٱلۡحَيَّ مِنَ ٱلۡمَيِّتِ وَيُخۡرِجُ ٱلۡمَيِّتَ مِنَ ٱلۡحَيِّ وَيُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَاۚ وَكَذَٰلِكَ تُخۡرَجُونَ",
+   "nl": "Hij brengt het levende voort uit het dode en Hij brengt het dode voort uit het levende, en Hij doet de aarde herleven na haar dood. En zo zult u worden voortgebracht."
+  },
+  {
+   "n": 20,
+   "ar": "وَمِنۡ ءَايَٰتِهِۦٓ أَنۡ خَلَقَكُم مِّن تُرَابٖ ثُمَّ إِذَآ أَنتُم بَشَرٞ تَنتَشِرُونَ",
+   "nl": "En tot Zijn tekenen behoort dat Hij u uit stof heeft geschapen; daarna, zie, bent u mensen die zich verspreiden."
+  },
+  {
+   "n": 21,
+   "ar": "وَمِنۡ ءَايَٰتِهِۦٓ أَنۡ خَلَقَ لَكُم مِّنۡ أَنفُسِكُمۡ أَزۡوَٰجٗا لِّتَسۡكُنُوٓاْ إِلَيۡهَا وَجَعَلَ بَيۡنَكُم مَّوَدَّةٗ وَرَحۡمَةًۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَتَفَكَّرُونَ",
+   "nl": "En van Zijn tekenen is dat Hij voor u uit uzelf echtgenotes heeft geschapen opdat u bij hen rust vindt, en Hij heeft genegenheid en barmhartigheid tussen u gesteld. Waarlijk, daarin zijn tekenen voor een volk dat nadenkt."
+  },
+  {
+   "n": 22,
+   "ar": "وَمِنۡ ءَايَٰتِهِۦ خَلۡقُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفُ أَلۡسِنَتِكُمۡ وَأَلۡوَٰنِكُمۡۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّلۡعَٰلِمِينَ",
+   "nl": "En tot Zijn tekenen behoort de schepping van de hemelen en de aarde en de verscheidenheid van uw talen en uw kleuren. Waarlijk, daarin zijn zeker tekenen voor de wetenden."
+  },
+  {
+   "n": 23,
+   "ar": "وَمِنۡ ءَايَٰتِهِۦ مَنَامُكُم بِٱلَّيۡلِ وَٱلنَّهَارِ وَٱبۡتِغَآؤُكُم مِّن فَضۡلِهِۦٓۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَسۡمَعُونَ",
+   "nl": "En tot Zijn tekenen behoort uw slaap in de nacht en overdag en uw zoeken naar Zijn gunst. Waarlijk, daarin zijn zeker tekenen voor een volk dat luistert."
+  },
+  {
+   "n": 24,
+   "ar": "وَمِنۡ ءَايَٰتِهِۦ يُرِيكُمُ ٱلۡبَرۡقَ خَوۡفٗا وَطَمَعٗا وَيُنَزِّلُ مِنَ ٱلسَّمَآءِ مَآءٗ فَيُحۡيِۦ بِهِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَعۡقِلُونَ",
+   "nl": "En tot Zijn tekenen behoort dat Hij u de bliksem toont, tot vrees en hoop, en dat Hij water uit de hemel neerzendt en daarmee de aarde doet herleven na haar dood. Waarlijk, daarin zijn zeker tekenen voor een volk dat begrijpt."
+  },
+  {
+   "n": 25,
+   "ar": "وَمِنۡ ءَايَٰتِهِۦٓ أَن تَقُومَ ٱلسَّمَآءُ وَٱلۡأَرۡضُ بِأَمۡرِهِۦۚ ثُمَّ إِذَا دَعَاكُمۡ دَعۡوَةٗ مِّنَ ٱلۡأَرۡضِ إِذَآ أَنتُمۡ تَخۡرُجُونَ",
+   "nl": "En tot Zijn tekenen behoort dat de hemel en de aarde standhouden op Zijn bevel. Daarna, wanneer Hij u met één roep uit de aarde roept, zie, dan komt u tevoorschijn."
+  },
+  {
+   "n": 26,
+   "ar": "وَلَهُۥ مَن فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ كُلّٞ لَّهُۥ قَٰنِتُونَ",
+   "nl": "En aan Hem behoort wie in de hemelen en op de aarde is. Allen zijn Hem onderdanig."
+  },
+  {
+   "n": 27,
+   "ar": "وَهُوَ ٱلَّذِي يَبۡدَؤُاْ ٱلۡخَلۡقَ ثُمَّ يُعِيدُهُۥ وَهُوَ أَهۡوَنُ عَلَيۡهِۚ وَلَهُ ٱلۡمَثَلُ ٱلۡأَعۡلَىٰ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+   "nl": "En Hij is het Die de schepping begint en haar vervolgens herhaalt, en dat is voor Hem nog gemakkelijker. En aan Hem behoort de hoogste gelijkenis in de hemelen en op de aarde. En Hij is de Almachtige, de Alwijze."
+  },
+  {
+   "n": 28,
+   "ar": "ضَرَبَ لَكُم مَّثَلٗا مِّنۡ أَنفُسِكُمۡۖ هَل لَّكُم مِّن مَّا مَلَكَتۡ أَيۡمَٰنُكُم مِّن شُرَكَآءَ فِي مَا رَزَقۡنَٰكُمۡ فَأَنتُمۡ فِيهِ سَوَآءٞ تَخَافُونَهُمۡ كَخِيفَتِكُمۡ أَنفُسَكُمۡۚ كَذَٰلِكَ نُفَصِّلُ ٱلۡأٓيَٰتِ لِقَوۡمٖ يَعۡقِلُونَ",
+   "nl": "Hij stelt u een gelijkenis voor uit uzelf: hebt u onder hen die uw rechterhanden bezitten deelgenoten in wat Wij u hebben geschonken, zodat u daarin gelijk bent en u hen vreest zoals u elkaar vreest? Zo zetten Wij de tekenen uiteen voor een volk dat begrijpt."
+  },
+  {
+   "n": 29,
+   "ar": "بَلِ ٱتَّبَعَ ٱلَّذِينَ ظَلَمُوٓاْ أَهۡوَآءَهُم بِغَيۡرِ عِلۡمٖۖ فَمَن يَهۡدِي مَنۡ أَضَلَّ ٱللَّهُۖ وَمَا لَهُم مِّن نَّـٰصِرِينَ",
+   "nl": "Nee, degenen die onrecht plegen, volgen hun begeerten zonder kennis. Wie kan dan leiden wie Allah heeft doen dwalen? En zij hebben geen helpers."
+  },
+  {
+   "n": 30,
+   "ar": "فَأَقِمۡ وَجۡهَكَ لِلدِّينِ حَنِيفٗاۚ فِطۡرَتَ ٱللَّهِ ٱلَّتِي فَطَرَ ٱلنَّاسَ عَلَيۡهَاۚ لَا تَبۡدِيلَ لِخَلۡقِ ٱللَّهِۚ ذَٰلِكَ ٱلدِّينُ ٱلۡقَيِّمُ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+   "nl": "Richt uw gelaat dan rechtzinnig naar de godsdienst — de natuur van Allah waarmee Hij de mensen heeft geschapen. Er is geen verandering in de schepping van Allah. Dat is de juiste godsdienst."
+  },
+  {
+   "n": 31,
+   "ar": "۞مُنِيبِينَ إِلَيۡهِ وَٱتَّقُوهُ وَأَقِيمُواْ ٱلصَّلَوٰةَ وَلَا تَكُونُواْ مِنَ ٱلۡمُشۡرِكِينَ",
+   "nl": "U tot Hem wendend in berouw; en vrees Hem, onderhoud het gebed en behoor niet tot de afgodendienaren,"
+  },
+  {
+   "n": 32,
+   "ar": "مِنَ ٱلَّذِينَ فَرَّقُواْ دِينَهُمۡ وَكَانُواْ شِيَعٗاۖ كُلُّ حِزۡبِۭ بِمَا لَدَيۡهِمۡ فَرِحُونَ",
+   "nl": "tot degenen die hun godsdienst hebben verdeeld en tot sekten zijn geworden, waarbij iedere groep zich verheugt over wat zij heeft."
+  },
+  {
+   "n": 33,
+   "ar": "وَإِذَا مَسَّ ٱلنَّاسَ ضُرّٞ دَعَوۡاْ رَبَّهُم مُّنِيبِينَ إِلَيۡهِ ثُمَّ إِذَآ أَذَاقَهُم مِّنۡهُ رَحۡمَةً إِذَا فَرِيقٞ مِّنۡهُم بِرَبِّهِمۡ يُشۡرِكُونَ",
+   "nl": "En wanneer tegenspoed de mensen treft, roepen zij hun Heer aan, zich tot Hem wendend in berouw. Daarna, wanneer Hij hen barmhartigheid van Hem laat proeven, zie, dan kent een deel van hen deelgenoten toe aan hun Heer,"
+  },
+  {
+   "n": 34,
+   "ar": "لِيَكۡفُرُواْ بِمَآ ءَاتَيۡنَٰهُمۡۚ فَتَمَتَّعُواْ فَسَوۡفَ تَعۡلَمُونَ",
+   "nl": "opdat zij ondankbaar zijn voor wat Wij hun hebben gegeven. Geniet dan maar; u zult het te weten komen."
+  },
+  {
+   "n": 35,
+   "ar": "أَمۡ أَنزَلۡنَا عَلَيۡهِمۡ سُلۡطَٰنٗا فَهُوَ يَتَكَلَّمُ بِمَا كَانُواْ بِهِۦ يُشۡرِكُونَ",
+   "nl": "Of hebben Wij een gezaghebbend bewijs op hen neergezonden, dat spreekt over wat zij Hem als deelgenoten toekennen?"
+  },
+  {
+   "n": 36,
+   "ar": "وَإِذَآ أَذَقۡنَا ٱلنَّاسَ رَحۡمَةٗ فَرِحُواْ بِهَاۖ وَإِن تُصِبۡهُمۡ سَيِّئَةُۢ بِمَا قَدَّمَتۡ أَيۡدِيهِمۡ إِذَا هُمۡ يَقۡنَطُونَ",
+   "nl": "En wanneer Wij de mensen barmhartigheid laten proeven, verheugen zij zich erover. Maar als hen een kwaad treft wegens wat hun handen hebben vooruitgezonden, zie, dan wanhopen zij."
+  },
+  {
+   "n": 37,
+   "ar": "أَوَلَمۡ يَرَوۡاْ أَنَّ ٱللَّهَ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ وَيَقۡدِرُۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يُؤۡمِنُونَ",
+   "nl": "Zien zij dan niet dat Allah de voorziening verruimt voor wie Hij wil, en beperkt? Waarlijk, daarin zijn zeker tekenen voor een volk dat gelooft."
+  },
+  {
+   "n": 38,
+   "ar": "فَـَٔاتِ ذَا ٱلۡقُرۡبَىٰ حَقَّهُۥ وَٱلۡمِسۡكِينَ وَٱبۡنَ ٱلسَّبِيلِۚ ذَٰلِكَ خَيۡرٞ لِّلَّذِينَ يُرِيدُونَ وَجۡهَ ٱللَّهِۖ وَأُوْلَـٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+   "nl": "Geef dus de verwant zijn recht, en ook de behoeftige en de reiziger. Dat is beter voor degenen die het Aangezicht van Allah zoeken, en zij zijn de geslaagden."
+  },
+  {
+   "n": 39,
+   "ar": "وَمَآ ءَاتَيۡتُم مِّن رِّبٗا لِّيَرۡبُوَاْ فِيٓ أَمۡوَٰلِ ٱلنَّاسِ فَلَا يَرۡبُواْ عِندَ ٱللَّهِۖ وَمَآ ءَاتَيۡتُم مِّن زَكَوٰةٖ تُرِيدُونَ وَجۡهَ ٱللَّهِ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡمُضۡعِفُونَ",
+   "nl": "En wat u aan rente geeft opdat het vermeerdert in de bezittingen van de mensen, vermeerdert niet bij Allah. Maar wat u aan zakat geeft, het Aangezicht van Allah zoekend: zij zijn het die het veelvoudige ontvangen."
+  },
+  {
+   "n": 40,
+   "ar": "ٱللَّهُ ٱلَّذِي خَلَقَكُمۡ ثُمَّ رَزَقَكُمۡ ثُمَّ يُمِيتُكُمۡ ثُمَّ يُحۡيِيكُمۡۖ هَلۡ مِن شُرَكَآئِكُم مَّن يَفۡعَلُ مِن ذَٰلِكُم مِّن شَيۡءٖۚ سُبۡحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشۡرِكُونَ",
+   "nl": "Allah is het Die u heeft geschapen, vervolgens u heeft voorzien, vervolgens u doet sterven en vervolgens u doet leven. Is er onder uw deelgenoten iemand die ook maar iets daarvan doet? Verheven is Hij en hoog verheven boven wat zij Hem als deelgenoten toekennen."
+  },
+  {
+   "n": 41,
+   "ar": "ظَهَرَ ٱلۡفَسَادُ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِ بِمَا كَسَبَتۡ أَيۡدِي ٱلنَّاسِ لِيُذِيقَهُم بَعۡضَ ٱلَّذِي عَمِلُواْ لَعَلَّهُمۡ يَرۡجِعُونَ",
+   "nl": "Het verderf is zichtbaar geworden op het land en in de zee door wat de handen van de mensen hebben verworven, opdat Hij hen een deel laat proeven van wat zij hebben gedaan, opdat zij zullen terugkeren."
+  },
+  {
+   "n": 42,
+   "ar": "قُلۡ سِيرُواْ فِي ٱلۡأَرۡضِ فَٱنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلُۚ كَانَ أَكۡثَرُهُم مُّشۡرِكِينَ",
+   "nl": "Zeg: 'Reis door het land en zie hoe het einde was van degenen die voorheen waren. De meesten van hen waren afgodendienaren.'"
+  },
+  {
+   "n": 43,
+   "ar": "فَأَقِمۡ وَجۡهَكَ لِلدِّينِ ٱلۡقَيِّمِ مِن قَبۡلِ أَن يَأۡتِيَ يَوۡمٞ لَّا مَرَدَّ لَهُۥ مِنَ ٱللَّهِۖ يَوۡمَئِذٖ يَصَّدَّعُونَ",
+   "nl": "Richt dus uw aangezicht op de rechte godsdienst voordat er van Allah een Dag komt die niet kan worden afgewend. Op die Dag zullen zij uiteengaan."
+  },
+  {
+   "n": 44,
+   "ar": "مَن كَفَرَ فَعَلَيۡهِ كُفۡرُهُۥۖ وَمَنۡ عَمِلَ صَٰلِحٗا فَلِأَنفُسِهِمۡ يَمۡهَدُونَ",
+   "nl": "Wie ongelovig is, op hem rust zijn ongeloof. En wie rechtschapen handelt, zij bereiden voor zichzelf een rustplaats,"
+  },
+  {
+   "n": 45,
+   "ar": "لِيَجۡزِيَ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ مِن فَضۡلِهِۦٓۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡكَٰفِرِينَ",
+   "nl": "opdat Hij degenen die geloven en goede daden verrichten uit Zijn gunst beloont. Waarlijk, Hij houdt niet van de ongelovigen."
+  },
+  {
+   "n": 46,
+   "ar": "وَمِنۡ ءَايَٰتِهِۦٓ أَن يُرۡسِلَ ٱلرِّيَاحَ مُبَشِّرَٰتٖ وَلِيُذِيقَكُم مِّن رَّحۡمَتِهِۦ وَلِتَجۡرِيَ ٱلۡفُلۡكُ بِأَمۡرِهِۦ وَلِتَبۡتَغُواْ مِن فَضۡلِهِۦ وَلَعَلَّكُمۡ تَشۡكُرُونَ",
+   "nl": "En tot Zijn tekenen behoort dat Hij de winden zendt als brengers van een blijde tijding, en opdat Hij u van Zijn barmhartigheid laat proeven, en opdat de schepen varen op Zijn bevel, en opdat u van Zijn gunst zoekt, en opdat u dankbaar zult zijn."
+  },
+  {
+   "n": 47,
+   "ar": "وَلَقَدۡ أَرۡسَلۡنَا مِن قَبۡلِكَ رُسُلًا إِلَىٰ قَوۡمِهِمۡ فَجَآءُوهُم بِٱلۡبَيِّنَٰتِ فَٱنتَقَمۡنَا مِنَ ٱلَّذِينَ أَجۡرَمُواْۖ وَكَانَ حَقًّا عَلَيۡنَا نَصۡرُ ٱلۡمُؤۡمِنِينَ",
+   "nl": "En voorzeker, Wij hebben vóór u boodschappers tot hun volk gezonden, en zij kwamen tot hen met de duidelijke bewijzen. Toen namen Wij wraak op degenen die misdaden begingen. En het helpen van de gelovigen was een plicht voor Ons."
+  },
+  {
+   "n": 48,
+   "ar": "ٱللَّهُ ٱلَّذِي يُرۡسِلُ ٱلرِّيَٰحَ فَتُثِيرُ سَحَابٗا فَيَبۡسُطُهُۥ فِي ٱلسَّمَآءِ كَيۡفَ يَشَآءُ وَيَجۡعَلُهُۥ كِسَفٗا فَتَرَى ٱلۡوَدۡقَ يَخۡرُجُ مِنۡ خِلَٰلِهِۦۖ فَإِذَآ أَصَابَ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦٓ إِذَا هُمۡ يَسۡتَبۡشِرُونَ",
+   "nl": "Allah is het Die de winden zendt, waarna zij wolken opjagen; dan spreidt Hij ze uit aan de hemel zoals Hij wil en maakt Hij ze tot flarden, en dan ziet u de regen er middenuit komen. En wanneer Hij die laat neerkomen op wie Hij wil van Zijn dienaren, zie, dan verheugen zij zich,"
+  },
+  {
+   "n": 49,
+   "ar": "وَإِن كَانُواْ مِن قَبۡلِ أَن يُنَزَّلَ عَلَيۡهِم مِّن قَبۡلِهِۦ لَمُبۡلِسِينَ",
+   "nl": "hoewel zij voordien, voordat hij op hen werd neergezonden, zeker wanhopig waren."
+  },
+  {
+   "n": 50,
+   "ar": "فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ إِنَّ ذَٰلِكَ لَمُحۡيِ ٱلۡمَوۡتَىٰۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+   "nl": "Zie dan naar de sporen van de barmhartigheid van Allah: hoe Hij de aarde doet herleven na haar dood. Waarlijk, Die is het Die zeker de doden doet leven, en Hij is tot alles in staat."
+  },
+  {
+   "n": 51,
+   "ar": "وَلَئِنۡ أَرۡسَلۡنَا رِيحٗا فَرَأَوۡهُ مُصۡفَرّٗا لَّظَلُّواْ مِنۢ بَعۡدِهِۦ يَكۡفُرُونَ",
+   "nl": "En als Wij een wind zouden zenden en zij het vergeeld zouden zien, dan zouden zij daarna zeker ongelovig blijven."
+  },
+  {
+   "n": 52,
+   "ar": "فَإِنَّكَ لَا تُسۡمِعُ ٱلۡمَوۡتَىٰ وَلَا تُسۡمِعُ ٱلصُّمَّ ٱلدُّعَآءَ إِذَا وَلَّوۡاْ مُدۡبِرِينَ",
+   "nl": "Voorwaar, u kunt de doden niet doen horen, en u kunt de doven de roep niet doen horen wanneer zij zich afwenden en de rug toekeren."
+  },
+  {
+   "n": 53,
+   "ar": "وَمَآ أَنتَ بِهَٰدِ ٱلۡعُمۡيِ عَن ضَلَٰلَتِهِمۡۖ إِن تُسۡمِعُ إِلَّا مَن يُؤۡمِنُ بِـَٔايَٰتِنَا فَهُم مُّسۡلِمُونَ",
+   "nl": "En u kunt de blinden niet uit hun dwaling leiden. U kunt slechts hen doen horen die in Onze tekenen geloven, en zij zijn het die zich overgeven."
+  },
+  {
+   "n": 54,
+   "ar": "۞ٱللَّهُ ٱلَّذِي خَلَقَكُم مِّن ضَعۡفٖ ثُمَّ جَعَلَ مِنۢ بَعۡدِ ضَعۡفٖ قُوَّةٗ ثُمَّ جَعَلَ مِنۢ بَعۡدِ قُوَّةٖ ضَعۡفٗا وَشَيۡبَةٗۚ يَخۡلُقُ مَا يَشَآءُۚ وَهُوَ ٱلۡعَلِيمُ ٱلۡقَدِيرُ",
+   "nl": "Allah is Degene Die u uit zwakheid heeft geschapen, vervolgens na zwakheid kracht heeft gegeven, en vervolgens na kracht zwakheid en grijsheid heeft gegeven. Hij schept wat Hij wil, en Hij is de Alwetende, de Almachtige."
+  },
+  {
+   "n": 55,
+   "ar": "وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ يُقۡسِمُ ٱلۡمُجۡرِمُونَ مَا لَبِثُواْ غَيۡرَ سَاعَةٖۚ كَذَٰلِكَ كَانُواْ يُؤۡفَكُونَ",
+   "nl": "En op de Dag waarop het Uur aanbreekt, zullen de misdadigers zweren dat zij niet langer dan een uur hebben vertoefd. Zo werden zij steeds van de waarheid afgewend."
+  },
+  {
+   "n": 56,
+   "ar": "وَقَالَ ٱلَّذِينَ أُوتُواْ ٱلۡعِلۡمَ وَٱلۡإِيمَٰنَ لَقَدۡ لَبِثۡتُمۡ فِي كِتَٰبِ ٱللَّهِ إِلَىٰ يَوۡمِ ٱلۡبَعۡثِۖ فَهَٰذَا يَوۡمُ ٱلۡبَعۡثِ وَلَٰكِنَّكُمۡ كُنتُمۡ لَا تَعۡلَمُونَ",
+   "nl": "En degenen aan wie kennis en geloof zijn gegeven, zullen zeggen: 'Voorzeker hebt u volgens het Boek van Allah vertoefd tot de Dag der Opwekking. Dit nu is de Dag der Opwekking, maar u wist het niet.'"
+  },
+  {
+   "n": 57,
+   "ar": "فَيَوۡمَئِذٖ لَّا يَنفَعُ ٱلَّذِينَ ظَلَمُواْ مَعۡذِرَتُهُمۡ وَلَا هُمۡ يُسۡتَعۡتَبُونَ",
+   "nl": "Op die Dag dan zal hun verontschuldiging degenen die onrecht pleegden niet baten, en evenmin zal hun worden toegestaan het weer goed te maken."
+  },
+  {
+   "n": 58,
+   "ar": "وَلَقَدۡ ضَرَبۡنَا لِلنَّاسِ فِي هَٰذَا ٱلۡقُرۡءَانِ مِن كُلِّ مَثَلٖۚ وَلَئِن جِئۡتَهُم بِـَٔايَةٖ لَّيَقُولَنَّ ٱلَّذِينَ كَفَرُوٓاْ إِنۡ أَنتُمۡ إِلَّا مُبۡطِلُونَ",
+   "nl": "En voorzeker hebben Wij voor de mensen in deze Koran allerlei gelijkenissen aangehaald. En als u hun een teken brengt, zullen degenen die ongelovig zijn zeker zeggen: 'U bent slechts verkondigers van valsheid.'"
+  },
+  {
+   "n": 59,
+   "ar": "كَذَٰلِكَ يَطۡبَعُ ٱللَّهُ عَلَىٰ قُلُوبِ ٱلَّذِينَ لَا يَعۡلَمُونَ",
+   "nl": "Zo verzegelt Allah de harten van degenen die niet weten."
+  },
+  {
+   "n": 60,
+   "ar": "فَٱصۡبِرۡ إِنَّ وَعۡدَ ٱللَّهِ حَقّٞۖ وَلَا يَسۡتَخِفَّنَّكَ ٱلَّذِينَ لَا يُوقِنُونَ",
+   "nl": "Wees dan geduldig, waarlijk de belofte van Allah is waar. En laat u niet ontmoedigen door degenen die geen overtuiging hebben."
   }
+ ],
+ "uitleg": {
+  "context": "Ar-Rum opent met een van de meest opmerkelijke profetische voorspellingen van de Koran. In 613-614 CE versloegen de Perzen de Byzantijnen — de Mekkanen, als bondgenoten van Perzië, jubelden. De Koran voorspelde: de Byzantijnen zullen binnen tien jaar terugwinnen. In 622-628 CE — precies zoals voorspeld — versloegen de Byzantijnen de Perzen volledig.",
+  "situatie": "De moslims in Mekka waren bedroefd: de christelijke Byzantijnen (Ahl al-Kitab) hadden verloren van de Perzische polytheïsten. Allah troost: dit is tijdelijk. Zijn plan overstijgt politieke schommelingen. De voorspelling en haar vervulling waren een bewijs van profeetschap.",
+  "boodschap": "Vers 21 — genegenheid en barmhartigheid in het huwelijk — is de islamitische definitie van een goed huwelijk. Niet slechts een contract, maar een teken van Allah: mawadda (liefde en genegenheid) en rahma (barmhartigheid en medeleven). Vers 30 introduceert de fitra: elke mens wordt geboren met een aangeboren neiging tot Allah.",
+  "moderne_les": "Vers 30 — de fitra — is de islamitische mensvisie: elk kind wordt geboren als moslim in de zin van overgave aan Allah. De omgeving vormt daarna de richting. Dit verklaart waarom mensen die de Koran voor het eerst horen soms zeggen: 'Dit wist ik al, diep vanbinnen.' De fitra herkent haar Schepper."
+ }
 }

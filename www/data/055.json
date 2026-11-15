@@ -1,63 +1,403 @@
 {
-  "q": 55,
-  "name": "Ar-Rahman",
-  "desc": "De Barmhartige — Medinaans. De gunsten van Allah opgesomd (1-13); de refrain 'Welke weldaad van uw Heer verloochent gij beiden?' (13 en verder herhaald); alles vergaat behalve het Aangezicht van Allah (26-27); de twee tuinen voor wie zijn Heer vreest (46); is de beloning voor goedheid iets anders dan goedheid? (60).",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "الرَّحْمَٰنُ",
-      "nl": "De Barmhartige."
-    },
-    {
-      "n": 2,
-      "ar": "عَلَّمَ الْقُرْآنَ",
-      "nl": "Hij heeft de Koran onderwezen."
-    },
-    {
-      "n": 3,
-      "ar": "خَلَقَ الْإِنسَانَ",
-      "nl": "Hij schiep de mens."
-    },
-    {
-      "n": 4,
-      "ar": "عَلَّمَهُ الْبَيَانَ",
-      "nl": "Hij leerde hem de taal."
-    },
-    {
-      "n": 13,
-      "ar": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ",
-      "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
-    },
-    {
-      "n": 26,
-      "ar": "كُلُّ مَنْ عَلَيْهَا فَانٍ",
-      "nl": "Alles wat daarop is zal vergaan."
-    },
-    {
-      "n": 27,
-      "ar": "وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو الْجَلَالِ وَالْإِكْرَامِ",
-      "nl": "En het Aangezicht van uw Heer, de Bezitter van Majesteit en Eer, blijft bestaan."
-    },
-    {
-      "n": 46,
-      "ar": "وَلِمَنْ خَافَ مَقَامَ رَبِّهِ جَنَّتَانِ",
-      "nl": "En voor wie de positie van zijn Heer heeft gevreesd zijn twee tuinen."
-    },
-    {
-      "n": 60,
-      "ar": "هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ",
-      "nl": "Is de beloning voor goedheid iets anders dan goedheid?"
-    },
-    {
-      "n": 78,
-      "ar": "تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ",
-      "nl": "Gezegend is de naam van uw Heer, de Bezitter van Majesteit en Eer."
-    }
-  ],
-  "uitleg": {
-    "context": "Ar-Rahman is een van de meest geliefde soera's van de Koran. De refrain — 'Welke weldaden van uw Heer verloochent gij?' — wordt 31 maal herhaald, afwisselend na een gunst en na een waarschuwing. De Profeet ﷺ reciteerde deze soera voor de djinn — zij antwoordden steeds: 'Geen van Uw gunsten loochenen wij, o onze Heer, en U zij de lof.'",
-    "situatie": "De soera richt zich tot zowel de djinn als de mensen — vandaar het dubbelvoud 'gij beiden'. Beide soorten schepselen genieten van Allah's gunsten: de zon, de maan, de twee zeeën, de vruchten, de parelen. Beide worden gevraagd: erken je dit? Of lochent gij het?",
-    "boodschap": "Vers 26-27 is een van de meest troostende en soberende uitspraken van de Koran: alles vergaat — maar het Aangezicht van Allah blijft bestaan. Echte rijkdom is niet wat je ophoopt maar de relatie met de Eeuwige. Vers 60 — is de beloning voor goedheid iets anders dan goedheid? — is een universele wet: ihsan brengt ihsan terug.",
-    "moderne_les": "De refrain van Ar-Rahman is een meditatie over dankbaarheid. 31 keer de vraag: verloochent gij dit? Elk vers is een gunst om bij stil te staan — ogen die zien, oren die horen, een tong die spreekt, een hart dat klopt. Tel je gunsten en je zult zien dat ondankbaarheid onmogelijk is."
+ "q": 55,
+ "name": "Ar-Rahman",
+ "desc": "De Barmhartige — Medinaans. De gunsten van Allah opgesomd (1-13); de refrain 'Welke weldaad van uw Heer verloochent gij beiden?' (13 en verder herhaald); alles vergaat behalve het Aangezicht van Allah (26-27); de twee tuinen voor wie zijn Heer vreest (46); is de beloning voor goedheid iets anders dan goedheid? (60).",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "ٱلرَّحۡمَٰنُ",
+   "nl": "De Barmhartige."
+  },
+  {
+   "n": 2,
+   "ar": "عَلَّمَ ٱلۡقُرۡءَانَ",
+   "nl": "Hij heeft de Koran onderwezen."
+  },
+  {
+   "n": 3,
+   "ar": "خَلَقَ ٱلۡإِنسَٰنَ",
+   "nl": "Hij schiep de mens."
+  },
+  {
+   "n": 4,
+   "ar": "عَلَّمَهُ ٱلۡبَيَانَ",
+   "nl": "Hij leerde hem de taal."
+  },
+  {
+   "n": 5,
+   "ar": "ٱلشَّمۡسُ وَٱلۡقَمَرُ بِحُسۡبَانٖ",
+   "nl": "De zon en de maan volgen een nauwkeurige berekening."
+  },
+  {
+   "n": 6,
+   "ar": "وَٱلنَّجۡمُ وَٱلشَّجَرُ يَسۡجُدَانِ",
+   "nl": "En de sterren en de bomen werpen zich neer."
+  },
+  {
+   "n": 7,
+   "ar": "وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلۡمِيزَانَ",
+   "nl": "En de hemel heeft Hij verheven, en Hij heeft de weegschaal ingesteld."
+  },
+  {
+   "n": 8,
+   "ar": "أَلَّا تَطۡغَوۡاْ فِي ٱلۡمِيزَانِ",
+   "nl": "Opdat gij de weegschaal niet zult overschrijden."
+  },
+  {
+   "n": 9,
+   "ar": "وَأَقِيمُواْ ٱلۡوَزۡنَ بِٱلۡقِسۡطِ وَلَا تُخۡسِرُواْ ٱلۡمِيزَانَ",
+   "nl": "En weegt met rechtvaardigheid en doet de weegschaal niet tekort."
+  },
+  {
+   "n": 10,
+   "ar": "وَٱلۡأَرۡضَ وَضَعَهَا لِلۡأَنَامِ",
+   "nl": "En de aarde heeft Hij neergelegd voor de schepselen."
+  },
+  {
+   "n": 11,
+   "ar": "فِيهَا فَٰكِهَةٞ وَٱلنَّخۡلُ ذَاتُ ٱلۡأَكۡمَامِ",
+   "nl": "Daarop zijn vruchten en dadelpalmen met bloemscheden."
+  },
+  {
+   "n": 12,
+   "ar": "وَٱلۡحَبُّ ذُو ٱلۡعَصۡفِ وَٱلرَّيۡحَانُ",
+   "nl": "En het graan met zijn kaf, en de geurige kruiden."
+  },
+  {
+   "n": 13,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 14,
+   "ar": "خَلَقَ ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ كَٱلۡفَخَّارِ",
+   "nl": "Hij schiep de mens uit klinkende klei, als aardewerk."
+  },
+  {
+   "n": 15,
+   "ar": "وَخَلَقَ ٱلۡجَآنَّ مِن مَّارِجٖ مِّن نَّارٖ",
+   "nl": "En Hij schiep de djinn uit een rookloze vlam van vuur."
+  },
+  {
+   "n": 16,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 17,
+   "ar": "رَبُّ ٱلۡمَشۡرِقَيۡنِ وَرَبُّ ٱلۡمَغۡرِبَيۡنِ",
+   "nl": "De Heer van de twee oosten en de Heer van de twee westen."
+  },
+  {
+   "n": 18,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 19,
+   "ar": "مَرَجَ ٱلۡبَحۡرَيۡنِ يَلۡتَقِيَانِ",
+   "nl": "Hij heeft de twee zeeën vrijgelaten; zij ontmoeten elkaar."
+  },
+  {
+   "n": 20,
+   "ar": "بَيۡنَهُمَا بَرۡزَخٞ لَّا يَبۡغِيَانِ",
+   "nl": "Tussen hen is een scheiding die zij niet overschrijden."
+  },
+  {
+   "n": 21,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 22,
+   "ar": "يَخۡرُجُ مِنۡهُمَا ٱللُّؤۡلُؤُ وَٱلۡمَرۡجَانُ",
+   "nl": "Uit beide komen de parel en het koraal voort."
+  },
+  {
+   "n": 23,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 24,
+   "ar": "وَلَهُ ٱلۡجَوَارِ ٱلۡمُنشَـَٔاتُ فِي ٱلۡبَحۡرِ كَٱلۡأَعۡلَٰمِ",
+   "nl": "En aan Hem behoren de schepen, hoog opgetuigd op de zee als bergen."
+  },
+  {
+   "n": 25,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 26,
+   "ar": "كُلُّ مَنۡ عَلَيۡهَا فَانٖ",
+   "nl": "Alles wat daarop is zal vergaan."
+  },
+  {
+   "n": 27,
+   "ar": "وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+   "nl": "En het Aangezicht van uw Heer, de Bezitter van Majesteit en Eer, blijft bestaan."
+  },
+  {
+   "n": 28,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 29,
+   "ar": "يَسۡـَٔلُهُۥ مَن فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ كُلَّ يَوۡمٍ هُوَ فِي شَأۡنٖ",
+   "nl": "Hem vraagt al wie in de hemelen en op de aarde is. Elke dag is Hij met een zaak bezig."
+  },
+  {
+   "n": 30,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 31,
+   "ar": "سَنَفۡرُغُ لَكُمۡ أَيُّهَ ٱلثَّقَلَانِ",
+   "nl": "Wij zullen Ons met u bezighouden, o gij twee gewichtige groepen."
+  },
+  {
+   "n": 32,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 33,
+   "ar": "يَٰمَعۡشَرَ ٱلۡجِنِّ وَٱلۡإِنسِ إِنِ ٱسۡتَطَعۡتُمۡ أَن تَنفُذُواْ مِنۡ أَقۡطَارِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ فَٱنفُذُواْۚ لَا تَنفُذُونَ إِلَّا بِسُلۡطَٰنٖ",
+   "nl": "O gemeenschap van djinn en mensen, als u in staat bent door te dringen voorbij de grenzen van de hemelen en de aarde, dringt dan door. U zult niet doordringen dan met een machtiging."
+  },
+  {
+   "n": 34,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 35,
+   "ar": "يُرۡسَلُ عَلَيۡكُمَا شُوَاظٞ مِّن نَّارٖ وَنُحَاسٞ فَلَا تَنتَصِرَانِ",
+   "nl": "Op u beiden zal een vlam van vuur en rook worden afgezonden, en gij zult u niet kunnen verweren."
+  },
+  {
+   "n": 36,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 37,
+   "ar": "فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتۡ وَرۡدَةٗ كَٱلدِّهَانِ",
+   "nl": "En wanneer de hemel splijt en rozerood wordt als olie."
+  },
+  {
+   "n": 38,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 39,
+   "ar": "فَيَوۡمَئِذٖ لَّا يُسۡـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٞ وَلَا جَآنّٞ",
+   "nl": "Op die Dag zal dan mens noch djinn naar zijn zonde worden gevraagd."
+  },
+  {
+   "n": 40,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 41,
+   "ar": "يُعۡرَفُ ٱلۡمُجۡرِمُونَ بِسِيمَٰهُمۡ فَيُؤۡخَذُ بِٱلنَّوَٰصِي وَٱلۡأَقۡدَامِ",
+   "nl": "De misdadigers zullen aan hun kentekenen worden herkend, en dan worden zij bij de voorlokken en de voeten gegrepen."
+  },
+  {
+   "n": 42,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 43,
+   "ar": "هَٰذِهِۦ جَهَنَّمُ ٱلَّتِي يُكَذِّبُ بِهَا ٱلۡمُجۡرِمُونَ",
+   "nl": "Dit is de Hel die de misdadigers loochenen."
+  },
+  {
+   "n": 44,
+   "ar": "يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ",
+   "nl": "Zij gaan rond tussen haar en ziedend heet water."
+  },
+  {
+   "n": 45,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 46,
+   "ar": "وَلِمَنۡ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ",
+   "nl": "En voor wie de positie van zijn Heer heeft gevreesd zijn twee tuinen."
+  },
+  {
+   "n": 47,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 48,
+   "ar": "ذَوَاتَآ أَفۡنَانٖ",
+   "nl": "Beide met wijdvertakte twijgen."
+  },
+  {
+   "n": 49,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 50,
+   "ar": "فِيهِمَا عَيۡنَانِ تَجۡرِيَانِ",
+   "nl": "In beide zijn twee stromende bronnen."
+  },
+  {
+   "n": 51,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 52,
+   "ar": "فِيهِمَا مِن كُلِّ فَٰكِهَةٖ زَوۡجَانِ",
+   "nl": "In beide zijn van elke vrucht twee soorten."
+  },
+  {
+   "n": 53,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 54,
+   "ar": "مُتَّكِـِٔينَ عَلَىٰ فُرُشِۭ بَطَآئِنُهَا مِنۡ إِسۡتَبۡرَقٖۚ وَجَنَى ٱلۡجَنَّتَيۡنِ دَانٖ",
+   "nl": "Leunend op rustbedden waarvan de voering van brokaat is, en de vruchten van de twee tuinen zijn binnen handbereik."
+  },
+  {
+   "n": 55,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 56,
+   "ar": "فِيهِنَّ قَٰصِرَٰتُ ٱلطَّرۡفِ لَمۡ يَطۡمِثۡهُنَّ إِنسٞ قَبۡلَهُمۡ وَلَا جَآنّٞ",
+   "nl": "Daarin zijn vrouwen die hun blikken ingetogen houden, die vóór hen door mens noch djinn zijn aangeraakt."
+  },
+  {
+   "n": 57,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 58,
+   "ar": "كَأَنَّهُنَّ ٱلۡيَاقُوتُ وَٱلۡمَرۡجَانُ",
+   "nl": "Alsof zij robijnen en koraal zijn."
+  },
+  {
+   "n": 59,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 60,
+   "ar": "هَلۡ جَزَآءُ ٱلۡإِحۡسَٰنِ إِلَّا ٱلۡإِحۡسَٰنُ",
+   "nl": "Is de beloning voor goedheid iets anders dan goedheid?"
+  },
+  {
+   "n": 61,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 62,
+   "ar": "وَمِن دُونِهِمَا جَنَّتَانِ",
+   "nl": "En naast deze twee zijn er nog twee tuinen."
+  },
+  {
+   "n": 63,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 64,
+   "ar": "مُدۡهَآمَّتَانِ",
+   "nl": "Beide donkergroen."
+  },
+  {
+   "n": 65,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 66,
+   "ar": "فِيهِمَا عَيۡنَانِ نَضَّاخَتَانِ",
+   "nl": "In beide zijn twee opspuitende bronnen."
+  },
+  {
+   "n": 67,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 68,
+   "ar": "فِيهِمَا فَٰكِهَةٞ وَنَخۡلٞ وَرُمَّانٞ",
+   "nl": "In beide zijn vruchten, dadelpalmen en granaatappels."
+  },
+  {
+   "n": 69,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 70,
+   "ar": "فِيهِنَّ خَيۡرَٰتٌ حِسَانٞ",
+   "nl": "Daarin zijn goede en schone vrouwen."
+  },
+  {
+   "n": 71,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 72,
+   "ar": "حُورٞ مَّقۡصُورَٰتٞ فِي ٱلۡخِيَامِ",
+   "nl": "Schonen met donkere ogen, beschut in paviljoenen."
+  },
+  {
+   "n": 73,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 74,
+   "ar": "لَمۡ يَطۡمِثۡهُنَّ إِنسٞ قَبۡلَهُمۡ وَلَا جَآنّٞ",
+   "nl": "Die vóór hen door mens noch djinn zijn aangeraakt."
+  },
+  {
+   "n": 75,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 76,
+   "ar": "مُتَّكِـِٔينَ عَلَىٰ رَفۡرَفٍ خُضۡرٖ وَعَبۡقَرِيٍّ حِسَانٖ",
+   "nl": "Leunend op groene kussens en schone tapijten."
+  },
+  {
+   "n": 77,
+   "ar": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "nl": "Welke dan van de weldaden van uw Heer verloochent gij beiden?"
+  },
+  {
+   "n": 78,
+   "ar": "تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+   "nl": "Gezegend is de naam van uw Heer, de Bezitter van Majesteit en Eer."
   }
+ ],
+ "uitleg": {
+  "context": "Ar-Rahman is een van de meest geliefde soera's van de Koran. De refrain — 'Welke weldaden van uw Heer verloochent gij?' — wordt 31 maal herhaald, afwisselend na een gunst en na een waarschuwing. De Profeet ﷺ reciteerde deze soera voor de djinn — zij antwoordden steeds: 'Geen van Uw gunsten loochenen wij, o onze Heer, en U zij de lof.'",
+  "situatie": "De soera richt zich tot zowel de djinn als de mensen — vandaar het dubbelvoud 'gij beiden'. Beide soorten schepselen genieten van Allah's gunsten: de zon, de maan, de twee zeeën, de vruchten, de parelen. Beide worden gevraagd: erken je dit? Of lochent gij het?",
+  "boodschap": "Vers 26-27 is een van de meest troostende en soberende uitspraken van de Koran: alles vergaat — maar het Aangezicht van Allah blijft bestaan. Echte rijkdom is niet wat je ophoopt maar de relatie met de Eeuwige. Vers 60 — is de beloning voor goedheid iets anders dan goedheid? — is een universele wet: ihsan brengt ihsan terug.",
+  "moderne_les": "De refrain van Ar-Rahman is een meditatie over dankbaarheid. 31 keer de vraag: verloochent gij dit? Elk vers is een gunst om bij stil te staan — ogen die zien, oren die horen, een tong die spreekt, een hart dat klopt. Tel je gunsten en je zult zien dat ondankbaarheid onmogelijk is."
+ }
 }

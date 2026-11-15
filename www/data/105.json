@@ -1,38 +1,38 @@
 {
-  "q": 105,
-  "name": "Al-Fil",
-  "desc": "De Olifant — de vernietiging van het leger van Abraha dat de Ka'ba wilde slopen; de vogels Ababil met stenen van gebakken klei.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
-      "nl": "Hebt u niet gezien hoe uw Heer handelde met de mensen van de olifant?"
-    },
-    {
-      "n": 2,
-      "ar": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ",
-      "nl": "Heeft Hij hun list niet in misleiding gebracht?"
-    },
-    {
-      "n": 3,
-      "ar": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
-      "nl": "En zond Hij over hen vogels in groepen."
-    },
-    {
-      "n": 4,
-      "ar": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
-      "nl": "Die hen bestoken met stenen van gebakken klei."
-    },
-    {
-      "n": 5,
-      "ar": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍ",
-      "nl": "En Hij maakte hen als opgegeten stro."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Fil verwijst naar de historische Olifantentocht van 570 CE — het jaar van de geboorte van de Profeet ﷺ. Abraha, de Abessijnse gouverneur van Jemen, marcheerde met een leger met olifanten naar Mekka om de Ka'ba te vernietigen. Allah stuurde vogels Ababil die stenen wierpen en het hele leger vernietigden.",
-    "situatie": "Dit wonder was zo bekend bij de Mekkanen dat ze het jaar noemden: 'Het Jaar van de Olifant'. De Profeet ﷺ werd geboren in dit jaar — een teken van goddelijke bescherming voor zowel de Ka'ba als zijn komst. Allah beschermt Zijn Huis.",
-    "boodschap": "Geen menselijke macht — geen olifanten, geen legers, geen technologie — kan vernietigen wat Allah heeft besloten te beschermen. De Ka'ba staat tot vandaag. Wie Allah's heilige plaatsen aanvalt, wordt vernietigd. Dit is een les in de soevereiniteit van Allah over de menselijke machten.",
-    "moderne_les": "Al-Fil leert dat de Ka'ba — en bij uitbreiding: de islam — niet beschermd wordt door mensen maar door Allah. Gelovigen worden opgeroepen het te onderhouden en te eerbiedigen, maar de uiteindelijke bescherming is van Allah. Geen samenzwering, geen leger, geen politieke macht kan de islam vernietigen."
+ "q": 105,
+ "name": "Al-Fil",
+ "desc": "De Olifant — de vernietiging van het leger van Abraha dat de Ka'ba wilde slopen; de vogels Ababil met stenen van gebakken klei.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ",
+   "nl": "Hebt u niet gezien hoe uw Heer handelde met de mensen van de olifant?"
+  },
+  {
+   "n": 2,
+   "ar": "أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلٖ",
+   "nl": "Heeft Hij hun list niet in misleiding gebracht?"
+  },
+  {
+   "n": 3,
+   "ar": "وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ",
+   "nl": "En zond Hij over hen vogels in groepen."
+  },
+  {
+   "n": 4,
+   "ar": "تَرۡمِيهِم بِحِجَارَةٖ مِّن سِجِّيلٖ",
+   "nl": "Die hen bestoken met stenen van gebakken klei."
+  },
+  {
+   "n": 5,
+   "ar": "فَجَعَلَهُمۡ كَعَصۡفٖ مَّأۡكُولِۭ",
+   "nl": "En Hij maakte hen als opgegeten stro."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Fil verwijst naar de historische Olifantentocht van 570 CE — het jaar van de geboorte van de Profeet ﷺ. Abraha, de Abessijnse gouverneur van Jemen, marcheerde met een leger met olifanten naar Mekka om de Ka'ba te vernietigen. Allah stuurde vogels Ababil die stenen wierpen en het hele leger vernietigden.",
+  "situatie": "Dit wonder was zo bekend bij de Mekkanen dat ze het jaar noemden: 'Het Jaar van de Olifant'. De Profeet ﷺ werd geboren in dit jaar — een teken van goddelijke bescherming voor zowel de Ka'ba als zijn komst. Allah beschermt Zijn Huis.",
+  "boodschap": "Geen menselijke macht — geen olifanten, geen legers, geen technologie — kan vernietigen wat Allah heeft besloten te beschermen. De Ka'ba staat tot vandaag. Wie Allah's heilige plaatsen aanvalt, wordt vernietigd. Dit is een les in de soevereiniteit van Allah over de menselijke machten.",
+  "moderne_les": "Al-Fil leert dat de Ka'ba — en bij uitbreiding: de islam — niet beschermd wordt door mensen maar door Allah. Gelovigen worden opgeroepen het te onderhouden en te eerbiedigen, maar de uiteindelijke bescherming is van Allah. Geen samenzwering, geen leger, geen politieke macht kan de islam vernietigen."
+ }
 }

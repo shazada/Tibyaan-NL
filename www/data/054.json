@@ -1,58 +1,288 @@
 {
-  "q": 54,
-  "name": "Al-Qamar",
-  "desc": "De Maan — Mekkaans. Het splijten van de maan (1-2); verhalen van Nuh, 'Ad, Thamud, Lut en Farao; de refrain 'Wij maakten de Koran gemakkelijk voor de Vermaning' (17, 22, 32, 40); alles geschapen met een bepaalde maat (49).",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ",
-      "nl": "Het Uur is naderbij gekomen en de maan is gespleten."
-    },
-    {
-      "n": 2,
-      "ar": "وَإِن يَرَوْا آيَةً يُعْرِضُوا وَيَقُولُوا سِحْرٌ مُّسْتَمِرٌّ",
-      "nl": "En als zij een teken zien, wenden zij zich af en zeggen: 'Voortdurende toverij.'"
-    },
-    {
-      "n": 17,
-      "ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
-      "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
-    },
-    {
-      "n": 22,
-      "ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
-      "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
-    },
-    {
-      "n": 32,
-      "ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
-      "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
-    },
-    {
-      "n": 40,
-      "ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
-      "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
-    },
-    {
-      "n": 49,
-      "ar": "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ",
-      "nl": "Waarlijk, Wij hebben alle dingen geschapen met een bepaalde maat."
-    },
-    {
-      "n": 54,
-      "ar": "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَهَرٍ",
-      "nl": "Waarlijk, de godvrezenden zijn in tuinen en rivieren."
-    },
-    {
-      "n": 55,
-      "ar": "فِي مَقْعَدِ صِدْقٍ عِندَ مَلِيكٍ مُّقْتَدِرٍ",
-      "nl": "Op een zitplaats van oprechtheid bij een almachtige Koning."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Qamar werd geopenbaard in de midden-Mekkaanse periode. Vers 1 verwijst naar het wonder van het splijten van de maan — een historisch wonder dat plaatsvond op verzoek van de Mekkanen als bewijs van de profeetschap. Zelfs na dit wonder zeiden zij: 'Voortdurende toverij.' De refrain van vers 17 — is er iemand die lering trekt? — wordt vier maal herhaald.",
-    "situatie": "De Koran noemt vijf volkeren die hun profeten verwierpen — Nuh's volk, 'Ad, Thamud, het volk van Lut en het volk van Farao — als waarschuwing voor Quraysh. Elk volk had zijn eigen teken gekregen en verworpen. Quraysh stond nu voor dezelfde keuze.",
-    "boodschap": "Vers 49 — Wij hebben alle dingen geschapen met een bepaalde maat — is de islamitische definitie van qadar: alles geschiedt volgens Allah's bepaling. Geen atoom beweegt buiten Zijn kennis en wil. Dit geeft rust: wat jou treft, was bestemd; wat jou passeert, was niet voor jou. Vers 55 — bij een almachtige Koning — is het hoogtepunt van het Paradijs: de nabijheid van Allah Zelf.",
-    "moderne_les": "Vers 17 — Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is een directe uitnodiging tot memorisatie. De Koran is het meest gememorizeerde boek ter wereld. Miljoenen mensen kennen het volledig van buiten. Dat is het levende wonder: Allah maakte het memoriseerbaar."
+ "q": 54,
+ "name": "Al-Qamar",
+ "desc": "De Maan — Mekkaans. Het splijten van de maan (1-2); verhalen van Nuh, 'Ad, Thamud, Lut en Farao; de refrain 'Wij maakten de Koran gemakkelijk voor de Vermaning' (17, 22, 32, 40); alles geschapen met een bepaalde maat (49).",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "ٱقۡتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلۡقَمَرُ",
+   "nl": "Het Uur is naderbij gekomen en de maan is gespleten."
+  },
+  {
+   "n": 2,
+   "ar": "وَإِن يَرَوۡاْ ءَايَةٗ يُعۡرِضُواْ وَيَقُولُواْ سِحۡرٞ مُّسۡتَمِرّٞ",
+   "nl": "En als zij een teken zien, wenden zij zich af en zeggen: 'Voortdurende toverij.'"
+  },
+  {
+   "n": 3,
+   "ar": "وَكَذَّبُواْ وَٱتَّبَعُوٓاْ أَهۡوَآءَهُمۡۚ وَكُلُّ أَمۡرٖ مُّسۡتَقِرّٞ",
+   "nl": "En zij loochenden en volgden hun begeerten. En elke zaak komt tot haar bestemming."
+  },
+  {
+   "n": 4,
+   "ar": "وَلَقَدۡ جَآءَهُم مِّنَ ٱلۡأَنۢبَآءِ مَا فِيهِ مُزۡدَجَرٌ",
+   "nl": "En waarlijk, tot hen zijn berichten gekomen waarin een afschrikking ligt."
+  },
+  {
+   "n": 5,
+   "ar": "حِكۡمَةُۢ بَٰلِغَةٞۖ فَمَا تُغۡنِ ٱلنُّذُرُ",
+   "nl": "Een diepgaande wijsheid, maar de waarschuwingen baten niet."
+  },
+  {
+   "n": 6,
+   "ar": "فَتَوَلَّ عَنۡهُمۡۘ يَوۡمَ يَدۡعُ ٱلدَّاعِ إِلَىٰ شَيۡءٖ نُّكُرٍ",
+   "nl": "Wend u dus van hen af. Op de Dag waarop de Oproeper oproept tot iets verschrikkelijks."
+  },
+  {
+   "n": 7,
+   "ar": "خُشَّعًا أَبۡصَٰرُهُمۡ يَخۡرُجُونَ مِنَ ٱلۡأَجۡدَاثِ كَأَنَّهُمۡ جَرَادٞ مُّنتَشِرٞ",
+   "nl": "Met neergeslagen ogen komen zij uit de graven tevoorschijn, alsof zij verspreide sprinkhanen zijn."
+  },
+  {
+   "n": 8,
+   "ar": "مُّهۡطِعِينَ إِلَى ٱلدَّاعِۖ يَقُولُ ٱلۡكَٰفِرُونَ هَٰذَا يَوۡمٌ عَسِرٞ",
+   "nl": "Zich haastend naar de Oproeper. De ongelovigen zullen zeggen: 'Dit is een zware Dag.'"
+  },
+  {
+   "n": 9,
+   "ar": "۞كَذَّبَتۡ قَبۡلَهُمۡ قَوۡمُ نُوحٖ فَكَذَّبُواْ عَبۡدَنَا وَقَالُواْ مَجۡنُونٞ وَٱزۡدُجِرَ",
+   "nl": "Vóór hen loochende het volk van Nuh. Zij loochenden Onze dienaar en zeiden: 'Een bezetene.' En hij werd verjaagd."
+  },
+  {
+   "n": 10,
+   "ar": "فَدَعَا رَبَّهُۥٓ أَنِّي مَغۡلُوبٞ فَٱنتَصِرۡ",
+   "nl": "Toen riep hij zijn Heer aan: 'Ik ben overweldigd, help dus.'"
+  },
+  {
+   "n": 11,
+   "ar": "فَفَتَحۡنَآ أَبۡوَٰبَ ٱلسَّمَآءِ بِمَآءٖ مُّنۡهَمِرٖ",
+   "nl": "Toen openden Wij de poorten van de hemel met neerstortend water."
+  },
+  {
+   "n": 12,
+   "ar": "وَفَجَّرۡنَا ٱلۡأَرۡضَ عُيُونٗا فَٱلۡتَقَى ٱلۡمَآءُ عَلَىٰٓ أَمۡرٖ قَدۡ قُدِرَ",
+   "nl": "En Wij deden de aarde in bronnen openbarsten, zodat het water samenkwam voor een zaak die reeds was beschikt."
+  },
+  {
+   "n": 13,
+   "ar": "وَحَمَلۡنَٰهُ عَلَىٰ ذَاتِ أَلۡوَٰحٖ وَدُسُرٖ",
+   "nl": "En Wij droegen hem op een vaartuig van planken en spijkers."
+  },
+  {
+   "n": 14,
+   "ar": "تَجۡرِي بِأَعۡيُنِنَا جَزَآءٗ لِّمَن كَانَ كُفِرَ",
+   "nl": "Dat onder Onze ogen voer, als beloning voor hem die was verworpen."
+  },
+  {
+   "n": 15,
+   "ar": "وَلَقَد تَّرَكۡنَٰهَآ ءَايَةٗ فَهَلۡ مِن مُّدَّكِرٖ",
+   "nl": "En waarlijk, Wij hebben het als een teken achtergelaten. Is er dan iemand die zich laat vermanen?"
+  },
+  {
+   "n": 16,
+   "ar": "فَكَيۡفَ كَانَ عَذَابِي وَنُذُرِ",
+   "nl": "Hoe waren dan Mijn bestraffing en Mijn waarschuwingen!"
+  },
+  {
+   "n": 17,
+   "ar": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+   "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
+  },
+  {
+   "n": 18,
+   "ar": "كَذَّبَتۡ عَادٞ فَكَيۡفَ كَانَ عَذَابِي وَنُذُرِ",
+   "nl": "Ad loochende. Hoe waren dan Mijn bestraffing en Mijn waarschuwingen!"
+  },
+  {
+   "n": 19,
+   "ar": "إِنَّآ أَرۡسَلۡنَا عَلَيۡهِمۡ رِيحٗا صَرۡصَرٗا فِي يَوۡمِ نَحۡسٖ مُّسۡتَمِرّٖ",
+   "nl": "Voorwaar, Wij zonden een gierende wind op hen af op een dag van aanhoudend onheil."
+  },
+  {
+   "n": 20,
+   "ar": "تَنزِعُ ٱلنَّاسَ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٖ مُّنقَعِرٖ",
+   "nl": "Die de mensen wegrukte alsof zij stammen van ontwortelde palmbomen waren."
+  },
+  {
+   "n": 21,
+   "ar": "فَكَيۡفَ كَانَ عَذَابِي وَنُذُرِ",
+   "nl": "Hoe waren dan Mijn bestraffing en Mijn waarschuwingen!"
+  },
+  {
+   "n": 22,
+   "ar": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+   "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
+  },
+  {
+   "n": 23,
+   "ar": "كَذَّبَتۡ ثَمُودُ بِٱلنُّذُرِ",
+   "nl": "Thamud loochende de waarschuwingen."
+  },
+  {
+   "n": 24,
+   "ar": "فَقَالُوٓاْ أَبَشَرٗا مِّنَّا وَٰحِدٗا نَّتَّبِعُهُۥٓ إِنَّآ إِذٗا لَّفِي ضَلَٰلٖ وَسُعُرٍ",
+   "nl": "En zij zeiden: 'Zullen wij een mens uit ons midden, één enkele, volgen? Voorwaar, dan zouden wij zeker in dwaling en waanzin verkeren."
+  },
+  {
+   "n": 25,
+   "ar": "أَءُلۡقِيَ ٱلذِّكۡرُ عَلَيۡهِ مِنۢ بَيۡنِنَا بَلۡ هُوَ كَذَّابٌ أَشِرٞ",
+   "nl": "Is de Vermaning uit ons midden op hem neergelegd? Nee, hij is een hoogmoedige leugenaar.'"
+  },
+  {
+   "n": 26,
+   "ar": "سَيَعۡلَمُونَ غَدٗا مَّنِ ٱلۡكَذَّابُ ٱلۡأَشِرُ",
+   "nl": "Morgen zullen zij weten wie de hoogmoedige leugenaar is."
+  },
+  {
+   "n": 27,
+   "ar": "إِنَّا مُرۡسِلُواْ ٱلنَّاقَةِ فِتۡنَةٗ لَّهُمۡ فَٱرۡتَقِبۡهُمۡ وَٱصۡطَبِرۡ",
+   "nl": "Voorwaar, Wij zenden de kameelmerrie als een beproeving voor hen. Houd hen dus in het oog en wees geduldig."
+  },
+  {
+   "n": 28,
+   "ar": "وَنَبِّئۡهُمۡ أَنَّ ٱلۡمَآءَ قِسۡمَةُۢ بَيۡنَهُمۡۖ كُلُّ شِرۡبٖ مُّحۡتَضَرٞ",
+   "nl": "En deel hun mee dat het water onder hen verdeeld wordt. Bij elke drinkbeurt is men om de beurt aanwezig."
+  },
+  {
+   "n": 29,
+   "ar": "فَنَادَوۡاْ صَاحِبَهُمۡ فَتَعَاطَىٰ فَعَقَرَ",
+   "nl": "Maar zij riepen hun metgezel, en hij greep toe en sneed haar de pezen door."
+  },
+  {
+   "n": 30,
+   "ar": "فَكَيۡفَ كَانَ عَذَابِي وَنُذُرِ",
+   "nl": "Hoe waren dan Mijn bestraffing en Mijn waarschuwingen!"
+  },
+  {
+   "n": 31,
+   "ar": "إِنَّآ أَرۡسَلۡنَا عَلَيۡهِمۡ صَيۡحَةٗ وَٰحِدَةٗ فَكَانُواْ كَهَشِيمِ ٱلۡمُحۡتَظِرِ",
+   "nl": "Voorwaar, Wij zonden één enkele schreeuw op hen af, waarop zij werden als het dorre rijshout van de omheiningbouwer."
+  },
+  {
+   "n": 32,
+   "ar": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+   "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
+  },
+  {
+   "n": 33,
+   "ar": "كَذَّبَتۡ قَوۡمُ لُوطِۭ بِٱلنُّذُرِ",
+   "nl": "Het volk van Lut loochende de waarschuwingen."
+  },
+  {
+   "n": 34,
+   "ar": "إِنَّآ أَرۡسَلۡنَا عَلَيۡهِمۡ حَاصِبًا إِلَّآ ءَالَ لُوطٖۖ نَّجَّيۡنَٰهُم بِسَحَرٖ",
+   "nl": "Voorwaar, Wij zonden een storm van stenen op hen af, behalve op de familie van Lut. Wij redden hen vóór de dageraad."
+  },
+  {
+   "n": 35,
+   "ar": "نِّعۡمَةٗ مِّنۡ عِندِنَاۚ كَذَٰلِكَ نَجۡزِي مَن شَكَرَ",
+   "nl": "Als een gunst van Ons. Zo belonen Wij wie dankbaar is."
+  },
+  {
+   "n": 36,
+   "ar": "وَلَقَدۡ أَنذَرَهُم بَطۡشَتَنَا فَتَمَارَوۡاْ بِٱلنُّذُرِ",
+   "nl": "En waarlijk, hij had hen gewaarschuwd voor Onze greep, maar zij trokken de waarschuwingen in twijfel."
+  },
+  {
+   "n": 37,
+   "ar": "وَلَقَدۡ رَٰوَدُوهُ عَن ضَيۡفِهِۦ فَطَمَسۡنَآ أَعۡيُنَهُمۡ فَذُوقُواْ عَذَابِي وَنُذُرِ",
+   "nl": "En voorzeker, zij trachtten hem zijn gasten af te dwingen, waarop Wij hun ogen uitwisten: 'Proeft dan Mijn bestraffing en Mijn waarschuwingen.'"
+  },
+  {
+   "n": 38,
+   "ar": "وَلَقَدۡ صَبَّحَهُم بُكۡرَةً عَذَابٞ مُّسۡتَقِرّٞ",
+   "nl": "En voorzeker, in de vroege ochtend trof hen een blijvende bestraffing."
+  },
+  {
+   "n": 39,
+   "ar": "فَذُوقُواْ عَذَابِي وَنُذُرِ",
+   "nl": "Proeft dan Mijn bestraffing en Mijn waarschuwingen."
+  },
+  {
+   "n": 40,
+   "ar": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+   "nl": "En voorzeker, Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is er dan iemand die er lering uit trekt?"
+  },
+  {
+   "n": 41,
+   "ar": "وَلَقَدۡ جَآءَ ءَالَ فِرۡعَوۡنَ ٱلنُّذُرُ",
+   "nl": "En voorzeker, tot het volk van Firawn kwamen de waarschuwingen."
+  },
+  {
+   "n": 42,
+   "ar": "كَذَّبُواْ بِـَٔايَٰتِنَا كُلِّهَا فَأَخَذۡنَٰهُمۡ أَخۡذَ عَزِيزٖ مُّقۡتَدِرٍ",
+   "nl": "Zij loochenden al Onze tekenen, waarop Wij hen grepen met de greep van een Almachtige, een Alvermogende."
+  },
+  {
+   "n": 43,
+   "ar": "أَكُفَّارُكُمۡ خَيۡرٞ مِّنۡ أُوْلَـٰٓئِكُمۡ أَمۡ لَكُم بَرَآءَةٞ فِي ٱلزُّبُرِ",
+   "nl": "Zijn uw ongelovigen beter dan dezen, of hebt u een vrijbrief in de Geschriften?"
+  },
+  {
+   "n": 44,
+   "ar": "أَمۡ يَقُولُونَ نَحۡنُ جَمِيعٞ مُّنتَصِرٞ",
+   "nl": "Of zeggen zij: 'Wij zijn een schare die zal zegevieren'?"
+  },
+  {
+   "n": 45,
+   "ar": "سَيُهۡزَمُ ٱلۡجَمۡعُ وَيُوَلُّونَ ٱلدُّبُرَ",
+   "nl": "De schare zal worden verslagen en zij zullen de rug toekeren."
+  },
+  {
+   "n": 46,
+   "ar": "بَلِ ٱلسَّاعَةُ مَوۡعِدُهُمۡ وَٱلسَّاعَةُ أَدۡهَىٰ وَأَمَرُّ",
+   "nl": "Nee, het Uur is hun afgesproken tijd, en het Uur is rampzaliger en bitterder."
+  },
+  {
+   "n": 47,
+   "ar": "إِنَّ ٱلۡمُجۡرِمِينَ فِي ضَلَٰلٖ وَسُعُرٖ",
+   "nl": "Waarlijk, de misdadigers verkeren in dwaling en waanzin."
+  },
+  {
+   "n": 48,
+   "ar": "يَوۡمَ يُسۡحَبُونَ فِي ٱلنَّارِ عَلَىٰ وُجُوهِهِمۡ ذُوقُواْ مَسَّ سَقَرَ",
+   "nl": "Op de Dag waarop zij op hun gezichten het Vuur in worden gesleurd: 'Proeft de aanraking van Saqar.'"
+  },
+  {
+   "n": 49,
+   "ar": "إِنَّا كُلَّ شَيۡءٍ خَلَقۡنَٰهُ بِقَدَرٖ",
+   "nl": "Waarlijk, Wij hebben alle dingen geschapen met een bepaalde maat."
+  },
+  {
+   "n": 50,
+   "ar": "وَمَآ أَمۡرُنَآ إِلَّا وَٰحِدَةٞ كَلَمۡحِۭ بِٱلۡبَصَرِ",
+   "nl": "En Ons bevel is slechts één enkel woord, als een oogwenk."
+  },
+  {
+   "n": 51,
+   "ar": "وَلَقَدۡ أَهۡلَكۡنَآ أَشۡيَاعَكُمۡ فَهَلۡ مِن مُّدَّكِرٖ",
+   "nl": "En voorzeker, Wij hebben uw gelijken vernietigd — is er dan iemand die er lering uit trekt?"
+  },
+  {
+   "n": 52,
+   "ar": "وَكُلُّ شَيۡءٖ فَعَلُوهُ فِي ٱلزُّبُرِ",
+   "nl": "En alles wat zij hebben gedaan staat in de Geschriften."
+  },
+  {
+   "n": 53,
+   "ar": "وَكُلُّ صَغِيرٖ وَكَبِيرٖ مُّسۡتَطَرٌ",
+   "nl": "En al het kleine en het grote is opgetekend."
+  },
+  {
+   "n": 54,
+   "ar": "إِنَّ ٱلۡمُتَّقِينَ فِي جَنَّـٰتٖ وَنَهَرٖ",
+   "nl": "Waarlijk, de godvrezenden zijn in tuinen en rivieren."
+  },
+  {
+   "n": 55,
+   "ar": "فِي مَقۡعَدِ صِدۡقٍ عِندَ مَلِيكٖ مُّقۡتَدِرِۭ",
+   "nl": "Op een zitplaats van oprechtheid bij een almachtige Koning."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Qamar werd geopenbaard in de midden-Mekkaanse periode. Vers 1 verwijst naar het wonder van het splijten van de maan — een historisch wonder dat plaatsvond op verzoek van de Mekkanen als bewijs van de profeetschap. Zelfs na dit wonder zeiden zij: 'Voortdurende toverij.' De refrain van vers 17 — is er iemand die lering trekt? — wordt vier maal herhaald.",
+  "situatie": "De Koran noemt vijf volkeren die hun profeten verwierpen — Nuh's volk, 'Ad, Thamud, het volk van Lut en het volk van Farao — als waarschuwing voor Quraysh. Elk volk had zijn eigen teken gekregen en verworpen. Quraysh stond nu voor dezelfde keuze.",
+  "boodschap": "Vers 49 — Wij hebben alle dingen geschapen met een bepaalde maat — is de islamitische definitie van qadar: alles geschiedt volgens Allah's bepaling. Geen atoom beweegt buiten Zijn kennis en wil. Dit geeft rust: wat jou treft, was bestemd; wat jou passeert, was niet voor jou. Vers 55 — bij een almachtige Koning — is het hoogtepunt van het Paradijs: de nabijheid van Allah Zelf.",
+  "moderne_les": "Vers 17 — Wij hebben de Koran gemakkelijk gemaakt voor de Vermaning — is een directe uitnodiging tot memorisatie. De Koran is het meest gememorizeerde boek ter wereld. Miljoenen mensen kennen het volledig van buiten. Dat is het levende wonder: Allah maakte het memoriseerbaar."
+ }
 }

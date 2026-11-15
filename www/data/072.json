@@ -1,38 +1,153 @@
 {
-  "q": 72,
-  "name": "Al-Jinn",
-  "desc": "De Djinn — de djinn die de Koran hoorden en geloofden; hun openbare getuigenis over de eenheid van Allah; de regels voor de djinn.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِّنَ الْجِنِّ فَقَالُوا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا",
-      "nl": "Zeg: Het is mij geopenbaard dat een groep djinn luisterde en zei: 'Waarlijk, wij hebben een wonderlijke Koran gehoord.'"
-    },
-    {
-      "n": 2,
-      "ar": "يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ ۖ وَلَن نُّشْرِكَ بِرَبِّنَا أَحَدًا",
-      "nl": "'Die leidt naar de rechte weg — wij geloven daarin en wij zullen niemand als deelgenoot aan onze Heer stellen.'"
-    },
-    {
-      "n": 13,
-      "ar": "وَأَنَّا لَمَّا سَمِعْنَا الْهُدَىٰ آمَنَّا بِهِ ۖ فَمَن يُؤْمِن بِرَبِّهِ فَلَا يَخَافُ بَخْسًا وَلَا رَهَقًا",
-      "nl": "'En toen wij de leiding hoorden, geloofden wij erin. Wie in zijn Heer gelooft hoeft geen vermindering of onrecht te vrezen.'"
-    },
-    {
-      "n": 18,
-      "ar": "وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا",
-      "nl": "'En dat de moskeeën voor Allah zijn — roept dus niemand naast Allah aan.'"
-    },
-    {
-      "n": 26,
-      "ar": "عَالِمُ الْغَيْبِ فَلَا يُظْهِرُ عَلَىٰ غَيْبِهِ أَحَدًا",
-      "nl": "'De Kenner van het onzichtbare — Hij openbaart Zijn onzichtbare aan niemand.'"
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Jinn werd geopenbaard in de midden-Mekkaanse periode. Terwijl de Profeet ﷺ op weg terug was van de mislukking in Ta'if, stopte hij bij Nakhla en reciteerde de Koran. Een groep djinn hoorde het, geloofde, en keerde terug naar hun volk als waarschuwers. Dit was een troost voor de Profeet ﷺ: ook als mensen hem afwijzen, accepteren onzichtbare wezens zijn boodschap.",
-    "situatie": "De djinn beschrijven de Koran als 'wonderlijk' — 'ajab. Dit arabische woord drukt pure verbazing en ontzag uit. Zelfs wezens die duizenden jaren oud zijn en de hemel kunnen benaderen, worden overweldigd door de Koran. Wat zegt dat over ons als wij het onverschillig lezen?",
-    "boodschap": "Vers 18 — de moskeeën zijn voor Allah — leert de reinheid van de aanbiddingsplaats. Geen politiek, geen handel, geen persoonlijke agenda. De moskee is uitsluitend voor Allah's gedachtenis, gebed en kennis. Vers 26 bevestigt: niemand kent het onzichtbare behalve Allah — geen djinn, geen heilige, geen profeet.",
-    "moderne_les": "De djinn geloofden na één keer luisteren naar de Koran. Hoe vaak hebben wij al geluisterd zonder ons hart te raken? De les is niet schaamte maar bewustzijn: de Koran verdient volledige aandacht, niet achtergrondmuziek. Luister actief, begrijp, laat het landen."
+ "q": 72,
+ "name": "Al-Jinn",
+ "desc": "De Djinn — de djinn die de Koran hoorden en geloofden; hun openbare getuigenis over de eenheid van Allah; de regels voor de djinn.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "قُلۡ أُوحِيَ إِلَيَّ أَنَّهُ ٱسۡتَمَعَ نَفَرٞ مِّنَ ٱلۡجِنِّ فَقَالُوٓاْ إِنَّا سَمِعۡنَا قُرۡءَانًا عَجَبٗا",
+   "nl": "Zeg: Het is mij geopenbaard dat een groep djinn luisterde en zei: 'Waarlijk, wij hebben een wonderlijke Koran gehoord.'"
+  },
+  {
+   "n": 2,
+   "ar": "يَهۡدِيٓ إِلَى ٱلرُّشۡدِ فَـَٔامَنَّا بِهِۦۖ وَلَن نُّشۡرِكَ بِرَبِّنَآ أَحَدٗا",
+   "nl": "'Die leidt naar de rechte weg — wij geloven daarin en wij zullen niemand als deelgenoot aan onze Heer stellen.'"
+  },
+  {
+   "n": 3,
+   "ar": "وَأَنَّهُۥ تَعَٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَٰحِبَةٗ وَلَا وَلَدٗا",
+   "nl": "En dat Hij — verheven is de majesteit van onze Heer — Zich geen echtgenote en geen kind heeft genomen."
+  },
+  {
+   "n": 4,
+   "ar": "وَأَنَّهُۥ كَانَ يَقُولُ سَفِيهُنَا عَلَى ٱللَّهِ شَطَطٗا",
+   "nl": "En dat de dwaas onder ons buitensporige dingen over Allah placht te zeggen."
+  },
+  {
+   "n": 5,
+   "ar": "وَأَنَّا ظَنَنَّآ أَن لَّن تَقُولَ ٱلۡإِنسُ وَٱلۡجِنُّ عَلَى ٱللَّهِ كَذِبٗا",
+   "nl": "En dat wij dachten dat de mensen en de djinn nooit een leugen over Allah zouden uitspreken."
+  },
+  {
+   "n": 6,
+   "ar": "وَأَنَّهُۥ كَانَ رِجَالٞ مِّنَ ٱلۡإِنسِ يَعُوذُونَ بِرِجَالٖ مِّنَ ٱلۡجِنِّ فَزَادُوهُمۡ رَهَقٗا",
+   "nl": "En dat er mannen onder de mensen waren die toevlucht zochten bij mannen onder de djinn, waardoor zij hen in overmoed deden toenemen."
+  },
+  {
+   "n": 7,
+   "ar": "وَأَنَّهُمۡ ظَنُّواْ كَمَا ظَنَنتُمۡ أَن لَّن يَبۡعَثَ ٱللَّهُ أَحَدٗا",
+   "nl": "En dat zij dachten, zoals u dacht, dat Allah nooit iemand zou opwekken."
+  },
+  {
+   "n": 8,
+   "ar": "وَأَنَّا لَمَسۡنَا ٱلسَّمَآءَ فَوَجَدۡنَٰهَا مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا",
+   "nl": "En dat wij de hemel aftastten en hem vervuld vonden van strenge wachters en vlammende sterren."
+  },
+  {
+   "n": 9,
+   "ar": "وَأَنَّا كُنَّا نَقۡعُدُ مِنۡهَا مَقَٰعِدَ لِلسَّمۡعِۖ فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا",
+   "nl": "En dat wij daar op zitplaatsen plachten te zitten om te luisteren; maar wie nu luistert, vindt een vlammende ster die hem opwacht."
+  },
+  {
+   "n": 10,
+   "ar": "وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا",
+   "nl": "En dat wij niet weten of kwaad is bedoeld voor wie op aarde zijn, of dat hun Heer voor hen de rechte leiding wil."
+  },
+  {
+   "n": 11,
+   "ar": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَۖ كُنَّا طَرَآئِقَ قِدَدٗا",
+   "nl": "En dat er onder ons rechtschapenen zijn en onder ons anderen die dat niet zijn; wij volgden uiteenlopende wegen."
+  },
+  {
+   "n": 12,
+   "ar": "وَأَنَّا ظَنَنَّآ أَن لَّن نُّعۡجِزَ ٱللَّهَ فِي ٱلۡأَرۡضِ وَلَن نُّعۡجِزَهُۥ هَرَبٗا",
+   "nl": "En dat wij ervan overtuigd zijn dat wij Allah op aarde nooit kunnen ontkomen en Hem ook door te vluchten nooit kunnen ontkomen."
+  },
+  {
+   "n": 13,
+   "ar": "وَأَنَّا لَمَّا سَمِعۡنَا ٱلۡهُدَىٰٓ ءَامَنَّا بِهِۦۖ فَمَن يُؤۡمِنۢ بِرَبِّهِۦ فَلَا يَخَافُ بَخۡسٗا وَلَا رَهَقٗا",
+   "nl": "'En toen wij de leiding hoorden, geloofden wij erin. Wie in zijn Heer gelooft hoeft geen vermindering of onrecht te vrezen.'"
+  },
+  {
+   "n": 14,
+   "ar": "وَأَنَّا مِنَّا ٱلۡمُسۡلِمُونَ وَمِنَّا ٱلۡقَٰسِطُونَۖ فَمَنۡ أَسۡلَمَ فَأُوْلَـٰٓئِكَ تَحَرَّوۡاْ رَشَدٗا",
+   "nl": "En dat er onder ons moslims zijn en onder ons afgedwaalden. En wie zich hebben overgegeven, zij hebben de rechte leiding nagestreefd."
+  },
+  {
+   "n": 15,
+   "ar": "وَأَمَّا ٱلۡقَٰسِطُونَ فَكَانُواْ لِجَهَنَّمَ حَطَبٗا",
+   "nl": "En wat de afgedwaalden betreft, zij zijn brandhout voor de Hel."
+  },
+  {
+   "n": 16,
+   "ar": "وَأَلَّوِ ٱسۡتَقَٰمُواْ عَلَى ٱلطَّرِيقَةِ لَأَسۡقَيۡنَٰهُم مَّآءً غَدَقٗا",
+   "nl": "En dat, als zij standvastig de weg hadden gevolgd, Wij hun overvloedig water te drinken zouden hebben gegeven,"
+  },
+  {
+   "n": 17,
+   "ar": "لِّنَفۡتِنَهُمۡ فِيهِۚ وَمَن يُعۡرِضۡ عَن ذِكۡرِ رَبِّهِۦ يَسۡلُكۡهُ عَذَابٗا صَعَدٗا",
+   "nl": "Om hen daarmee te beproeven. En wie zich afwendt van de gedachtenis van zijn Heer, die doet Hij een steeds zwaardere bestraffing binnengaan."
+  },
+  {
+   "n": 18,
+   "ar": "وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا",
+   "nl": "'En dat de moskeeën voor Allah zijn — roept dus niemand naast Allah aan.'"
+  },
+  {
+   "n": 19,
+   "ar": "وَأَنَّهُۥ لَمَّا قَامَ عَبۡدُ ٱللَّهِ يَدۡعُوهُ كَادُواْ يَكُونُونَ عَلَيۡهِ لِبَدٗا",
+   "nl": "En dat, toen de dienaar van Allah opstond om Hem aan te roepen, zij zich bijna in dichte drommen om hem verdrongen."
+  },
+  {
+   "n": 20,
+   "ar": "قُلۡ إِنَّمَآ أَدۡعُواْ رَبِّي وَلَآ أُشۡرِكُ بِهِۦٓ أَحَدٗا",
+   "nl": "Zeg: 'Ik roep slechts mijn Heer aan en ik ken Hem geen enkele deelgenoot toe.'"
+  },
+  {
+   "n": 21,
+   "ar": "قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا",
+   "nl": "Zeg: 'Waarlijk, ik heb voor u geen macht over schade noch over rechte leiding.'"
+  },
+  {
+   "n": 22,
+   "ar": "قُلۡ إِنِّي لَن يُجِيرَنِي مِنَ ٱللَّهِ أَحَدٞ وَلَنۡ أَجِدَ مِن دُونِهِۦ مُلۡتَحَدًا",
+   "nl": "Zeg: 'Waarlijk, niemand zal mij tegen Allah beschermen en ik zal buiten Hem nooit een toevluchtsoord vinden."
+  },
+  {
+   "n": 23,
+   "ar": "إِلَّا بَلَٰغٗا مِّنَ ٱللَّهِ وَرِسَٰلَٰتِهِۦۚ وَمَن يَعۡصِ ٱللَّهَ وَرَسُولَهُۥ فَإِنَّ لَهُۥ نَارَ جَهَنَّمَ خَٰلِدِينَ فِيهَآ أَبَدًا",
+   "nl": "Slechts een verkondiging van Allah en Zijn boodschappen.' En wie Allah en Zijn Boodschapper ongehoorzaam is, voor hem is het vuur van de Hel; daarin zullen zij voor altijd en eeuwig verblijven."
+  },
+  {
+   "n": 24,
+   "ar": "حَتَّىٰٓ إِذَا رَأَوۡاْ مَا يُوعَدُونَ فَسَيَعۡلَمُونَ مَنۡ أَضۡعَفُ نَاصِرٗا وَأَقَلُّ عَدَدٗا",
+   "nl": "Totdat, wanneer zij zien wat hun is aangezegd, zij zullen weten wie de zwakste helpers heeft en het geringst in aantal is."
+  },
+  {
+   "n": 25,
+   "ar": "قُلۡ إِنۡ أَدۡرِيٓ أَقَرِيبٞ مَّا تُوعَدُونَ أَمۡ يَجۡعَلُ لَهُۥ رَبِّيٓ أَمَدًا",
+   "nl": "Zeg: 'Ik weet niet of wat u is aangezegd nabij is, of dat mijn Heer er een termijn voor stelt.'"
+  },
+  {
+   "n": 26,
+   "ar": "عَٰلِمُ ٱلۡغَيۡبِ فَلَا يُظۡهِرُ عَلَىٰ غَيۡبِهِۦٓ أَحَدًا",
+   "nl": "'De Kenner van het onzichtbare — Hij openbaart Zijn onzichtbare aan niemand.'"
+  },
+  {
+   "n": 27,
+   "ar": "إِلَّا مَنِ ٱرۡتَضَىٰ مِن رَّسُولٖ فَإِنَّهُۥ يَسۡلُكُ مِنۢ بَيۡنِ يَدَيۡهِ وَمِنۡ خَلۡفِهِۦ رَصَدٗا",
+   "nl": "Behalve aan een boodschapper die Hem welgevallig is; dan laat Hij vóór hem en achter hem wachters gaan,"
+  },
+  {
+   "n": 28,
+   "ar": "لِّيَعۡلَمَ أَن قَدۡ أَبۡلَغُواْ رِسَٰلَٰتِ رَبِّهِمۡ وَأَحَاطَ بِمَا لَدَيۡهِمۡ وَأَحۡصَىٰ كُلَّ شَيۡءٍ عَدَدَۢا",
+   "nl": "Opdat Hij weet dat zij de boodschappen van hun Heer hebben overgebracht. En Hij omvat wat bij hen is en Hij heeft alle dingen geteld."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Jinn werd geopenbaard in de midden-Mekkaanse periode. Terwijl de Profeet ﷺ op weg terug was van de mislukking in Ta'if, stopte hij bij Nakhla en reciteerde de Koran. Een groep djinn hoorde het, geloofde, en keerde terug naar hun volk als waarschuwers. Dit was een troost voor de Profeet ﷺ: ook als mensen hem afwijzen, accepteren onzichtbare wezens zijn boodschap.",
+  "situatie": "De djinn beschrijven de Koran als 'wonderlijk' — 'ajab. Dit arabische woord drukt pure verbazing en ontzag uit. Zelfs wezens die duizenden jaren oud zijn en de hemel kunnen benaderen, worden overweldigd door de Koran. Wat zegt dat over ons als wij het onverschillig lezen?",
+  "boodschap": "Vers 18 — de moskeeën zijn voor Allah — leert de reinheid van de aanbiddingsplaats. Geen politiek, geen handel, geen persoonlijke agenda. De moskee is uitsluitend voor Allah's gedachtenis, gebed en kennis. Vers 26 bevestigt: niemand kent het onzichtbare behalve Allah — geen djinn, geen heilige, geen profeet.",
+  "moderne_les": "De djinn geloofden na één keer luisteren naar de Koran. Hoe vaak hebben wij al geluisterd zonder ons hart te raken? De les is niet schaamte maar bewustzijn: de Koran verdient volledige aandacht, niet achtergrondmuziek. Luister actief, begrijp, laat het landen."
+ }
 }

@@ -35,6 +35,9 @@ jobs:
 
       - run: npm ci
 
+      - name: Koran-data controleren
+        run: node scripts/check-data.mjs
+
       - name: Android-project genereren
         run: scripts/prepare-android.sh "${{ github.run_number }}" "$VERSION_NAME"
 

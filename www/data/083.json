@@ -1,49 +1,193 @@
 {
-  "q": 83,
-  "name": "Al-Mutaffifin",
-  "desc": "De Bedriegers — wee aan degenen die de maat te kort houden; het boek van de zondaars (Sijjin) tegenover het boek van de rechtvaardigen (Illiyun).",
-  "ayahs": [
-    {"n": 1, "ar": "وَيْلٌ لِّلْمُطَفِّفِينَ", "nl": "Wee aan de bedriegers in maat en gewicht!"},
-    {"n": 2, "ar": "الَّذِينَ إِذَا اكْتَالُوا عَلَى النَّاسِ يَسْتَوْفُونَ", "nl": "Degenen die, wanneer zij van de mensen meten, de volle maat nemen."},
-    {"n": 3, "ar": "وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ", "nl": "Maar wanneer zij voor hen meten of wegen, te kort schieten."},
-    {"n": 4, "ar": "أَلَا يَظُنُّ أُولَٰئِكَ أَنَّهُم مَّبْعُوثُونَ", "nl": "Beseffen zij dan niet dat zij zullen worden opgewekt —"},
-    {"n": 5, "ar": "لِيَوْمٍ عَظِيمٍ", "nl": "Voor een geweldige Dag?"},
-    {"n": 6, "ar": "يَوْمَ يَقُومُ النَّاسُ لِرَبِّ الْعَالَمِينَ", "nl": "De Dag waarop de mensen opstaan voor de Heer der werelden."},
-    {"n": 7, "ar": "كَلَّا إِنَّ كِتَابَ الْفُجَّارِ لَفِي سِجِّينٍ", "nl": "Neen! Waarlijk, het boek van de goddelozen is in Sijjin."},
-    {"n": 8, "ar": "وَمَا أَدْرَاكَ مَا سِجِّينٌ", "nl": "En wat doet u weten wat Sijjin is?"},
-    {"n": 9, "ar": "كِتَابٌ مَّرْقُومٌ", "nl": "Een opgetekend Boek."},
-    {"n": 10, "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ", "nl": "Wee op die Dag aan de loochenaars!"},
-    {"n": 11, "ar": "الَّذِينَ يُكَذِّبُونَ بِيَوْمِ الدِّينِ", "nl": "Degenen die de Dag des Oordeels loochenen."},
-    {"n": 12, "ar": "وَمَا يُكَذِّبُ بِهِ إِلَّا كُلُّ مُعْتَدٍ أَثِيمٍ", "nl": "En niemand loochent hem behalve iedere zondige overtreder."},
-    {"n": 13, "ar": "إِذَا تُتْلَىٰ عَلَيْهِ آيَاتُنَا قَالَ أَسَاطِيرُ الْأَوَّلِينَ", "nl": "Wanneer Onze Verzen aan hem worden voorgedragen, zegt hij: 'Fabels van de ouden!'"},
-    {"n": 14, "ar": "كَلَّا بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا يَكْسِبُونَ", "nl": "Neen! Maar wat zij plachten te verrichten heeft hun harten overmand."},
-    {"n": 15, "ar": "كَلَّا إِنَّهُمْ عَن رَّبِّهِمْ يَوْمَئِذٍ لَّمَحْجُوبُونَ", "nl": "Neen! Op die Dag zullen zij zeker afgeschermd zijn van hun Heer."},
-    {"n": 16, "ar": "ثُمَّ إِنَّهُمْ لَصَالُو الْجَحِيمِ", "nl": "Dan zullen zij zeker de Hel binnengaan."},
-    {"n": 17, "ar": "ثُمَّ يُقَالُ هَٰذَا الَّذِي كُنتُم بِهِ تُكَذِّبُونَ", "nl": "Dan zal worden gezegd: 'Dit is wat u placht te loochenen.'"},
-    {"n": 18, "ar": "كَلَّا إِنَّ كِتَابَ الْأَبْرَارِ لَفِي عِلِّيِّينَ", "nl": "Neen! Waarlijk, het boek van de rechtvaardigen is in Illiyun."},
-    {"n": 19, "ar": "وَمَا أَدْرَاكَ مَا عِلِّيُّونَ", "nl": "En wat doet u weten wat Illiyun is?"},
-    {"n": 20, "ar": "كِتَابٌ مَّرْقُومٌ", "nl": "Een opgetekend Boek."},
-    {"n": 21, "ar": "يَشْهَدُهُ الْمُقَرَّبُونَ", "nl": "Waarvoor de nabijgeplaatsten getuigen."},
-    {"n": 22, "ar": "إِنَّ الْأَبْرَارَ لَفِي نَعِيمٍ", "nl": "Waarlijk, de rechtvaardigen zijn in gelukzaligheid."},
-    {"n": 23, "ar": "عَلَى الْأَرَائِكِ يَنظُرُونَ", "nl": "Op rustbedden kijken zij toe."},
-    {"n": 24, "ar": "تَعْرِفُ فِي وُجُوهِهِمْ نَضْرَةَ النَّعِيمِ", "nl": "U herkent in hun gezichten de gloed van gelukzaligheid."},
-    {"n": 25, "ar": "يُسْقَوْنَ مِن رَّحِيقٍ مَّخْتُومٍ", "nl": "Zij worden bediend met een verzegelde edele drank."},
-    {"n": 26, "ar": "خِتَامُهُ مِسْكٌ ۚ وَفِي ذَٰلِكَ فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ", "nl": "Zijn zegel is muskus. En daarin laten de wedijveraars wedijveren."},
-    {"n": 27, "ar": "وَمِزَاجُهُ مِن تَسْنِيمٍ", "nl": "En zijn mengsel is van Tasnim."},
-    {"n": 28, "ar": "عَيْنًا يَشْرَبُ بِهَا الْمُقَرَّبُونَ", "nl": "Een bron waaruit de nabijgeplaatsten drinken."},
-    {"n": 29, "ar": "إِنَّ الَّذِينَ أَجْرَمُوا كَانُوا مِنَ الَّذِينَ آمَنُوا يَضْحَكُونَ", "nl": "Waarlijk, de misdadigers plachten de gelovigen uit te lachen."},
-    {"n": 30, "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ", "nl": "En wanneer zij aan hen voorbijgingen, knipoogden zij naar elkaar."},
-    {"n": 31, "ar": "وَإِذَا انقَلَبُوا إِلَىٰ أَهْلِهِمُ انقَلَبُوا فَكِهِينَ", "nl": "En wanneer zij naar hun gezin terugkeerden, keerden zij terug vrolijk gestemd."},
-    {"n": 32, "ar": "وَإِذَا رَأَوْهُمْ قَالُوا إِنَّ هَٰؤُلَاءِ لَضَالُّونَ", "nl": "En wanneer zij hen zagen, zeiden zij: 'Waarlijk, dezen zijn zeker dwalenden!'"},
-    {"n": 33, "ar": "وَمَا أُرْسِلُوا عَلَيْهِمْ حَافِظِينَ", "nl": "Maar zij werden niet als bewakers over hen gezonden."},
-    {"n": 34, "ar": "فَالْيَوْمَ الَّذِينَ آمَنُوا مِنَ الْكُفَّارِ يَضْحَكُونَ", "nl": "Op die Dag zullen de gelovigen over de ongelovigen lachen."},
-    {"n": 35, "ar": "عَلَى الْأَرَائِكِ يَنظُرُونَ", "nl": "Op rustbedden kijken zij toe."},
-    {"n": 36, "ar": "هَلْ ثُوِّبَ الْكُفَّارُ مَا كَانُوا يَفْعَلُونَ", "nl": "Worden de ongelovigen niet beloond voor wat zij plachten te doen?"}
-  ],
-  "uitleg": {
-    "context": "Al-Mutaffifin werd geopenbaard in de late Mekkaanse of vroeg Medinaanse periode. De Profeet ﷺ reciteerde deze soera openlijk op de markt van Medina — een directe aanslag op oneerlijke handelspraktijken. Vers 26 — zijn zegel is muskus — is een van de mooiste beschrijvingen van de drank van het Paradijs.",
-    "situatie": "De Mekkaanse handelaars waren berucht om het te kort houden van de maat. Allah opent deze soera met een directe 'wee' — een van de zwaarste woorden in de Koran. Dit is niet slechts een handelsregel maar een morele wet: eerlijkheid in kleine dingen weerspiegelt de staat van het hart.",
-    "boodschap": "Vers 26 — wedijver in het Paradijs — is een islamitische uitnodiging tot positieve competitie. Wedijver niet in rijkdom, status of volgers. Wedijver in goede daden, gebed en kennis. De drank van het Paradijs is verzegeld met muskus — voor wie daarvoor heeft gewerkt.",
-    "moderne_les": "Al-Mutaffifin is de islamitische handelsethiek in een soera: geef de volle maat, weeg eerlijk, behandel klanten zoals jij behandeld wilt worden. Dit geldt ook buiten de handel: geef volle aandacht in gesprekken, volle inspanning in werk, volledige eerlijkheid in relaties. Halve inzet is een vorm van bedriegen."
+ "q": 83,
+ "name": "Al-Mutaffifin",
+ "desc": "De Bedriegers — wee aan degenen die de maat te kort houden; het boek van de zondaars (Sijjin) tegenover het boek van de rechtvaardigen (Illiyun).",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "وَيۡلٞ لِّلۡمُطَفِّفِينَ",
+   "nl": "Wee aan de bedriegers in maat en gewicht!"
+  },
+  {
+   "n": 2,
+   "ar": "ٱلَّذِينَ إِذَا ٱكۡتَالُواْ عَلَى ٱلنَّاسِ يَسۡتَوۡفُونَ",
+   "nl": "Degenen die, wanneer zij van de mensen meten, de volle maat nemen."
+  },
+  {
+   "n": 3,
+   "ar": "وَإِذَا كَالُوهُمۡ أَو وَّزَنُوهُمۡ يُخۡسِرُونَ",
+   "nl": "Maar wanneer zij voor hen meten of wegen, te kort schieten."
+  },
+  {
+   "n": 4,
+   "ar": "أَلَا يَظُنُّ أُوْلَـٰٓئِكَ أَنَّهُم مَّبۡعُوثُونَ",
+   "nl": "Beseffen zij dan niet dat zij zullen worden opgewekt —"
+  },
+  {
+   "n": 5,
+   "ar": "لِيَوۡمٍ عَظِيمٖ",
+   "nl": "Voor een geweldige Dag?"
+  },
+  {
+   "n": 6,
+   "ar": "يَوۡمَ يَقُومُ ٱلنَّاسُ لِرَبِّ ٱلۡعَٰلَمِينَ",
+   "nl": "De Dag waarop de mensen opstaan voor de Heer der werelden."
+  },
+  {
+   "n": 7,
+   "ar": "كَلَّآ إِنَّ كِتَٰبَ ٱلۡفُجَّارِ لَفِي سِجِّينٖ",
+   "nl": "Neen! Waarlijk, het boek van de goddelozen is in Sijjin."
+  },
+  {
+   "n": 8,
+   "ar": "وَمَآ أَدۡرَىٰكَ مَا سِجِّينٞ",
+   "nl": "En wat doet u weten wat Sijjin is?"
+  },
+  {
+   "n": 9,
+   "ar": "كِتَٰبٞ مَّرۡقُومٞ",
+   "nl": "Een opgetekend Boek."
+  },
+  {
+   "n": 10,
+   "ar": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+   "nl": "Wee op die Dag aan de loochenaars!"
+  },
+  {
+   "n": 11,
+   "ar": "ٱلَّذِينَ يُكَذِّبُونَ بِيَوۡمِ ٱلدِّينِ",
+   "nl": "Degenen die de Dag des Oordeels loochenen."
+  },
+  {
+   "n": 12,
+   "ar": "وَمَا يُكَذِّبُ بِهِۦٓ إِلَّا كُلُّ مُعۡتَدٍ أَثِيمٍ",
+   "nl": "En niemand loochent hem behalve iedere zondige overtreder."
+  },
+  {
+   "n": 13,
+   "ar": "إِذَا تُتۡلَىٰ عَلَيۡهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلۡأَوَّلِينَ",
+   "nl": "Wanneer Onze Verzen aan hem worden voorgedragen, zegt hij: 'Fabels van de ouden!'"
+  },
+  {
+   "n": 14,
+   "ar": "كَلَّاۖ بَلۡۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُواْ يَكۡسِبُونَ",
+   "nl": "Neen! Maar wat zij plachten te verrichten heeft hun harten overmand."
+  },
+  {
+   "n": 15,
+   "ar": "كَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ",
+   "nl": "Neen! Op die Dag zullen zij zeker afgeschermd zijn van hun Heer."
+  },
+  {
+   "n": 16,
+   "ar": "ثُمَّ إِنَّهُمۡ لَصَالُواْ ٱلۡجَحِيمِ",
+   "nl": "Dan zullen zij zeker de Hel binnengaan."
+  },
+  {
+   "n": 17,
+   "ar": "ثُمَّ يُقَالُ هَٰذَا ٱلَّذِي كُنتُم بِهِۦ تُكَذِّبُونَ",
+   "nl": "Dan zal worden gezegd: 'Dit is wat u placht te loochenen.'"
+  },
+  {
+   "n": 18,
+   "ar": "كَلَّآ إِنَّ كِتَٰبَ ٱلۡأَبۡرَارِ لَفِي عِلِّيِّينَ",
+   "nl": "Neen! Waarlijk, het boek van de rechtvaardigen is in Illiyun."
+  },
+  {
+   "n": 19,
+   "ar": "وَمَآ أَدۡرَىٰكَ مَا عِلِّيُّونَ",
+   "nl": "En wat doet u weten wat Illiyun is?"
+  },
+  {
+   "n": 20,
+   "ar": "كِتَٰبٞ مَّرۡقُومٞ",
+   "nl": "Een opgetekend Boek."
+  },
+  {
+   "n": 21,
+   "ar": "يَشۡهَدُهُ ٱلۡمُقَرَّبُونَ",
+   "nl": "Waarvoor de nabijgeplaatsten getuigen."
+  },
+  {
+   "n": 22,
+   "ar": "إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٍ",
+   "nl": "Waarlijk, de rechtvaardigen zijn in gelukzaligheid."
+  },
+  {
+   "n": 23,
+   "ar": "عَلَى ٱلۡأَرَآئِكِ يَنظُرُونَ",
+   "nl": "Op rustbedden kijken zij toe."
+  },
+  {
+   "n": 24,
+   "ar": "تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ",
+   "nl": "U herkent in hun gezichten de gloed van gelukzaligheid."
+  },
+  {
+   "n": 25,
+   "ar": "يُسۡقَوۡنَ مِن رَّحِيقٖ مَّخۡتُومٍ",
+   "nl": "Zij worden bediend met een verzegelde edele drank."
+  },
+  {
+   "n": 26,
+   "ar": "خِتَٰمُهُۥ مِسۡكٞۚ وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ",
+   "nl": "Zijn zegel is muskus. En daarin laten de wedijveraars wedijveren."
+  },
+  {
+   "n": 27,
+   "ar": "وَمِزَاجُهُۥ مِن تَسۡنِيمٍ",
+   "nl": "En zijn mengsel is van Tasnim."
+  },
+  {
+   "n": 28,
+   "ar": "عَيۡنٗا يَشۡرَبُ بِهَا ٱلۡمُقَرَّبُونَ",
+   "nl": "Een bron waaruit de nabijgeplaatsten drinken."
+  },
+  {
+   "n": 29,
+   "ar": "إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ",
+   "nl": "Waarlijk, de misdadigers plachten de gelovigen uit te lachen."
+  },
+  {
+   "n": 30,
+   "ar": "وَإِذَا مَرُّواْ بِهِمۡ يَتَغَامَزُونَ",
+   "nl": "En wanneer zij aan hen voorbijgingen, knipoogden zij naar elkaar."
+  },
+  {
+   "n": 31,
+   "ar": "وَإِذَا ٱنقَلَبُوٓاْ إِلَىٰٓ أَهۡلِهِمُ ٱنقَلَبُواْ فَكِهِينَ",
+   "nl": "En wanneer zij naar hun gezin terugkeerden, keerden zij terug vrolijk gestemd."
+  },
+  {
+   "n": 32,
+   "ar": "وَإِذَا رَأَوۡهُمۡ قَالُوٓاْ إِنَّ هَـٰٓؤُلَآءِ لَضَآلُّونَ",
+   "nl": "En wanneer zij hen zagen, zeiden zij: 'Waarlijk, dezen zijn zeker dwalenden!'"
+  },
+  {
+   "n": 33,
+   "ar": "وَمَآ أُرۡسِلُواْ عَلَيۡهِمۡ حَٰفِظِينَ",
+   "nl": "Maar zij werden niet als bewakers over hen gezonden."
+  },
+  {
+   "n": 34,
+   "ar": "فَٱلۡيَوۡمَ ٱلَّذِينَ ءَامَنُواْ مِنَ ٱلۡكُفَّارِ يَضۡحَكُونَ",
+   "nl": "Op die Dag zullen de gelovigen over de ongelovigen lachen."
+  },
+  {
+   "n": 35,
+   "ar": "عَلَى ٱلۡأَرَآئِكِ يَنظُرُونَ",
+   "nl": "Op rustbedden kijken zij toe."
+  },
+  {
+   "n": 36,
+   "ar": "هَلۡ ثُوِّبَ ٱلۡكُفَّارُ مَا كَانُواْ يَفۡعَلُونَ",
+   "nl": "Worden de ongelovigen niet beloond voor wat zij plachten te doen?"
   }
+ ],
+ "uitleg": {
+  "context": "Al-Mutaffifin werd geopenbaard in de late Mekkaanse of vroeg Medinaanse periode. De Profeet ﷺ reciteerde deze soera openlijk op de markt van Medina — een directe aanslag op oneerlijke handelspraktijken. Vers 26 — zijn zegel is muskus — is een van de mooiste beschrijvingen van de drank van het Paradijs.",
+  "situatie": "De Mekkaanse handelaars waren berucht om het te kort houden van de maat. Allah opent deze soera met een directe 'wee' — een van de zwaarste woorden in de Koran. Dit is niet slechts een handelsregel maar een morele wet: eerlijkheid in kleine dingen weerspiegelt de staat van het hart.",
+  "boodschap": "Vers 26 — wedijver in het Paradijs — is een islamitische uitnodiging tot positieve competitie. Wedijver niet in rijkdom, status of volgers. Wedijver in goede daden, gebed en kennis. De drank van het Paradijs is verzegeld met muskus — voor wie daarvoor heeft gewerkt.",
+  "moderne_les": "Al-Mutaffifin is de islamitische handelsethiek in een soera: geef de volle maat, weeg eerlijk, behandel klanten zoals jij behandeld wilt worden. Dit geldt ook buiten de handel: geef volle aandacht in gesprekken, volle inspanning in werk, volledige eerlijkheid in relaties. Halve inzet is een vorm van bedriegen."
+ }
 }

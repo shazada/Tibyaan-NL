@@ -1,38 +1,168 @@
 {
-  "q": 76,
-  "name": "Al-Insan",
-  "desc": "De Mens — het Paradijs voor rechtvaardigen die voeden en standvastig geduldig zijn; de schepping van de mens uit een gemengde druppel.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "هَلْ أَتَىٰ عَلَى الْإِنسَانِ حِينٌ مِّنَ الدَّهْرِ لَمْ يَكُن شَيْئًا مَّذْكُورًا",
-      "nl": "Is er over de mens een periode van de tijd gekomen waarop hij niets noemenswaardigs was?"
-    },
-    {
-      "n": 8,
-      "ar": "وَيُطْعِمُونَ الْطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا",
-      "nl": "En zij geven voedsel — ondanks hun liefde ervoor — aan de arme, de wees en de gevangene."
-    },
-    {
-      "n": 9,
-      "ar": "إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ اللَّهِ لَا نُرِيدُ مِنكُمْ جَزَاءً وَلَا شُكُورًا",
-      "nl": "'Wij voeden u slechts omwille van Allah. Wij verlangen van u geen beloning noch dankbaarheid.'"
-    },
-    {
-      "n": 22,
-      "ar": "إِنَّ هَٰذَا كَانَ لَكُمْ جَزَاءً وَكَانَ سَعْيُكُمْ مَّشْكُورًا",
-      "nl": "'Waarlijk, dit is uw beloning. En uw inspanning is dankbaar aanvaard.'"
-    },
-    {
-      "n": 25,
-      "ar": "وَاذْكُرِ اسْمَ رَبِّكَ بُكْرَةً وَأَصِيلًا",
-      "nl": "En gedenk de naam van uw Heer 's ochtends en 's avonds."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Insan werd geopenbaard in de vroege Medinaanse periode. Verzen 8-9 worden traditioneel in verband gebracht met Ali ibn Abi Talib ؓ en Fatima ؓ die drie dagen vasten beloofden en hun iftar — brood — gaven aan een arme, een wees en een gevangene die voor hun deur kwamen. Drie avonden achtereen gaven zij hun eigen voedsel weg.",
-    "situatie": "Vers 1 opent met een sobere herinnering: er was een tijd dat de mens niets was. Dit is het islamitische antwoord op hoogmoed. Wie ben jij om je te verheffen? Je was niets en je keert terug naar niets — tenzij Allah's genade je anders bepaalt.",
-    "boodschap": "Vers 9 — wij voeden u slechts omwille van Allah — is de definitie van ikhlas in sadaqa. Geen verwachting van dank, geen verlangen naar erkenning, geen sociale media post. Pure overgave van voedsel zonder compensatie. Dit is het hoogtepunt van generositeit.",
-    "moderne_les": "De rechtvaardigen van Al-Insan voeden anderen 'ondanks hun liefde voor het voedsel' — niet omdat ze teveel hebben, maar uit wat ze nodig hebben. De moeilijkste sadaqa is de meest waardevolle. Geef als het pijn doet om te geven — dat is de sadaqa die Allah het meest waardeert."
+ "q": 76,
+ "name": "Al-Insan",
+ "desc": "De Mens — het Paradijs voor rechtvaardigen die voeden en standvastig geduldig zijn; de schepping van de mens uit een gemengde druppel.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "هَلۡ أَتَىٰ عَلَى ٱلۡإِنسَٰنِ حِينٞ مِّنَ ٱلدَّهۡرِ لَمۡ يَكُن شَيۡـٔٗا مَّذۡكُورًا",
+   "nl": "Is er over de mens een periode van de tijd gekomen waarop hij niets noemenswaardigs was?"
+  },
+  {
+   "n": 2,
+   "ar": "إِنَّا خَلَقۡنَا ٱلۡإِنسَٰنَ مِن نُّطۡفَةٍ أَمۡشَاجٖ نَّبۡتَلِيهِ فَجَعَلۡنَٰهُ سَمِيعَۢا بَصِيرًا",
+   "nl": "Waarlijk, Wij hebben de mens geschapen uit een gemengde druppel om hem te beproeven, en Wij hebben hem horend en ziend gemaakt."
+  },
+  {
+   "n": 3,
+   "ar": "إِنَّا هَدَيۡنَٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرٗا وَإِمَّا كَفُورًا",
+   "nl": "Waarlijk, Wij hebben hem de weg gewezen, of hij nu dankbaar is of ondankbaar."
+  },
+  {
+   "n": 4,
+   "ar": "إِنَّآ أَعۡتَدۡنَا لِلۡكَٰفِرِينَ سَلَٰسِلَاْ وَأَغۡلَٰلٗا وَسَعِيرًا",
+   "nl": "Waarlijk, Wij hebben voor de ongelovigen kettingen, boeien en een laaiend Vuur gereedgemaakt."
+  },
+  {
+   "n": 5,
+   "ar": "إِنَّ ٱلۡأَبۡرَارَ يَشۡرَبُونَ مِن كَأۡسٖ كَانَ مِزَاجُهَا كَافُورًا",
+   "nl": "Waarlijk, de rechtschapenen zullen drinken uit een beker waarvan het mengsel kamfer is."
+  },
+  {
+   "n": 6,
+   "ar": "عَيۡنٗا يَشۡرَبُ بِهَا عِبَادُ ٱللَّهِ يُفَجِّرُونَهَا تَفۡجِيرٗا",
+   "nl": "Een bron waaruit de dienaren van Allah drinken; zij doen haar overvloedig opwellen."
+  },
+  {
+   "n": 7,
+   "ar": "يُوفُونَ بِٱلنَّذۡرِ وَيَخَافُونَ يَوۡمٗا كَانَ شَرُّهُۥ مُسۡتَطِيرٗا",
+   "nl": "Zij komen hun gelofte na en vrezen een Dag waarvan het kwaad zich wijd verspreidt."
+  },
+  {
+   "n": 8,
+   "ar": "وَيُطۡعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسۡكِينٗا وَيَتِيمٗا وَأَسِيرًا",
+   "nl": "En zij geven voedsel — ondanks hun liefde ervoor — aan de arme, de wees en de gevangene."
+  },
+  {
+   "n": 9,
+   "ar": "إِنَّمَا نُطۡعِمُكُمۡ لِوَجۡهِ ٱللَّهِ لَا نُرِيدُ مِنكُمۡ جَزَآءٗ وَلَا شُكُورًا",
+   "nl": "'Wij voeden u slechts omwille van Allah. Wij verlangen van u geen beloning noch dankbaarheid.'"
+  },
+  {
+   "n": 10,
+   "ar": "إِنَّا نَخَافُ مِن رَّبِّنَا يَوۡمًا عَبُوسٗا قَمۡطَرِيرٗا",
+   "nl": "'Waarlijk, wij vrezen van onze Heer een grimmige, benauwende Dag.'"
+  },
+  {
+   "n": 11,
+   "ar": "فَوَقَىٰهُمُ ٱللَّهُ شَرَّ ذَٰلِكَ ٱلۡيَوۡمِ وَلَقَّىٰهُمۡ نَضۡرَةٗ وَسُرُورٗا",
+   "nl": "Daarom zal Allah hen behoeden voor het kwaad van die Dag en hun glans en vreugde schenken."
+  },
+  {
+   "n": 12,
+   "ar": "وَجَزَىٰهُم بِمَا صَبَرُواْ جَنَّةٗ وَحَرِيرٗا",
+   "nl": "En Hij zal hen voor hun geduld belonen met een Tuin en zijde."
+  },
+  {
+   "n": 13,
+   "ar": "مُّتَّكِـِٔينَ فِيهَا عَلَى ٱلۡأَرَآئِكِۖ لَا يَرَوۡنَ فِيهَا شَمۡسٗا وَلَا زَمۡهَرِيرٗا",
+   "nl": "Daarin leunen zij op rustbanken; zij zien daarin geen zon en geen bittere kou."
+  },
+  {
+   "n": 14,
+   "ar": "وَدَانِيَةً عَلَيۡهِمۡ ظِلَٰلُهَا وَذُلِّلَتۡ قُطُوفُهَا تَذۡلِيلٗا",
+   "nl": "En de schaduwen ervan zijn dicht boven hen, en de vruchten ervan hangen laag binnen bereik."
+  },
+  {
+   "n": 15,
+   "ar": "وَيُطَافُ عَلَيۡهِم بِـَٔانِيَةٖ مِّن فِضَّةٖ وَأَكۡوَابٖ كَانَتۡ قَوَارِيرَا۠",
+   "nl": "En onder hen wordt rondgegaan met vaten van zilver en bekers van kristal,"
+  },
+  {
+   "n": 16,
+   "ar": "قَوَارِيرَاْ مِن فِضَّةٖ قَدَّرُوهَا تَقۡدِيرٗا",
+   "nl": "Kristal van zilver, waarvan zij de maat nauwkeurig hebben bepaald."
+  },
+  {
+   "n": 17,
+   "ar": "وَيُسۡقَوۡنَ فِيهَا كَأۡسٗا كَانَ مِزَاجُهَا زَنجَبِيلًا",
+   "nl": "En hun wordt daarin een beker te drinken gegeven waarvan het mengsel gember is."
+  },
+  {
+   "n": 18,
+   "ar": "عَيۡنٗا فِيهَا تُسَمَّىٰ سَلۡسَبِيلٗا",
+   "nl": "Een bron daarin die Salsabil wordt genoemd."
+  },
+  {
+   "n": 19,
+   "ar": "۞وَيَطُوفُ عَلَيۡهِمۡ وِلۡدَٰنٞ مُّخَلَّدُونَ إِذَا رَأَيۡتَهُمۡ حَسِبۡتَهُمۡ لُؤۡلُؤٗا مَّنثُورٗا",
+   "nl": "En onder hen gaan eeuwig jeugdige jongens rond; wanneer u hen ziet, houdt u hen voor uitgestrooide parels."
+  },
+  {
+   "n": 20,
+   "ar": "وَإِذَا رَأَيۡتَ ثَمَّ رَأَيۡتَ نَعِيمٗا وَمُلۡكٗا كَبِيرًا",
+   "nl": "En wanneer u daar rondkijkt, ziet u gelukzaligheid en een groot koninkrijk."
+  },
+  {
+   "n": 21,
+   "ar": "عَٰلِيَهُمۡ ثِيَابُ سُندُسٍ خُضۡرٞ وَإِسۡتَبۡرَقٞۖ وَحُلُّوٓاْ أَسَاوِرَ مِن فِضَّةٖ وَسَقَىٰهُمۡ رَبُّهُمۡ شَرَابٗا طَهُورًا",
+   "nl": "Zij dragen groene gewaden van fijne zijde en brokaat, en zij zijn getooid met armbanden van zilver, en hun Heer geeft hun een reine drank te drinken."
+  },
+  {
+   "n": 22,
+   "ar": "إِنَّ هَٰذَا كَانَ لَكُمۡ جَزَآءٗ وَكَانَ سَعۡيُكُم مَّشۡكُورًا",
+   "nl": "'Waarlijk, dit is uw beloning. En uw inspanning is dankbaar aanvaard.'"
+  },
+  {
+   "n": 23,
+   "ar": "إِنَّا نَحۡنُ نَزَّلۡنَا عَلَيۡكَ ٱلۡقُرۡءَانَ تَنزِيلٗا",
+   "nl": "Waarlijk, Wij zijn het Die de Koran geleidelijk aan u hebben neergezonden."
+  },
+  {
+   "n": 24,
+   "ar": "فَٱصۡبِرۡ لِحُكۡمِ رَبِّكَ وَلَا تُطِعۡ مِنۡهُمۡ ءَاثِمًا أَوۡ كَفُورٗا",
+   "nl": "Wees dus geduldig met het oordeel van uw Heer en gehoorzaam onder hen geen zondaar of ondankbare."
+  },
+  {
+   "n": 25,
+   "ar": "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ بُكۡرَةٗ وَأَصِيلٗا",
+   "nl": "En gedenk de naam van uw Heer 's ochtends en 's avonds."
+  },
+  {
+   "n": 26,
+   "ar": "وَمِنَ ٱلَّيۡلِ فَٱسۡجُدۡ لَهُۥ وَسَبِّحۡهُ لَيۡلٗا طَوِيلًا",
+   "nl": "En werp u in een deel van de nacht voor Hem neer en verheerlijk Hem een lange nacht lang."
+  },
+  {
+   "n": 27,
+   "ar": "إِنَّ هَـٰٓؤُلَآءِ يُحِبُّونَ ٱلۡعَاجِلَةَ وَيَذَرُونَ وَرَآءَهُمۡ يَوۡمٗا ثَقِيلٗا",
+   "nl": "Waarlijk, dezen beminnen het voorbijgaande en laten een zware Dag achter zich."
+  },
+  {
+   "n": 28,
+   "ar": "نَّحۡنُ خَلَقۡنَٰهُمۡ وَشَدَدۡنَآ أَسۡرَهُمۡۖ وَإِذَا شِئۡنَا بَدَّلۡنَآ أَمۡثَٰلَهُمۡ تَبۡدِيلًا",
+   "nl": "Wij hebben hen geschapen en hun gestel sterk gemaakt, en wanneer Wij willen, vervangen Wij hen geheel door hun gelijken."
+  },
+  {
+   "n": 29,
+   "ar": "إِنَّ هَٰذِهِۦ تَذۡكِرَةٞۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلٗا",
+   "nl": "Waarlijk, dit is een vermaning; wie wil, neemt dus een weg naar zijn Heer."
+  },
+  {
+   "n": 30,
+   "ar": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُۚ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمٗا",
+   "nl": "En u wilt niet, tenzij Allah het wil. Waarlijk, Allah is Alwetend, Alwijs."
+  },
+  {
+   "n": 31,
+   "ar": "يُدۡخِلُ مَن يَشَآءُ فِي رَحۡمَتِهِۦۚ وَٱلظَّـٰلِمِينَ أَعَدَّ لَهُمۡ عَذَابًا أَلِيمَۢا",
+   "nl": "Hij laat wie Hij wil binnengaan in Zijn barmhartigheid. En voor de onrechtvaardigen heeft Hij een pijnlijke bestraffing gereedgemaakt."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Insan werd geopenbaard in de vroege Medinaanse periode. Verzen 8-9 worden traditioneel in verband gebracht met Ali ibn Abi Talib ؓ en Fatima ؓ die drie dagen vasten beloofden en hun iftar — brood — gaven aan een arme, een wees en een gevangene die voor hun deur kwamen. Drie avonden achtereen gaven zij hun eigen voedsel weg.",
+  "situatie": "Vers 1 opent met een sobere herinnering: er was een tijd dat de mens niets was. Dit is het islamitische antwoord op hoogmoed. Wie ben jij om je te verheffen? Je was niets en je keert terug naar niets — tenzij Allah's genade je anders bepaalt.",
+  "boodschap": "Vers 9 — wij voeden u slechts omwille van Allah — is de definitie van ikhlas in sadaqa. Geen verwachting van dank, geen verlangen naar erkenning, geen sociale media post. Pure overgave van voedsel zonder compensatie. Dit is het hoogtepunt van generositeit.",
+  "moderne_les": "De rechtvaardigen van Al-Insan voeden anderen 'ondanks hun liefde voor het voedsel' — niet omdat ze teveel hebben, maar uit wat ze nodig hebben. De moeilijkste sadaqa is de meest waardevolle. Geef als het pijn doet om te geven — dat is de sadaqa die Allah het meest waardeert."
+ }
 }

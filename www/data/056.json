@@ -1,73 +1,493 @@
 {
-  "q": 56,
-  "name": "Al-Waqi'ah",
-  "desc": "De Onvermijdelijke — Mekkaans. De drie groepen op de Dag des Oordeels: de Voorsten (As-Sabiqun, de Nabijgebrachten) (10-12); de Mensen van de Rechterhand (As-hab al-Yamin) (27); de Mensen van de Linkerhand (As-hab al-Shimal) (41); niemand raakt de Koran aan behalve de gezuiverden (79).",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "إِذَا وَقَعَتِ الْوَاقِعَةُ",
-      "nl": "Wanneer de Onvermijdelijke plaatsvindt."
-    },
-    {
-      "n": 2,
-      "ar": "لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ",
-      "nl": "Is er geen loochening van haar plaatsvinden."
-    },
-    {
-      "n": 7,
-      "ar": "وَكُنتُمْ أَزْوَاجًا ثَلَاثَةً",
-      "nl": "En gij zult in drie groepen zijn."
-    },
-    {
-      "n": 8,
-      "ar": "فَأَصْحَابُ الْمَيْمَنَةِ مَا أَصْحَابُ الْمَيْمَنَةِ",
-      "nl": "De Mensen van de Rechterhand — wat zijn de Mensen van de Rechterhand?"
-    },
-    {
-      "n": 9,
-      "ar": "وَأَصْحَابُ الْمَشْأَمَةِ مَا أَصْحَابُ الْمَشْأَمَةِ",
-      "nl": "En de Mensen van de Linkerhand — wat zijn de Mensen van de Linkerhand?"
-    },
-    {
-      "n": 10,
-      "ar": "وَالسَّابِقُونَ السَّابِقُونَ",
-      "nl": "En de Voorsten, de Voorsten."
-    },
-    {
-      "n": 11,
-      "ar": "أُولَٰئِكَ الْمُقَرَّبُونَ",
-      "nl": "Zij zijn de Nabijgebrachten."
-    },
-    {
-      "n": 12,
-      "ar": "فِي جَنَّاتِ النَّعِيمِ",
-      "nl": "In de Tuinen van Genot."
-    },
-    {
-      "n": 27,
-      "ar": "وَأَصْحَابُ الْيَمِينِ مَا أَصْحَابُ الْيَمِينِ",
-      "nl": "En de Mensen van de Rechterhand — wat zijn de Mensen van de Rechterhand?"
-    },
-    {
-      "n": 41,
-      "ar": "وَأَصْحَابُ الشِّمَالِ مَا أَصْحَابُ الشِّمَالِ",
-      "nl": "En de Mensen van de Linkerhand — wat zijn de Mensen van de Linkerhand?"
-    },
-    {
-      "n": 79,
-      "ar": "لَّا يَمَسُّهُ إِلَّا الْمُطَهَّرُونَ",
-      "nl": "Niemand raakt het aan behalve de gezuiverden."
-    },
-    {
-      "n": 96,
-      "ar": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ",
-      "nl": "Verheerlijk dan de naam van uw Geweldige Heer."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Waqi'ah werd geopenbaard in de midden-Mekkaanse periode. De soera deelt de mensheid op de Dag des Oordeels in drie groepen: de As-Sabiqun (Voorsten, de beste gelovigen), de As-hab al-Yamin (Mensen van de Rechterhand, de gewone gelovigen) en de As-hab al-Shimal (Mensen van de Linkerhand, de verworpenen). De beschrijvingen van het Paradijs voor de eerste twee groepen zijn uitgebreid en gedetailleerd.",
-    "situatie": "De Profeet ﷺ zei dat wie Al-Waqi'ah elke nacht leest, nooit armoede zal treffen. Dit is een van de meest gelezen soera's voor rizq (levensonderhoud). De soera herinnert ons dat het leven eindig is en de keuze urgent.",
-    "boodschap": "Vers 79 — niemand raakt de Koran aan behalve de gezuiverden — heeft twee uitleggen: de hemelse Koran wordt alleen aangeraakt door reine engelen, en de aardse Koran wordt bij voorkeur aangeraakt in staat van wudu. Reinheid van lichaam en hart is vereist voor de omgang met het Woord van Allah.",
-    "moderne_les": "De drie groepen van Al-Waqi'ah stellen ons voor een vraag: in welke groep wil jij zijn? De Sabiqun zijn degenen die extra doen — vrijwillige gebeden, extra vasten, meer sadaqa. Het is niet genoeg om het minimum te doen. De beste groep vereist bewuste inspanning boven het verplichte."
+ "q": 56,
+ "name": "Al-Waqi'ah",
+ "desc": "De Onvermijdelijke — Mekkaans. De drie groepen op de Dag des Oordeels: de Voorsten (As-Sabiqun, de Nabijgebrachten) (10-12); de Mensen van de Rechterhand (As-hab al-Yamin) (27); de Mensen van de Linkerhand (As-hab al-Shimal) (41); niemand raakt de Koran aan behalve de gezuiverden (79).",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "إِذَا وَقَعَتِ ٱلۡوَاقِعَةُ",
+   "nl": "Wanneer de Onvermijdelijke plaatsvindt."
+  },
+  {
+   "n": 2,
+   "ar": "لَيۡسَ لِوَقۡعَتِهَا كَاذِبَةٌ",
+   "nl": "Is er geen loochening van haar plaatsvinden."
+  },
+  {
+   "n": 3,
+   "ar": "خَافِضَةٞ رَّافِعَةٌ",
+   "nl": "Verlagend (sommigen), verheffend (anderen),"
+  },
+  {
+   "n": 4,
+   "ar": "إِذَا رُجَّتِ ٱلۡأَرۡضُ رَجّٗا",
+   "nl": "Wanneer de aarde hevig geschud wordt,"
+  },
+  {
+   "n": 5,
+   "ar": "وَبُسَّتِ ٱلۡجِبَالُ بَسّٗا",
+   "nl": "En de bergen fijngestampt worden,"
+  },
+  {
+   "n": 6,
+   "ar": "فَكَانَتۡ هَبَآءٗ مُّنۢبَثّٗا",
+   "nl": "En zij tot verspreide stof worden."
+  },
+  {
+   "n": 7,
+   "ar": "وَكُنتُمۡ أَزۡوَٰجٗا ثَلَٰثَةٗ",
+   "nl": "En gij zult in drie groepen zijn."
+  },
+  {
+   "n": 8,
+   "ar": "فَأَصۡحَٰبُ ٱلۡمَيۡمَنَةِ مَآ أَصۡحَٰبُ ٱلۡمَيۡمَنَةِ",
+   "nl": "De Mensen van de Rechterhand — wat zijn de Mensen van de Rechterhand?"
+  },
+  {
+   "n": 9,
+   "ar": "وَأَصۡحَٰبُ ٱلۡمَشۡـَٔمَةِ مَآ أَصۡحَٰبُ ٱلۡمَشۡـَٔمَةِ",
+   "nl": "En de Mensen van de Linkerhand — wat zijn de Mensen van de Linkerhand?"
+  },
+  {
+   "n": 10,
+   "ar": "وَٱلسَّـٰبِقُونَ ٱلسَّـٰبِقُونَ",
+   "nl": "En de Voorsten, de Voorsten."
+  },
+  {
+   "n": 11,
+   "ar": "أُوْلَـٰٓئِكَ ٱلۡمُقَرَّبُونَ",
+   "nl": "Zij zijn de Nabijgebrachten."
+  },
+  {
+   "n": 12,
+   "ar": "فِي جَنَّـٰتِ ٱلنَّعِيمِ",
+   "nl": "In de Tuinen van Genot."
+  },
+  {
+   "n": 13,
+   "ar": "ثُلَّةٞ مِّنَ ٱلۡأَوَّلِينَ",
+   "nl": "Een groot gezelschap van de vroegere (volken),"
+  },
+  {
+   "n": 14,
+   "ar": "وَقَلِيلٞ مِّنَ ٱلۡأٓخِرِينَ",
+   "nl": "En weinigen van de latere (volken)."
+  },
+  {
+   "n": 15,
+   "ar": "عَلَىٰ سُرُرٖ مَّوۡضُونَةٖ",
+   "nl": "Op gevlochten rustbanken,"
+  },
+  {
+   "n": 16,
+   "ar": "مُّتَّكِـِٔينَ عَلَيۡهَا مُتَقَٰبِلِينَ",
+   "nl": "Leunend daarop, elkander aankijkend."
+  },
+  {
+   "n": 17,
+   "ar": "يَطُوفُ عَلَيۡهِمۡ وِلۡدَٰنٞ مُّخَلَّدُونَ",
+   "nl": "Rondom hen gaan eeuwig jeugdige jongelingen,"
+  },
+  {
+   "n": 18,
+   "ar": "بِأَكۡوَابٖ وَأَبَارِيقَ وَكَأۡسٖ مِّن مَّعِينٖ",
+   "nl": "Met bekers en kannen en een kelk uit een vloeiende bron,"
+  },
+  {
+   "n": 19,
+   "ar": "لَّا يُصَدَّعُونَ عَنۡهَا وَلَا يُنزِفُونَ",
+   "nl": "Waarvan zij geen hoofdpijn zullen hebben, noch worden zij dronken,"
+  },
+  {
+   "n": 20,
+   "ar": "وَفَٰكِهَةٖ مِّمَّا يَتَخَيَّرُونَ",
+   "nl": "En vruchten van wat zij verkiezen,"
+  },
+  {
+   "n": 21,
+   "ar": "وَلَحۡمِ طَيۡرٖ مِّمَّا يَشۡتَهُونَ",
+   "nl": "En vogelvlees zoals zij begeren."
+  },
+  {
+   "n": 22,
+   "ar": "وَحُورٌ عِينٞ",
+   "nl": "En schoonoogige hooris,"
+  },
+  {
+   "n": 23,
+   "ar": "كَأَمۡثَٰلِ ٱللُّؤۡلُوِٕ ٱلۡمَكۡنُونِ",
+   "nl": "Gelijk verborgen parels,"
+  },
+  {
+   "n": 24,
+   "ar": "جَزَآءَۢ بِمَا كَانُواْ يَعۡمَلُونَ",
+   "nl": "Als beloning voor hetgeen zij plachten te doen."
+  },
+  {
+   "n": 25,
+   "ar": "لَا يَسۡمَعُونَ فِيهَا لَغۡوٗا وَلَا تَأۡثِيمًا",
+   "nl": "Zij horen daarin geen ijdel gepraat noch beschuldiging,"
+  },
+  {
+   "n": 26,
+   "ar": "إِلَّا قِيلٗا سَلَٰمٗا سَلَٰمٗا",
+   "nl": "Slechts het woord: Vrede, vrede."
+  },
+  {
+   "n": 27,
+   "ar": "وَأَصۡحَٰبُ ٱلۡيَمِينِ مَآ أَصۡحَٰبُ ٱلۡيَمِينِ",
+   "nl": "En de Mensen van de Rechterhand — wat zijn de Mensen van de Rechterhand?"
+  },
+  {
+   "n": 28,
+   "ar": "فِي سِدۡرٖ مَّخۡضُودٖ",
+   "nl": "(Zij zijn) onder doornloze lote-bomen,"
+  },
+  {
+   "n": 29,
+   "ar": "وَطَلۡحٖ مَّنضُودٖ",
+   "nl": "En geordende bananenbomen,"
+  },
+  {
+   "n": 30,
+   "ar": "وَظِلّٖ مَّمۡدُودٖ",
+   "nl": "En uitgebreide schaduw,"
+  },
+  {
+   "n": 31,
+   "ar": "وَمَآءٖ مَّسۡكُوبٖ",
+   "nl": "En neergestort water,"
+  },
+  {
+   "n": 32,
+   "ar": "وَفَٰكِهَةٖ كَثِيرَةٖ",
+   "nl": "En overvloedige vruchten,"
+  },
+  {
+   "n": 33,
+   "ar": "لَّا مَقۡطُوعَةٖ وَلَا مَمۡنُوعَةٖ",
+   "nl": "Noch afgesneden noch verboden,"
+  },
+  {
+   "n": 34,
+   "ar": "وَفُرُشٖ مَّرۡفُوعَةٍ",
+   "nl": "En verhoogde bedden."
+  },
+  {
+   "n": 35,
+   "ar": "إِنَّآ أَنشَأۡنَٰهُنَّ إِنشَآءٗ",
+   "nl": "Voorwaar, Wij hebben haar op bijzondere wijze doen ontstaan,"
+  },
+  {
+   "n": 36,
+   "ar": "فَجَعَلۡنَٰهُنَّ أَبۡكَارًا",
+   "nl": "En Wij hebben haar tot maagden gemaakt,"
+  },
+  {
+   "n": 37,
+   "ar": "عُرُبًا أَتۡرَابٗا",
+   "nl": "Liefdevol (jegens hun echtgenoten), van gelijke leeftijd,"
+  },
+  {
+   "n": 38,
+   "ar": "لِّأَصۡحَٰبِ ٱلۡيَمِينِ",
+   "nl": "Voor de lieden van de rechterhand,"
+  },
+  {
+   "n": 39,
+   "ar": "ثُلَّةٞ مِّنَ ٱلۡأَوَّلِينَ",
+   "nl": "Een groot gezelschap van de vroegere (volken),"
+  },
+  {
+   "n": 40,
+   "ar": "وَثُلَّةٞ مِّنَ ٱلۡأٓخِرِينَ",
+   "nl": "En een groot gezelschap van de latere (volken)."
+  },
+  {
+   "n": 41,
+   "ar": "وَأَصۡحَٰبُ ٱلشِّمَالِ مَآ أَصۡحَٰبُ ٱلشِّمَالِ",
+   "nl": "En de Mensen van de Linkerhand — wat zijn de Mensen van de Linkerhand?"
+  },
+  {
+   "n": 42,
+   "ar": "فِي سَمُومٖ وَحَمِيمٖ",
+   "nl": "(Zij zijn) in brandende wind en kokend water,"
+  },
+  {
+   "n": 43,
+   "ar": "وَظِلّٖ مِّن يَحۡمُومٖ",
+   "nl": "En in de schaduw van zwarte rook,"
+  },
+  {
+   "n": 44,
+   "ar": "لَّا بَارِدٖ وَلَا كَرِيمٍ",
+   "nl": "Noch verkoelend noch aangenaam."
+  },
+  {
+   "n": 45,
+   "ar": "إِنَّهُمۡ كَانُواْ قَبۡلَ ذَٰلِكَ مُتۡرَفِينَ",
+   "nl": "Voorwaar, zij waren tevoren in weelde levend,"
+  },
+  {
+   "n": 46,
+   "ar": "وَكَانُواْ يُصِرُّونَ عَلَى ٱلۡحِنثِ ٱلۡعَظِيمِ",
+   "nl": "En zij volhardden in de grote zonde,"
+  },
+  {
+   "n": 47,
+   "ar": "وَكَانُواْ يَقُولُونَ أَئِذَا مِتۡنَا وَكُنَّا تُرَابٗا وَعِظَٰمًا أَءِنَّا لَمَبۡعُوثُونَ",
+   "nl": "En zij plachten te zeggen: Wanneer wij gestorven en tot stof en beenderen geworden zijn, zullen wij dan werkelijk worden opgewekt?"
+  },
+  {
+   "n": 48,
+   "ar": "أَوَءَابَآؤُنَا ٱلۡأَوَّلُونَ",
+   "nl": "En ook onze vroegste voorvaderen?"
+  },
+  {
+   "n": 49,
+   "ar": "قُلۡ إِنَّ ٱلۡأَوَّلِينَ وَٱلۡأٓخِرِينَ",
+   "nl": "Zeg: 'Waarlijk, de eersten en de laatsten"
+  },
+  {
+   "n": 50,
+   "ar": "لَمَجۡمُوعُونَ إِلَىٰ مِيقَٰتِ يَوۡمٖ مَّعۡلُومٖ",
+   "nl": "Zullen zeker worden verzameld op het vastgestelde tijdstip van een bekende Dag."
+  },
+  {
+   "n": 51,
+   "ar": "ثُمَّ إِنَّكُمۡ أَيُّهَا ٱلضَّآلُّونَ ٱلۡمُكَذِّبُونَ",
+   "nl": "Dan zult gij, o dwalenden, loochenaars,"
+  },
+  {
+   "n": 52,
+   "ar": "لَأٓكِلُونَ مِن شَجَرٖ مِّن زَقُّومٖ",
+   "nl": "Zeker eten van bomen van zaqqum,"
+  },
+  {
+   "n": 53,
+   "ar": "فَمَالِـُٔونَ مِنۡهَا ٱلۡبُطُونَ",
+   "nl": "En daarmee de buiken vullen,"
+  },
+  {
+   "n": 54,
+   "ar": "فَشَٰرِبُونَ عَلَيۡهِ مِنَ ٱلۡحَمِيمِ",
+   "nl": "En daarop van het ziedende water drinken,"
+  },
+  {
+   "n": 55,
+   "ar": "فَشَٰرِبُونَ شُرۡبَ ٱلۡهِيمِ",
+   "nl": "En drinken zoals dorstige kamelen drinken.'"
+  },
+  {
+   "n": 56,
+   "ar": "هَٰذَا نُزُلُهُمۡ يَوۡمَ ٱلدِّينِ",
+   "nl": "Dit is hun onthaal op de Dag des Oordeels."
+  },
+  {
+   "n": 57,
+   "ar": "نَحۡنُ خَلَقۡنَٰكُمۡ فَلَوۡلَا تُصَدِّقُونَ",
+   "nl": "Wij hebben u geschapen; waarom erkent u de waarheid dan niet?"
+  },
+  {
+   "n": 58,
+   "ar": "أَفَرَءَيۡتُم مَّا تُمۡنُونَ",
+   "nl": "Hebt u gezien wat u uitstort?"
+  },
+  {
+   "n": 59,
+   "ar": "ءَأَنتُمۡ تَخۡلُقُونَهُۥٓ أَمۡ نَحۡنُ ٱلۡخَٰلِقُونَ",
+   "nl": "Bent u het die het schept, of zijn Wij de Schepper?"
+  },
+  {
+   "n": 60,
+   "ar": "نَحۡنُ قَدَّرۡنَا بَيۡنَكُمُ ٱلۡمَوۡتَ وَمَا نَحۡنُ بِمَسۡبُوقِينَ",
+   "nl": "Wij hebben de dood onder u beschikt, en niemand komt Ons voor,"
+  },
+  {
+   "n": 61,
+   "ar": "عَلَىٰٓ أَن نُّبَدِّلَ أَمۡثَٰلَكُمۡ وَنُنشِئَكُمۡ فِي مَا لَا تَعۡلَمُونَ",
+   "nl": "Om uw gelijken in uw plaats te stellen en u te doen ontstaan in iets wat u niet kent."
+  },
+  {
+   "n": 62,
+   "ar": "وَلَقَدۡ عَلِمۡتُمُ ٱلنَّشۡأَةَ ٱلۡأُولَىٰ فَلَوۡلَا تَذَكَّرُونَ",
+   "nl": "En voorzeker, u kent de eerste schepping; waarom trekt u er dan geen lering uit?"
+  },
+  {
+   "n": 63,
+   "ar": "أَفَرَءَيۡتُم مَّا تَحۡرُثُونَ",
+   "nl": "Hebt u gezien wat u bebouwt?"
+  },
+  {
+   "n": 64,
+   "ar": "ءَأَنتُمۡ تَزۡرَعُونَهُۥٓ أَمۡ نَحۡنُ ٱلزَّـٰرِعُونَ",
+   "nl": "Bent u het die het doet groeien, of zijn Wij het Die doen groeien?"
+  },
+  {
+   "n": 65,
+   "ar": "لَوۡ نَشَآءُ لَجَعَلۡنَٰهُ حُطَٰمٗا فَظَلۡتُمۡ تَفَكَّهُونَ",
+   "nl": "Als Wij het wilden, maakten Wij het tot droog kaf, en dan zou u zich blijven verbazen:"
+  },
+  {
+   "n": 66,
+   "ar": "إِنَّا لَمُغۡرَمُونَ",
+   "nl": "'Waarlijk, wij zijn met schulden beladen."
+  },
+  {
+   "n": 67,
+   "ar": "بَلۡ نَحۡنُ مَحۡرُومُونَ",
+   "nl": "Nee, ons is alles ontzegd.'"
+  },
+  {
+   "n": 68,
+   "ar": "أَفَرَءَيۡتُمُ ٱلۡمَآءَ ٱلَّذِي تَشۡرَبُونَ",
+   "nl": "Hebt u het water gezien dat u drinkt?"
+  },
+  {
+   "n": 69,
+   "ar": "ءَأَنتُمۡ أَنزَلۡتُمُوهُ مِنَ ٱلۡمُزۡنِ أَمۡ نَحۡنُ ٱلۡمُنزِلُونَ",
+   "nl": "Hebt u het uit de wolken doen neerdalen, of zijn Wij het Die het doen neerdalen?"
+  },
+  {
+   "n": 70,
+   "ar": "لَوۡ نَشَآءُ جَعَلۡنَٰهُ أُجَاجٗا فَلَوۡلَا تَشۡكُرُونَ",
+   "nl": "Als Wij het wilden, maakten Wij het zilt; waarom bent u dan niet dankbaar?"
+  },
+  {
+   "n": 71,
+   "ar": "أَفَرَءَيۡتُمُ ٱلنَّارَ ٱلَّتِي تُورُونَ",
+   "nl": "Hebt u het vuur gezien dat u ontsteekt?"
+  },
+  {
+   "n": 72,
+   "ar": "ءَأَنتُمۡ أَنشَأۡتُمۡ شَجَرَتَهَآ أَمۡ نَحۡنُ ٱلۡمُنشِـُٔونَ",
+   "nl": "Hebt u de boom ervan doen ontstaan, of zijn Wij het Die doen ontstaan?"
+  },
+  {
+   "n": 73,
+   "ar": "نَحۡنُ جَعَلۡنَٰهَا تَذۡكِرَةٗ وَمَتَٰعٗا لِّلۡمُقۡوِينَ",
+   "nl": "Wij hebben het gemaakt tot een vermaning en tot nut voor de reizigers."
+  },
+  {
+   "n": 74,
+   "ar": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+   "nl": "Verheerlijk dan de naam van uw Heer, de Geweldige."
+  },
+  {
+   "n": 75,
+   "ar": "۞فَلَآ أُقۡسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ",
+   "nl": "Nee, Ik zweer bij de plaatsen waar de sterren ondergaan."
+  },
+  {
+   "n": 76,
+   "ar": "وَإِنَّهُۥ لَقَسَمٞ لَّوۡ تَعۡلَمُونَ عَظِيمٌ",
+   "nl": "En waarlijk, dat is een geweldige eed, als u het maar wist."
+  },
+  {
+   "n": 77,
+   "ar": "إِنَّهُۥ لَقُرۡءَانٞ كَرِيمٞ",
+   "nl": "Waarlijk, het is een edele Koran."
+  },
+  {
+   "n": 78,
+   "ar": "فِي كِتَٰبٖ مَّكۡنُونٖ",
+   "nl": "In een welbewaard Boek."
+  },
+  {
+   "n": 79,
+   "ar": "لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ",
+   "nl": "Niemand raakt het aan behalve de gezuiverden."
+  },
+  {
+   "n": 80,
+   "ar": "تَنزِيلٞ مِّن رَّبِّ ٱلۡعَٰلَمِينَ",
+   "nl": "Een neerzending van de Heer der werelden."
+  },
+  {
+   "n": 81,
+   "ar": "أَفَبِهَٰذَا ٱلۡحَدِيثِ أَنتُم مُّدۡهِنُونَ",
+   "nl": "Is het dan deze boodschap die u lichtvaardig opvat?"
+  },
+  {
+   "n": 82,
+   "ar": "وَتَجۡعَلُونَ رِزۡقَكُمۡ أَنَّكُمۡ تُكَذِّبُونَ",
+   "nl": "En maakt u het tot uw deel dat u loochent?"
+  },
+  {
+   "n": 83,
+   "ar": "فَلَوۡلَآ إِذَا بَلَغَتِ ٱلۡحُلۡقُومَ",
+   "nl": "Waarom dan niet, wanneer zij de keel bereikt,"
+  },
+  {
+   "n": 84,
+   "ar": "وَأَنتُمۡ حِينَئِذٖ تَنظُرُونَ",
+   "nl": "Terwijl u op dat ogenblik toekijkt,"
+  },
+  {
+   "n": 85,
+   "ar": "وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنكُمۡ وَلَٰكِن لَّا تُبۡصِرُونَ",
+   "nl": "En Wij dichter bij hem zijn dan u, maar u het niet ziet,"
+  },
+  {
+   "n": 86,
+   "ar": "فَلَوۡلَآ إِن كُنتُمۡ غَيۡرَ مَدِينِينَ",
+   "nl": "Waarom dan niet, als u toch geen rekenschap verschuldigd bent,"
+  },
+  {
+   "n": 87,
+   "ar": "تَرۡجِعُونَهَآ إِن كُنتُمۡ صَٰدِقِينَ",
+   "nl": "Brengt u haar terug, als u waarachtig bent?"
+  },
+  {
+   "n": 88,
+   "ar": "فَأَمَّآ إِن كَانَ مِنَ ٱلۡمُقَرَّبِينَ",
+   "nl": "Wat hem dan betreft die tot de Nabijgebrachten behoort:"
+  },
+  {
+   "n": 89,
+   "ar": "فَرَوۡحٞ وَرَيۡحَانٞ وَجَنَّتُ نَعِيمٖ",
+   "nl": "Voor hem is er rust, geurige overvloed en een Tuin van Genot."
+  },
+  {
+   "n": 90,
+   "ar": "وَأَمَّآ إِن كَانَ مِنۡ أَصۡحَٰبِ ٱلۡيَمِينِ",
+   "nl": "En wat hem betreft die tot de Mensen van de Rechterhand behoort:"
+  },
+  {
+   "n": 91,
+   "ar": "فَسَلَٰمٞ لَّكَ مِنۡ أَصۡحَٰبِ ٱلۡيَمِينِ",
+   "nl": "'Vrede zij met u', van de Mensen van de Rechterhand."
+  },
+  {
+   "n": 92,
+   "ar": "وَأَمَّآ إِن كَانَ مِنَ ٱلۡمُكَذِّبِينَ ٱلضَّآلِّينَ",
+   "nl": "Maar wat hem betreft die tot de dwalende loochenaars behoort:"
+  },
+  {
+   "n": 93,
+   "ar": "فَنُزُلٞ مِّنۡ حَمِيمٖ",
+   "nl": "Voor hem is er een onthaal van ziedend water,"
+  },
+  {
+   "n": 94,
+   "ar": "وَتَصۡلِيَةُ جَحِيمٍ",
+   "nl": "En het branden in het Hellevuur."
+  },
+  {
+   "n": 95,
+   "ar": "إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلۡيَقِينِ",
+   "nl": "Waarlijk, dit is de zekere waarheid."
+  },
+  {
+   "n": 96,
+   "ar": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+   "nl": "Verheerlijk dan de naam van uw Geweldige Heer."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Waqi'ah werd geopenbaard in de midden-Mekkaanse periode. De soera deelt de mensheid op de Dag des Oordeels in drie groepen: de As-Sabiqun (Voorsten, de beste gelovigen), de As-hab al-Yamin (Mensen van de Rechterhand, de gewone gelovigen) en de As-hab al-Shimal (Mensen van de Linkerhand, de verworpenen). De beschrijvingen van het Paradijs voor de eerste twee groepen zijn uitgebreid en gedetailleerd.",
+  "situatie": "De Profeet ﷺ zei dat wie Al-Waqi'ah elke nacht leest, nooit armoede zal treffen. Dit is een van de meest gelezen soera's voor rizq (levensonderhoud). De soera herinnert ons dat het leven eindig is en de keuze urgent.",
+  "boodschap": "Vers 79 — niemand raakt de Koran aan behalve de gezuiverden — heeft twee uitleggen: de hemelse Koran wordt alleen aangeraakt door reine engelen, en de aardse Koran wordt bij voorkeur aangeraakt in staat van wudu. Reinheid van lichaam en hart is vereist voor de omgang met het Woord van Allah.",
+  "moderne_les": "De drie groepen van Al-Waqi'ah stellen ons voor een vraag: in welke groep wil jij zijn? De Sabiqun zijn degenen die extra doen — vrijwillige gebeden, extra vasten, meer sadaqa. Het is niet genoeg om het minimum te doen. De beste groep vereist bewuste inspanning boven het verplichte."
+ }
 }

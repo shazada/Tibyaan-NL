@@ -1,48 +1,48 @@
 {
-  "q": 1,
-  "name": "Al-Fatiha",
-  "desc": "De Opening — het hart van elk gebed, zeven maal daags gelezen. De meest herhaalde soera van de Koran.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
-      "nl": "In de naam van Allah, de Barmhartige, de Genadevolle."
-    },
-    {
-      "n": 2,
-      "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
-      "nl": "Alle lof zij Allah, de Heer der werelden."
-    },
-    {
-      "n": 3,
-      "ar": "الرَّحْمَٰنِ الرَّحِيمِ",
-      "nl": "De Barmhartige, de Genadevolle."
-    },
-    {
-      "n": 4,
-      "ar": "مَالِكِ يَوْمِ الدِّينِ",
-      "nl": "De Meester van de Dag des Oordeels."
-    },
-    {
-      "n": 5,
-      "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
-      "nl": "U alleen aanbidden wij en U alleen vragen wij om hulp."
-    },
-    {
-      "n": 6,
-      "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
-      "nl": "Leid ons op het rechte pad."
-    },
-    {
-      "n": 7,
-      "ar": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
-      "nl": "Het pad van degenen aan wie U gunsten hebt geschonken, niet van degenen op wie toorn rust, en evenmin van de dwalenden."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Fatiha werd geopenbaard in Mekka, vroeg in de profeetschap. Zij werd de 'Umm al-Koran' — de Moeder van de Koran — genoemd vanwege haar allesomvattende boodschap. De zeven verzen vatten de gehele leer van de islam samen.",
-    "situatie": "De Profeet ﷺ en zijn kleine groep volgelingen stonden aan het begin van een moeilijke weg. Dit gebed gaf hen dagelijks een ankerpunt: erkenning van Allah's grootheid, afhankelijkheid van Hem alleen, en de smeekbede om leiding op het rechte pad.",
-    "boodschap": "Al-Fatiha is een dialoog tussen de dienaar en zijn Heer. Allah zegt in een hadith qudsi: 'Ik heb het gebed verdeeld tussen Mijzelf en Mijn dienaar in tweeën.' Elke aanbidder spreekt Allah direct aan, en Allah antwoordt op elk vers.",
-    "moderne_les": "Wij lezen Al-Fatiha minimaal zeventien maal per dag in het gebed. Niet als routine, maar als een bewust gesprek met Allah. De vraag om leiding op het rechte pad is de meest universele smeekbede die een gelovige kan doen."
+ "q": 1,
+ "name": "Al-Fatiha",
+ "desc": "De Opening — het hart van elk gebed, zeven maal daags gelezen. De meest herhaalde soera van de Koran.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+   "nl": "In de naam van Allah, de Barmhartige, de Genadevolle."
+  },
+  {
+   "n": 2,
+   "ar": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+   "nl": "Alle lof zij Allah, de Heer der werelden."
+  },
+  {
+   "n": 3,
+   "ar": "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+   "nl": "De Barmhartige, de Genadevolle."
+  },
+  {
+   "n": 4,
+   "ar": "مَٰلِكِ يَوۡمِ ٱلدِّينِ",
+   "nl": "De Meester van de Dag des Oordeels."
+  },
+  {
+   "n": 5,
+   "ar": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ",
+   "nl": "U alleen aanbidden wij en U alleen vragen wij om hulp."
+  },
+  {
+   "n": 6,
+   "ar": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ",
+   "nl": "Leid ons op het rechte pad."
+  },
+  {
+   "n": 7,
+   "ar": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+   "nl": "Het pad van degenen aan wie U gunsten hebt geschonken, niet van degenen op wie toorn rust, en evenmin van de dwalenden."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Fatiha werd geopenbaard in Mekka, vroeg in de profeetschap. Zij werd de 'Umm al-Koran' — de Moeder van de Koran — genoemd vanwege haar allesomvattende boodschap. De zeven verzen vatten de gehele leer van de islam samen.",
+  "situatie": "De Profeet ﷺ en zijn kleine groep volgelingen stonden aan het begin van een moeilijke weg. Dit gebed gaf hen dagelijks een ankerpunt: erkenning van Allah's grootheid, afhankelijkheid van Hem alleen, en de smeekbede om leiding op het rechte pad.",
+  "boodschap": "Al-Fatiha is een dialoog tussen de dienaar en zijn Heer. Allah zegt in een hadith qudsi: 'Ik heb het gebed verdeeld tussen Mijzelf en Mijn dienaar in tweeën.' Elke aanbidder spreekt Allah direct aan, en Allah antwoordt op elk vers.",
+  "moderne_les": "Wij lezen Al-Fatiha minimaal zeventien maal per dag in het gebed. Niet als routine, maar als een bewust gesprek met Allah. De vraag om leiding op het rechte pad is de meest universele smeekbede die een gelovige kan doen."
+ }
 }

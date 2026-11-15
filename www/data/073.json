@@ -1,43 +1,113 @@
 {
-  "q": 73,
-  "name": "Al-Muzzammil",
-  "desc": "De Gewikkelde — de opdracht tot nachtgebed en recitatie in de vroegste periode van de Islam; geduld als sleutel tot de overwinning.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "يَا أَيُّهَا الْمُزَّمِّلُ",
-      "nl": "O gij die in gewaden gewikkeld zijt!"
-    },
-    {
-      "n": 2,
-      "ar": "قُمِ اللَّيْلَ إِلَّا قَلِيلًا",
-      "nl": "Sta op in de nacht, behalve een klein deel."
-    },
-    {
-      "n": 3,
-      "ar": "نِّصْفَهُ أَوِ انقُصْ مِنْهُ قَلِيلًا",
-      "nl": "De helft ervan, of verminder er een weinig van."
-    },
-    {
-      "n": 4,
-      "ar": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا",
-      "nl": "Of vermeerder het, en reciteer de Koran met een duidelijke uitspraak."
-    },
-    {
-      "n": 8,
-      "ar": "وَاذْكُرِ اسْمَ رَبِّكَ وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
-      "nl": "En gedenk de naam van uw Heer en wijd u volledig aan Hem."
-    },
-    {
-      "n": 20,
-      "ar": "إِنَّ رَبَّكَ يَعْلَمُ أَنَّكَ تَقُومُ أَدْنَىٰ مِن ثُلُثَيِ اللَّيْلِ وَنِصْفَهُ وَثُلُثَهُ وَطَائِفَةٌ مِّنَ الَّذِينَ مَعَكَ ۚ وَاللَّهُ يُقَدِّرُ اللَّيْلَ وَالنَّهَارَ",
-      "nl": "Waarlijk, uw Heer weet dat u opstaat voor bijna twee derde van de nacht, en de helft ervan en een derde ervan, en een groep van degenen die bij u zijn. En Allah bepaalt de nacht en de dag."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Muzzammil is een van de vroegste openbaringen. De Profeet ﷺ lag gewikkeld in zijn mantel na de eerste schokkende openbaring. Allah wekt hem: sta op in de nacht. De nachtelijke verbinding met Allah is de voorbereiding op de zware taak van de dag. Geen leider kan de wereld hervormen zonder 's nachts alleen met zijn Heer te staan.",
-    "situatie": "In het begin was het nachtgebed verplicht voor de Profeet ﷺ en zijn metgezellen — soms tot tweederde van de nacht. Later werd het verlicht. Dit toont hoe Allah Zijn dienaren stap voor stap leidt, rekening houdend met menselijke beperkingen.",
-    "boodschap": "Vers 4 — reciteer de Koran met tartil (duidelijke, bedachtzame uitspraak) — is de islamitische methode van Koran-recitatie. Niet snel, niet als een plicht om af te vinken, maar langzaam, bewust, elke letter eerend. Tartil is de sleutel tot begrip en impact van de Koran op het hart.",
-    "moderne_les": "Het nachtgebed is de geheime wapen van de gelovige. De Profeet ﷺ zei: 'Het beste gebed na het verplichte is het nachtgebed.' Zelfs twee rakaat in de stilte van de nacht — alleen jij en Allah — verandert de kwaliteit van je dag. Grote leiders in de islamitische geschiedenis stonden allemaal op in de nacht."
+ "q": 73,
+ "name": "Al-Muzzammil",
+ "desc": "De Gewikkelde — de opdracht tot nachtgebed en recitatie in de vroegste periode van de Islam; geduld als sleutel tot de overwinning.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "يَـٰٓأَيُّهَا ٱلۡمُزَّمِّلُ",
+   "nl": "O gij die in gewaden gewikkeld zijt!"
+  },
+  {
+   "n": 2,
+   "ar": "قُمِ ٱلَّيۡلَ إِلَّا قَلِيلٗا",
+   "nl": "Sta op in de nacht, behalve een klein deel."
+  },
+  {
+   "n": 3,
+   "ar": "نِّصۡفَهُۥٓ أَوِ ٱنقُصۡ مِنۡهُ قَلِيلًا",
+   "nl": "De helft ervan, of verminder er een weinig van."
+  },
+  {
+   "n": 4,
+   "ar": "أَوۡ زِدۡ عَلَيۡهِ وَرَتِّلِ ٱلۡقُرۡءَانَ تَرۡتِيلًا",
+   "nl": "Of vermeerder het, en reciteer de Koran met een duidelijke uitspraak."
+  },
+  {
+   "n": 5,
+   "ar": "إِنَّا سَنُلۡقِي عَلَيۡكَ قَوۡلٗا ثَقِيلًا",
+   "nl": "Waarlijk, Wij zullen u een zwaarwegend woord opleggen."
+  },
+  {
+   "n": 6,
+   "ar": "إِنَّ نَاشِئَةَ ٱلَّيۡلِ هِيَ أَشَدُّ وَطۡـٔٗا وَأَقۡوَمُ قِيلًا",
+   "nl": "Waarlijk, het opstaan in de nacht maakt de diepste indruk en is het meest geschikt voor het woord."
+  },
+  {
+   "n": 7,
+   "ar": "إِنَّ لَكَ فِي ٱلنَّهَارِ سَبۡحٗا طَوِيلٗا",
+   "nl": "Waarlijk, overdag hebt u langdurige bezigheden."
+  },
+  {
+   "n": 8,
+   "ar": "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ وَتَبَتَّلۡ إِلَيۡهِ تَبۡتِيلٗا",
+   "nl": "En gedenk de naam van uw Heer en wijd u volledig aan Hem."
+  },
+  {
+   "n": 9,
+   "ar": "رَّبُّ ٱلۡمَشۡرِقِ وَٱلۡمَغۡرِبِ لَآ إِلَٰهَ إِلَّا هُوَ فَٱتَّخِذۡهُ وَكِيلٗا",
+   "nl": "De Heer van het oosten en het westen; er is geen god dan Hij, neem Hem dus als Zaakwaarnemer."
+  },
+  {
+   "n": 10,
+   "ar": "وَٱصۡبِرۡ عَلَىٰ مَا يَقُولُونَ وَٱهۡجُرۡهُمۡ هَجۡرٗا جَمِيلٗا",
+   "nl": "En wees geduldig met wat zij zeggen en verlaat hen op een schone wijze."
+  },
+  {
+   "n": 11,
+   "ar": "وَذَرۡنِي وَٱلۡمُكَذِّبِينَ أُوْلِي ٱلنَّعۡمَةِ وَمَهِّلۡهُمۡ قَلِيلًا",
+   "nl": "En laat Mij met de loochenaars, de bezitters van weelde, en geef hun een korte tijd uitstel."
+  },
+  {
+   "n": 12,
+   "ar": "إِنَّ لَدَيۡنَآ أَنكَالٗا وَجَحِيمٗا",
+   "nl": "Waarlijk, bij Ons zijn boeien en een Hellevuur,"
+  },
+  {
+   "n": 13,
+   "ar": "وَطَعَامٗا ذَا غُصَّةٖ وَعَذَابًا أَلِيمٗا",
+   "nl": "En voedsel dat in de keel blijft steken en een pijnlijke bestraffing."
+  },
+  {
+   "n": 14,
+   "ar": "يَوۡمَ تَرۡجُفُ ٱلۡأَرۡضُ وَٱلۡجِبَالُ وَكَانَتِ ٱلۡجِبَالُ كَثِيبٗا مَّهِيلًا",
+   "nl": "Op de Dag waarop de aarde en de bergen zullen beven en de bergen een hoop wegglijdend zand zullen zijn."
+  },
+  {
+   "n": 15,
+   "ar": "إِنَّآ أَرۡسَلۡنَآ إِلَيۡكُمۡ رَسُولٗا شَٰهِدًا عَلَيۡكُمۡ كَمَآ أَرۡسَلۡنَآ إِلَىٰ فِرۡعَوۡنَ رَسُولٗا",
+   "nl": "Waarlijk, Wij hebben tot u een Boodschapper gezonden als getuige over u, zoals Wij tot Firawn een boodschapper hebben gezonden."
+  },
+  {
+   "n": 16,
+   "ar": "فَعَصَىٰ فِرۡعَوۡنُ ٱلرَّسُولَ فَأَخَذۡنَٰهُ أَخۡذٗا وَبِيلٗا",
+   "nl": "Maar Firawn was de boodschapper ongehoorzaam, waarop Wij hem met een zware greep grepen."
+  },
+  {
+   "n": 17,
+   "ar": "فَكَيۡفَ تَتَّقُونَ إِن كَفَرۡتُمۡ يَوۡمٗا يَجۡعَلُ ٱلۡوِلۡدَٰنَ شِيبًا",
+   "nl": "Hoe zult u zich dan, als u ongelovig bent, behoeden voor een Dag die de kinderen grijs zal maken?"
+  },
+  {
+   "n": 18,
+   "ar": "ٱلسَّمَآءُ مُنفَطِرُۢ بِهِۦۚ كَانَ وَعۡدُهُۥ مَفۡعُولًا",
+   "nl": "De hemel zal daardoor openscheuren. Zijn belofte wordt volbracht."
+  },
+  {
+   "n": 19,
+   "ar": "إِنَّ هَٰذِهِۦ تَذۡكِرَةٞۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا",
+   "nl": "Waarlijk, dit is een vermaning; wie wil, neemt dus een weg naar zijn Heer."
+  },
+  {
+   "n": 20,
+   "ar": "۞إِنَّ رَبَّكَ يَعۡلَمُ أَنَّكَ تَقُومُ أَدۡنَىٰ مِن ثُلُثَيِ ٱلَّيۡلِ وَنِصۡفَهُۥ وَثُلُثَهُۥ وَطَآئِفَةٞ مِّنَ ٱلَّذِينَ مَعَكَۚ وَٱللَّهُ يُقَدِّرُ ٱلَّيۡلَ وَٱلنَّهَارَۚ عَلِمَ أَن لَّن تُحۡصُوهُ فَتَابَ عَلَيۡكُمۡۖ فَٱقۡرَءُواْ مَا تَيَسَّرَ مِنَ ٱلۡقُرۡءَانِۚ عَلِمَ أَن سَيَكُونُ مِنكُم مَّرۡضَىٰ وَءَاخَرُونَ يَضۡرِبُونَ فِي ٱلۡأَرۡضِ يَبۡتَغُونَ مِن فَضۡلِ ٱللَّهِ وَءَاخَرُونَ يُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِۖ فَٱقۡرَءُواْ مَا تَيَسَّرَ مِنۡهُۚ وَأَقِيمُواْ ٱلصَّلَوٰةَ وَءَاتُواْ ٱلزَّكَوٰةَ وَأَقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗاۚ وَمَا تُقَدِّمُواْ لِأَنفُسِكُم مِّنۡ خَيۡرٖ تَجِدُوهُ عِندَ ٱللَّهِ هُوَ خَيۡرٗا وَأَعۡظَمَ أَجۡرٗاۚ وَٱسۡتَغۡفِرُواْ ٱللَّهَۖ إِنَّ ٱللَّهَ غَفُورٞ رَّحِيمُۢ",
+   "nl": "Waarlijk, uw Heer weet dat u opstaat voor bijna twee derde van de nacht, en de helft ervan en een derde ervan, en een groep van degenen die bij u zijn. En Allah bepaalt de nacht en de dag."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Muzzammil is een van de vroegste openbaringen. De Profeet ﷺ lag gewikkeld in zijn mantel na de eerste schokkende openbaring. Allah wekt hem: sta op in de nacht. De nachtelijke verbinding met Allah is de voorbereiding op de zware taak van de dag. Geen leider kan de wereld hervormen zonder 's nachts alleen met zijn Heer te staan.",
+  "situatie": "In het begin was het nachtgebed verplicht voor de Profeet ﷺ en zijn metgezellen — soms tot tweederde van de nacht. Later werd het verlicht. Dit toont hoe Allah Zijn dienaren stap voor stap leidt, rekening houdend met menselijke beperkingen.",
+  "boodschap": "Vers 4 — reciteer de Koran met tartil (duidelijke, bedachtzame uitspraak) — is de islamitische methode van Koran-recitatie. Niet snel, niet als een plicht om af te vinken, maar langzaam, bewust, elke letter eerend. Tartil is de sleutel tot begrip en impact van de Koran op het hart.",
+  "moderne_les": "Het nachtgebed is de geheime wapen van de gelovige. De Profeet ﷺ zei: 'Het beste gebed na het verplichte is het nachtgebed.' Zelfs twee rakaat in de stilte van de nacht — alleen jij en Allah — verandert de kwaliteit van je dag. Grote leiders in de islamitische geschiedenis stonden allemaal op in de nacht."
+ }
 }

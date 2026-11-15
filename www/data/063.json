@@ -1,53 +1,68 @@
 {
-  "q": 63,
-  "name": "Al-Munafiqun",
-  "desc": "De Huichelaars — de kenmerken en het gevaar van de huichelaars in Medina; hun mooie woorden maar lege harten; de waarschuwing tegen bezit en kinderen als afleiding.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "إِذَا جَاءَكَ الْمُنَافِقُونَ قَالُوا نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ ۗ وَاللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُ وَاللَّهُ يَشْهَدُ إِنَّ الْمُنَافِقِينَ لَكَاذِبُونَ",
-      "nl": "Wanneer de huichelaars tot u komen zeggen zij: 'Wij getuigen dat u waarlijk de boodschapper van Allah bent.' En Allah weet dat u waarlijk Zijn boodschapper bent. En Allah getuigt dat de huichelaars waarlijk leugenaars zijn."
-    },
-    {
-      "n": 4,
-      "ar": "وَإِذَا رَأَيْتَهُمْ تُعْجِبُكَ أَجْسَامُهُمْ ۖ وَإِن يَقُولُوا تَسْمَعْ لِقَوْلِهِمْ ۖ كَأَنَّهُمْ خُشُبٌ مُّسَنَّدَةٌ",
-      "nl": "En wanneer u hen ziet, bevallen u hun lichamen, en als zij spreken luistert u naar hun woorden. Zij zijn als holle houten planken opgesteld."
-    },
-    {
-      "n": 5,
-      "ar": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُولُ اللَّهِ لَوَّوْا رُءُوسَهُمْ وَرَأَيْتَهُمْ يَصُدُّونَ وَهُم مُّسْتَكْبِرُونَ",
-      "nl": "En wanneer er tot hen wordt gezegd: 'Komt, opdat de boodschapper van Allah vergiffenis voor u vraagt', draaien zij hun hoofden en u ziet hen zich afwenden, hoogmoedig."
-    },
-    {
-      "n": 6,
-      "ar": "سَوَاءٌ عَلَيْهِمْ أَسْتَغْفَرْتَ لَهُمْ أَمْ لَمْ تَسْتَغْفِرْ لَهُمْ لَن يَغْفِرَ اللَّهُ لَهُمْ ۚ إِنَّ اللَّهَ لَا يَهْدِي الْقَوْمَ الْفَاسِقِينَ",
-      "nl": "Het is voor hen gelijk of u vergiffenis voor hen vraagt of niet — Allah zal hen nooit vergeven. Waarlijk, Allah leidt het verdorven volk niet."
-    },
-    {
-      "n": 7,
-      "ar": "هُمُ الَّذِينَ يَقُولُونَ لَا تُنفِقُوا عَلَىٰ مَنْ عِندَ رَسُولِ اللَّهِ حَتَّىٰ يَنفَضُّوا ۗ وَلِلَّهِ خَزَائِنُ السَّمَاوَاتِ وَالْأَرْضِ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَفْقَهُونَ",
-      "nl": "Zij zijn degenen die zeggen: 'Geeft niet uit aan degenen die bij de boodschapper van Allah zijn totdat zij uiteenvallen.' Maar aan Allah behoren de schatten van de hemelen en de aarde, al begrijpen de huichelaars dat niet."
-    },
-    {
-      "n": 8,
-      "ar": "يَقُولُونَ لَئِن رَّجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ ۚ وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَعْلَمُونَ",
-      "nl": "Zij zeggen: 'Als wij naar Medina terugkeren zal de edele de verachtelijke daaruit verdrijven.' Maar de eer behoort Allah toe, en Zijn boodschapper, en de gelovigen — al weten de huichelaars dat niet."
-    },
-    {
-      "n": 9,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُلْهِكُمْ أَمْوَالُكُمْ وَلَا أَوْلَادُكُمْ عَن ذِكْرِ اللَّهِ ۚ وَمَن يَفْعَلْ ذَٰلِكَ فَأُولَٰئِكَ هُمُ الْخَاسِرُونَ",
-      "nl": "O gij die gelooft! Laat uw bezittingen en uw kinderen u niet afleiden van de gedachtenis van Allah. En wie dat doet — zij zijn de verliezers."
-    },
-    {
-      "n": 10,
-      "ar": "وَأَنفِقُوا مِن مَّا رَزَقْنَاكُم مِّن قَبْلِ أَن يَأْتِيَ أَحَدَكُمُ الْمَوْتُ فَيَقُولَ رَبِّ لَوْلَا أَخَّرْتَنِي إِلَىٰ أَجَلٍ قَرِيبٍ فَأَصَّدَّقَ وَأَكُن مِّنَ الصَّالِحِينَ",
-      "nl": "En geeft uit van wat Wij u hebben geschonken voordat de dood tot een van u komt en hij dan zegt: 'Mijn Heer, als U mij slechts nog een korte tijd uitstel gaf, dan zou ik mij bekommeren om de armen en zou ik tot de rechtvaardigen behoren.'"
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Munafiqun werd geopenbaard in het vijfde jaar na de Hidjra, naar aanleiding van het gedrag van Abdullah ibn Ubayy ibn Salul — het hoofd van de huichelaars in Medina. Hij beweerde moslim te zijn maar saboteerde de gemeenschap van binnenuit. De soera stelt zijn ware gezicht bloot.",
-    "situatie": "Vers 4 — hun lichamen bevallen u, hun woorden klinken goed — beschrijft hoe gevaarlijk huichelaars zijn: ze zijn aantrekkelijk van buiten maar hol van binnen, als holle houten planken. Ze klinken overtuigend maar hebben geen geloof in hun harten.",
-    "boodschap": "Vers 10 is een van de meest soberende verzen van de Koran: de stervende mens die smeekt om nog een kans — om te geven, om goed te doen. Maar de tijd is voorbij. De les: doe het nu. Wacht niet op het moment dat je meer geld hebt, meer tijd, meer energie. Nu is alles wat je hebt.",
-    "moderne_les": "Vers 9 — laat bezittingen en kinderen u niet afleiden van dhikr — is een waarschuwing voor de moderne drukke mens. Carrière, opvoeding, huis, sociale media — ze zijn allemaal goed, maar niet als ze de gedachtenis van Allah verdringen. Prioriteiten bepalen wie we zijn."
+ "q": 63,
+ "name": "Al-Munafiqun",
+ "desc": "De Huichelaars — de kenmerken en het gevaar van de huichelaars in Medina; hun mooie woorden maar lege harten; de waarschuwing tegen bezit en kinderen als afleiding.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "إِذَا جَآءَكَ ٱلۡمُنَٰفِقُونَ قَالُواْ نَشۡهَدُ إِنَّكَ لَرَسُولُ ٱللَّهِۗ وَٱللَّهُ يَعۡلَمُ إِنَّكَ لَرَسُولُهُۥ وَٱللَّهُ يَشۡهَدُ إِنَّ ٱلۡمُنَٰفِقِينَ لَكَٰذِبُونَ",
+   "nl": "Wanneer de huichelaars tot u komen zeggen zij: 'Wij getuigen dat u waarlijk de boodschapper van Allah bent.' En Allah weet dat u waarlijk Zijn boodschapper bent. En Allah getuigt dat de huichelaars waarlijk leugenaars zijn."
+  },
+  {
+   "n": 2,
+   "ar": "ٱتَّخَذُوٓاْ أَيۡمَٰنَهُمۡ جُنَّةٗ فَصَدُّواْ عَن سَبِيلِ ٱللَّهِۚ إِنَّهُمۡ سَآءَ مَا كَانُواْ يَعۡمَلُونَ",
+   "nl": "Zij hebben hun eden tot een schild genomen en zo houden zij af van de weg van Allah. Waarlijk, slecht is wat zij plachten te doen."
+  },
+  {
+   "n": 3,
+   "ar": "ذَٰلِكَ بِأَنَّهُمۡ ءَامَنُواْ ثُمَّ كَفَرُواْ فَطُبِعَ عَلَىٰ قُلُوبِهِمۡ فَهُمۡ لَا يَفۡقَهُونَ",
+   "nl": "Dat is omdat zij geloofden en daarna ongelovig werden; toen werden hun harten verzegeld, zodat zij niet begrijpen."
+  },
+  {
+   "n": 4,
+   "ar": "۞وَإِذَا رَأَيۡتَهُمۡ تُعۡجِبُكَ أَجۡسَامُهُمۡۖ وَإِن يَقُولُواْ تَسۡمَعۡ لِقَوۡلِهِمۡۖ كَأَنَّهُمۡ خُشُبٞ مُّسَنَّدَةٞۖ يَحۡسَبُونَ كُلَّ صَيۡحَةٍ عَلَيۡهِمۡۚ هُمُ ٱلۡعَدُوُّ فَٱحۡذَرۡهُمۡۚ قَٰتَلَهُمُ ٱللَّهُۖ أَنَّىٰ يُؤۡفَكُونَ",
+   "nl": "En wanneer u hen ziet, bevallen u hun lichamen, en als zij spreken luistert u naar hun woorden. Zij zijn als holle houten planken opgesteld."
+  },
+  {
+   "n": 5,
+   "ar": "وَإِذَا قِيلَ لَهُمۡ تَعَالَوۡاْ يَسۡتَغۡفِرۡ لَكُمۡ رَسُولُ ٱللَّهِ لَوَّوۡاْ رُءُوسَهُمۡ وَرَأَيۡتَهُمۡ يَصُدُّونَ وَهُم مُّسۡتَكۡبِرُونَ",
+   "nl": "En wanneer er tot hen wordt gezegd: 'Komt, opdat de boodschapper van Allah vergiffenis voor u vraagt', draaien zij hun hoofden en u ziet hen zich afwenden, hoogmoedig."
+  },
+  {
+   "n": 6,
+   "ar": "سَوَآءٌ عَلَيۡهِمۡ أَسۡتَغۡفَرۡتَ لَهُمۡ أَمۡ لَمۡ تَسۡتَغۡفِرۡ لَهُمۡ لَن يَغۡفِرَ ٱللَّهُ لَهُمۡۚ إِنَّ ٱللَّهَ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡفَٰسِقِينَ",
+   "nl": "Het is voor hen gelijk of u vergiffenis voor hen vraagt of niet — Allah zal hen nooit vergeven. Waarlijk, Allah leidt het verdorven volk niet."
+  },
+  {
+   "n": 7,
+   "ar": "هُمُ ٱلَّذِينَ يَقُولُونَ لَا تُنفِقُواْ عَلَىٰ مَنۡ عِندَ رَسُولِ ٱللَّهِ حَتَّىٰ يَنفَضُّواْۗ وَلِلَّهِ خَزَآئِنُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلَٰكِنَّ ٱلۡمُنَٰفِقِينَ لَا يَفۡقَهُونَ",
+   "nl": "Zij zijn degenen die zeggen: 'Geeft niet uit aan degenen die bij de boodschapper van Allah zijn totdat zij uiteenvallen.' Maar aan Allah behoren de schatten van de hemelen en de aarde, al begrijpen de huichelaars dat niet."
+  },
+  {
+   "n": 8,
+   "ar": "يَقُولُونَ لَئِن رَّجَعۡنَآ إِلَى ٱلۡمَدِينَةِ لَيُخۡرِجَنَّ ٱلۡأَعَزُّ مِنۡهَا ٱلۡأَذَلَّۚ وَلِلَّهِ ٱلۡعِزَّةُ وَلِرَسُولِهِۦ وَلِلۡمُؤۡمِنِينَ وَلَٰكِنَّ ٱلۡمُنَٰفِقِينَ لَا يَعۡلَمُونَ",
+   "nl": "Zij zeggen: 'Als wij naar Medina terugkeren zal de edele de verachtelijke daaruit verdrijven.' Maar de eer behoort Allah toe, en Zijn boodschapper, en de gelovigen — al weten de huichelaars dat niet."
+  },
+  {
+   "n": 9,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُلۡهِكُمۡ أَمۡوَٰلُكُمۡ وَلَآ أَوۡلَٰدُكُمۡ عَن ذِكۡرِ ٱللَّهِۚ وَمَن يَفۡعَلۡ ذَٰلِكَ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ",
+   "nl": "O gij die gelooft! Laat uw bezittingen en uw kinderen u niet afleiden van de gedachtenis van Allah. En wie dat doet — zij zijn de verliezers."
+  },
+  {
+   "n": 10,
+   "ar": "وَأَنفِقُواْ مِن مَّا رَزَقۡنَٰكُم مِّن قَبۡلِ أَن يَأۡتِيَ أَحَدَكُمُ ٱلۡمَوۡتُ فَيَقُولَ رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّـٰلِحِينَ",
+   "nl": "En geeft uit van wat Wij u hebben geschonken voordat de dood tot een van u komt en hij dan zegt: 'Mijn Heer, als U mij slechts nog een korte tijd uitstel gaf, dan zou ik mij bekommeren om de armen en zou ik tot de rechtvaardigen behoren.'"
+  },
+  {
+   "n": 11,
+   "ar": "وَلَن يُؤَخِّرَ ٱللَّهُ نَفۡسًا إِذَا جَآءَ أَجَلُهَاۚ وَٱللَّهُ خَبِيرُۢ بِمَا تَعۡمَلُونَ",
+   "nl": "En Allah verleent nooit uitstel aan een ziel wanneer haar termijn is gekomen. En Allah is op de hoogte van wat u doet."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Munafiqun werd geopenbaard in het vijfde jaar na de Hidjra, naar aanleiding van het gedrag van Abdullah ibn Ubayy ibn Salul — het hoofd van de huichelaars in Medina. Hij beweerde moslim te zijn maar saboteerde de gemeenschap van binnenuit. De soera stelt zijn ware gezicht bloot.",
+  "situatie": "Vers 4 — hun lichamen bevallen u, hun woorden klinken goed — beschrijft hoe gevaarlijk huichelaars zijn: ze zijn aantrekkelijk van buiten maar hol van binnen, als holle houten planken. Ze klinken overtuigend maar hebben geen geloof in hun harten.",
+  "boodschap": "Vers 10 is een van de meest soberende verzen van de Koran: de stervende mens die smeekt om nog een kans — om te geven, om goed te doen. Maar de tijd is voorbij. De les: doe het nu. Wacht niet op het moment dat je meer geld hebt, meer tijd, meer energie. Nu is alles wat je hebt.",
+  "moderne_les": "Vers 9 — laat bezittingen en kinderen u niet afleiden van dhikr — is een waarschuwing voor de moderne drukke mens. Carrière, opvoeding, huis, sociale media — ze zijn allemaal goed, maar niet als ze de gedachtenis van Allah verdringen. Prioriteiten bepalen wie we zijn."
+ }
 }

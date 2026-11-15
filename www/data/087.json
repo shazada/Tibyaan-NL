@@ -1,32 +1,108 @@
 {
-  "q": 87,
-  "name": "Al-A'la",
-  "desc": "De Allerhoogste — lof voor de Allerhoogste Heer; de belofte dat de Koran nooit vergeten zal worden; de voorkeur voor het Hiernamaals boven de wereld.",
-  "ayahs": [
-    {"n": 1, "ar": "سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى", "nl": "Verheerlijk de naam van uw Allerhoogste Heer."},
-    {"n": 2, "ar": "الَّذِي خَلَقَ فَسَوَّىٰ", "nl": "Degene Die schiep en evenwichtig maakte."},
-    {"n": 3, "ar": "وَالَّذِي قَدَّرَ فَهَدَىٰ", "nl": "En Degene Die bepaalde en leidde."},
-    {"n": 4, "ar": "وَالَّذِي أَخْرَجَ الْمَرْعَىٰ", "nl": "En Degene Die het weidegras tevoorschijn bracht."},
-    {"n": 5, "ar": "فَجَعَلَهُ غُثَاءً أَحْوَىٰ", "nl": "En het tot donker stoppels maakte."},
-    {"n": 6, "ar": "سَنُقْرِئُكَ فَلَا تَنسَىٰ", "nl": "Wij zullen u doen reciteren zodat u niet vergeet."},
-    {"n": 7, "ar": "إِلَّا مَا شَاءَ اللَّهُ ۚ إِنَّهُ يَعْلَمُ الْجَهْرَ وَمَا يَخْفَىٰ", "nl": "Behalve wat Allah wil. Waarlijk, Hij weet het openbare en wat verborgen is."},
-    {"n": 8, "ar": "وَنُيَسِّرُكَ لِلْيُسْرَىٰ", "nl": "En Wij zullen het voor u gemakkelijk maken."},
-    {"n": 9, "ar": "فَذَكِّرْ إِن نَّفَعَتِ الذِّكْرَىٰ", "nl": "Vermaan dan — indien de vermaning baat."},
-    {"n": 10, "ar": "سَيَذَّكَّرُ مَن يَخْشَىٰ", "nl": "Degene die vreest zal de vermaning in herinnering houden."},
-    {"n": 11, "ar": "وَيَتَجَنَّبُهَا الْأَشْقَى", "nl": "En de ellendigste zal haar mijden."},
-    {"n": 12, "ar": "الَّذِي يَصْلَى النَّارَ الْكُبْرَىٰ", "nl": "Degene die het grootste vuur zal binnengaan."},
-    {"n": 13, "ar": "ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ", "nl": "Dan zal hij daarin noch sterven noch leven."},
-    {"n": 14, "ar": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ", "nl": "Hij is zeker geslaagd die zich reinigt."},
-    {"n": 15, "ar": "وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ", "nl": "En de naam van zijn Heer gedenkt en bidt."},
-    {"n": 16, "ar": "بَلْ تُؤْثِرُونَ الْحَيَاةَ الدُّنْيَا", "nl": "Maar u geeft de voorkeur aan het wereldse leven."},
-    {"n": 17, "ar": "وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ", "nl": "Terwijl het Hiernamaals beter en blijvend is."},
-    {"n": 18, "ar": "إِنَّ هَٰذَا لَفِي الصُّحُفِ الْأُولَىٰ", "nl": "Waarlijk, dit staat in de vroegere boekrollen."},
-    {"n": 19, "ar": "صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ", "nl": "De boekrollen van Ibrahim en Musa."}
-  ],
-  "uitleg": {
-    "context": "Al-A'la werd geopenbaard in de vroege Mekkaanse periode. De Profeet ﷺ reciteerde deze soera in het eerste rakaat van het vrijdaggebed en het Eid-gebed, samen met Al-Ghashiya. Vers 6-7 zijn een directe belofte van Allah: Ik zal zorgen dat u de Koran niet vergeet — behalve wat Allah wil.",
-    "situatie": "De Profeet ﷺ was bang dat hij openbaringen zou vergeten en probeerde ze te snel te reciteren om ze te onthouden. Allah stelde hem gerust: Wij zorgen dat u het onthoudt. Dit is dezelfde belofte als in Al-Hijr (15:9) — de bewarendheid van de Koran is een goddelijke garantie.",
-    "boodschap": "Vers 14-15 verbinden succes aan zelfreiniging en dhikr: wie zich reinigt van shirk, zonden en slechte gewoonten, en Allah gedenkt — is geslaagd. Dit is de islamitische definitie van Eid: na de vasten van Ramadan of de opoffering van Eid al-Adha kom je gelouterd en verheerlijk je Allah.",
-    "moderne_les": "Vers 17 — het Hiernamaals is beter en blijvend — is een dagelijkse herinnering bij elke keuze. Dit baantje of die integriteit? Dit comfort of die plicht? De wereld trekt; het Hiernamaals wacht. Wie dit vers internalisseert, maakt betere keuzes, dag na dag."
+ "q": 87,
+ "name": "Al-A'la",
+ "desc": "De Allerhoogste — lof voor de Allerhoogste Heer; de belofte dat de Koran nooit vergeten zal worden; de voorkeur voor het Hiernamaals boven de wereld.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "سَبِّحِ ٱسۡمَ رَبِّكَ ٱلۡأَعۡلَى",
+   "nl": "Verheerlijk de naam van uw Allerhoogste Heer."
+  },
+  {
+   "n": 2,
+   "ar": "ٱلَّذِي خَلَقَ فَسَوَّىٰ",
+   "nl": "Degene Die schiep en evenwichtig maakte."
+  },
+  {
+   "n": 3,
+   "ar": "وَٱلَّذِي قَدَّرَ فَهَدَىٰ",
+   "nl": "En Degene Die bepaalde en leidde."
+  },
+  {
+   "n": 4,
+   "ar": "وَٱلَّذِيٓ أَخۡرَجَ ٱلۡمَرۡعَىٰ",
+   "nl": "En Degene Die het weidegras tevoorschijn bracht."
+  },
+  {
+   "n": 5,
+   "ar": "فَجَعَلَهُۥ غُثَآءً أَحۡوَىٰ",
+   "nl": "En het tot donker stoppels maakte."
+  },
+  {
+   "n": 6,
+   "ar": "سَنُقۡرِئُكَ فَلَا تَنسَىٰٓ",
+   "nl": "Wij zullen u doen reciteren zodat u niet vergeet."
+  },
+  {
+   "n": 7,
+   "ar": "إِلَّا مَا شَآءَ ٱللَّهُۚ إِنَّهُۥ يَعۡلَمُ ٱلۡجَهۡرَ وَمَا يَخۡفَىٰ",
+   "nl": "Behalve wat Allah wil. Waarlijk, Hij weet het openbare en wat verborgen is."
+  },
+  {
+   "n": 8,
+   "ar": "وَنُيَسِّرُكَ لِلۡيُسۡرَىٰ",
+   "nl": "En Wij zullen het voor u gemakkelijk maken."
+  },
+  {
+   "n": 9,
+   "ar": "فَذَكِّرۡ إِن نَّفَعَتِ ٱلذِّكۡرَىٰ",
+   "nl": "Vermaan dan — indien de vermaning baat."
+  },
+  {
+   "n": 10,
+   "ar": "سَيَذَّكَّرُ مَن يَخۡشَىٰ",
+   "nl": "Degene die vreest zal de vermaning in herinnering houden."
+  },
+  {
+   "n": 11,
+   "ar": "وَيَتَجَنَّبُهَا ٱلۡأَشۡقَى",
+   "nl": "En de ellendigste zal haar mijden."
+  },
+  {
+   "n": 12,
+   "ar": "ٱلَّذِي يَصۡلَى ٱلنَّارَ ٱلۡكُبۡرَىٰ",
+   "nl": "Degene die het grootste vuur zal binnengaan."
+  },
+  {
+   "n": 13,
+   "ar": "ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحۡيَىٰ",
+   "nl": "Dan zal hij daarin noch sterven noch leven."
+  },
+  {
+   "n": 14,
+   "ar": "قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ",
+   "nl": "Hij is zeker geslaagd die zich reinigt."
+  },
+  {
+   "n": 15,
+   "ar": "وَذَكَرَ ٱسۡمَ رَبِّهِۦ فَصَلَّىٰ",
+   "nl": "En de naam van zijn Heer gedenkt en bidt."
+  },
+  {
+   "n": 16,
+   "ar": "بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا",
+   "nl": "Maar u geeft de voorkeur aan het wereldse leven."
+  },
+  {
+   "n": 17,
+   "ar": "وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ",
+   "nl": "Terwijl het Hiernamaals beter en blijvend is."
+  },
+  {
+   "n": 18,
+   "ar": "إِنَّ هَٰذَا لَفِي ٱلصُّحُفِ ٱلۡأُولَىٰ",
+   "nl": "Waarlijk, dit staat in de vroegere boekrollen."
+  },
+  {
+   "n": 19,
+   "ar": "صُحُفِ إِبۡرَٰهِيمَ وَمُوسَىٰ",
+   "nl": "De boekrollen van Ibrahim en Musa."
   }
+ ],
+ "uitleg": {
+  "context": "Al-A'la werd geopenbaard in de vroege Mekkaanse periode. De Profeet ﷺ reciteerde deze soera in het eerste rakaat van het vrijdaggebed en het Eid-gebed, samen met Al-Ghashiya. Vers 6-7 zijn een directe belofte van Allah: Ik zal zorgen dat u de Koran niet vergeet — behalve wat Allah wil.",
+  "situatie": "De Profeet ﷺ was bang dat hij openbaringen zou vergeten en probeerde ze te snel te reciteren om ze te onthouden. Allah stelde hem gerust: Wij zorgen dat u het onthoudt. Dit is dezelfde belofte als in Al-Hijr (15:9) — de bewarendheid van de Koran is een goddelijke garantie.",
+  "boodschap": "Vers 14-15 verbinden succes aan zelfreiniging en dhikr: wie zich reinigt van shirk, zonden en slechte gewoonten, en Allah gedenkt — is geslaagd. Dit is de islamitische definitie van Eid: na de vasten van Ramadan of de opoffering van Eid al-Adha kom je gelouterd en verheerlijk je Allah.",
+  "moderne_les": "Vers 17 — het Hiernamaals is beter en blijvend — is een dagelijkse herinnering bij elke keuze. Dit baantje of die integriteit? Dit comfort of die plicht? De wereld trekt; het Hiernamaals wacht. Wie dit vers internalisseert, maakt betere keuzes, dag na dag."
+ }
 }

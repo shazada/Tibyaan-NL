@@ -1,38 +1,278 @@
 {
-  "q": 42,
-  "name": "Ash-Shura",
-  "desc": "Het Overleg — de eenheid van alle profetische religies; overleg als islamitisch bestuursprincipe; de wijzen van goddelijke openbaring.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "حم",
-      "nl": "Ha Mim."
-    },
-    {
-      "n": 2,
-      "ar": "عسق",
-      "nl": "'Ayn Sin Qaf."
-    },
-    {
-      "n": 11,
-      "ar": "فَاطِرُ السَّمَاوَاتِ وَالْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا وَمِنَ الْأَنْعَامِ أَزْوَاجًا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ",
-      "nl": "De Schepper van de hemelen en de aarde. Hij heeft voor u uit uzelf echtgenotes gemaakt en uit het vee paren. Hij vermenigvuldigt u daarmee. Er is niets gelijk aan Hem. En Hij is de Alhorende, de Alziende."
-    },
-    {
-      "n": 38,
-      "ar": "وَالَّذِينَ اسْتَجَابُوا لِرَبِّهِمْ وَأَقَامُوا الصَّلَاةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ",
-      "nl": "En degenen die aan hun Heer gehoor geven en het gebed onderhouden, en wier zaken door overleg onder hen worden beslist, en die uitgeven van wat Wij hun hebben geschonken."
-    },
-    {
-      "n": 40,
-      "ar": "وَجَزَاءُ سَيِّئَةٍ سَيِّئَةٌ مِّثْلُهَا ۖ فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُ عَلَى اللَّهِ ۚ إِنَّهُ لَا يُحِبُّ الظَّالِمِينَ",
-      "nl": "En de vergelding van een slechte daad is een gelijke slechte daad. Maar wie vergeeft en verbetert — zijn beloning is bij Allah. Waarlijk, Hij heeft de onrechtplegers niet lief."
-    }
-  ],
-  "uitleg": {
-    "context": "Ash-Shura werd geopenbaard in de late Mekkaanse periode. De soera legt vast dat alle profetische religies — van Ibrahim tot Musa tot 'Isa tot Muhammad ﷺ — één boodschap hadden. Vers 38 introduceert shura (overleg) als een islamitisch principe van bestuur — de grondslag van islamitische democratische gedachte.",
-    "situatie": "De Mekkanen vroegen hoe Allah met mensen communiceert. De soera antwoordt: via openbaring, via een boodschapper, of via een sluier. De Koran is de meest directe en volledige communicatie — het finale Woord.",
-    "boodschap": "Vers 11 — niets is gelijk aan Hem — is de islamitische kern van tanzih: Allah is boven elke vergelijking, elk beeld, elke beperkte menselijke conceptie. Hij hoort en ziet — maar niet zoals wij horen en zien. Vers 40 balanceert rechtvaardigheid met vergiffenis: vergelden is toegestaan, maar vergeven is beter.",
-    "moderne_les": "Vers 38 — shura, overleg — is 1400 jaar voor moderne democratie een principe van collectieve besluitvorming. Islamitisch leiderschap is niet dictatuur maar raadpleging. Een leider die niet luistert naar zijn gemeenschap handelt in strijd met de Koran."
+ "q": 42,
+ "name": "Ash-Shura",
+ "desc": "Het Overleg — de eenheid van alle profetische religies; overleg als islamitisch bestuursprincipe; de wijzen van goddelijke openbaring.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "حمٓ",
+   "nl": "Ha Mim."
+  },
+  {
+   "n": 2,
+   "ar": "عٓسٓقٓ",
+   "nl": "'Ayn Sin Qaf."
+  },
+  {
+   "n": 3,
+   "ar": "كَذَٰلِكَ يُوحِيٓ إِلَيۡكَ وَإِلَى ٱلَّذِينَ مِن قَبۡلِكَ ٱللَّهُ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+   "nl": "Zo openbaart Allah, de Almachtige, de Alwijze, aan u en aan degenen vóór u."
+  },
+  {
+   "n": 4,
+   "ar": "لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+   "nl": "Aan Hem behoort wat in de hemelen en wat op de aarde is, en Hij is de Verhevene, de Geweldige."
+  },
+  {
+   "n": 5,
+   "ar": "تَكَادُ ٱلسَّمَٰوَٰتُ يَتَفَطَّرۡنَ مِن فَوۡقِهِنَّۚ وَٱلۡمَلَـٰٓئِكَةُ يُسَبِّحُونَ بِحَمۡدِ رَبِّهِمۡ وَيَسۡتَغۡفِرُونَ لِمَن فِي ٱلۡأَرۡضِۗ أَلَآ إِنَّ ٱللَّهَ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+   "nl": "Bijna scheuren de hemelen van bovenaf uiteen, terwijl de engelen de lof van hun Heer verheerlijken en vergeving vragen voor wie op de aarde zijn. Weet, waarlijk, Allah is de Vergevensgezinde, de Meest Barmhartige."
+  },
+  {
+   "n": 6,
+   "ar": "وَٱلَّذِينَ ٱتَّخَذُواْ مِن دُونِهِۦٓ أَوۡلِيَآءَ ٱللَّهُ حَفِيظٌ عَلَيۡهِمۡ وَمَآ أَنتَ عَلَيۡهِم بِوَكِيلٖ",
+   "nl": "En degenen die buiten Hem beschermers nemen: Allah waakt over hen, en u bent geen behoeder over hen."
+  },
+  {
+   "n": 7,
+   "ar": "وَكَذَٰلِكَ أَوۡحَيۡنَآ إِلَيۡكَ قُرۡءَانًا عَرَبِيّٗا لِّتُنذِرَ أُمَّ ٱلۡقُرَىٰ وَمَنۡ حَوۡلَهَا وَتُنذِرَ يَوۡمَ ٱلۡجَمۡعِ لَا رَيۡبَ فِيهِۚ فَرِيقٞ فِي ٱلۡجَنَّةِ وَفَرِيقٞ فِي ٱلسَّعِيرِ",
+   "nl": "En zo hebben Wij aan u een Arabische Koran geopenbaard, opdat u de Moeder der steden en wie eromheen zijn waarschuwt, en opdat u waarschuwt voor de Dag van de Verzameling, waaraan geen twijfel is. Een groep in het Paradijs en een groep in het laaiende Vuur."
+  },
+  {
+   "n": 8,
+   "ar": "وَلَوۡ شَآءَ ٱللَّهُ لَجَعَلَهُمۡ أُمَّةٗ وَٰحِدَةٗ وَلَٰكِن يُدۡخِلُ مَن يَشَآءُ فِي رَحۡمَتِهِۦۚ وَٱلظَّـٰلِمُونَ مَا لَهُم مِّن وَلِيّٖ وَلَا نَصِيرٍ",
+   "nl": "En als Allah het had gewild, had Hij hen tot één gemeenschap gemaakt, maar Hij laat wie Hij wil binnengaan in Zijn barmhartigheid. En de onrechtplegers hebben geen beschermer en geen helper."
+  },
+  {
+   "n": 9,
+   "ar": "أَمِ ٱتَّخَذُواْ مِن دُونِهِۦٓ أَوۡلِيَآءَۖ فَٱللَّهُ هُوَ ٱلۡوَلِيُّ وَهُوَ يُحۡيِ ٱلۡمَوۡتَىٰ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+   "nl": "Of hebben zij buiten Hem beschermers genomen? Maar Allah, Hij is de Beschermer, en Hij brengt de doden tot leven, en Hij is tot alle dingen in staat."
+  },
+  {
+   "n": 10,
+   "ar": "وَمَا ٱخۡتَلَفۡتُمۡ فِيهِ مِن شَيۡءٖ فَحُكۡمُهُۥٓ إِلَى ٱللَّهِۚ ذَٰلِكُمُ ٱللَّهُ رَبِّي عَلَيۡهِ تَوَكَّلۡتُ وَإِلَيۡهِ أُنِيبُ",
+   "nl": "En waarover u ook van mening verschilt, het oordeel daarover is aan Allah. Dat is Allah, mijn Heer; op Hem vertrouw ik en tot Hem wend ik mij."
+  },
+  {
+   "n": 11,
+   "ar": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ جَعَلَ لَكُم مِّنۡ أَنفُسِكُمۡ أَزۡوَٰجٗا وَمِنَ ٱلۡأَنۡعَٰمِ أَزۡوَٰجٗا يَذۡرَؤُكُمۡ فِيهِۚ لَيۡسَ كَمِثۡلِهِۦ شَيۡءٞۖ وَهُوَ ٱلسَّمِيعُ ٱلۡبَصِيرُ",
+   "nl": "De Schepper van de hemelen en de aarde. Hij heeft voor u uit uzelf echtgenotes gemaakt en uit het vee paren. Hij vermenigvuldigt u daarmee. Er is niets gelijk aan Hem. En Hij is de Alhorende, de Alziende."
+  },
+  {
+   "n": 12,
+   "ar": "لَهُۥ مَقَالِيدُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ وَيَقۡدِرُۚ إِنَّهُۥ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+   "nl": "Aan Hem behoren de sleutels van de hemelen en de aarde. Hij verruimt de voorziening voor wie Hij wil en beperkt haar. Waarlijk, Hij is Alwetend over alle dingen."
+  },
+  {
+   "n": 13,
+   "ar": "۞شَرَعَ لَكُم مِّنَ ٱلدِّينِ مَا وَصَّىٰ بِهِۦ نُوحٗا وَٱلَّذِيٓ أَوۡحَيۡنَآ إِلَيۡكَ وَمَا وَصَّيۡنَا بِهِۦٓ إِبۡرَٰهِيمَ وَمُوسَىٰ وَعِيسَىٰٓۖ أَنۡ أَقِيمُواْ ٱلدِّينَ وَلَا تَتَفَرَّقُواْ فِيهِۚ كَبُرَ عَلَى ٱلۡمُشۡرِكِينَ مَا تَدۡعُوهُمۡ إِلَيۡهِۚ ٱللَّهُ يَجۡتَبِيٓ إِلَيۡهِ مَن يَشَآءُ وَيَهۡدِيٓ إِلَيۡهِ مَن يُنِيبُ",
+   "nl": "Hij heeft u van de godsdienst voorgeschreven wat Hij Nuh heeft opgedragen, en wat Wij aan u hebben geopenbaard, en wat Wij Ibrahim, Musa en Isa hebben opgedragen: 'Onderhoud de godsdienst en raak daarin niet verdeeld.' Zwaar valt de veelgodendienaars datgene waartoe u hen uitnodigt. Allah kiest voor Zich wie Hij wil en leidt tot Zich wie zich tot Hem wendt."
+  },
+  {
+   "n": 14,
+   "ar": "وَمَا تَفَرَّقُوٓاْ إِلَّا مِنۢ بَعۡدِ مَا جَآءَهُمُ ٱلۡعِلۡمُ بَغۡيَۢا بَيۡنَهُمۡۚ وَلَوۡلَا كَلِمَةٞ سَبَقَتۡ مِن رَّبِّكَ إِلَىٰٓ أَجَلٖ مُّسَمّٗى لَّقُضِيَ بَيۡنَهُمۡۚ وَإِنَّ ٱلَّذِينَ أُورِثُواْ ٱلۡكِتَٰبَ مِنۢ بَعۡدِهِمۡ لَفِي شَكّٖ مِّنۡهُ مُرِيبٖ",
+   "nl": "En zij raakten pas verdeeld nadat de kennis tot hen was gekomen, uit onderlinge afgunst. En als er niet een woord van uw Heer was voorafgegaan tot een vastgestelde termijn, zou er zeker tussen hen zijn beslist. En waarlijk, degenen die na hen het Boek hebben geërfd, verkeren daarover in verontrustende twijfel."
+  },
+  {
+   "n": 15,
+   "ar": "فَلِذَٰلِكَ فَٱدۡعُۖ وَٱسۡتَقِمۡ كَمَآ أُمِرۡتَۖ وَلَا تَتَّبِعۡ أَهۡوَآءَهُمۡۖ وَقُلۡ ءَامَنتُ بِمَآ أَنزَلَ ٱللَّهُ مِن كِتَٰبٖۖ وَأُمِرۡتُ لِأَعۡدِلَ بَيۡنَكُمُۖ ٱللَّهُ رَبُّنَا وَرَبُّكُمۡۖ لَنَآ أَعۡمَٰلُنَا وَلَكُمۡ أَعۡمَٰلُكُمۡۖ لَا حُجَّةَ بَيۡنَنَا وَبَيۡنَكُمُۖ ٱللَّهُ يَجۡمَعُ بَيۡنَنَاۖ وَإِلَيۡهِ ٱلۡمَصِيرُ",
+   "nl": "Nodig daarom uit, en wees standvastig zoals u is bevolen, en volg hun begeerten niet. En zeg: 'Ik geloof in wat Allah aan Boek heeft neergezonden, en mij is bevolen rechtvaardig tussen u te handelen. Allah is onze Heer en uw Heer. Voor ons zijn onze daden en voor u uw daden. Er is geen twist tussen ons en u. Allah zal ons bijeenbrengen, en tot Hem is de terugkeer.'"
+  },
+  {
+   "n": 16,
+   "ar": "وَٱلَّذِينَ يُحَآجُّونَ فِي ٱللَّهِ مِنۢ بَعۡدِ مَا ٱسۡتُجِيبَ لَهُۥ حُجَّتُهُمۡ دَاحِضَةٌ عِندَ رَبِّهِمۡ وَعَلَيۡهِمۡ غَضَبٞ وَلَهُمۡ عَذَابٞ شَدِيدٌ",
+   "nl": "En degenen die over Allah twisten nadat aan Hem gehoor is gegeven, hun argument is krachteloos bij hun Heer; op hen rust toorn en voor hen is er een strenge bestraffing."
+  },
+  {
+   "n": 17,
+   "ar": "ٱللَّهُ ٱلَّذِيٓ أَنزَلَ ٱلۡكِتَٰبَ بِٱلۡحَقِّ وَٱلۡمِيزَانَۗ وَمَا يُدۡرِيكَ لَعَلَّ ٱلسَّاعَةَ قَرِيبٞ",
+   "nl": "Allah is het Die het Boek met de waarheid heeft neergezonden, en de Weegschaal. En wat doet u weten? Wellicht is het Uur nabij."
+  },
+  {
+   "n": 18,
+   "ar": "يَسۡتَعۡجِلُ بِهَا ٱلَّذِينَ لَا يُؤۡمِنُونَ بِهَاۖ وَٱلَّذِينَ ءَامَنُواْ مُشۡفِقُونَ مِنۡهَا وَيَعۡلَمُونَ أَنَّهَا ٱلۡحَقُّۗ أَلَآ إِنَّ ٱلَّذِينَ يُمَارُونَ فِي ٱلسَّاعَةِ لَفِي ضَلَٰلِۭ بَعِيدٍ",
+   "nl": "Degenen die er niet in geloven, willen het verhaasten, maar degenen die geloven, zijn er bevreesd voor en weten dat het de waarheid is. Weet, waarlijk, degenen die over het Uur twisten, verkeren in vergaande dwaling."
+  },
+  {
+   "n": 19,
+   "ar": "ٱللَّهُ لَطِيفُۢ بِعِبَادِهِۦ يَرۡزُقُ مَن يَشَآءُۖ وَهُوَ ٱلۡقَوِيُّ ٱلۡعَزِيزُ",
+   "nl": "Allah is zachtmoedig jegens Zijn dienaren; Hij voorziet wie Hij wil. En Hij is de Sterke, de Almachtige."
+  },
+  {
+   "n": 20,
+   "ar": "مَن كَانَ يُرِيدُ حَرۡثَ ٱلۡأٓخِرَةِ نَزِدۡ لَهُۥ فِي حَرۡثِهِۦۖ وَمَن كَانَ يُرِيدُ حَرۡثَ ٱلدُّنۡيَا نُؤۡتِهِۦ مِنۡهَا وَمَا لَهُۥ فِي ٱلۡأٓخِرَةِ مِن نَّصِيبٍ",
+   "nl": "Wie de oogst van het Hiernamaals wenst, voor hem vermeerderen Wij zijn oogst; en wie de oogst van deze wereld wenst, hem geven Wij daarvan, maar hij heeft in het Hiernamaals geen aandeel."
+  },
+  {
+   "n": 21,
+   "ar": "أَمۡ لَهُمۡ شُرَكَـٰٓؤُاْ شَرَعُواْ لَهُم مِّنَ ٱلدِّينِ مَا لَمۡ يَأۡذَنۢ بِهِ ٱللَّهُۚ وَلَوۡلَا كَلِمَةُ ٱلۡفَصۡلِ لَقُضِيَ بَيۡنَهُمۡۗ وَإِنَّ ٱلظَّـٰلِمِينَ لَهُمۡ عَذَابٌ أَلِيمٞ",
+   "nl": "Of hebben zij deelgenoten die hun van de godsdienst hebben voorgeschreven waarvoor Allah geen toestemming heeft gegeven? En als het beslissende woord er niet was, zou er zeker tussen hen zijn beslist. En waarlijk, voor de onrechtplegers is er een pijnlijke bestraffing."
+  },
+  {
+   "n": 22,
+   "ar": "تَرَى ٱلظَّـٰلِمِينَ مُشۡفِقِينَ مِمَّا كَسَبُواْ وَهُوَ وَاقِعُۢ بِهِمۡۗ وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ فِي رَوۡضَاتِ ٱلۡجَنَّاتِۖ لَهُم مَّا يَشَآءُونَ عِندَ رَبِّهِمۡۚ ذَٰلِكَ هُوَ ٱلۡفَضۡلُ ٱلۡكَبِيرُ",
+   "nl": "U zult de onrechtplegers bevreesd zien voor wat zij hebben verworven, en het zal hen treffen. En degenen die geloven en goede werken verrichten, zijn in de weiden van de Tuinen; voor hen is er bij hun Heer wat zij wensen. Dat is de grote gunst."
+  },
+  {
+   "n": 23,
+   "ar": "ذَٰلِكَ ٱلَّذِي يُبَشِّرُ ٱللَّهُ عِبَادَهُ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِۗ قُل لَّآ أَسۡـَٔلُكُمۡ عَلَيۡهِ أَجۡرًا إِلَّا ٱلۡمَوَدَّةَ فِي ٱلۡقُرۡبَىٰۗ وَمَن يَقۡتَرِفۡ حَسَنَةٗ نَّزِدۡ لَهُۥ فِيهَا حُسۡنًاۚ إِنَّ ٱللَّهَ غَفُورٞ شَكُورٌ",
+   "nl": "Dat is waarmee Allah Zijn dienaren verblijdt die geloven en goede werken verrichten. Zeg: 'Ik vraag u daarvoor geen beloning, slechts de genegenheid op grond van verwantschap.' En wie een goede daad verricht, voor hem vermeerderen Wij het goede daarin. Waarlijk, Allah is Vergevensgezind, Erkentelijk."
+  },
+  {
+   "n": 24,
+   "ar": "أَمۡ يَقُولُونَ ٱفۡتَرَىٰ عَلَى ٱللَّهِ كَذِبٗاۖ فَإِن يَشَإِ ٱللَّهُ يَخۡتِمۡ عَلَىٰ قَلۡبِكَۗ وَيَمۡحُ ٱللَّهُ ٱلۡبَٰطِلَ وَيُحِقُّ ٱلۡحَقَّ بِكَلِمَٰتِهِۦٓۚ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+   "nl": "Of zeggen zij: 'Hij heeft een leugen over Allah verzonnen'? Maar als Allah het wil, verzegelt Hij uw hart. En Allah wist de valsheid uit en bevestigt de waarheid door Zijn woorden. Voorwaar, Hij is Alwetend over wat in de harten is."
+  },
+  {
+   "n": 25,
+   "ar": "وَهُوَ ٱلَّذِي يَقۡبَلُ ٱلتَّوۡبَةَ عَنۡ عِبَادِهِۦ وَيَعۡفُواْ عَنِ ٱلسَّيِّـَٔاتِ وَيَعۡلَمُ مَا تَفۡعَلُونَ",
+   "nl": "En Hij is het Die het berouw van Zijn dienaren aanvaardt en de slechte daden vergeeft, en Hij weet wat u doet."
+  },
+  {
+   "n": 26,
+   "ar": "وَيَسۡتَجِيبُ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَيَزِيدُهُم مِّن فَضۡلِهِۦۚ وَٱلۡكَٰفِرُونَ لَهُمۡ عَذَابٞ شَدِيدٞ",
+   "nl": "En Hij verhoort degenen die geloven en goede werken verrichten, en Hij vermeerdert hun uit Zijn gunst. En de ongelovigen, voor hen is er een strenge bestraffing."
+  },
+  {
+   "n": 27,
+   "ar": "۞وَلَوۡ بَسَطَ ٱللَّهُ ٱلرِّزۡقَ لِعِبَادِهِۦ لَبَغَوۡاْ فِي ٱلۡأَرۡضِ وَلَٰكِن يُنَزِّلُ بِقَدَرٖ مَّا يَشَآءُۚ إِنَّهُۥ بِعِبَادِهِۦ خَبِيرُۢ بَصِيرٞ",
+   "nl": "En als Allah de levensvoorziening voor Zijn dienaren ruim had gemaakt, zouden zij zeker buitensporig zijn geworden op aarde. Maar Hij zendt in de juiste maat neer wat Hij wil. Voorwaar, Hij is over Zijn dienaren Alkennend, Alziend."
+  },
+  {
+   "n": 28,
+   "ar": "وَهُوَ ٱلَّذِي يُنَزِّلُ ٱلۡغَيۡثَ مِنۢ بَعۡدِ مَا قَنَطُواْ وَيَنشُرُ رَحۡمَتَهُۥۚ وَهُوَ ٱلۡوَلِيُّ ٱلۡحَمِيدُ",
+   "nl": "En Hij is het Die de regen neerzendt nadat zij gewanhoopt hebben, en Hij verspreidt Zijn barmhartigheid. En Hij is de Beschermer, de Prijzenswaardige."
+  },
+  {
+   "n": 29,
+   "ar": "وَمِنۡ ءَايَٰتِهِۦ خَلۡقُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَثَّ فِيهِمَا مِن دَآبَّةٖۚ وَهُوَ عَلَىٰ جَمۡعِهِمۡ إِذَا يَشَآءُ قَدِيرٞ",
+   "nl": "En tot Zijn tekenen behoort de schepping van de hemelen en de aarde en van de levende wezens die Hij in beide heeft verspreid. En Hij is bij machte hen te verzamelen wanneer Hij wil."
+  },
+  {
+   "n": 30,
+   "ar": "وَمَآ أَصَٰبَكُم مِّن مُّصِيبَةٖ فَبِمَا كَسَبَتۡ أَيۡدِيكُمۡ وَيَعۡفُواْ عَن كَثِيرٖ",
+   "nl": "En welke ramp u ook treft, het is vanwege wat uw handen hebben verricht, en Hij vergeeft veel."
+  },
+  {
+   "n": 31,
+   "ar": "وَمَآ أَنتُم بِمُعۡجِزِينَ فِي ٱلۡأَرۡضِۖ وَمَا لَكُم مِّن دُونِ ٱللَّهِ مِن وَلِيّٖ وَلَا نَصِيرٖ",
+   "nl": "En u kunt op aarde niet ontkomen, en u hebt naast Allah geen beschermer en geen helper."
+  },
+  {
+   "n": 32,
+   "ar": "وَمِنۡ ءَايَٰتِهِ ٱلۡجَوَارِ فِي ٱلۡبَحۡرِ كَٱلۡأَعۡلَٰمِ",
+   "nl": "En tot Zijn tekenen behoren de schepen op de zee, als bergen."
+  },
+  {
+   "n": 33,
+   "ar": "إِن يَشَأۡ يُسۡكِنِ ٱلرِّيحَ فَيَظۡلَلۡنَ رَوَاكِدَ عَلَىٰ ظَهۡرِهِۦٓۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّكُلِّ صَبَّارٖ شَكُورٍ",
+   "nl": "Als Hij wil, doet Hij de wind bedaren, zodat zij roerloos op het oppervlak ervan blijven liggen. Voorwaar, daarin zijn zeker tekenen voor iedere geduldige, dankbare."
+  },
+  {
+   "n": 34,
+   "ar": "أَوۡ يُوبِقۡهُنَّ بِمَا كَسَبُواْ وَيَعۡفُ عَن كَثِيرٖ",
+   "nl": "Of Hij doet ze vergaan vanwege wat zij hebben verricht, en Hij vergeeft veel."
+  },
+  {
+   "n": 35,
+   "ar": "وَيَعۡلَمَ ٱلَّذِينَ يُجَٰدِلُونَ فِيٓ ءَايَٰتِنَا مَا لَهُم مِّن مَّحِيصٖ",
+   "nl": "En opdat degenen die over Onze tekenen twisten weten dat er voor hen geen uitweg is."
+  },
+  {
+   "n": 36,
+   "ar": "فَمَآ أُوتِيتُم مِّن شَيۡءٖ فَمَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ وَمَا عِندَ ٱللَّهِ خَيۡرٞ وَأَبۡقَىٰ لِلَّذِينَ ءَامَنُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+   "nl": "Wat u ook gegeven is, het is slechts genot van het wereldse leven. En wat bij Allah is, is beter en blijvender voor degenen die geloven en op hun Heer vertrouwen."
+  },
+  {
+   "n": 37,
+   "ar": "وَٱلَّذِينَ يَجۡتَنِبُونَ كَبَـٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ وَإِذَا مَا غَضِبُواْ هُمۡ يَغۡفِرُونَ",
+   "nl": "En degenen die de grote zonden en de schandelijkheden vermijden, en die, wanneer zij toornig zijn, vergeven."
+  },
+  {
+   "n": 38,
+   "ar": "وَٱلَّذِينَ ٱسۡتَجَابُواْ لِرَبِّهِمۡ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَمۡرُهُمۡ شُورَىٰ بَيۡنَهُمۡ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ",
+   "nl": "En degenen die aan hun Heer gehoor geven en het gebed onderhouden, en wier zaken door overleg onder hen worden beslist, en die uitgeven van wat Wij hun hebben geschonken."
+  },
+  {
+   "n": 39,
+   "ar": "وَٱلَّذِينَ إِذَآ أَصَابَهُمُ ٱلۡبَغۡيُ هُمۡ يَنتَصِرُونَ",
+   "nl": "En degenen die, wanneer onderdrukking hen treft, zich verweren."
+  },
+  {
+   "n": 40,
+   "ar": "وَجَزَـٰٓؤُاْ سَيِّئَةٖ سَيِّئَةٞ مِّثۡلُهَاۖ فَمَنۡ عَفَا وَأَصۡلَحَ فَأَجۡرُهُۥ عَلَى ٱللَّهِۚ إِنَّهُۥ لَا يُحِبُّ ٱلظَّـٰلِمِينَ",
+   "nl": "En de vergelding van een slechte daad is een gelijke slechte daad. Maar wie vergeeft en verbetert — zijn beloning is bij Allah. Waarlijk, Hij heeft de onrechtplegers niet lief."
+  },
+  {
+   "n": 41,
+   "ar": "وَلَمَنِ ٱنتَصَرَ بَعۡدَ ظُلۡمِهِۦ فَأُوْلَـٰٓئِكَ مَا عَلَيۡهِم مِّن سَبِيلٍ",
+   "nl": "En wie zich verweert nadat hem onrecht is aangedaan, tegen hen is er geen weg van verwijt."
+  },
+  {
+   "n": 42,
+   "ar": "إِنَّمَا ٱلسَّبِيلُ عَلَى ٱلَّذِينَ يَظۡلِمُونَ ٱلنَّاسَ وَيَبۡغُونَ فِي ٱلۡأَرۡضِ بِغَيۡرِ ٱلۡحَقِّۚ أُوْلَـٰٓئِكَ لَهُمۡ عَذَابٌ أَلِيمٞ",
+   "nl": "De weg van verwijt is er slechts tegen degenen die de mensen onrecht aandoen en zonder recht buitensporig zijn op aarde. Zij zijn het voor wie er een pijnlijke bestraffing is."
+  },
+  {
+   "n": 43,
+   "ar": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنۡ عَزۡمِ ٱلۡأُمُورِ",
+   "nl": "En wie geduldig is en vergeeft, voorwaar, dat behoort zeker tot de vastberaden zaken."
+  },
+  {
+   "n": 44,
+   "ar": "وَمَن يُضۡلِلِ ٱللَّهُ فَمَا لَهُۥ مِن وَلِيّٖ مِّنۢ بَعۡدِهِۦۗ وَتَرَى ٱلظَّـٰلِمِينَ لَمَّا رَأَوُاْ ٱلۡعَذَابَ يَقُولُونَ هَلۡ إِلَىٰ مَرَدّٖ مِّن سَبِيلٖ",
+   "nl": "En wie Allah doet dwalen, voor hem is er na Hem geen beschermer. En u zult de onrechtplegers, wanneer zij de bestraffing zien, zien zeggen: 'Is er een weg om terug te keren?'"
+  },
+  {
+   "n": 45,
+   "ar": "وَتَرَىٰهُمۡ يُعۡرَضُونَ عَلَيۡهَا خَٰشِعِينَ مِنَ ٱلذُّلِّ يَنظُرُونَ مِن طَرۡفٍ خَفِيّٖۗ وَقَالَ ٱلَّذِينَ ءَامَنُوٓاْ إِنَّ ٱلۡخَٰسِرِينَ ٱلَّذِينَ خَسِرُوٓاْ أَنفُسَهُمۡ وَأَهۡلِيهِمۡ يَوۡمَ ٱلۡقِيَٰمَةِۗ أَلَآ إِنَّ ٱلظَّـٰلِمِينَ فِي عَذَابٖ مُّقِيمٖ",
+   "nl": "En u zult hen eraan zien worden voorgeleid, deemoedig van vernedering, kijkend met een heimelijke blik. En degenen die geloven zullen zeggen: 'Voorwaar, de verliezers zijn degenen die zichzelf en hun families verliezen op de Dag der Opstanding.' Weet, de onrechtplegers verkeren waarlijk in een blijvende bestraffing."
+  },
+  {
+   "n": 46,
+   "ar": "وَمَا كَانَ لَهُم مِّنۡ أَوۡلِيَآءَ يَنصُرُونَهُم مِّن دُونِ ٱللَّهِۗ وَمَن يُضۡلِلِ ٱللَّهُ فَمَا لَهُۥ مِن سَبِيلٍ",
+   "nl": "En zij zullen geen beschermers hebben die hen helpen buiten Allah. En wie Allah doet dwalen, voor hem is er geen weg."
+  },
+  {
+   "n": 47,
+   "ar": "ٱسۡتَجِيبُواْ لِرَبِّكُم مِّن قَبۡلِ أَن يَأۡتِيَ يَوۡمٞ لَّا مَرَدَّ لَهُۥ مِنَ ٱللَّهِۚ مَا لَكُم مِّن مَّلۡجَإٖ يَوۡمَئِذٖ وَمَا لَكُم مِّن نَّكِيرٖ",
+   "nl": "Geef gehoor aan uw Heer voordat er een Dag komt die van Allah niet wordt afgewend. Op die Dag zult u geen toevluchtsoord hebben en zult u niets kunnen ontkennen."
+  },
+  {
+   "n": 48,
+   "ar": "فَإِنۡ أَعۡرَضُواْ فَمَآ أَرۡسَلۡنَٰكَ عَلَيۡهِمۡ حَفِيظًاۖ إِنۡ عَلَيۡكَ إِلَّا ٱلۡبَلَٰغُۗ وَإِنَّآ إِذَآ أَذَقۡنَا ٱلۡإِنسَٰنَ مِنَّا رَحۡمَةٗ فَرِحَ بِهَاۖ وَإِن تُصِبۡهُمۡ سَيِّئَةُۢ بِمَا قَدَّمَتۡ أَيۡدِيهِمۡ فَإِنَّ ٱلۡإِنسَٰنَ كَفُورٞ",
+   "nl": "Maar als zij zich afwenden, dan hebben Wij u niet als bewaker over hen gezonden. Op u rust slechts de verkondiging. En voorwaar, wanneer Wij de mens barmhartigheid van Ons doen proeven, verheugt hij zich erover. Maar als hen iets kwaads treft vanwege wat hun handen hebben vooruitgezonden, dan is de mens waarlijk ondankbaar."
+  },
+  {
+   "n": 49,
+   "ar": "لِّلَّهِ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ يَخۡلُقُ مَا يَشَآءُۚ يَهَبُ لِمَن يَشَآءُ إِنَٰثٗا وَيَهَبُ لِمَن يَشَآءُ ٱلذُّكُورَ",
+   "nl": "Aan Allah behoort de heerschappij over de hemelen en de aarde. Hij schept wat Hij wil. Hij schenkt dochters aan wie Hij wil en Hij schenkt zonen aan wie Hij wil."
+  },
+  {
+   "n": 50,
+   "ar": "أَوۡ يُزَوِّجُهُمۡ ذُكۡرَانٗا وَإِنَٰثٗاۖ وَيَجۡعَلُ مَن يَشَآءُ عَقِيمًاۚ إِنَّهُۥ عَلِيمٞ قَدِيرٞ",
+   "nl": "Of Hij geeft hun beide, zonen en dochters, en Hij maakt onvruchtbaar wie Hij wil. Voorwaar, Hij is Alwetend, Almachtig."
+  },
+  {
+   "n": 51,
+   "ar": "۞وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحۡيًا أَوۡ مِن وَرَآيِٕ حِجَابٍ أَوۡ يُرۡسِلَ رَسُولٗا فَيُوحِيَ بِإِذۡنِهِۦ مَا يَشَآءُۚ إِنَّهُۥ عَلِيٌّ حَكِيمٞ",
+   "nl": "En het komt een mens niet toe dat Allah tot hem spreekt, behalve door openbaring, of van achter een afscheiding, of doordat Hij een boodschapper zendt die met Zijn toestemming openbaart wat Hij wil. Voorwaar, Hij is Verheven, Alwijs."
+  },
+  {
+   "n": 52,
+   "ar": "وَكَذَٰلِكَ أَوۡحَيۡنَآ إِلَيۡكَ رُوحٗا مِّنۡ أَمۡرِنَاۚ مَا كُنتَ تَدۡرِي مَا ٱلۡكِتَٰبُ وَلَا ٱلۡإِيمَٰنُ وَلَٰكِن جَعَلۡنَٰهُ نُورٗا نَّهۡدِي بِهِۦ مَن نَّشَآءُ مِنۡ عِبَادِنَاۚ وَإِنَّكَ لَتَهۡدِيٓ إِلَىٰ صِرَٰطٖ مُّسۡتَقِيمٖ",
+   "nl": "En zo hebben Wij aan u een geest geopenbaard door Ons bevel. U wist niet wat het Boek was, noch wat het geloof was, maar Wij hebben het tot een licht gemaakt waarmee Wij leiden wie Wij willen van Onze dienaren. En voorwaar, u leidt zeker naar een recht pad."
+  },
+  {
+   "n": 53,
+   "ar": "صِرَٰطِ ٱللَّهِ ٱلَّذِي لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ أَلَآ إِلَى ٱللَّهِ تَصِيرُ ٱلۡأُمُورُ",
+   "nl": "Het pad van Allah, aan Wie behoort al wat in de hemelen en al wat op de aarde is. Weet, tot Allah keren alle zaken terug."
   }
+ ],
+ "uitleg": {
+  "context": "Ash-Shura werd geopenbaard in de late Mekkaanse periode. De soera legt vast dat alle profetische religies — van Ibrahim tot Musa tot 'Isa tot Muhammad ﷺ — één boodschap hadden. Vers 38 introduceert shura (overleg) als een islamitisch principe van bestuur — de grondslag van islamitische democratische gedachte.",
+  "situatie": "De Mekkanen vroegen hoe Allah met mensen communiceert. De soera antwoordt: via openbaring, via een boodschapper, of via een sluier. De Koran is de meest directe en volledige communicatie — het finale Woord.",
+  "boodschap": "Vers 11 — niets is gelijk aan Hem — is de islamitische kern van tanzih: Allah is boven elke vergelijking, elk beeld, elke beperkte menselijke conceptie. Hij hoort en ziet — maar niet zoals wij horen en zien. Vers 40 balanceert rechtvaardigheid met vergiffenis: vergelden is toegestaan, maar vergeven is beter.",
+  "moderne_les": "Vers 38 — shura, overleg — is 1400 jaar voor moderne democratie een principe van collectieve besluitvorming. Islamitisch leiderschap is niet dictatuur maar raadpleging. Een leider die niet luistert naar zijn gemeenschap handelt in strijd met de Koran."
+ }
 }

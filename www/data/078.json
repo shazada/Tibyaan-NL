@@ -1,213 +1,213 @@
 {
-  "q": 78,
-  "name": "An-Naba",
-  "desc": "De Grote Tijding — de grote tijding van de opstanding waarover men van mening verschilt; beschrijvingen van Paradijs en Hel.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "عَمَّ يَتَسَاءَلُونَ",
-      "nl": "Waarover vragen zij elkaar?"
-    },
-    {
-      "n": 2,
-      "ar": "عَنِ النَّبَإِ الْعَظِيمِ",
-      "nl": "Over de Grote Tijding."
-    },
-    {
-      "n": 3,
-      "ar": "الَّذِي هُمْ فِيهِ مُخْتَلِفُونَ",
-      "nl": "Waarover zij van mening verschillen."
-    },
-    {
-      "n": 4,
-      "ar": "كَلَّا سَيَعْلَمُونَ",
-      "nl": "Voorzeker, zij zullen het weten!"
-    },
-    {
-      "n": 5,
-      "ar": "ثُمَّ كَلَّا سَيَعْلَمُونَ",
-      "nl": "Nogmaals, voorzeker, zij zullen het weten!"
-    },
-    {
-      "n": 6,
-      "ar": "أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا",
-      "nl": "Hebben Wij de aarde niet tot een rustplaats gemaakt?"
-    },
-    {
-      "n": 7,
-      "ar": "وَالْجِبَالَ أَوْتَادًا",
-      "nl": "En de bergen tot pinnen?"
-    },
-    {
-      "n": 8,
-      "ar": "وَخَلَقْنَاكُمْ أَزْوَاجًا",
-      "nl": "En Wij schiepen u in paren."
-    },
-    {
-      "n": 9,
-      "ar": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا",
-      "nl": "En Wij maakten uw slaap tot rust."
-    },
-    {
-      "n": 10,
-      "ar": "وَجَعَلْنَا اللَّيْلَ لِبَاسًا",
-      "nl": "En Wij maakten de nacht tot bedekking."
-    },
-    {
-      "n": 11,
-      "ar": "وَجَعَلْنَا النَّهَارَ مَعَاشًا",
-      "nl": "En Wij maakten de dag tot levensonderhoud."
-    },
-    {
-      "n": 12,
-      "ar": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا",
-      "nl": "En Wij bouwden boven u zeven sterke hemelen."
-    },
-    {
-      "n": 13,
-      "ar": "وَجَعَلْنَا سِرَاجًا وَهَّاجًا",
-      "nl": "En Wij maakten een stralende lamp."
-    },
-    {
-      "n": 14,
-      "ar": "وَأَنزَلْنَا مِنَ الْمُعْصِرَاتِ مَاءً ثَجَّاجًا",
-      "nl": "En Wij deden uit de regenrijke wolken overvloedig water neerdalen."
-    },
-    {
-      "n": 15,
-      "ar": "لِّنُخْرِجَ بِهِ حَبًّا وَنَبَاتًا",
-      "nl": "Opdat Wij daarmee koren en gewassen voortbrengen."
-    },
-    {
-      "n": 16,
-      "ar": "وَجَنَّاتٍ أَلْفَافًا",
-      "nl": "En dichtbegroeide tuinen."
-    },
-    {
-      "n": 17,
-      "ar": "إِنَّ يَوْمَ الْفَصْلِ كَانَ مِيقَاتًا",
-      "nl": "Waarlijk, de Dag van het Onderscheid is een afgesproken tijd."
-    },
-    {
-      "n": 18,
-      "ar": "يَوْمَ يُنفَخُ فِي الصُّورِ فَتَأْتُونَ أَفْوَاجًا",
-      "nl": "De Dag waarop in de Bazuin geblazen wordt en gij in menigten aankomt."
-    },
-    {
-      "n": 19,
-      "ar": "وَفُتِحَتِ السَّمَاءُ فَكَانَتْ أَبْوَابًا",
-      "nl": "En de hemel geopend wordt zodat hij vol poorten is."
-    },
-    {
-      "n": 20,
-      "ar": "وَسُيِّرَتِ الْجِبَالُ فَكَانَتْ سَرَابًا",
-      "nl": "En de bergen in beweging worden gebracht zodat zij een luchtspiegeling worden."
-    },
-    {
-      "n": 21,
-      "ar": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
-      "nl": "Waarlijk, de Hel is een hinderlaag."
-    },
-    {
-      "n": 22,
-      "ar": "لِّلطَّاغِينَ مَآبًا",
-      "nl": "Een terugkeerplaats voor de overtreders."
-    },
-    {
-      "n": 23,
-      "ar": "لَّابِثِينَ فِيهَا أَحْقَابًا",
-      "nl": "Zij verblijven daarin lange tijdperken."
-    },
-    {
-      "n": 24,
-      "ar": "لَّا يَذُوقُونَ فِيهَا بَرْدًا وَلَا شَرَابًا",
-      "nl": "Zij proeven daarin geen koelte noch drank."
-    },
-    {
-      "n": 25,
-      "ar": "إِلَّا حَمِيمًا وَغَسَّاقًا",
-      "nl": "Behalve kokend water en vuil etterwater."
-    },
-    {
-      "n": 26,
-      "ar": "جَزَاءً وِفَاقًا",
-      "nl": "Een passende vergelding."
-    },
-    {
-      "n": 27,
-      "ar": "إِنَّهُمْ كَانُوا لَا يَرْجُونَ حِسَابًا",
-      "nl": "Waarlijk, zij verwachtten geen afrekening."
-    },
-    {
-      "n": 28,
-      "ar": "وَكَذَّبُوا بِآيَاتِنَا كِذَّابًا",
-      "nl": "En zij loochenden Onze tekenen hardnekkig."
-    },
-    {
-      "n": 29,
-      "ar": "وَكُلَّ شَيْءٍ أَحْصَيْنَاهُ كِتَابًا",
-      "nl": "En alles hebben Wij in een Boek opgetekend."
-    },
-    {
-      "n": 30,
-      "ar": "فَذُوقُوا فَلَن نَّزِيدَكُمْ إِلَّا عَذَابًا",
-      "nl": "'Proeft dan! Wij zullen u slechts in bestraffing doen toenemen.'"
-    },
-    {
-      "n": 31,
-      "ar": "إِنَّ لِلْمُتَّقِينَ مَفَازًا",
-      "nl": "Waarlijk, voor de godvrezenden is er een triomf."
-    },
-    {
-      "n": 32,
-      "ar": "حَدَائِقَ وَأَعْنَابًا",
-      "nl": "Tuinen en wijngaarden."
-    },
-    {
-      "n": 33,
-      "ar": "وَكَوَاعِبَ أَتْرَابًا",
-      "nl": "En jonge vrouwen met volle borsten, gelijken in leeftijd."
-    },
-    {
-      "n": 34,
-      "ar": "وَكَأْسًا دِهَاقًا",
-      "nl": "En een overvloedige beker."
-    },
-    {
-      "n": 35,
-      "ar": "لَّا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا كِذَّابًا",
-      "nl": "Zij horen daarin geen ijdel gepraat noch leugen."
-    },
-    {
-      "n": 36,
-      "ar": "جَزَاءً مِّن رَّبِّكَ عَطَاءً حِسَابًا",
-      "nl": "Een beloning van uw Heer — een overvloedige gave."
-    },
-    {
-      "n": 37,
-      "ar": "رَّبِّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا الرَّحْمَٰنِ ۖ لَا يَمْلِكُونَ مِنْهُ خِطَابًا",
-      "nl": "De Heer van de hemelen en de aarde en al wat daartussenin is, de Barmhartige — zij bezitten van Hem geen bevoegdheid om te spreken."
-    },
-    {
-      "n": 38,
-      "ar": "يَوْمَ يَقُومُ الرُّوحُ وَالْمَلَائِكَةُ صَفًّا ۖ لَّا يَتَكَلَّمُونَ إِلَّا مَنْ أَذِنَ لَهُ الرَّحْمَٰنُ وَقَالَ صَوَابًا",
-      "nl": "De Dag waarop de Geest en de engelen in rijen staan. Zij spreken niet, behalve wie de Barmhartige toestemming geeft en die het juiste zegt."
-    },
-    {
-      "n": 39,
-      "ar": "ذَٰلِكَ الْيَوْمُ الْحَقُّ ۖ فَمَن شَاءَ اتَّخَذَ إِلَىٰ رَبِّهِ مَآبًا",
-      "nl": "Dat is de Dag der Waarheid — laat dan wie wil een weg naar zijn Heer inslaan."
-    },
-    {
-      "n": 40,
-      "ar": "إِنَّا أَنذَرْنَاكُمْ عَذَابًا قَرِيبًا يَوْمَ يَنظُرُ الْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ الْكَافِرُ يَا لَيْتَنِي كُنتُ تُرَابًا",
-      "nl": "Waarlijk, Wij hebben u gewaarschuwd voor een nabije bestraffing — de Dag waarop de mens ziet wat zijn handen hebben vooruitgezonden, en de ongelovige zegt: 'Had ik maar stof geweest!'"
-    }
-  ],
-  "uitleg": {
-    "context": "An-Naba werd geopenbaard in de vroege Mekkaanse periode. De 'Grote Tijding' is de opstanding — het onderwerp waarover de Mekkanen onderling discussieerden en twistten. De soera beantwoordt hun twijfels met bewijzen uit de schepping: de aarde als bed, de bergen als pinnen, de nacht als sluier, de dag als levensonderhoud.",
-    "situatie": "Vers 38 is een van de meest indrukwekkende beschrijvingen van de Dag des Oordeels: de Geest en de engelen staan in rijen, niemand spreekt zonder toestemming, en wie spreekt zegt slechts het ware. Geen advocaten, geen pleidooien, geen leugens.",
-    "boodschap": "Vers 40 — de ongelovige zegt: had ik maar stof geweest — is het toppunt van spijt. Liever niets zijn dan dit moment te moeten meemaken. Dit is de uiteindelijke les: de Dag des Oordeels is zo zwaar dat niet-bestaan beter lijkt dan verantwoording afleggen zonder geloof.",
-    "moderne_les": "An-Naba beschrijft het Paradijs als een 'mafaza' — een triomf, een redding, een veilige haven. De godvrezenden triomferen — niet omdat het leven gemakkelijk was, maar omdat ze standhielden. Elk moeilijk moment in dit leven is een stap dichter bij die triomf."
+ "q": 78,
+ "name": "An-Naba",
+ "desc": "De Grote Tijding — de grote tijding van de opstanding waarover men van mening verschilt; beschrijvingen van Paradijs en Hel.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "عَمَّ يَتَسَآءَلُونَ",
+   "nl": "Waarover vragen zij elkaar?"
+  },
+  {
+   "n": 2,
+   "ar": "عَنِ ٱلنَّبَإِ ٱلۡعَظِيمِ",
+   "nl": "Over de Grote Tijding."
+  },
+  {
+   "n": 3,
+   "ar": "ٱلَّذِي هُمۡ فِيهِ مُخۡتَلِفُونَ",
+   "nl": "Waarover zij van mening verschillen."
+  },
+  {
+   "n": 4,
+   "ar": "كَلَّا سَيَعۡلَمُونَ",
+   "nl": "Voorzeker, zij zullen het weten!"
+  },
+  {
+   "n": 5,
+   "ar": "ثُمَّ كَلَّا سَيَعۡلَمُونَ",
+   "nl": "Nogmaals, voorzeker, zij zullen het weten!"
+  },
+  {
+   "n": 6,
+   "ar": "أَلَمۡ نَجۡعَلِ ٱلۡأَرۡضَ مِهَٰدٗا",
+   "nl": "Hebben Wij de aarde niet tot een rustplaats gemaakt?"
+  },
+  {
+   "n": 7,
+   "ar": "وَٱلۡجِبَالَ أَوۡتَادٗا",
+   "nl": "En de bergen tot pinnen?"
+  },
+  {
+   "n": 8,
+   "ar": "وَخَلَقۡنَٰكُمۡ أَزۡوَٰجٗا",
+   "nl": "En Wij schiepen u in paren."
+  },
+  {
+   "n": 9,
+   "ar": "وَجَعَلۡنَا نَوۡمَكُمۡ سُبَاتٗا",
+   "nl": "En Wij maakten uw slaap tot rust."
+  },
+  {
+   "n": 10,
+   "ar": "وَجَعَلۡنَا ٱلَّيۡلَ لِبَاسٗا",
+   "nl": "En Wij maakten de nacht tot bedekking."
+  },
+  {
+   "n": 11,
+   "ar": "وَجَعَلۡنَا ٱلنَّهَارَ مَعَاشٗا",
+   "nl": "En Wij maakten de dag tot levensonderhoud."
+  },
+  {
+   "n": 12,
+   "ar": "وَبَنَيۡنَا فَوۡقَكُمۡ سَبۡعٗا شِدَادٗا",
+   "nl": "En Wij bouwden boven u zeven sterke hemelen."
+  },
+  {
+   "n": 13,
+   "ar": "وَجَعَلۡنَا سِرَاجٗا وَهَّاجٗا",
+   "nl": "En Wij maakten een stralende lamp."
+  },
+  {
+   "n": 14,
+   "ar": "وَأَنزَلۡنَا مِنَ ٱلۡمُعۡصِرَٰتِ مَآءٗ ثَجَّاجٗا",
+   "nl": "En Wij deden uit de regenrijke wolken overvloedig water neerdalen."
+  },
+  {
+   "n": 15,
+   "ar": "لِّنُخۡرِجَ بِهِۦ حَبّٗا وَنَبَاتٗا",
+   "nl": "Opdat Wij daarmee koren en gewassen voortbrengen."
+  },
+  {
+   "n": 16,
+   "ar": "وَجَنَّـٰتٍ أَلۡفَافًا",
+   "nl": "En dichtbegroeide tuinen."
+  },
+  {
+   "n": 17,
+   "ar": "إِنَّ يَوۡمَ ٱلۡفَصۡلِ كَانَ مِيقَٰتٗا",
+   "nl": "Waarlijk, de Dag van het Onderscheid is een afgesproken tijd."
+  },
+  {
+   "n": 18,
+   "ar": "يَوۡمَ يُنفَخُ فِي ٱلصُّورِ فَتَأۡتُونَ أَفۡوَاجٗا",
+   "nl": "De Dag waarop in de Bazuin geblazen wordt en gij in menigten aankomt."
+  },
+  {
+   "n": 19,
+   "ar": "وَفُتِحَتِ ٱلسَّمَآءُ فَكَانَتۡ أَبۡوَٰبٗا",
+   "nl": "En de hemel geopend wordt zodat hij vol poorten is."
+  },
+  {
+   "n": 20,
+   "ar": "وَسُيِّرَتِ ٱلۡجِبَالُ فَكَانَتۡ سَرَابًا",
+   "nl": "En de bergen in beweging worden gebracht zodat zij een luchtspiegeling worden."
+  },
+  {
+   "n": 21,
+   "ar": "إِنَّ جَهَنَّمَ كَانَتۡ مِرۡصَادٗا",
+   "nl": "Waarlijk, de Hel is een hinderlaag."
+  },
+  {
+   "n": 22,
+   "ar": "لِّلطَّـٰغِينَ مَـَٔابٗا",
+   "nl": "Een terugkeerplaats voor de overtreders."
+  },
+  {
+   "n": 23,
+   "ar": "لَّـٰبِثِينَ فِيهَآ أَحۡقَابٗا",
+   "nl": "Zij verblijven daarin lange tijdperken."
+  },
+  {
+   "n": 24,
+   "ar": "لَّا يَذُوقُونَ فِيهَا بَرۡدٗا وَلَا شَرَابًا",
+   "nl": "Zij proeven daarin geen koelte noch drank."
+  },
+  {
+   "n": 25,
+   "ar": "إِلَّا حَمِيمٗا وَغَسَّاقٗا",
+   "nl": "Behalve kokend water en vuil etterwater."
+  },
+  {
+   "n": 26,
+   "ar": "جَزَآءٗ وِفَاقًا",
+   "nl": "Een passende vergelding."
+  },
+  {
+   "n": 27,
+   "ar": "إِنَّهُمۡ كَانُواْ لَا يَرۡجُونَ حِسَابٗا",
+   "nl": "Waarlijk, zij verwachtten geen afrekening."
+  },
+  {
+   "n": 28,
+   "ar": "وَكَذَّبُواْ بِـَٔايَٰتِنَا كِذَّابٗا",
+   "nl": "En zij loochenden Onze tekenen hardnekkig."
+  },
+  {
+   "n": 29,
+   "ar": "وَكُلَّ شَيۡءٍ أَحۡصَيۡنَٰهُ كِتَٰبٗا",
+   "nl": "En alles hebben Wij in een Boek opgetekend."
+  },
+  {
+   "n": 30,
+   "ar": "فَذُوقُواْ فَلَن نَّزِيدَكُمۡ إِلَّا عَذَابًا",
+   "nl": "'Proeft dan! Wij zullen u slechts in bestraffing doen toenemen.'"
+  },
+  {
+   "n": 31,
+   "ar": "إِنَّ لِلۡمُتَّقِينَ مَفَازًا",
+   "nl": "Waarlijk, voor de godvrezenden is er een triomf."
+  },
+  {
+   "n": 32,
+   "ar": "حَدَآئِقَ وَأَعۡنَٰبٗا",
+   "nl": "Tuinen en wijngaarden."
+  },
+  {
+   "n": 33,
+   "ar": "وَكَوَاعِبَ أَتۡرَابٗا",
+   "nl": "En jonge vrouwen met volle borsten, gelijken in leeftijd."
+  },
+  {
+   "n": 34,
+   "ar": "وَكَأۡسٗا دِهَاقٗا",
+   "nl": "En een overvloedige beker."
+  },
+  {
+   "n": 35,
+   "ar": "لَّا يَسۡمَعُونَ فِيهَا لَغۡوٗا وَلَا كِذَّـٰبٗا",
+   "nl": "Zij horen daarin geen ijdel gepraat noch leugen."
+  },
+  {
+   "n": 36,
+   "ar": "جَزَآءٗ مِّن رَّبِّكَ عَطَآءً حِسَابٗا",
+   "nl": "Een beloning van uw Heer — een overvloedige gave."
+  },
+  {
+   "n": 37,
+   "ar": "رَّبِّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا ٱلرَّحۡمَٰنِۖ لَا يَمۡلِكُونَ مِنۡهُ خِطَابٗا",
+   "nl": "De Heer van de hemelen en de aarde en al wat daartussenin is, de Barmhartige — zij bezitten van Hem geen bevoegdheid om te spreken."
+  },
+  {
+   "n": 38,
+   "ar": "يَوۡمَ يَقُومُ ٱلرُّوحُ وَٱلۡمَلَـٰٓئِكَةُ صَفّٗاۖ لَّا يَتَكَلَّمُونَ إِلَّا مَنۡ أَذِنَ لَهُ ٱلرَّحۡمَٰنُ وَقَالَ صَوَابٗا",
+   "nl": "De Dag waarop de Geest en de engelen in rijen staan. Zij spreken niet, behalve wie de Barmhartige toestemming geeft en die het juiste zegt."
+  },
+  {
+   "n": 39,
+   "ar": "ذَٰلِكَ ٱلۡيَوۡمُ ٱلۡحَقُّۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ مَـَٔابًا",
+   "nl": "Dat is de Dag der Waarheid — laat dan wie wil een weg naar zijn Heer inslaan."
+  },
+  {
+   "n": 40,
+   "ar": "إِنَّآ أَنذَرۡنَٰكُمۡ عَذَابٗا قَرِيبٗا يَوۡمَ يَنظُرُ ٱلۡمَرۡءُ مَا قَدَّمَتۡ يَدَاهُ وَيَقُولُ ٱلۡكَافِرُ يَٰلَيۡتَنِي كُنتُ تُرَٰبَۢا",
+   "nl": "Waarlijk, Wij hebben u gewaarschuwd voor een nabije bestraffing — de Dag waarop de mens ziet wat zijn handen hebben vooruitgezonden, en de ongelovige zegt: 'Had ik maar stof geweest!'"
   }
+ ],
+ "uitleg": {
+  "context": "An-Naba werd geopenbaard in de vroege Mekkaanse periode. De 'Grote Tijding' is de opstanding — het onderwerp waarover de Mekkanen onderling discussieerden en twistten. De soera beantwoordt hun twijfels met bewijzen uit de schepping: de aarde als bed, de bergen als pinnen, de nacht als sluier, de dag als levensonderhoud.",
+  "situatie": "Vers 38 is een van de meest indrukwekkende beschrijvingen van de Dag des Oordeels: de Geest en de engelen staan in rijen, niemand spreekt zonder toestemming, en wie spreekt zegt slechts het ware. Geen advocaten, geen pleidooien, geen leugens.",
+  "boodschap": "Vers 40 — de ongelovige zegt: had ik maar stof geweest — is het toppunt van spijt. Liever niets zijn dan dit moment te moeten meemaken. Dit is de uiteindelijke les: de Dag des Oordeels is zo zwaar dat niet-bestaan beter lijkt dan verantwoording afleggen zonder geloof.",
+  "moderne_les": "An-Naba beschrijft het Paradijs als een 'mafaza' — een triomf, een redding, een veilige haven. De godvrezenden triomferen — niet omdat het leven gemakkelijk was, maar omdat ze standhielden. Elk moeilijk moment in dit leven is een stap dichter bij die triomf."
+ }
 }

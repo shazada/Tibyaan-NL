@@ -1,158 +1,158 @@
 {
-  "q": 57,
-  "name": "Al-Hadid",
-  "desc": "Het IJzer — oproep tot bijdragen aan de zaak van Allah; het licht van de gelovigen op de Dag des Oordeels; het wereldse leven als vergankelijk spel; het neerdalen van het ijzer.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "سَبَّحَ لِلَّهِ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ وَهُوَ الْعَزِيزُ الْحَكِيمُ",
-      "nl": "Alles wat in de hemelen en op aarde is verheerlijkt Allah. En Hij is de Almachtige, de Alwijze."
-    },
-    {
-      "n": 2,
-      "ar": "لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۖ يُحْيِي وَيُمِيتُ ۖ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
-      "nl": "Hem behoort het koninkrijk van de hemelen en de aarde. Hij doet leven en Hij doet sterven. En Hij is over alle dingen Almachtig."
-    },
-    {
-      "n": 3,
-      "ar": "هُوَ الْأَوَّلُ وَالْآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ ۖ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ",
-      "nl": "Hij is de Eerste en de Laatste, de Uiterlijke en de Innerlijke. En Hij heeft kennis van alle dingen."
-    },
-    {
-      "n": 4,
-      "ar": "هُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ ۚ يَعْلَمُ مَا يَلِجُ فِي الْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنزِلُ مِنَ السَّمَاءِ وَمَا يَعْرُجُ فِيهَا ۖ وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
-      "nl": "Hij is Degene Die de hemelen en de aarde in zes dagen heeft geschapen, daarna heeft Hij Zich op de Troon gevestigd. Hij weet wat in de aarde doordringt en wat eruit komt, en wat uit de hemel neerdaalt en wat daarnaar opstijgt. En Hij is met u waar u ook bent. En Allah ziet wat u doet."
-    },
-    {
-      "n": 5,
-      "ar": "لَّهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۚ وَإِلَى اللَّهِ تُرْجَعُ الْأُمُورُ",
-      "nl": "Hem behoort het koninkrijk van de hemelen en de aarde. En tot Allah worden alle zaken teruggevoerd."
-    },
-    {
-      "n": 6,
-      "ar": "يُولِجُ اللَّيْلَ فِي النَّهَارِ وَيُولِجُ النَّهَارَ فِي اللَّيْلِ ۚ وَهُوَ عَلِيمٌ بِذَاتِ الصُّدُورِ",
-      "nl": "Hij laat de nacht in de dag overgaan en de dag in de nacht overgaan. En Hij weet wat in de borsten is."
-    },
-    {
-      "n": 7,
-      "ar": "آمِنُوا بِاللَّهِ وَرَسُولِهِ وَأَنفِقُوا مِمَّا جَعَلَكُم مُّسْتَخْلَفِينَ فِيهِ ۖ فَالَّذِينَ آمَنُوا مِنكُمْ وَأَنفَقُوا لَهُمْ أَجْرٌ كَبِيرٌ",
-      "nl": "Gelooft in Allah en Zijn boodschapper en geeft uit van hetgeen Hij u als beheerder heeft aangesteld. Degenen onder u die geloven en uitgeven — voor hen is een grote beloning."
-    },
-    {
-      "n": 8,
-      "ar": "وَمَا لَكُمْ لَا تُؤْمِنُونَ بِاللَّهِ ۙ وَالرَّسُولُ يَدْعُوكُمْ لِتُؤْمِنُوا بِرَبِّكُمْ وَقَدْ أَخَذَ مِيثَاقَكُمْ إِن كُنتُم مُّؤْمِنِينَ",
-      "nl": "En waarom gelooft u niet in Allah? De boodschapper nodigt u uit om in uw Heer te geloven, terwijl Hij reeds uw verbond heeft genomen — als u gelovigen wilt zijn."
-    },
-    {
-      "n": 9,
-      "ar": "هُوَ الَّذِي يُنَزِّلُ عَلَىٰ عَبْدِهِ آيَاتٍ بَيِّنَاتٍ لِّيُخْرِجَكُم مِّنَ الظُّلُمَاتِ إِلَى النُّورِ ۚ وَإِنَّ اللَّهَ بِكُمْ لَرَءُوفٌ رَّحِيمٌ",
-      "nl": "Hij is Degene Die aan Zijn dienaar duidelijke tekenen neerzend om u uit de duisternissen naar het licht te leiden. En waarlijk, Allah is jegens u Vriendelijk, Barmhartig."
-    },
-    {
-      "n": 10,
-      "ar": "وَمَا لَكُمْ أَلَّا تُنفِقُوا فِي سَبِيلِ اللَّهِ وَلِلَّهِ مِيرَاثُ السَّمَاوَاتِ وَالْأَرْضِ ۚ لَا يَسْتَوِي مِنكُم مَّنْ أَنفَقَ مِن قَبْلِ الْفَتْحِ وَقَاتَلَ ۚ أُولَٰئِكَ أَعْظَمُ دَرَجَةً مِّنَ الَّذِينَ أَنفَقُوا مِن بَعْدُ وَقَاتَلُوا ۚ وَكُلًّا وَعَدَ اللَّهُ الْحُسْنَىٰ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
-      "nl": "En waarom geeft u niet uit op de weg van Allah? Aan Allah behoort de erfenis van de hemelen en de aarde. Degenen onder u die voor de Verovering hebben uitgegeven en gestreden zijn niet gelijk aan degenen die daarna hebben uitgegeven en gestreden. Zij zijn groter in rang dan degenen die daarna hebben uitgegeven en gestreden. En Allah heeft beiden het goede beloofd. En Allah is op de hoogte van wat u doet."
-    },
-    {
-      "n": 11,
-      "ar": "مَّن ذَا الَّذِي يُقْرِضُ اللَّهَ قَرْضًا حَسَنًا فَيُضَاعِفَهُ لَهُ وَلَهُ أَجْرٌ كَرِيمٌ",
-      "nl": "Wie leent aan Allah een goede lening zodat Hij het voor hem verveelvoudigt? En voor hem is een edele beloning."
-    },
-    {
-      "n": 12,
-      "ar": "يَوْمَ تَرَى الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ يَسْعَىٰ نُورُهُم بَيْنَ أَيْدِيهِمْ وَبِأَيْمَانِهِم بُشْرَاكُمُ الْيَوْمَ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا ۚ ذَٰلِكَ هُوَ الْفَوْزُ الْعَظِيمُ",
-      "nl": "Op de dag dat u de gelovige mannen en gelovige vrouwen ziet met hun licht snel gaand vóór hen en aan hun rechterhand — de blijde tijding voor u vandaag zijn tuinen waardoor rivieren stromen, daarin eeuwig verblijvende. Dat is de geweldige overwinning."
-    },
-    {
-      "n": 13,
-      "ar": "يَوْمَ يَقُولُ الْمُنَافِقُونَ وَالْمُنَافِقَاتُ لِلَّذِينَ آمَنُوا انظُرُونَا نَقْتَبِسْ مِن نُّورِكُمْ ۖ قِيلَ ارْجِعُوا وَرَاءَكُمْ فَالْتَمِسُوا نُورًا ۖ فَضُرِبَ بَيْنَهُم بِسُورٍ لَّهُ بَابٌ بَاطِنُهُ فِيهِ الرَّحْمَةُ وَظَاهِرُهُ مِن قِبَلِهِ الْعَذَابُ",
-      "nl": "Op de dag dat de mannelijke en vrouwelijke huichelaars tot de gelovigen zeggen: 'Wacht op ons zodat wij van uw licht kunnen nemen.' Er wordt gezegd: 'Keert terug achter u en zoekt licht.' Dan wordt er een muur tussen hen geplaatst met een poort — aan de binnenzijde is barmhartigheid en aan de buitenzijde is bestraffing."
-    },
-    {
-      "n": 14,
-      "ar": "يُنَادُونَهُمْ أَلَمْ نَكُن مَّعَكُمْ ۖ قَالُوا بَلَىٰ وَلَٰكِنَّكُمْ فَتَنتُمْ أَنفُسَكُمْ وَتَرَبَّصْتُمْ وَارْتَبْتُمْ وَغَرَّتْكُمُ الْأَمَانِيُّ حَتَّىٰ جَاءَ أَمْرُ اللَّهِ وَغَرَّكُم بِاللَّهِ الْغَرُورُ",
-      "nl": "Zij roepen tot hen: 'Waren wij niet met u?' Zij zeggen: 'Ja, maar u heeft uzelf verleid, u heeft afgewacht, u heeft getwijfeld, en ijdele wensen hebben u bedrogen totdat het bevel van Allah kwam. En de Bedrieger heeft u bedrogen met betrekking tot Allah.'"
-    },
-    {
-      "n": 15,
-      "ar": "فَالْيَوْمَ لَا يُؤْخَذُ مِنكُمْ فِدْيَةٌ وَلَا مِنَ الَّذِينَ كَفَرُوا ۚ مَأْوَاكُمُ النَّارُ ۖ هِيَ مَوْلَاكُمْ ۖ وَبِئْسَ الْمَصِيرُ",
-      "nl": "Vandaag zal er geen losgeld van u worden aanvaard, noch van degenen die niet geloofden. Uw verblijfplaats is het Vuur — dat is uw beschermer — en het is een ellendige bestemming."
-    },
-    {
-      "n": 16,
-      "ar": "أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَن تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ وَمَا نَزَلَ مِنَ الْحَقِّ وَلَا يَكُونُوا كَالَّذِينَ أُوتُوا الْكِتَابَ مِن قَبْلُ فَطَالَ عَلَيْهِمُ الْأَمَدُ فَقَسَتْ قُلُوبُهُمْ ۖ وَكَثِيرٌ مِّنْهُمْ فَاسِقُونَ",
-      "nl": "Is de tijd niet aangebroken voor degenen die geloven dat hun harten vernederen voor de gedachtenis van Allah en voor de waarheid die is neergezonden? En dat zij niet zijn als degenen aan wie eerder het Boek was gegeven, voor wie de tijd zo lang duurde dat hun harten verhardden. En velen van hen zijn verdorven."
-    },
-    {
-      "n": 17,
-      "ar": "اعْلَمُوا أَنَّ اللَّهَ يُحْيِي الْأَرْضَ بَعْدَ مَوْتِهَا ۚ قَدْ بَيَّنَّا لَكُمُ الْآيَاتِ لَعَلَّكُمْ تَعْقِلُونَ",
-      "nl": "Weet dat Allah de aarde tot leven brengt na haar dood. Wij hebben u de tekenen duidelijk gemaakt opdat u wellicht nadenkt."
-    },
-    {
-      "n": 18,
-      "ar": "إِنَّ الْمُصَّدِّقِينَ وَالْمُصَّدِّقَاتِ وَأَقْرَضُوا اللَّهَ قَرْضًا حَسَنًا يُضَاعَفُ لَهُمْ وَلَهُمْ أَجْرٌ كَرِيمٌ",
-      "nl": "Waarlijk, de vrijgevige mannen en vrouwen die Allah een goede lening geven — voor hen zal het worden verveelvoudigd en voor hen is een edele beloning."
-    },
-    {
-      "n": 19,
-      "ar": "وَالَّذِينَ آمَنُوا بِاللَّهِ وَرُسُلِهِ أُولَٰئِكَ هُمُ الصِّدِّيقُونَ ۖ وَالشُّهَدَاءُ عِندَ رَبِّهِمْ لَهُمْ أَجْرُهُمْ وَنُورُهُمْ ۖ وَالَّذِينَ كَفَرُوا وَكَذَّبُوا بِآيَاتِنَا أُولَٰئِكَ أَصْحَابُ الْجَحِيمِ",
-      "nl": "En degenen die in Allah en Zijn boodschappers geloven — zij zijn de oprechten en de getuigen bij hun Heer. Voor hen is hun beloning en hun licht. En degenen die niet geloofden en Onze tekenen loochenden — zij zijn de bewoners van de Hel."
-    },
-    {
-      "n": 20,
-      "ar": "اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ الْكُفَّارَ نَبَاتُهُ ثُمَّ يَهِيجُ فَتَرَاهُ مُصْفَرًّا ثُمَّ يَكُونُ حُطَامًا ۖ وَفِي الْآخِرَةِ عَذَابٌ شَدِيدٌ وَمَغْفِرَةٌ مِّنَ اللَّهِ وَرِضْوَانٌ ۚ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ",
-      "nl": "Weet dat het wereldse leven slechts spel en vermaak is, en pronk, en wedijver onder u in rijkdom en kinderen — als de gelijkenis van regen waarvan de plantengroei de ongelovigen verbaasd doet staan, dan verdroogt het en u ziet het vergelen, dan wordt het stof. En in het Hiernamaals is zware bestraffing en vergiffenis van Allah en Zijn welbehagen. En het wereldse leven is slechts een bezigheid die bedriegt."
-    },
-    {
-      "n": 21,
-      "ar": "سَابِقُوا إِلَىٰ مَغْفِرَةٍ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا كَعَرْضِ السَّمَاءِ وَالْأَرْضِ أُعِدَّتْ لِلَّذِينَ آمَنُوا بِاللَّهِ وَرُسُلِهِ ۚ ذَٰلِكَ فَضْلُ اللَّهِ يُؤْتِيهِ مَن يَشَاءُ ۚ وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ",
-      "nl": "Wedijvert om vergiffenis van uw Heer en een Paradijs waarvan de breedte als de breedte van de hemel en de aarde is — bereid voor degenen die in Allah en Zijn boodschappers geloven. Dat is de gunst van Allah — Hij geeft het aan wie Hij wil. En Allah is de Bezitter van de grote gunst."
-    },
-    {
-      "n": 22,
-      "ar": "مَا أَصَابَ مِن مُّصِيبَةٍ فِي الْأَرْضِ وَلَا فِي أَنفُسِكُمْ إِلَّا فِي كِتَابٍ مِّن قَبْلِ أَن نَّبْرَأَهَا ۚ إِنَّ ذَٰلِكَ عَلَى اللَّهِ يَسِيرٌ",
-      "nl": "Geen ramp treft de aarde of uzelf tenzij het in een Boek staat vóórdat Wij het doen geschieden. Dat is waarlijk gemakkelijk voor Allah."
-    },
-    {
-      "n": 23,
-      "ar": "لِّكَيْلَا تَأْسَوْا عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا بِمَا آتَاكُمْ ۗ وَاللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
-      "nl": "Opdat u niet treurt over wat u ontsnapt is, en niet jubelt over wat Hij u gegeven heeft. En Allah heeft de verwaande opschepper niet lief."
-    },
-    {
-      "n": 24,
-      "ar": "الَّذِينَ يَبْخَلُونَ وَيَأْمُرُونَ النَّاسَ بِالْبُخْلِ ۗ وَمَن يَتَوَلَّ فَإِنَّ اللَّهَ هُوَ الْغَنِيُّ الْحَمِيدُ",
-      "nl": "Degenen die gierig zijn en de mensen tot gierigheid aanzetten. En wie zich afwendt — Allah is de Rijke, de Geprezen."
-    },
-    {
-      "n": 25,
-      "ar": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ ۖ وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ وَلِيَعْلَمَ اللَّهُ مَن يَنصُرُهُ وَرُسُلَهُ بِالْغَيْبِ ۚ إِنَّ اللَّهَ قَوِيٌّ عَزِيزٌ",
-      "nl": "Voorzeker, Wij hebben Onze boodschappers met de duidelijke bewijzen gezonden en het Boek en de Weegschaal met hen neergezonden opdat de mensen rechtvaardigheid betrachten. En Wij hebben het ijzer neergezonden, daarin is een hevige kracht en voordelen voor de mensen — opdat Allah weet wie Hem en Zijn boodschappers steunt in het verborgene. Waarlijk, Allah is Sterk, Almachtig."
-    },
-    {
-      "n": 26,
-      "ar": "وَلَقَدْ أَرْسَلْنَا نُوحًا وَإِبْرَاهِيمَ وَجَعَلْنَا فِي ذُرِّيَّتِهِمَا النُّبُوَّةَ وَالْكِتَابَ ۖ فَمِنْهُم مُّهْتَدٍ ۖ وَكَثِيرٌ مِّنْهُمْ فَاسِقُونَ",
-      "nl": "En voorzeker, Wij hebben Noeh en Ibrahim gezonden en Wij hebben in hun nageslacht de profetie en het Boek gesteld. Van hen is er rechtgeleid en velen van hen zijn verdorven."
-    },
-    {
-      "n": 27,
-      "ar": "ثُمَّ قَفَّيْنَا عَلَىٰ آثَارِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ابْنِ مَرْيَمَ وَآتَيْنَاهُ الْإِنجِيلَ وَجَعَلْنَا فِي قُلُوبِ الَّذِينَ اتَّبَعُوهُ رَأْفَةً وَرَحْمَةً وَرَهْبَانِيَّةً ابْتَدَعُوهَا مَا كَتَبْنَاهَا عَلَيْهِمْ إِلَّا ابْتِغَاءَ رِضْوَانِ اللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَآتَيْنَا الَّذِينَ آمَنُوا مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌ مِّنْهُمْ فَاسِقُونَ",
-      "nl": "Daarna deden Wij Onze boodschappers in hun voetsporen volgen, en Wij deden 'Isa, de zoon van Maryam, volgen en gaven hem het Evangelie. En Wij legden in de harten van degenen die hem volgden vriendelijkheid en barmhartigheid. En de kloosterbroederschap — zij hebben die zelf uitgevonden; Wij hebben hen dat niet opgelegd, behalve het zoeken naar het welbehagen van Allah. Maar zij betrachtten het niet zoals het betracht had moeten worden. Wij gaven aan degenen onder hen die geloofden hun beloning. En velen van hen zijn verdorven."
-    },
-    {
-      "n": 28,
-      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَآمِنُوا بِرَسُولِهِ يُؤْتِكُمْ كِفْلَيْنِ مِن رَّحْمَتِهِ وَيَجْعَل لَّكُمْ نُورًا تَمْشُونَ بِهِ وَيَغْفِرْ لَكُمْ ۚ وَاللَّهُ غَفُورٌ رَّحِيمٌ",
-      "nl": "O gij die gelooft! Vreest Allah en gelooft in Zijn boodschapper — Hij geeft u een dubbele portie van Zijn barmhartigheid en maakt voor u een licht waarmee u kunt lopen, en Hij vergeeft u. En Allah is Vergevensgezind, Barmhartig."
-    },
-    {
-      "n": 29,
-      "ar": "لِّئَلَّا يَعْلَمَ أَهْلُ الْكِتَابِ أَلَّا يَقْدِرُونَ عَلَىٰ شَيْءٍ مِّن فَضْلِ اللَّهِ ۙ وَأَنَّ الْفَضْلَ بِيَدِ اللَّهِ يُؤْتِيهِ مَن يَشَاءُ ۚ وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ",
-      "nl": "Opdat de Mensen van het Boek weten dat zij niets in handen hebben van de gunst van Allah, en dat de gunst in de hand van Allah is — Hij geeft het aan wie Hij wil. En Allah is de Bezitter van de grote gunst."
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Hadid werd geopenbaard in de Medinaanse periode. Vers 3 — Hij is de Eerste en de Laatste, de Uiterlijke en de Innerlijke — bevat vier van de meest diepgaande namen van Allah. De Profeet ﷺ reciteerde dit vers als smeekbede voor het slapen: 'Hij is de Eerste — er was niets voor Hem; de Laatste — er is niets na Hem.'",
-    "situatie": "De moslims van Medina werden opgeroepen bij te dragen voor de jihad — financieel en persoonlijk. Vers 20 geeft de motivatie: het wereldse leven is vergankelijk spel. Vers 21 geeft de alternatieve investering: wedijver om het Paradijs, zo breed als hemel en aarde.",
-    "boodschap": "Vers 25 noemt het ijzer als gave van Allah — met kracht én voordelen. Ijzer is de ruggengraat van de beschaving: gereedschap, wapens, bouw, transport. De Koran erkent materiële vooruitgang als goddelijke gift, mits gebruikt voor rechtvaardigheid.",
-    "moderne_les": "Vers 20 is de islamitische filosofie over de wereld: niet slecht, maar vergankelijk. Het is een middel, geen doel. Speel het spel van dit leven, maar vergeet dat het een spel is. De winnaars zijn degenen die investeren in wat blijft: geloof, kennis, goede daden, sadaqa."
+ "q": 57,
+ "name": "Al-Hadid",
+ "desc": "Het IJzer — oproep tot bijdragen aan de zaak van Allah; het licht van de gelovigen op de Dag des Oordeels; het wereldse leven als vergankelijk spel; het neerdalen van het ijzer.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+   "nl": "Alles wat in de hemelen en op aarde is verheerlijkt Allah. En Hij is de Almachtige, de Alwijze."
+  },
+  {
+   "n": 2,
+   "ar": "لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+   "nl": "Hem behoort het koninkrijk van de hemelen en de aarde. Hij doet leven en Hij doet sterven. En Hij is over alle dingen Almachtig."
+  },
+  {
+   "n": 3,
+   "ar": "هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّـٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ",
+   "nl": "Hij is de Eerste en de Laatste, de Uiterlijke en de Innerlijke. En Hij heeft kennis van alle dingen."
+  },
+  {
+   "n": 4,
+   "ar": "هُوَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٞ",
+   "nl": "Hij is Degene Die de hemelen en de aarde in zes dagen heeft geschapen, daarna heeft Hij Zich op de Troon gevestigd. Hij weet wat in de aarde doordringt en wat eruit komt, en wat uit de hemel neerdaalt en wat daarnaar opstijgt. En Hij is met u waar u ook bent. En Allah ziet wat u doet."
+  },
+  {
+   "n": 5,
+   "ar": "لَّهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَإِلَى ٱللَّهِ تُرۡجَعُ ٱلۡأُمُورُ",
+   "nl": "Hem behoort het koninkrijk van de hemelen en de aarde. En tot Allah worden alle zaken teruggevoerd."
+  },
+  {
+   "n": 6,
+   "ar": "يُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۚ وَهُوَ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+   "nl": "Hij laat de nacht in de dag overgaan en de dag in de nacht overgaan. En Hij weet wat in de borsten is."
+  },
+  {
+   "n": 7,
+   "ar": "ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُواْ مِمَّا جَعَلَكُم مُّسۡتَخۡلَفِينَ فِيهِۖ فَٱلَّذِينَ ءَامَنُواْ مِنكُمۡ وَأَنفَقُواْ لَهُمۡ أَجۡرٞ كَبِيرٞ",
+   "nl": "Gelooft in Allah en Zijn boodschapper en geeft uit van hetgeen Hij u als beheerder heeft aangesteld. Degenen onder u die geloven en uitgeven — voor hen is een grote beloning."
+  },
+  {
+   "n": 8,
+   "ar": "وَمَا لَكُمۡ لَا تُؤۡمِنُونَ بِٱللَّهِ وَٱلرَّسُولُ يَدۡعُوكُمۡ لِتُؤۡمِنُواْ بِرَبِّكُمۡ وَقَدۡ أَخَذَ مِيثَٰقَكُمۡ إِن كُنتُم مُّؤۡمِنِينَ",
+   "nl": "En waarom gelooft u niet in Allah? De boodschapper nodigt u uit om in uw Heer te geloven, terwijl Hij reeds uw verbond heeft genomen — als u gelovigen wilt zijn."
+  },
+  {
+   "n": 9,
+   "ar": "هُوَ ٱلَّذِي يُنَزِّلُ عَلَىٰ عَبۡدِهِۦٓ ءَايَٰتِۭ بَيِّنَٰتٖ لِّيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَإِنَّ ٱللَّهَ بِكُمۡ لَرَءُوفٞ رَّحِيمٞ",
+   "nl": "Hij is Degene Die aan Zijn dienaar duidelijke tekenen neerzend om u uit de duisternissen naar het licht te leiden. En waarlijk, Allah is jegens u Vriendelijk, Barmhartig."
+  },
+  {
+   "n": 10,
+   "ar": "وَمَا لَكُمۡ أَلَّا تُنفِقُواْ فِي سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا يَسۡتَوِي مِنكُم مَّنۡ أَنفَقَ مِن قَبۡلِ ٱلۡفَتۡحِ وَقَٰتَلَۚ أُوْلَـٰٓئِكَ أَعۡظَمُ دَرَجَةٗ مِّنَ ٱلَّذِينَ أَنفَقُواْ مِنۢ بَعۡدُ وَقَٰتَلُواْۚ وَكُلّٗا وَعَدَ ٱللَّهُ ٱلۡحُسۡنَىٰۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+   "nl": "En waarom geeft u niet uit op de weg van Allah? Aan Allah behoort de erfenis van de hemelen en de aarde. Degenen onder u die voor de Verovering hebben uitgegeven en gestreden zijn niet gelijk aan degenen die daarna hebben uitgegeven en gestreden. Zij zijn groter in rang dan degenen die daarna hebben uitgegeven en gestreden. En Allah heeft beiden het goede beloofd. En Allah is op de hoogte van wat u doet."
+  },
+  {
+   "n": 11,
+   "ar": "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ",
+   "nl": "Wie leent aan Allah een goede lening zodat Hij het voor hem verveelvoudigt? En voor hem is een edele beloning."
+  },
+  {
+   "n": 12,
+   "ar": "يَوۡمَ تَرَى ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ بُشۡرَىٰكُمُ ٱلۡيَوۡمَ جَنَّـٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ ذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+   "nl": "Op de dag dat u de gelovige mannen en gelovige vrouwen ziet met hun licht snel gaand vóór hen en aan hun rechterhand — de blijde tijding voor u vandaag zijn tuinen waardoor rivieren stromen, daarin eeuwig verblijvende. Dat is de geweldige overwinning."
+  },
+  {
+   "n": 13,
+   "ar": "يَوۡمَ يَقُولُ ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ لِلَّذِينَ ءَامَنُواْ ٱنظُرُونَا نَقۡتَبِسۡ مِن نُّورِكُمۡ قِيلَ ٱرۡجِعُواْ وَرَآءَكُمۡ فَٱلۡتَمِسُواْ نُورٗاۖ فَضُرِبَ بَيۡنَهُم بِسُورٖ لَّهُۥ بَابُۢ بَاطِنُهُۥ فِيهِ ٱلرَّحۡمَةُ وَظَٰهِرُهُۥ مِن قِبَلِهِ ٱلۡعَذَابُ",
+   "nl": "Op de dag dat de mannelijke en vrouwelijke huichelaars tot de gelovigen zeggen: 'Wacht op ons zodat wij van uw licht kunnen nemen.' Er wordt gezegd: 'Keert terug achter u en zoekt licht.' Dan wordt er een muur tussen hen geplaatst met een poort — aan de binnenzijde is barmhartigheid en aan de buitenzijde is bestraffing."
+  },
+  {
+   "n": 14,
+   "ar": "يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ",
+   "nl": "Zij roepen tot hen: 'Waren wij niet met u?' Zij zeggen: 'Ja, maar u heeft uzelf verleid, u heeft afgewacht, u heeft getwijfeld, en ijdele wensen hebben u bedrogen totdat het bevel van Allah kwam. En de Bedrieger heeft u bedrogen met betrekking tot Allah.'"
+  },
+  {
+   "n": 15,
+   "ar": "فَٱلۡيَوۡمَ لَا يُؤۡخَذُ مِنكُمۡ فِدۡيَةٞ وَلَا مِنَ ٱلَّذِينَ كَفَرُواْۚ مَأۡوَىٰكُمُ ٱلنَّارُۖ هِيَ مَوۡلَىٰكُمۡۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+   "nl": "Vandaag zal er geen losgeld van u worden aanvaard, noch van degenen die niet geloofden. Uw verblijfplaats is het Vuur — dat is uw beschermer — en het is een ellendige bestemming."
+  },
+  {
+   "n": 16,
+   "ar": "۞أَلَمۡ يَأۡنِ لِلَّذِينَ ءَامَنُوٓاْ أَن تَخۡشَعَ قُلُوبُهُمۡ لِذِكۡرِ ٱللَّهِ وَمَا نَزَلَ مِنَ ٱلۡحَقِّ وَلَا يَكُونُواْ كَٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ مِن قَبۡلُ فَطَالَ عَلَيۡهِمُ ٱلۡأَمَدُ فَقَسَتۡ قُلُوبُهُمۡۖ وَكَثِيرٞ مِّنۡهُمۡ فَٰسِقُونَ",
+   "nl": "Is de tijd niet aangebroken voor degenen die geloven dat hun harten vernederen voor de gedachtenis van Allah en voor de waarheid die is neergezonden? En dat zij niet zijn als degenen aan wie eerder het Boek was gegeven, voor wie de tijd zo lang duurde dat hun harten verhardden. En velen van hen zijn verdorven."
+  },
+  {
+   "n": 17,
+   "ar": "ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَاۚ قَدۡ بَيَّنَّا لَكُمُ ٱلۡأٓيَٰتِ لَعَلَّكُمۡ تَعۡقِلُونَ",
+   "nl": "Weet dat Allah de aarde tot leven brengt na haar dood. Wij hebben u de tekenen duidelijk gemaakt opdat u wellicht nadenkt."
+  },
+  {
+   "n": 18,
+   "ar": "إِنَّ ٱلۡمُصَّدِّقِينَ وَٱلۡمُصَّدِّقَٰتِ وَأَقۡرَضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعَفُ لَهُمۡ وَلَهُمۡ أَجۡرٞ كَرِيمٞ",
+   "nl": "Waarlijk, de vrijgevige mannen en vrouwen die Allah een goede lening geven — voor hen zal het worden verveelvoudigd en voor hen is een edele beloning."
+  },
+  {
+   "n": 19,
+   "ar": "وَٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦٓ أُوْلَـٰٓئِكَ هُمُ ٱلصِّدِّيقُونَۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمۡ لَهُمۡ أَجۡرُهُمۡ وَنُورُهُمۡۖ وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَـٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ",
+   "nl": "En degenen die in Allah en Zijn boodschappers geloven — zij zijn de oprechten en de getuigen bij hun Heer. Voor hen is hun beloning en hun licht. En degenen die niet geloofden en Onze tekenen loochenden — zij zijn de bewoners van de Hel."
+  },
+  {
+   "n": 20,
+   "ar": "ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٞ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرّٗا ثُمَّ يَكُونُ حُطَٰمٗاۖ وَفِي ٱلۡأٓخِرَةِ عَذَابٞ شَدِيدٞ وَمَغۡفِرَةٞ مِّنَ ٱللَّهِ وَرِضۡوَٰنٞۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ",
+   "nl": "Weet dat het wereldse leven slechts spel en vermaak is, en pronk, en wedijver onder u in rijkdom en kinderen — als de gelijkenis van regen waarvan de plantengroei de ongelovigen verbaasd doet staan, dan verdroogt het en u ziet het vergelen, dan wordt het stof. En in het Hiernamaals is zware bestraffing en vergiffenis van Allah en Zijn welbehagen. En het wereldse leven is slechts een bezigheid die bedriegt."
+  },
+  {
+   "n": 21,
+   "ar": "سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ أُعِدَّتۡ لِلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+   "nl": "Wedijvert om vergiffenis van uw Heer en een Paradijs waarvan de breedte als de breedte van de hemel en de aarde is — bereid voor degenen die in Allah en Zijn boodschappers geloven. Dat is de gunst van Allah — Hij geeft het aan wie Hij wil. En Allah is de Bezitter van de grote gunst."
+  },
+  {
+   "n": 22,
+   "ar": "مَآ أَصَابَ مِن مُّصِيبَةٖ فِي ٱلۡأَرۡضِ وَلَا فِيٓ أَنفُسِكُمۡ إِلَّا فِي كِتَٰبٖ مِّن قَبۡلِ أَن نَّبۡرَأَهَآۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٞ",
+   "nl": "Geen ramp treft de aarde of uzelf tenzij het in een Boek staat vóórdat Wij het doen geschieden. Dat is waarlijk gemakkelijk voor Allah."
+  },
+  {
+   "n": 23,
+   "ar": "لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٍ",
+   "nl": "Opdat u niet treurt over wat u ontsnapt is, en niet jubelt over wat Hij u gegeven heeft. En Allah heeft de verwaande opschepper niet lief."
+  },
+  {
+   "n": 24,
+   "ar": "ٱلَّذِينَ يَبۡخَلُونَ وَيَأۡمُرُونَ ٱلنَّاسَ بِٱلۡبُخۡلِۗ وَمَن يَتَوَلَّ فَإِنَّ ٱللَّهَ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ",
+   "nl": "Degenen die gierig zijn en de mensen tot gierigheid aanzetten. En wie zich afwendt — Allah is de Rijke, de Geprezen."
+  },
+  {
+   "n": 25,
+   "ar": "لَقَدۡ أَرۡسَلۡنَا رُسُلَنَا بِٱلۡبَيِّنَٰتِ وَأَنزَلۡنَا مَعَهُمُ ٱلۡكِتَٰبَ وَٱلۡمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلۡقِسۡطِۖ وَأَنزَلۡنَا ٱلۡحَدِيدَ فِيهِ بَأۡسٞ شَدِيدٞ وَمَنَٰفِعُ لِلنَّاسِ وَلِيَعۡلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلۡغَيۡبِۚ إِنَّ ٱللَّهَ قَوِيٌّ عَزِيزٞ",
+   "nl": "Voorzeker, Wij hebben Onze boodschappers met de duidelijke bewijzen gezonden en het Boek en de Weegschaal met hen neergezonden opdat de mensen rechtvaardigheid betrachten. En Wij hebben het ijzer neergezonden, daarin is een hevige kracht en voordelen voor de mensen — opdat Allah weet wie Hem en Zijn boodschappers steunt in het verborgene. Waarlijk, Allah is Sterk, Almachtig."
+  },
+  {
+   "n": 26,
+   "ar": "وَلَقَدۡ أَرۡسَلۡنَا نُوحٗا وَإِبۡرَٰهِيمَ وَجَعَلۡنَا فِي ذُرِّيَّتِهِمَا ٱلنُّبُوَّةَ وَٱلۡكِتَٰبَۖ فَمِنۡهُم مُّهۡتَدٖۖ وَكَثِيرٞ مِّنۡهُمۡ فَٰسِقُونَ",
+   "nl": "En voorzeker, Wij hebben Noeh en Ibrahim gezonden en Wij hebben in hun nageslacht de profetie en het Boek gesteld. Van hen is er rechtgeleid en velen van hen zijn verdorven."
+  },
+  {
+   "n": 27,
+   "ar": "ثُمَّ قَفَّيۡنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيۡنَا بِعِيسَى ٱبۡنِ مَرۡيَمَ وَءَاتَيۡنَٰهُ ٱلۡإِنجِيلَۖ وَجَعَلۡنَا فِي قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأۡفَةٗ وَرَحۡمَةٗۚ وَرَهۡبَانِيَّةً ٱبۡتَدَعُوهَا مَا كَتَبۡنَٰهَا عَلَيۡهِمۡ إِلَّا ٱبۡتِغَآءَ رِضۡوَٰنِ ٱللَّهِ فَمَا رَعَوۡهَا حَقَّ رِعَايَتِهَاۖ فَـَٔاتَيۡنَا ٱلَّذِينَ ءَامَنُواْ مِنۡهُمۡ أَجۡرَهُمۡۖ وَكَثِيرٞ مِّنۡهُمۡ فَٰسِقُونَ",
+   "nl": "Daarna deden Wij Onze boodschappers in hun voetsporen volgen, en Wij deden 'Isa, de zoon van Maryam, volgen en gaven hem het Evangelie. En Wij legden in de harten van degenen die hem volgden vriendelijkheid en barmhartigheid. En de kloosterbroederschap — zij hebben die zelf uitgevonden; Wij hebben hen dat niet opgelegd, behalve het zoeken naar het welbehagen van Allah. Maar zij betrachtten het niet zoals het betracht had moeten worden. Wij gaven aan degenen onder hen die geloofden hun beloning. En velen van hen zijn verdorven."
+  },
+  {
+   "n": 28,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَءَامِنُواْ بِرَسُولِهِۦ يُؤۡتِكُمۡ كِفۡلَيۡنِ مِن رَّحۡمَتِهِۦ وَيَجۡعَل لَّكُمۡ نُورٗا تَمۡشُونَ بِهِۦ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ",
+   "nl": "O gij die gelooft! Vreest Allah en gelooft in Zijn boodschapper — Hij geeft u een dubbele portie van Zijn barmhartigheid en maakt voor u een licht waarmee u kunt lopen, en Hij vergeeft u. En Allah is Vergevensgezind, Barmhartig."
+  },
+  {
+   "n": 29,
+   "ar": "لِّئَلَّا يَعۡلَمَ أَهۡلُ ٱلۡكِتَٰبِ أَلَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّن فَضۡلِ ٱللَّهِ وَأَنَّ ٱلۡفَضۡلَ بِيَدِ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+   "nl": "Opdat de Mensen van het Boek weten dat zij niets in handen hebben van de gunst van Allah, en dat de gunst in de hand van Allah is — Hij geeft het aan wie Hij wil. En Allah is de Bezitter van de grote gunst."
   }
+ ],
+ "uitleg": {
+  "context": "Al-Hadid werd geopenbaard in de Medinaanse periode. Vers 3 — Hij is de Eerste en de Laatste, de Uiterlijke en de Innerlijke — bevat vier van de meest diepgaande namen van Allah. De Profeet ﷺ reciteerde dit vers als smeekbede voor het slapen: 'Hij is de Eerste — er was niets voor Hem; de Laatste — er is niets na Hem.'",
+  "situatie": "De moslims van Medina werden opgeroepen bij te dragen voor de jihad — financieel en persoonlijk. Vers 20 geeft de motivatie: het wereldse leven is vergankelijk spel. Vers 21 geeft de alternatieve investering: wedijver om het Paradijs, zo breed als hemel en aarde.",
+  "boodschap": "Vers 25 noemt het ijzer als gave van Allah — met kracht én voordelen. Ijzer is de ruggengraat van de beschaving: gereedschap, wapens, bouw, transport. De Koran erkent materiële vooruitgang als goddelijke gift, mits gebruikt voor rechtvaardigheid.",
+  "moderne_les": "Vers 20 is de islamitische filosofie over de wereld: niet slecht, maar vergankelijk. Het is een middel, geen doel. Speel het spel van dit leven, maar vergeet dat het een spel is. De winnaars zijn degenen die investeren in wat blijft: geloof, kennis, goede daden, sadaqa."
+ }
 }

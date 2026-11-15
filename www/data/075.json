@@ -1,48 +1,213 @@
 {
-  "q": 75,
-  "name": "Al-Qiyama",
-  "desc": "De Opstanding — de absolute zekerheid van de opstanding; de gewetensvolle ziel als getuige; de verschrikking van het stervensmoment.",
-  "ayahs": [
-    {
-      "n": 1,
-      "ar": "لَا أُقْسِمُ بِيَوْمِ الْقِيَامَةِ",
-      "nl": "Ik zweer bij de Dag der Opstanding."
-    },
-    {
-      "n": 2,
-      "ar": "وَلَا أُقْسِمُ بِالنَّفْسِ اللَّوَّامَةِ",
-      "nl": "En Ik zweer bij de zichzelf berispen ziel."
-    },
-    {
-      "n": 13,
-      "ar": "يُنَبَّأُ الْإِنسَانُ يَوْمَئِذٍ بِمَا قَدَّمَ وَأَخَّرَ",
-      "nl": "Op die Dag zal de mens worden ingelicht over wat hij heeft vooruitgezonden en achtergelaten."
-    },
-    {
-      "n": 14,
-      "ar": "بَلِ الْإِنسَانُ عَلَىٰ نَفْسِهِ بَصِيرَةٌ",
-      "nl": "Neen, de mens is een getuige over zichzelf."
-    },
-    {
-      "n": 26,
-      "ar": "كَلَّا إِذَا بَلَغَتِ التَّرَاقِيَ",
-      "nl": "Neen! Wanneer zij de sleutelbeenderen bereikt."
-    },
-    {
-      "n": 27,
-      "ar": "وَقِيلَ مَنْ ۜ رَاقٍ",
-      "nl": "En er wordt gezegd: 'Wie is de genezer?'"
-    },
-    {
-      "n": 40,
-      "ar": "أَلَيْسَ ذَٰلِكَ بِقَادِرٍ عَلَىٰ أَن يُحْيِيَ الْمَوْتَىٰ",
-      "nl": "Is Die niet in staat de doden te laten herleven?"
-    }
-  ],
-  "uitleg": {
-    "context": "Al-Qiyama werd geopenbaard in de midden-Mekkaanse periode. De soera beschrijft de opstanding, het stervensmoment en de bewijzen voor de opstanding via de schepping van de mens zelf. De twee eden — bij de Dag der Opstanding en bij de zichzelf berispen ziel — zijn uniek: Allah zweert bij twee dingen die de mens het meest raken.",
-    "situatie": "Vers 14 — de mens is een getuige over zichzelf — is een psychologische waarheid: diep van binnen weet elk mens wat hij heeft gedaan. Excuses en rationalisaties zijn voor anderen; het geweten kent de waarheid. Op de Dag des Oordeels zwijgen de excuses en spreekt het innerlijke weten.",
-    "boodschap": "Verzen 26-27 beschrijven het stervensmoment: de ziel bereikt de sleutelbeenderen, artsen worden opgeroepen maar niemand kan helpen. Dit moment — de absolute grens van menselijke macht — is de definitieve les in afhankelijkheid van Allah. Vers 40 sluit af: is Die Die de mens schiep niet in staat hem te laten herleven?",
-    "moderne_les": "Vers 2 — de zichzelf berispen ziel — is het islamitische geweten. De gelovige controleert zichzelf voortdurend: deed ik het goede? Was mijn intentie zuiver? Dit zelfonderzoek (muhasaba) is een dagelijkse praktijk die de ziel verfijnt en de Dag des Oordeels lichter maakt."
+ "q": 75,
+ "name": "Al-Qiyama",
+ "desc": "De Opstanding — de absolute zekerheid van de opstanding; de gewetensvolle ziel als getuige; de verschrikking van het stervensmoment.",
+ "ayahs": [
+  {
+   "n": 1,
+   "ar": "لَآ أُقۡسِمُ بِيَوۡمِ ٱلۡقِيَٰمَةِ",
+   "nl": "Ik zweer bij de Dag der Opstanding."
+  },
+  {
+   "n": 2,
+   "ar": "وَلَآ أُقۡسِمُ بِٱلنَّفۡسِ ٱللَّوَّامَةِ",
+   "nl": "En Ik zweer bij de zichzelf berispen ziel."
+  },
+  {
+   "n": 3,
+   "ar": "أَيَحۡسَبُ ٱلۡإِنسَٰنُ أَلَّن نَّجۡمَعَ عِظَامَهُۥ",
+   "nl": "Denkt de mens dat Wij zijn beenderen niet zullen bijeenbrengen?"
+  },
+  {
+   "n": 4,
+   "ar": "بَلَىٰ قَٰدِرِينَ عَلَىٰٓ أَن نُّسَوِّيَ بَنَانَهُۥ",
+   "nl": "Jazeker, Wij zijn bij machte zelfs zijn vingertoppen te vormen."
+  },
+  {
+   "n": 5,
+   "ar": "بَلۡ يُرِيدُ ٱلۡإِنسَٰنُ لِيَفۡجُرَ أَمَامَهُۥ",
+   "nl": "Maar de mens wil doorgaan met zondigen in wat vóór hem ligt."
+  },
+  {
+   "n": 6,
+   "ar": "يَسۡـَٔلُ أَيَّانَ يَوۡمُ ٱلۡقِيَٰمَةِ",
+   "nl": "Hij vraagt: 'Wanneer is de Dag der Opstanding?'"
+  },
+  {
+   "n": 7,
+   "ar": "فَإِذَا بَرِقَ ٱلۡبَصَرُ",
+   "nl": "Wanneer dan het oog verblind raakt,"
+  },
+  {
+   "n": 8,
+   "ar": "وَخَسَفَ ٱلۡقَمَرُ",
+   "nl": "En de maan verduisterd wordt,"
+  },
+  {
+   "n": 9,
+   "ar": "وَجُمِعَ ٱلشَّمۡسُ وَٱلۡقَمَرُ",
+   "nl": "En de zon en de maan worden samengebracht,"
+  },
+  {
+   "n": 10,
+   "ar": "يَقُولُ ٱلۡإِنسَٰنُ يَوۡمَئِذٍ أَيۡنَ ٱلۡمَفَرُّ",
+   "nl": "Op die Dag zal de mens zeggen: 'Waarheen te vluchten?'"
+  },
+  {
+   "n": 11,
+   "ar": "كَلَّا لَا وَزَرَ",
+   "nl": "Nee! Er is geen toevluchtsoord."
+  },
+  {
+   "n": 12,
+   "ar": "إِلَىٰ رَبِّكَ يَوۡمَئِذٍ ٱلۡمُسۡتَقَرُّ",
+   "nl": "Bij uw Heer is op die Dag de verblijfplaats."
+  },
+  {
+   "n": 13,
+   "ar": "يُنَبَّؤُاْ ٱلۡإِنسَٰنُ يَوۡمَئِذِۭ بِمَا قَدَّمَ وَأَخَّرَ",
+   "nl": "Op die Dag zal de mens worden ingelicht over wat hij heeft vooruitgezonden en achtergelaten."
+  },
+  {
+   "n": 14,
+   "ar": "بَلِ ٱلۡإِنسَٰنُ عَلَىٰ نَفۡسِهِۦ بَصِيرَةٞ",
+   "nl": "Neen, de mens is een getuige over zichzelf."
+  },
+  {
+   "n": 15,
+   "ar": "وَلَوۡ أَلۡقَىٰ مَعَاذِيرَهُۥ",
+   "nl": "Ook al draagt hij zijn verontschuldigingen aan."
+  },
+  {
+   "n": 16,
+   "ar": "لَا تُحَرِّكۡ بِهِۦ لِسَانَكَ لِتَعۡجَلَ بِهِۦٓ",
+   "nl": "Beweeg uw tong er niet mee om u ermee te haasten."
+  },
+  {
+   "n": 17,
+   "ar": "إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ",
+   "nl": "Waarlijk, aan Ons is het bijeenbrengen ervan en het voordragen ervan."
+  },
+  {
+   "n": 18,
+   "ar": "فَإِذَا قَرَأۡنَٰهُ فَٱتَّبِعۡ قُرۡءَانَهُۥ",
+   "nl": "Wanneer Wij het dan hebben voorgedragen, volg dan de voordracht ervan."
+  },
+  {
+   "n": 19,
+   "ar": "ثُمَّ إِنَّ عَلَيۡنَا بَيَانَهُۥ",
+   "nl": "Daarna is aan Ons de verduidelijking ervan."
+  },
+  {
+   "n": 20,
+   "ar": "كَلَّا بَلۡ تُحِبُّونَ ٱلۡعَاجِلَةَ",
+   "nl": "Nee! U bemint juist het voorbijgaande,"
+  },
+  {
+   "n": 21,
+   "ar": "وَتَذَرُونَ ٱلۡأٓخِرَةَ",
+   "nl": "En u laat het Hiernamaals liggen."
+  },
+  {
+   "n": 22,
+   "ar": "وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ",
+   "nl": "Op die Dag zullen er gezichten stralend zijn,"
+  },
+  {
+   "n": 23,
+   "ar": "إِلَىٰ رَبِّهَا نَاظِرَةٞ",
+   "nl": "Naar hun Heer kijkend."
+  },
+  {
+   "n": 24,
+   "ar": "وَوُجُوهٞ يَوۡمَئِذِۭ بَاسِرَةٞ",
+   "nl": "En op die Dag zullen er gezichten somber zijn,"
+  },
+  {
+   "n": 25,
+   "ar": "تَظُنُّ أَن يُفۡعَلَ بِهَا فَاقِرَةٞ",
+   "nl": "In de verwachting dat hun een ruggengraatbrekende ramp wordt aangedaan."
+  },
+  {
+   "n": 26,
+   "ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِيَ",
+   "nl": "Neen! Wanneer zij de sleutelbeenderen bereikt."
+  },
+  {
+   "n": 27,
+   "ar": "وَقِيلَ مَنۡۜ رَاقٖ",
+   "nl": "En er wordt gezegd: 'Wie is de genezer?'"
+  },
+  {
+   "n": 28,
+   "ar": "وَظَنَّ أَنَّهُ ٱلۡفِرَاقُ",
+   "nl": "En hij beseft dat het de scheiding is,"
+  },
+  {
+   "n": 29,
+   "ar": "وَٱلۡتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+   "nl": "En het ene been zich om het andere strengelt,"
+  },
+  {
+   "n": 30,
+   "ar": "إِلَىٰ رَبِّكَ يَوۡمَئِذٍ ٱلۡمَسَاقُ",
+   "nl": "Naar uw Heer gaat op die Dag de tocht."
+  },
+  {
+   "n": 31,
+   "ar": "فَلَا صَدَّقَ وَلَا صَلَّىٰ",
+   "nl": "Hij heeft immers de waarheid niet aanvaard en niet gebeden."
+  },
+  {
+   "n": 32,
+   "ar": "وَلَٰكِن كَذَّبَ وَتَوَلَّىٰ",
+   "nl": "Maar hij loochende en wendde zich af."
+  },
+  {
+   "n": 33,
+   "ar": "ثُمَّ ذَهَبَ إِلَىٰٓ أَهۡلِهِۦ يَتَمَطَّىٰٓ",
+   "nl": "Daarna ging hij trots paraderend naar zijn familie."
+  },
+  {
+   "n": 34,
+   "ar": "أَوۡلَىٰ لَكَ فَأَوۡلَىٰ",
+   "nl": "Wee u, en nogmaals wee!"
+  },
+  {
+   "n": 35,
+   "ar": "ثُمَّ أَوۡلَىٰ لَكَ فَأَوۡلَىٰٓ",
+   "nl": "Nogmaals, wee u, en nogmaals wee!"
+  },
+  {
+   "n": 36,
+   "ar": "أَيَحۡسَبُ ٱلۡإِنسَٰنُ أَن يُتۡرَكَ سُدًى",
+   "nl": "Denkt de mens dat hij ongemoeid zal worden gelaten?"
+  },
+  {
+   "n": 37,
+   "ar": "أَلَمۡ يَكُ نُطۡفَةٗ مِّن مَّنِيّٖ يُمۡنَىٰ",
+   "nl": "Was hij niet een druppel uitgestort zaad?"
+  },
+  {
+   "n": 38,
+   "ar": "ثُمَّ كَانَ عَلَقَةٗ فَخَلَقَ فَسَوَّىٰ",
+   "nl": "Daarna was hij een klonter; toen schiep Hij en vormde Hij."
+  },
+  {
+   "n": 39,
+   "ar": "فَجَعَلَ مِنۡهُ ٱلزَّوۡجَيۡنِ ٱلذَّكَرَ وَٱلۡأُنثَىٰٓ",
+   "nl": "En Hij maakte daaruit het paar, het mannelijke en het vrouwelijke."
+  },
+  {
+   "n": 40,
+   "ar": "أَلَيۡسَ ذَٰلِكَ بِقَٰدِرٍ عَلَىٰٓ أَن يُحۡـِۧيَ ٱلۡمَوۡتَىٰ",
+   "nl": "Is Die niet in staat de doden te laten herleven?"
   }
+ ],
+ "uitleg": {
+  "context": "Al-Qiyama werd geopenbaard in de midden-Mekkaanse periode. De soera beschrijft de opstanding, het stervensmoment en de bewijzen voor de opstanding via de schepping van de mens zelf. De twee eden — bij de Dag der Opstanding en bij de zichzelf berispen ziel — zijn uniek: Allah zweert bij twee dingen die de mens het meest raken.",
+  "situatie": "Vers 14 — de mens is een getuige over zichzelf — is een psychologische waarheid: diep van binnen weet elk mens wat hij heeft gedaan. Excuses en rationalisaties zijn voor anderen; het geweten kent de waarheid. Op de Dag des Oordeels zwijgen de excuses en spreekt het innerlijke weten.",
+  "boodschap": "Verzen 26-27 beschrijven het stervensmoment: de ziel bereikt de sleutelbeenderen, artsen worden opgeroepen maar niemand kan helpen. Dit moment — de absolute grens van menselijke macht — is de definitieve les in afhankelijkheid van Allah. Vers 40 sluit af: is Die Die de mens schiep niet in staat hem te laten herleven?",
+  "moderne_les": "Vers 2 — de zichzelf berispen ziel — is het islamitische geweten. De gelovige controleert zichzelf voortdurend: deed ik het goede? Was mijn intentie zuiver? Dit zelfonderzoek (muhasaba) is een dagelijkse praktijk die de ziel verfijnt en de Dag des Oordeels lichter maakt."
+ }
 }
