@@ -36,11 +36,13 @@ www/js/search.js      zoeken in alle verzen, incl. naamvarianten (Jezus -> Isa)
 www/js/surahs.js      metadata van de 114 soera's
 www/data/NNN.json     één bestand per soera
 www/data/vertaling.json  naam en versie van de Nederlandse vertaling
+www/data/niveaus/     hertellingen per soera: NNN.json = { q, "15": [tekst per vers], "9": [...] };
+                      index.json zegt welke soera's per niveau beschikbaar zijn
 content/ai-vertaling/ eerdere AI-vertaling (niet in de app)
 www/fonts/            Inter, Literata, Scheherazade New (offline)
 ```
 Soera-bestand: `{ q, name, desc, ayahs: [{ n, ar, nl, fn? }], uitleg: { context, situatie, boodschap, moderne_les } }`.
-Opslag op het toestel (localStorage): `qfavs`, `marks`, `last`, `theme`, `sizeNl`, `sizeAr`, `showArabic`, `mode`, `order`.
+Opslag op het toestel (localStorage): `qfavs`, `marks`, `last`, `theme`, `sizeNl`, `sizeAr`, `showArabic`, `mode`, `order`, `level`.
 
 ## Inhoud: bronnen
 - **Arabisch:** Uthmani-tekst uit het quran-json-project (quranenc.com, CC BY-SA 4.0). Nooit zelf Arabische tekst
@@ -62,8 +64,8 @@ Opslag op het toestel (localStorage): `qfavs`, `marks`, `last`, `theme`, `sizeNl
 ## Inhoud: huisstijl voor eigen teksten (hertellingen, uitleg, AI-vertaling)
 Geldt niet voor de QuranEnc-tekst, die blijft zoals hij is.
 - Leesbaar, waardig Nederlands. Getrouw aan de betekenis van het vers.
-- Aanspreekvorm **u/uw**, ook meervoud; kleine letter voor mensen, hoofdletter voor Allah (U, Uw, Hij, Wij).
-  Gebiedende wijs zonder -t ("vrees Allah").
+- Aanspreekvorm in de hertellingen: **jij/je/jouw en jullie**, zoals de QuranEnc-vertaling. Hoofdletter voor Allah
+  (U, Uw, Hij, Wij). (De AI-vertaling in `content/` gebruikt u/uw.)
 - **Allah** (niet "God" als eigennaam). Namen en termen volgen de spelling van de QuranEnc-vertaling, zodat zoeken en
   lezen op elkaar aansluiten: Moesa, Isa, Ibraahiem, Noeh, Yoesoef, Maryam, Soeleiman, Dawoed, Haaroen, Yacoeb, Isaac,
   Ismaël, Loet, Yoenoes, Ayyoeb, Zakariyya, Yahya, Jibriël, Iblies, Shaytaan, Farao, Mohammed, Thora, Indjiel, Koran,
@@ -76,6 +78,10 @@ Geldt niet voor de QuranEnc-tekst, die blijft zoals hij is.
   elke hertelling is het originele vers en het Arabisch altijd één tik weg. De teksten worden vooraf gemaakt en
   meegeleverd; de app roept geen AI aan. De keuze staat in Instellingen en onder de Aa-knop in het leesboek, en wordt
   pas zichtbaar als er inhoud achter zit.
+  Regels voor het schrijven: één vers in = één vers uit (zodat tikken op een vers het origineel toont); trouw aan de
+  betekenis, niets weglaten (ook geen strenge inhoud) en geen eigen lessen of uitleg toevoegen; geen haakjes of
+  voetnoten; elk vers bestaat uit hele zinnen. 9 jaar: zinnen van 6-12 woorden, concrete woorden, rustig en niet
+  kinderachtig. 15 jaar: helder hedendaags Nederlands, islamitische begrippen mogen blijven staan.
 - **Categorieën** (profeten, geboden, haram/halal, plichten van man/vrouw/kind, ramadan, ...): alleen labelen wat de
   tekst van de Koran zelf expliciet zegt. Geen eigen oordelen of afleidingen toevoegen.
 - **Zoeken op betekenis:** bouwt voort op de categorieën en een vooraf gemaakte index, zodat het offline blijft.
@@ -87,7 +93,8 @@ alle verzen.
 
 Volgorde hierna:
 1. Categorieën per vers, met bladerpagina's en koppeling aan zoeken.
-2. Leesniveaus: eerst 9 jaar voor enkele soera's ter beoordeling, daarna de rest.
+2. Leesniveaus: proef voor 9 en 15 jaar staat in de app voor soera 96, 68 en 73 (eerste openbaringen). Na akkoord
+   van de eigenaar verder in openbaringsvolgorde; daarna Roman.
 3. Uitleg per soera laten nalezen of opnieuw opbouwen uit een betrouwbare bron.
 4. iOS-build (macOS-runner, vraagt een Apple Developer-account) en Play Store-release met een eigen sleutel in
    GitHub Secrets.

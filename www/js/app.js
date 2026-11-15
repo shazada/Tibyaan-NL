@@ -188,7 +188,7 @@ function surahBody(d, s, lv) {
   const marked = new Set(state.marks.filter(m => m.q === s.q).map(m => m.n));
   const retold = state.level !== 'orig' && lv && lv[state.level] ? lv[state.level] : null;
   const note = state.level === 'orig' ? '' : retold
-    ? `<div class="lvl-note"><b>Hertelling · ${levelLabel()}</b>Eenvoudiger naverteld, geen vertaling. Tik op een vers voor de originele vertaling en het Arabisch.</div>`
+    ? `<div class="lvl-note"><b>Hertelling · ${levelLabel()}</b>Eenvoudiger naverteld, geen vertaling. ${state.mode === 'vers' ? 'De hertelling staat onder elk vers.' : 'Tik op een vers voor de originele vertaling en het Arabisch.'}</div>`
     : `<div class="lvl-note"><b>Nog geen hertelling voor ${levelLabel()}</b>Voor deze soera lees je de originele vertaling.</div>`;
   if (state.mode === 'uitleg') {
     const u = d.uitleg || {};
