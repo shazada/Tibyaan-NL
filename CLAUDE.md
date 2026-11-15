@@ -38,6 +38,10 @@ www/data/NNN.json     één bestand per soera
 www/data/vertaling.json  naam en versie van de Nederlandse vertaling
 www/data/niveaus/     hertellingen per soera: NNN.json = { q, "15": [tekst per vers], "9": [...] };
                       index.json zegt welke soera's per niveau beschikbaar zijn
+www/data/correcties.json  opmerkingen van Tibyaan bij fouten in de bronvertaling: { "29:5": { soort, probleem, correctie } }
+content/themas/       taxonomie.json (thema-indeling) en labels.json (thema's per vers); scripts/build-themas.mjs
+                      maakt hieruit www/data/themas.json (niet in git)
+content/quranenc-meldingen.md  lijst van fouten in de bronvertaling, om naar QuranEnc te sturen
 content/ai-vertaling/ eerdere AI-vertaling (niet in de app)
 www/fonts/            Inter, Literata, Scheherazade New (offline)
 ```
@@ -50,7 +54,8 @@ Opslag op het toestel (localStorage): `qfavs`, `marks`, `last`, `theme`, `sizeNl
 - **Nederlands ("Origineel" in de app):** de vertaling van het Dutch Islamic Center / Rowwad Translation Center van
   QuranEnc.com (`dutch_center`). Staat in `nl`, voetnoten in `fn`. Voorwaarden van QuranEnc, die altijd gelden:
   1. **Nooit iets aan deze tekst wijzigen, toevoegen of weglaten**, ook geen tikfouten, haakjes, namen of
-     aanhalingstekens. Fouten meld je bij de bron; je herstelt ze niet zelf.
+     aanhalingstekens. Fouten meld je bij de bron; je herstelt ze niet zelf. Wel toegestaan en in gebruik: een
+     aparte, als "Opmerking van Tibyaan" gemarkeerde correctie onder het vers (`www/data/correcties.json`).
   2. Bron (QuranEnc.com), uitgever en versienummer vermelden; dat staat in de app onder "Bronnen" en komt uit
      `www/data/vertaling.json`.
   3. Voetnoten horen bij de tekst en blijven zichtbaar.
@@ -89,14 +94,14 @@ Geldt niet voor de QuranEnc-tekst, die blijft zoals hij is.
 ## Stand van zaken
 Klaar: Capacitor-build in GitHub Actions; alle verzen compleet met de QuranEnc-vertaling als Origineel (incl.
 voetnoten); nieuw ontwerp met leesboek, vers voor vers, uitleg, bladwijzers, verder lezen, thema's; zoeken in
-alle verzen; hertellingen voor 9 en 15 jaar; terugknop van Android.
+alle verzen; hertellingen voor 9 en 15 jaar; terugknop van Android; tabblad Thema's (75 thema's, labels per
+vers); correcties van Tibyaan onder verzen waar de bronvertaling een fout bevat.
 
 Volgorde hierna:
-1. Categorieën per vers, met bladerpagina's en koppeling aan zoeken.
-2. Leesniveaus: 9 en 15 jaar zijn compleet voor alle 114 soera's (door de eigenaar goedgekeurd op de proef met
-   soera 96, 68 en 73). Open: beslissing van de eigenaar over strenge verzen op niveau 9 jaar (o.a. 4:34, 9:5,
-   24:2), een lijst van fouten in de QuranEnc-tekst om bij de bron te melden (o.a. 29:5 bevat de tekst van 30:33),
-   en het niveau Roman.
+1. Leesniveau Roman. (9 en 15 jaar zijn compleet; de eigenaar heeft besloten strenge verzen op niveau 9 jaar te
+   laten staan zoals ze zijn.)
+2. De eigenaar stuurt `content/quranenc-meldingen.md` naar QuranEnc. Na een nieuwe versie van de bron:
+   `scripts/update-quranenc.mjs` draaien en correcties die de bron heeft overgenomen uit `www/data/correcties.json` halen.
 3. Uitleg per soera laten nalezen of opnieuw opbouwen uit een betrouwbare bron.
 4. iOS-build (macOS-runner, vraagt een Apple Developer-account) en Play Store-release met een eigen sleutel in
    GitHub Secrets.
