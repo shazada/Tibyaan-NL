@@ -63,5 +63,12 @@
   "'Keer terug naar jouw Heer. Jij bent tevreden, en Hij is tevreden over jou.'",
   "'Kom bij Mijn dienaren.'",
   "'En ga Mijn paradijs binnen!'"
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera begint met een reeks eden bij de dageraad en de nacht. Dan herinnert ze de Profeet aan volken van vroeger en aan wat hun is overkomen.",
+  "bruggen": {
+   "15": "Van de volken van vroeger gaat de soera naar de mens, en naar hoe hij spreekt in voorspoed en in gebrek.",
+   "21": "Dan verplaatst de soera zich naar de dag waarop de aarde vergaat. Ze eindigt met woorden tot één ziel."
+  }
+ }
 }

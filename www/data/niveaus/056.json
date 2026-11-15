@@ -195,5 +195,16 @@
   "En hij brandt in het vuur van de hel.",
   "Dit is echt de zekere waarheid.",
   "Prijs dus de naam van jouw Heer, de Allergrootste."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met de gebeurtenis die niet te ontkennen valt. Op die dag worden de mensen in drie groepen verdeeld, en de soera beschrijft ze een voor een.",
+  "bruggen": {
+   "10": "Eerst de voorsten, degenen die het dichtst bij Allah zijn.",
+   "27": "Dan degenen aan de rechterzijde.",
+   "41": "Als laatste degenen aan de linkerzijde.",
+   "57": "De soera wendt zich nu tot de mensen zelf, met vragen over wat zij dagelijks voor ogen hebben.",
+   "75": "Er volgt een eed, en daarna een woord over de Koran zelf.",
+   "83": "Het slot gaat naar het uur van het sterven. Daar keren de drie groepen terug."
+  }
+ }
 }

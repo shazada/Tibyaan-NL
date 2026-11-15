@@ -53,5 +53,12 @@
   "Maar Allah weet het beste wat zij in zich verbergen.",
   "Vertel hun dus dat er een pijnlijke straf komt.",
   "Dat geldt niet voor wie gelooft en goede daden doet. Zij krijgen een beloning waar nooit een einde aan komt."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met de hemel en de aarde die naar hun Heer luisteren. Het zijn beelden van een dag waarop alles verandert.",
+  "bruggen": {
+   "6": "Dan spreekt de soera de mens aan. Ze beschrijft twee mensen, elk met een eigen afrekening.",
+   "16": "Er volgt een eed bij de avond, de nacht en de maan. Daarna gaat het over degenen die niet geloven."
+  }
+ }
 }

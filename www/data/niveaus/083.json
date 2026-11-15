@@ -75,5 +75,13 @@
   "Maar op deze dag lachen de gelovigen om de ongelovigen.",
   "Zij zitten op mooie banken en kijken toe.",
   "Hebben de ongelovigen nu niet gekregen wat zij verdienden voor hun daden?"
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera begint bij mensen die bedriegen met maat en gewicht. Meteen daarna stelt ze de vraag of zij niet aan de dag denken waarop iedereen voor zijn Heer staat.",
+  "bruggen": {
+   "7": "De soera spreekt nu over het boek van de zondaren, en over degenen die de dag van de vergelding ontkennen.",
+   "18": "Daartegenover staat het boek van de weldoeners, en wat de vromen wacht.",
+   "29": "Tot slot gaat het over degenen die om de gelovigen lachten, en over hoe dat op die dag omkeert."
+  }
+ }
 }

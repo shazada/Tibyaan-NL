@@ -179,5 +179,16 @@
   "Zeg, Mohammed: 'Ik vraag jullie hier geen loon voor. En ik hoor niet bij de mensen die iets verzinnen.'",
   "Zeg: 'Dit is alleen een herinnering voor de hele wereld.'",
   "Zeg: 'Over een korte tijd zullen jullie zeker weten dat het waar is.'"
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een letter en een eed bij de Koran. Ze begint bij de ongelovigen die zich verbazen over een waarschuwer uit hun midden, en bij wat hun leiders zeggen.",
+  "bruggen": {
+   "17": "De Profeet wordt tot geduld gemaand. Dan begint een reeks herinneringen aan eerdere dienaren, als eerste Dawoed.",
+   "30": "Na enkele verzen over de schepping en het Boek gaat het verder met Soeleiman.",
+   "41": "Dan volgt Ajoeb, en daarna worden kort nog andere dienaren genoemd.",
+   "49": "De herinneringen zijn afgesloten. De soera beschrijft nu wat de godvrezenden wacht en wat de overtreders wacht.",
+   "65": "Dan krijgt de Profeet woorden aangereikt om uit te spreken.",
+   "71": "Er volgt nog één verhaal, over de schepping van de mens en de weigering van Iblies. Het laatste woord is weer aan de Profeet."
+  }
+ }
 }

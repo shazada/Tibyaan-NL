@@ -36,7 +36,8 @@ www/js/search.js      zoeken in alle verzen, incl. naamvarianten (Jezus -> Isa)
 www/js/surahs.js      metadata van de 114 soera's
 www/data/NNN.json     één bestand per soera
 www/data/vertaling.json  naam en versie van de Nederlandse vertaling
-www/data/niveaus/     hertellingen per soera: NNN.json = { q, "15": [tekst per vers], "9": [...] };
+www/data/niveaus/     hertellingen per soera: NNN.json = { q, "15": [tekst per vers], "9": [...],
+                      roman: { intro, bruggen: { "<versnr>": overgang vóór dat vers } } };
                       index.json zegt welke soera's per niveau beschikbaar zijn
 www/data/correcties.json  opmerkingen van Tibyaan bij fouten in de bronvertaling: { "29:5": { soort, probleem, correctie } }
 content/themas/       taxonomie.json (thema-indeling) en labels.json (thema's per vers); scripts/build-themas.mjs
@@ -85,7 +86,9 @@ Geldt niet voor de QuranEnc-tekst, die blijft zoals hij is.
   pas zichtbaar als er inhoud achter zit.
   Regels voor het schrijven: één vers in = één vers uit (zodat tikken op een vers het origineel toont); trouw aan de
   betekenis, niets weglaten (ook geen strenge inhoud) en geen eigen lessen of uitleg toevoegen; geen haakjes of
-  voetnoten; elk vers bestaat uit hele zinnen. 9 jaar: zinnen van 6-12 woorden, concrete woorden, rustig en niet
+  voetnoten; elk vers bestaat uit hele zinnen. Roman: de verzen blijven het origineel; de verbindende tekst kondigt
+  alleen aan en verbindt (geen uitleg, overlevering, les of navertelling; niets wat niet uit de verzen zelf blijkt),
+  spaarzaam en kort. 9 jaar: zinnen van 6-12 woorden, concrete woorden, rustig en niet
   kinderachtig. 15 jaar: helder hedendaags Nederlands, islamitische begrippen mogen blijven staan.
 - **Categorieën** (profeten, geboden, haram/halal, plichten van man/vrouw/kind, ramadan, ...): alleen labelen wat de
   tekst van de Koran zelf expliciet zegt. Geen eigen oordelen of afleidingen toevoegen.
@@ -94,14 +97,14 @@ Geldt niet voor de QuranEnc-tekst, die blijft zoals hij is.
 ## Stand van zaken
 Klaar: Capacitor-build in GitHub Actions; alle verzen compleet met de QuranEnc-vertaling als Origineel (incl.
 voetnoten); nieuw ontwerp met leesboek, vers voor vers, uitleg, bladwijzers, verder lezen, thema's; zoeken in
-alle verzen; hertellingen voor 9 en 15 jaar; terugknop van Android; tabblad Thema's (75 thema's, labels per
+alle verzen; hertellingen voor 9 en 15 jaar; leesniveau Roman (originele vertaling met verbindende tekst) voor
+alle 114 soera's; terugknop van Android; tabblad Thema's (75 thema's, labels per
 vers); correcties van Tibyaan onder verzen waar de bronvertaling een fout bevat.
 
 Volgorde hierna:
-1. Leesniveau Roman. (9 en 15 jaar zijn compleet; de eigenaar heeft besloten strenge verzen op niveau 9 jaar te
-   laten staan zoals ze zijn.)
-2. De eigenaar stuurt `content/quranenc-meldingen.md` naar QuranEnc. Na een nieuwe versie van de bron:
+(De eigenaar heeft besloten strenge verzen op niveau 9 jaar te laten staan zoals ze zijn.)
+1. De eigenaar stuurt `content/quranenc-meldingen.md` naar QuranEnc. Na een nieuwe versie van de bron:
    `scripts/update-quranenc.mjs` draaien en correcties die de bron heeft overgenomen uit `www/data/correcties.json` halen.
-3. Uitleg per soera laten nalezen of opnieuw opbouwen uit een betrouwbare bron.
-4. iOS-build (macOS-runner, vraagt een Apple Developer-account) en Play Store-release met een eigen sleutel in
+2. Uitleg per soera laten nalezen of opnieuw opbouwen uit een betrouwbare bron.
+3. iOS-build (macOS-runner, vraagt een Apple Developer-account) en Play Store-release met een eigen sleutel in
    GitHub Secrets.

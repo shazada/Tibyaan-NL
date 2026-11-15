@@ -37,5 +37,11 @@
   "Zij bedenken een list.",
   "Maar Ik heb ook een plan.",
   "Geef de mensen die niet geloven dus nog even de tijd."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een eed bij de hemel en een ster. Dan gaat ze over de mens, over zijn ontstaan en over de dag waarop niets verborgen blijft.",
+  "bruggen": {
+   "11": "Een tweede eed volgt, nu over het woord zelf en over degenen die er een complot tegen smeden."
+  }
+ }
 }

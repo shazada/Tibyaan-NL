@@ -41,5 +41,11 @@
   "Hoe kun jij weten wat de Dag van het Oordeel is?",
   "Nog eens: hoe kun jij weten wat de Dag van het Oordeel is?",
   "Het is de dag waarop niemand iets voor een ander kan doen. Op die dag beslist alleen Allah."
- ]
+ ],
+ "roman": {
+  "intro": "Deze korte Mekkaanse soera begint met vier beelden van een wereld die uiteenvalt. Daarna gaat het over wat de mens dan te weten komt.",
+  "bruggen": {
+   "6": "Dan spreekt de soera de mens rechtstreeks aan, over zijn Heer, over de wakers die bij hem zijn en over de dag van de vergelding."
+  }
+ }
 }

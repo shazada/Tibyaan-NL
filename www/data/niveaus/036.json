@@ -169,5 +169,14 @@
   "Hij heeft de hemelen en de aarde gemaakt. Kan Hij dan niet nog eens zoiets maken? Jazeker. Hij is de Schepper, Die alles weet.",
   "Als Hij iets wil, zegt Hij er alleen tegen: 'Wees!' En dan is het er.",
   "Hoog verheven is Hij Die de macht over alles in Zijn hand heeft. En naar Hem keren jullie allemaal terug."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een eed bij de Koran en spreekt de Profeet aan als één van de boodschappers. De eerste verzen gaan over het volk dat hij moet waarschuwen.",
+  "bruggen": {
+   "13": "Als voorbeeld volgt een verhaal over de bewoners van een stad en de boodschappers die tot hen komen.",
+   "33": "Na het verhaal wijst de soera op tekenen: het land, de nacht en de dag, de zon en de maan, de zee.",
+   "45": "Van de tekenen gaat de soera naar het antwoord van degenen die zich afkeren, en dan naar de Dag waarnaar zij vragen.",
+   "69": "De soera keert terug naar de Profeet en de Koran, en eindigt bij de mens die betwijfelt of de doden weer tot leven komen."
+  }
+ }
 }

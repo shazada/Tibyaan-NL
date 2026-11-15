@@ -93,5 +93,12 @@
   "Wij zijn het Die leven geven en laten sterven. Naar Ons keert iedereen terug.",
   "Op die dag splijt de aarde open en komen zij er snel uit. Hen zo bij elkaar brengen is makkelijk voor Ons.",
   "Wij weten het beste wat zij zeggen. Jij, Mohammed, bent er niet om hen te dwingen. Waarschuw met de Koran ieder die bang is voor Mijn waarschuwing."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een letter en een eed bij de Koran. Ze gaat over mensen die zich verbazen over een waarschuwer uit hun eigen volk en over de opwekking na de dood. Als antwoord wijst ze op de hemel en de aarde, en op volken van vroeger.",
+  "bruggen": {
+   "16": "Nu gaat het over de mens zelf: over wat van hem wordt genoteerd, over zijn dood en over de dag waarop de bazuin wordt geblazen.",
+   "36": "De soera keert terug naar het heden. Ze spreekt ten slotte de Profeet aan, met een oproep tot geduld."
+  }
+ }
 }

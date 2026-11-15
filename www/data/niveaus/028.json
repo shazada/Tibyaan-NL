@@ -179,5 +179,18 @@
   "Jij had niet verwacht dat het Boek naar jou zou worden gestuurd. Het is een genade van jouw Heer. Help daarom nooit de mensen die niet geloven.",
   "Laat hen jou niet weghouden van de verzen van Allah, nu die naar jou zijn gestuurd. Roep de mensen naar jouw Heer. En hoor nooit bij de mensen die anderen naast Allah zetten.",
   "Roep geen andere god aan naast Allah. Er is geen god behalve Hij. Alles zal verdwijnen, behalve Zijn gezicht. Hij beslist, en bij Hem komen jullie allemaal terug."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera vertelt in haar eerste helft het leven van Moesa, vanaf zijn geboorte in het land van Farao. Na een paar openingswoorden begint het verhaal bij zijn moeder. De tweede helft richt zich tot de Profeet en tot de mensen om hem heen.",
+  "bruggen": {
+   "14": "Jaren gaan voorbij. Moesa is nu een volwassen man in de stad.",
+   "22": "Moesa is gevlucht. Het verhaal gaat verder in Median.",
+   "29": "Opnieuw gaan er jaren voorbij. Moesa is met zijn gezin onderweg wanneer hij wordt geroepen.",
+   "36": "Het verhaal keert terug naar Farao, voor wie Moesa nu als boodschapper staat.",
+   "43": "Hier eindigt het verhaal van Moesa. De soera spreekt nu de Profeet aan, die er zelf niet bij was, en gaat in op wat zijn volk tegen hem inbrengt.",
+   "62": "De soera gaat over naar de Dag waarop Allah de mensen roept en ondervraagt. Daartussen staan verzen over Zijn macht en over de nacht en de dag.",
+   "76": "Dan vertelt de soera nog één verhaal uit de tijd van Moesa, over een rijk man die Karoen heet.",
+   "85": "De laatste verzen richten zich weer tot de Profeet zelf."
+  }
+ }
 }

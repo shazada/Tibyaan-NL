@@ -159,5 +159,13 @@
   "Zij rusten daar uit op groene kussens en prachtige tapijten.",
   "Welke goede gaven van jullie Heer noemen jullie, mensen en djinn, dan een leugen?",
   "Gezegend is de naam van jouw Heer. Hij is vol grootheid en eer."
- ]
+ ],
+ "roman": {
+  "intro": "Over deze soera verschillen de geleerden: ze wordt zowel Mekkaans als Medinaans genoemd. Ze begint met een naam van Allah en somt dan op wat Hij heeft geschapen en gegeven. Eén vraag, gericht tot mensen en djinn samen, keert telkens terug en draagt de hele soera.",
+  "bruggen": {
+   "26": "Na de schepping gaat het over haar einde, en over de berechting die mensen en djinn te wachten staat.",
+   "46": "Tegenover de hel staat nu wat bestemd is voor wie zijn Heer vreest. De soera beschrijft twee tuinen.",
+   "62": "Daarnaast zijn er nog twee tuinen, en ook die worden beschreven."
+  }
+ }
 }

@@ -111,5 +111,15 @@
   "Zeg: 'Denk eens na. Stel dat de Koran van Allah komt en dat jullie er toch niet in geloven. Wie is er dan meer verdwaald dan iemand die zo ver van de waarheid af staat?'",
   "Wij zullen hun Onze tekenen laten zien, overal in de wereld en in henzelf. Dan wordt het voor hen duidelijk dat dit de waarheid is. Is het niet genoeg dat jouw Heer alles ziet?",
   "Let op: zij twijfelen eraan of zij hun Heer zullen ontmoeten. Let op: niets valt buiten Zijn kennis en Zijn macht."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met twee losse letters en noemt zichzelf een Koran in het Arabisch. Ze beschrijft hoe de meesten zich ervan afkeren, en geeft de Profeet een antwoord mee.",
+  "bruggen": {
+   "9": "De soera gaat nu naar de schepping van de aarde en de hemelen, en daarna naar twee volken van vroeger, ‘Ad en Thamoed.",
+   "19": "Van de volken van vroeger gaat de soera naar de Dag waarop de vijanden van Allah bij het vuur worden verzameld.",
+   "30": "Daartegenover staan degenen die zeggen dat Allah hun Heer is. Daarna volgen woorden over de goede en de slechte daad.",
+   "37": "De soera wijst op de tekenen van Allah en komt daarna terug bij de Koran zelf.",
+   "47": "Het slot spreekt over het Uur en over de mens in voorspoed en tegenslag."
+  }
+ }
 }

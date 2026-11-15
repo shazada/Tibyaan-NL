@@ -121,5 +121,13 @@
   "Dat is een geschenk van jouw Heer. Dat is de grote overwinning.",
   "Wij hebben de Koran makkelijk gemaakt in jouw taal, Mohammed, zodat zij erover nadenken.",
   "Wacht dus maar af. Zij wachten ook af."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een eed bij het Boek en met de nacht waarin het wordt neergezonden. Daarna spreekt ze tot mensen die twijfelen, en kondigt ze een Dag aan waarop zij zullen smeken.",
+  "bruggen": {
+   "17": "Als voorbeeld uit het verleden volgt het volk van Farao, en de boodschapper die tot hen kwam.",
+   "34": "Na het verhaal keert de soera terug naar de mensen van nu, die zeggen dat er na de dood niets meer komt.",
+   "43": "Dan beschrijft de soera wat de zondaren op die Dag wacht, en daarna wat de godvrezenden krijgen. Ze eindigt met twee korte verzen aan de Profeet."
+  }
+ }
 }

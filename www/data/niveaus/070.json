@@ -91,5 +91,12 @@
   "Laat hen dus maar loze woorden praten en spelen, tot zij de dag meemaken die hun beloofd is.",
   "Op die dag komen zij snel uit hun graven. Het lijkt of zij naar de stenen beelden rennen die zij aanbaden.",
   "Zij slaan hun ogen neer en zijn diep vernederd. Dat is de dag die hun beloofd was."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een vraag naar een bestraffing en met het antwoord daarop. De Profeet wordt tot geduld gemaand, en dan beschrijft de soera de dag waar het om gaat.",
+  "bruggen": {
+   "19": "Van die dag gaat de soera naar de aard van de mens, en naar degenen die daarop een uitzondering vormen.",
+   "36": "De soera keert terug naar de ongelovigen die zich rond de Profeet verzamelen, en eindigt bij de dag die hun is beloofd."
+  }
+ }
 }

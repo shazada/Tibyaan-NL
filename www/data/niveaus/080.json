@@ -87,5 +87,12 @@
   "Op andere gezichten ligt die dag stof.",
   "Ze zijn bedekt met diepe duisternis.",
   "Dat zijn de mensen die niet geloofden en veel kwaad deden."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera begint midden in een voorval: iemand keert zich af wanneer een blinde man naar hem toe komt. De eerste verzen spreken hem daarop aan.",
+  "bruggen": {
+   "17": "Dan verbreedt de soera zich naar de mens in het algemeen, naar zijn ontstaan en naar zijn voedsel.",
+   "33": "Het slot gaat over de dag waarop het bazuingeschal klinkt."
+  }
+ }
 }

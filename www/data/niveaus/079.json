@@ -95,5 +95,13 @@
   "Alleen jouw Heer weet wanneer het komt.",
   "Jij bent er alleen om de mensen te waarschuwen die er bang voor zijn.",
   "Op de dag dat zij het zien, lijkt het of zij maar één avond of één ochtend op de wereld waren."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een reeks eden. Daarna beschrijft ze een dag van beving, en laat ze degenen horen die niet in een terugkeer geloven.",
+  "bruggen": {
+   "15": "De soera richt zich tot de Profeet en vertelt in het kort het verhaal van Moesa en Farao.",
+   "27": "Na het verhaal spreekt de soera de mensen zelf aan. Ze wijst op de hemel en de aarde, en gaat dan over naar de grote dag en de twee groepen mensen.",
+   "42": "Tot slot gaat het over de vraag die aan de Profeet wordt gesteld: wanneer het uur komt."
+  }
+ }
 }

@@ -15,9 +15,10 @@ Gemaakt door Tahir & Sofiyaan Malik — info@tibyaan.nl
   bladwijzer of om het te kopiëren.
 - **Vers voor vers:** Arabisch en Nederlands onder elkaar, met voetnoten.
 - **Uitleg per soera:** context, situatie, boodschap en een les voor vandaag.
-- **Leesniveaus:** Origineel (standaard), 15 jaar en 9 jaar. De laatste twee zijn hertellingen in eenvoudiger
-  Nederlands en staan in de app als "Hertelling"; het originele vers is altijd één tik weg. Het niveau Roman
-  (de originele vertaling met verbindende tekst) is in de maak.
+- **Leesniveaus:** Origineel (standaard), Roman, 15 jaar en 9 jaar. Roman is de originele vertaling met korte,
+  schuingedrukte verbindende tekst van Tibyaan ertussen, zodat een soera als doorlopend verhaal leest. 15 jaar en
+  9 jaar zijn hertellingen in eenvoudiger Nederlands en staan in de app als "Hertelling"; het originele vers is
+  altijd één tik weg.
 - **Zoeken** in alle verzen, ook op gangbare naamvarianten: "Mozes" vindt Moesa, "Abraham" vindt Ibraahiem.
 - **Thema's:** 75 onderwerpen in zes groepen (profeten en personen, geloof, aanbidding, regels, mensen en plichten,
   karakter), met alle verzen die er uitdrukkelijk over gaan.
@@ -42,6 +43,7 @@ versienummer staat onderaan Instellingen.
 | Nederlandse vertaling | "Dutch Translation - Rowwad Translation Center", uitgegeven door het Dutch Islamic Center, bron QuranEnc.com. Ongewijzigd overgenomen, inclusief voetnoten; het versienummer staat in de app onder Bronnen. |
 | Opmerkingen bij de vertaling | Waar de vertaling een fout lijkt te bevatten, staat er een aparte, als van Tibyaan gemarkeerde opmerking onder het vers. De vertaling zelf blijft staan. Met AI gemaakt en tegen het Arabisch nagekeken. De volledige lijst staat in [`content/quranenc-meldingen.md`](content/quranenc-meldingen.md). |
 | Hertellingen (15 jaar, 9 jaar) | Met AI geschreven op basis van de vertaling en het Arabisch. Geen vertaling. |
+| Verbindende tekst (Roman) | Met AI geschreven. Kondigt alleen aan wat de volgende verzen doen; geen uitleg. In de app schuingedrukt en gemarkeerd als toegevoegd. |
 | Uitleg per soera | Met AI geschreven op basis van klassieke tafsir (Ibn Kathir, Al-Tabari, Al-Qurtubi) en daarna met AI nagelopen. |
 | Thema-indeling | Met AI gelabeld; een vers krijgt een thema als de tekst van het vers er zelf uitdrukkelijk over gaat. |
 | Openbaringsvolgorde | De gangbare Egyptische standaardvolgorde. Soera's waarover de geleerden verschillen staan onder beide filters. |
@@ -99,6 +101,5 @@ De afspraken over werkwijze, bronnen en schrijfstijl staan in [`CLAUDE.md`](CLAU
 
 ## Planning
 
-- Leesniveau Roman
 - iOS-versie
 - Publicatie in de Play Store

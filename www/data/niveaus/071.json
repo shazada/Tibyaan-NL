@@ -59,5 +59,12 @@
   "Noeh zei: 'Mijn Heer, laat op aarde niemand over van de mensen die niet geloven.'",
   "'Als U hen laat leven, laten zij Uw dienaren dwalen. En dan krijgen zij alleen kinderen die slecht zijn en niet geloven.'",
   "'Mijn Heer, vergeef mij en mijn ouders. Vergeef iedereen die gelovig mijn huis binnenkomt. En vergeef alle mannen en vrouwen die geloven. En geef de mensen die onrecht doen alleen nog maar meer ondergang.'"
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera gaat geheel over Noeh. Bijna alles wat volgt zijn zijn eigen woorden, eerst gericht tot zijn volk en dan tot zijn Heer.",
+  "bruggen": {
+   "5": "Noeh wendt zich nu tot zijn Heer en vertelt hoe hij zijn volk heeft uitgenodigd.",
+   "21": "Noeh spreekt opnieuw tot zijn Heer, nu over het antwoord van zijn volk. De soera eindigt met zijn smeekbede."
+  }
+ }
 }

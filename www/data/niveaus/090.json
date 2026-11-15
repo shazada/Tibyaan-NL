@@ -43,5 +43,11 @@
   "Dat zijn de mensen aan de rechterkant.",
   "Maar wie niet in Onze tekenen gelooft, hoort bij de mensen aan de linkerkant.",
   "Het vuur wordt helemaal om hen heen gesloten."
- ]
+ ],
+ "roman": {
+  "intro": "Deze Mekkaanse soera opent met een eed bij een stad. Dan spreekt ze over de mens en over wat hij van zichzelf denkt.",
+  "bruggen": {
+   "11": "Dan komt de soera bij het steile pad, en bij wat het inhoudt."
+  }
+ }
 }
