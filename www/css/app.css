@@ -267,3 +267,12 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 .lvl-note b { display: block; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
 .retell { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); font-family: var(--read); font-size: var(--fs-nl); line-height: 1.65; }
 .retell span, .sheet .lbl { display: block; font-family: var(--ui); font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
+
+/* ── Thema's en correcties ── */
+.item .count { flex: none; font-size: .86rem; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.item > svg { flex: none; width: 18px; height: 18px; color: var(--text-3); }
+.chip.theme { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.nav button span { white-space: nowrap; }
+.corr { margin-top: 12px; padding: 10px 12px; border-radius: 10px; border: 1px dashed var(--accent); font-size: .88rem; line-height: 1.5; color: var(--text-2); }
+.corr span { display: block; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
+.corr em { display: block; margin-top: 6px; font-family: var(--read); font-style: normal; color: var(--text); font-size: .98rem; line-height: 1.6; }

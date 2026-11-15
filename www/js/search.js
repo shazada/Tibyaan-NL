@@ -17,6 +17,7 @@ const ALIASES = [
 const fold = s => [...s].map(ch => { if (ch.length > 1) return '  '; const b = ch.normalize('NFD')[0].toLowerCase(); return b.length === 1 ? b : ch; }).join('');
 const STOP = new Set(['de', 'het', 'een', 'van', 'en', 'in', 'op', 'over', 'om', 'te', 'met', 'voor', 'aan', 'bij', 'uit', 'die', 'dat', 'is', 'zijn', 'alle', 'waar', 'wat', 'wie', 'hoe', 'gaat', 'staat', 'zegt']);
 const SOFT = new Set(['profeet', 'profeten', 'boodschapper', 'soera', "soera's", 'vers', 'verzen', 'verhaal', 'stukken']);
+export const foldText = s => fold(s);
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 let verses = null;

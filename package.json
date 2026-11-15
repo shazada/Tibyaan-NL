@@ -6,7 +6,7 @@
   "description": "De Edele Koran in het Nederlands",
   "scripts": {
     "index": "node scripts/build-index.mjs",
-    "serve": "node scripts/build-index.mjs && npx --yes serve www",
+    "serve": "node scripts/build-index.mjs && node scripts/build-themas.mjs && npx --yes serve www",
     "check": "node scripts/check-data.mjs",
     "android:prepare": "bash scripts/prepare-android.sh"
   },

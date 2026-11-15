@@ -1,5 +1,5 @@
 import { SURAHS } from './surahs.js';
-import { search, ranges } from './search.js';
+import { search, ranges, loadIndex, foldText } from './search.js';
 
 // ── Hulpjes ──
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -10,6 +10,9 @@ const byQ = q => SURAHS[q - 1];
 // Vertaaltekst tonen zoals hij is; voetnootverwijzingen als [1] worden klein en hoog gezet.
 const nlHtml = t => esc(t).replace(/\[(\d+)\]/g, '<sup class="fnm">[$1]</sup>');
 const fnHtml = a => (a.fn ? `<div class="fn">${esc(a.fn)}</div>` : '');
+// Correcties van Tibyaan op de bronvertaling. De vertaling zelf blijft ongewijzigd; de correctie staat er los onder.
+let corrections = {};
+const corrHtml = (q, n) => { const c = corrections[`${q}:${n}`]; return c ? `<div class="corr"><span>Opmerking van Tibyaan bij deze vertaling</span>${esc(c.probleem)}<em>Volgens het Arabisch: ${esc(c.correctie)}</em></div>` : ''; };
 const typeLabel = t => (t === 'mekka' ? 'Mekkaans' : 'Medinaans');
 
 const store = {
@@ -22,6 +25,7 @@ const icon = {
   mark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h11v16.5L12 16.5l-5.5 4z"/></svg>',
   markOn: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6.5 4h11v16.5L12 16.5l-5.5 4z"/></svg>',
   more: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></svg>',
+  grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.500"/><rect x="13" y="4" width="7" height="7" rx="1.500"/><rect x="4" y="13" width="7" height="7" rx="1.500"/><rect x="13" y="13" width="7" height="7" rx="1.500"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>',
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
   next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
@@ -83,6 +87,7 @@ async function loadSurah(q) {
 const TABS = [
   { id: '', label: 'Lezen', icon: icon.book },
   { id: 'zoek', label: 'Zoeken', icon: icon.search },
+  { id: 'themas', label: "Thema's", icon: icon.grid },
   { id: 'bewaard', label: 'Bewaard', icon: icon.mark },
   { id: 'meer', label: 'Instellingen', icon: icon.more },
 ];
@@ -97,9 +102,11 @@ function route() {
   closeSheet();
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   const [a, b, c] = parts;
-  document.body.classList.toggle('reading', a === 's' || a === 'over' || a === 'bronnen');
+  document.body.classList.toggle('reading', a === 's' || a === 'over' || a === 'bronnen' || a === 'thema');
   if (a === 's' && byQ(+b)) return viewSurah(+b, c ? +c : null);
   if (a === 'zoek') return viewSearch();
+  if (a === 'themas') return viewThemes();
+  if (a === 'thema') return viewTheme(b);
   if (a === 'bewaard') return viewSaved();
   if (a === 'meer') return viewSettings();
   if (a === 'over') return viewAbout();
@@ -199,12 +206,12 @@ function surahBody(d, s, lv) {
     return `${note}<div class="verses">${d.ayahs.map(a => `<article class="verse" id="v${a.n}" data-n="${a.n}">
       <div class="vh"><span class="vn">${s.q}:${a.n}</span>
         <button class="icon-btn ${marked.has(a.n) ? 'on' : ''}" data-act="mark" data-n="${a.n}" aria-label="Bladwijzer">${marked.has(a.n) ? icon.markOn : icon.mark}</button></div>
-      <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}
+      <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}${corrHtml(s.q, a.n)}
       ${retold ? `<div class="retell"><span>Hertelling · ${levelLabel()}</span>${esc(retold[a.n - 1])}</div>` : ''}</article>`).join('')}</div>`;
   }
   const text = a => (retold ? retold[a.n - 1] : a.nl);
   return `${note}<div class="book">${paragraphs(d.ayahs, text).map(p => `<p>${p.map(a =>
-    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl)}</span>`).join(' ')}</p>`).join('')}</div>`;
+    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`).join(' ')}</p>`).join('')}</div>`;
 }
 
 async function viewSurah(q, verse) {
@@ -295,9 +302,9 @@ async function runSearch(limit = 60) {
   try { res = await search(q); } catch { host.innerHTML = '<div class="empty"><b>Zoeken lukt nu niet</b>De zoekindex kon niet worden geladen.</div>'; return; }
   if (run !== searchRun) return;
   const { hits, terms } = res;
-  if (!hits.length) { host.innerHTML = `<div class="empty"><b>Niets gevonden</b>Geen vers bevat ${terms.length > 1 ? 'al deze woorden' : 'dit woord'}. Probeer een ander woord of minder woorden.</div>`; return; }
+  if (!hits.length) { host.innerHTML = themeChips(terms) + `<div class="empty"><b>Niets gevonden</b>Geen vers bevat ${terms.length > 1 ? 'al deze woorden' : 'dit woord'}. Probeer een ander woord of minder woorden.</div>`; return; }
   const surahs = new Set(hits.map(h => h.q)).size;
-  host.innerHTML = `<div class="group">${hits.length} ${hits.length === 1 ? 'vers' : 'verzen'} in ${surahs} ${surahs === 1 ? 'soera' : "soera's"}</div>
+  host.innerHTML = themeChips(terms) + `<div class="group">${hits.length} ${hits.length === 1 ? 'vers' : 'verzen'} in ${surahs} ${surahs === 1 ? 'soera' : "soera's"}</div>
     <div class="list">${hits.slice(0, limit).map(h => `<div class="item hit" data-go="#/s/${h.q}/${h.n}" role="button" tabindex="0"><span class="grow">
       <span class="ref">${esc(byQ(h.q).name)} ${h.q}:${h.n}</span><span class="snip">${mark(h.v, terms)}</span></span></div>`).join('')}</div>
     ${hits.length > limit ? `<button class="btn more" data-act="more" data-val="${limit + 200}">Toon meer (${hits.length - limit})</button>` : ''}`;
@@ -311,6 +318,55 @@ function viewSearch() {
   $('#sq').addEventListener('input', e => { state.searchQ = e.target.value; state.searchScroll = 0; clearTimeout(timer); timer = setTimeout(() => runSearch(), 180); });
   runSearch().then(() => window.scrollTo(0, state.searchScroll));
   cleanup = () => { state.searchScroll = window.scrollY; };
+}
+
+// ── Thema's ──
+// data/themas.json: { groepen: [{ naam, themas: [{ id, naam, n }] }], verzen: { id: ["2:255", ...] } }
+let themes = { groepen: [], verzen: {} };
+const themeById = id => themes.groepen.flatMap(g => g.themas).find(t => t.id === id);
+// Thema's waarvan de naam een zoekwoord bevat (of een naamvariant ervan, zoals Mozes voor Moesa).
+function themeChips(terms) {
+  const words = new Set(terms.filter(t => !t.exact).flatMap(t => t.words));
+  if (!words.size) return '';
+  const found = themes.groepen.flatMap(g => g.themas).filter(t => foldText(t.naam + ' ' + t.id).split(/[^a-z0-9]+/).some(w => w.length > 2 && words.has(w)));
+  if (!found.length) return '';
+  return `<div class="group">Thema's</div><div class="row" style="padding:0 20px;flex-wrap:wrap">${found.slice(0, 6).map(t =>
+    `<button class="chip theme" data-go="#/thema/${t.id}">${esc(t.naam)} · ${t.n}</button>`).join('')}</div>`;
+}
+function viewThemes() {
+  renderNav('themas');
+  app.innerHTML = `<header class="page-head"><h1>Thema's</h1><p>Verzen per onderwerp</p></header>
+    ${themes.groepen.length ? themes.groepen.map(g => `<div class="group">${esc(g.naam)}</div><div class="list">${g.themas.map(t =>
+      `<div class="item" data-go="#/thema/${t.id}" role="button" tabindex="0"><span class="grow"><span class="name">${esc(t.naam)}</span></span>
+        <span class="count">${t.n}</span>${icon.next}</div>`).join('')}</div>`).join('')
+      : '<div class="empty"><b>Nog geen thema\'s</b>De thema-indeling kon niet worden geladen.</div>'}
+    <p class="hint">Een vers staat bij een thema als de tekst van het vers er zelf uitdrukkelijk over gaat. De indeling is met AI gemaakt en niet door een geleerde gecontroleerd.</p>`;
+  window.scrollTo(0, state.themeScroll || 0);
+  cleanup = () => { state.themeScroll = window.scrollY; };
+}
+async function viewTheme(id, limit = 80) {
+  const t = themeById(id);
+  renderNav(null);
+  if (!t) return go('#/themas');
+  const keys = themes.verzen[id] || [];
+  app.innerHTML = `<div class="topbar"><button class="icon-btn" data-act="back" aria-label="Terug">${icon.back}</button>
+      <div class="t"><b>${esc(t.naam)}</b><span>${keys.length} verzen in ${new Set(keys.map(k => k.split(':')[0])).size} soera's</span></div></div>
+    <div id="results"><div class="empty">Laden…</div></div>`;
+  window.scrollTo(0, 0);
+  let all;
+  try { all = await loadIndex(); } catch { $('#results').innerHTML = '<div class="empty"><b>Kon de verzen niet laden</b></div>'; return; }
+  if (!location.hash.startsWith(`#/thema/${id}`)) return;
+  const draw = n => {
+    let html = '', cur = 0;
+    for (const k of keys.slice(0, n)) {
+      const [q, v] = k.split(':').map(Number);
+      if (q !== cur) { if (cur) html += '</div>'; html += `<div class="group">${esc(byQ(q).name)}</div><div class="list">`; cur = q; }
+      html += `<div class="item hit" data-go="#/s/${q}/${v}" role="button" tabindex="0"><span class="grow"><span class="ref">${q}:${v}</span><span class="snip">${nlHtml(all[q - 1][v - 1].t)}</span></span></div>`;
+    }
+    $('#results').innerHTML = html + '</div>' + (keys.length > n ? `<button class="btn more" id="more">Toon meer (${keys.length - n})</button>` : '');
+    $('#more')?.addEventListener('click', () => draw(n + 200));
+  };
+  draw(limit);
 }
 
 // ── Bladwijzers en favorieten ──
@@ -418,7 +474,7 @@ function verseSheet(n) {
   $('#v' + n)?.classList.add('sel');
   openSheet('verse', `<div class="ref">${esc(current.s.name)} ${q}:${n}</div>
     <div class="a" lang="ar">${a.ar}</div>
-    ${hasLevel(q) && current.lv ? '<div class="lbl">Originele vertaling</div>' : ''}<div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}
+    ${hasLevel(q) && current.lv ? '<div class="lbl">Originele vertaling</div>' : ''}<div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}${corrHtml(q, n)}
     <div class="actions">
       <button class="btn ${on ? '' : 'primary'}" data-act="mark" data-n="${n}">${on ? icon.markOn : icon.mark}${on ? 'Bladwijzer weg' : 'Bladwijzer'}</button>
       <button class="btn" data-act="copy" data-n="${n}">${icon.copy}Kopieer</button></div>`);
@@ -480,4 +536,7 @@ nativeApp?.addListener('backButton', ({ canGoBack }) => {
 addEventListener('hashchange', route);
 
 applyDisplay();
-fetch('data/niveaus/index.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})).then(ix => { levelIndex = ix || {}; route(); });
+const getJson = (url, leeg) => fetch(url).then(r => (r.ok ? r.json() : leeg)).catch(() => leeg);
+Promise.all([getJson('data/niveaus/index.json', {}), getJson('data/themas.json', null), getJson('data/correcties.json', {})]).then(([ix, th, co]) => {
+  levelIndex = ix || {}; if (th) themes = th; corrections = co || {}; route();
+});
