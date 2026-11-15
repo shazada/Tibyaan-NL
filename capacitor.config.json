@@ -1,5 +1,8 @@
 {
   "appId": "nl.malik.tibyaan",
   "appName": "Tibyaan NL",
-  "webDir": "www"
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
 }
