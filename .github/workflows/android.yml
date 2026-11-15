@@ -38,6 +38,9 @@ jobs:
       - name: Koran-data controleren
         run: node scripts/check-data.mjs
 
+      - name: Zoekindex maken
+        run: node scripts/build-index.mjs
+
       - name: Android-project genereren
         run: scripts/prepare-android.sh "${{ github.run_number }}" "$VERSION_NAME"
 

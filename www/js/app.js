@@ -1,4 +1,5 @@
 import { SURAHS } from './surahs.js';
+import { search, ranges } from './search.js';
 
 // ── Hulpjes ──
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -41,6 +42,8 @@ const state = {
   filter: 'all',
   query: '',
   homeScroll: 0,
+  searchQ: '',
+  searchScroll: 0,
 };
 const SIZE = { nl: { min: 0.9, max: 1.54, step: 0.08, def: 1.06 }, ar: { min: 1.3, max: 2.65, step: 0.15, def: 1.75 } };
 const cache = {};
@@ -61,6 +64,7 @@ async function loadSurah(q) {
 // ── Navigatie ──
 const TABS = [
   { id: '', label: 'Lezen', icon: icon.book },
+  { id: 'zoek', label: 'Zoeken', icon: icon.search },
   { id: 'bewaard', label: 'Bewaard', icon: icon.mark },
   { id: 'meer', label: 'Instellingen', icon: icon.more },
 ];
@@ -77,6 +81,7 @@ function route() {
   const [a, b, c] = parts;
   document.body.classList.toggle('reading', a === 's' || a === 'over' || a === 'bronnen');
   if (a === 's' && byQ(+b)) return viewSurah(+b, c ? +c : null);
+  if (a === 'zoek') return viewSearch();
   if (a === 'bewaard') return viewSaved();
   if (a === 'meer') return viewSettings();
   if (a === 'over') return viewAbout();
@@ -243,6 +248,44 @@ function topVerse() {
   return null;
 }
 
+// ── Zoeken in alle verzen ──
+const SUGGEST = ['Isa', 'Musa en Firawn', 'Maryam', 'geduld', 'ouders', 'vasten', 'wees', '"rechte pad"'];
+function mark(v, terms) {
+  let out = '', pos = 0;
+  for (const [a, b] of ranges(v, terms)) { out += esc(v.t.slice(pos, a)) + '<mark>' + esc(v.t.slice(a, b)) + '</mark>'; pos = b; }
+  return out + esc(v.t.slice(pos));
+}
+let searchRun = 0;
+async function runSearch(limit = 60) {
+  const host = $('#results'); if (!host) return;
+  const q = state.searchQ.trim(), run = ++searchRun;
+  if (q.length < 2) {
+    host.innerHTML = `<div class="group">Probeer bijvoorbeeld</div><div class="row" style="padding:0 20px;flex-wrap:wrap">${SUGGEST.map(x => `<button class="chip" data-act="suggest" data-val="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+      <p class="hint">Zoek op een of meer woorden; alle woorden moeten in het vers staan. Zet een exacte zin tussen dubbele aanhalingstekens. Namen als Jezus, Mozes of Maria vinden ook Isa, Musa en Maryam.</p>`;
+    return;
+  }
+  let res;
+  try { res = await search(q); } catch { host.innerHTML = '<div class="empty"><b>Zoeken lukt nu niet</b>De zoekindex kon niet worden geladen.</div>'; return; }
+  if (run !== searchRun) return;
+  const { hits, terms } = res;
+  if (!hits.length) { host.innerHTML = `<div class="empty"><b>Niets gevonden</b>Geen vers bevat ${terms.length > 1 ? 'al deze woorden' : 'dit woord'}. Probeer een ander woord of minder woorden.</div>`; return; }
+  const surahs = new Set(hits.map(h => h.q)).size;
+  host.innerHTML = `<div class="group">${hits.length} ${hits.length === 1 ? 'vers' : 'verzen'} in ${surahs} ${surahs === 1 ? 'soera' : "soera's"}</div>
+    <div class="list">${hits.slice(0, limit).map(h => `<div class="item hit" data-go="#/s/${h.q}/${h.n}" role="button" tabindex="0"><span class="grow">
+      <span class="ref">${esc(byQ(h.q).name)} ${h.q}:${h.n}</span><span class="snip">${mark(h.v, terms)}</span></span></div>`).join('')}</div>
+    ${hits.length > limit ? `<button class="btn more" data-act="more" data-val="${limit + 200}">Toon meer (${hits.length - limit})</button>` : ''}`;
+}
+function viewSearch() {
+  renderNav('zoek');
+  app.innerHTML = `<header class="page-head"><h1>Zoeken</h1><p>In alle 6.236 verzen</p></header>
+    <div class="tools"><label class="search">${icon.search}<input id="sq" type="search" inputmode="search" autocomplete="off" placeholder="Zoek in de vertaling" value="${esc(state.searchQ)}" aria-label="Zoek in de vertaling"></label></div>
+    <div id="results"></div>`;
+  let timer;
+  $('#sq').addEventListener('input', e => { state.searchQ = e.target.value; state.searchScroll = 0; clearTimeout(timer); timer = setTimeout(() => runSearch(), 180); });
+  runSearch().then(() => window.scrollTo(0, state.searchScroll));
+  cleanup = () => { state.searchScroll = window.scrollY; };
+}
+
 // ── Bladwijzers en favorieten ──
 function toggleFav(q) {
   state.favs.has(q) ? state.favs.delete(q) : state.favs.add(q);
@@ -351,6 +394,8 @@ document.addEventListener('click', e => {
     if (a === 'fav') { e.stopPropagation(); toggleFav(+d.q); act.classList.toggle('on'); act.innerHTML = state.favs.has(+d.q) ? icon.heartOn : icon.heart; return; }
     if (a === 'order') { state.order = d.val; store.set('order', d.val); state.homeScroll = 0; return viewHome(); }
     if (a === 'filter') { state.filter = d.val; state.homeScroll = 0; return viewHome(); }
+    if (a === 'suggest') { state.searchQ = d.val; return viewSearch(); }
+    if (a === 'more') return runSearch(+d.val);
     if (a === 'back') { return history.length > 1 ? history.back() : go('#/'); }
     if (a === 'mode') { const n = topVerse() || (state.last && state.last.q === current?.q ? state.last.n : null); state.mode = d.val; store.set('mode', d.val); return drawBody(n); }
     if (a === 'verse') return verseSheet(+d.n);

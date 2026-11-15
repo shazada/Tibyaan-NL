@@ -1,3 +1,4 @@
 node_modules
 /android
 /ios
+/www/data/nl.json

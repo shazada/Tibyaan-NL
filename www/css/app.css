@@ -245,3 +245,12 @@ body.no-arabic .verse .a { display: none; }
 .note { margin: 18px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--accent-soft); color: var(--text); font-size: .92rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* ── Zoekresultaten ── */
+.hit { align-items: flex-start; padding: 14px 16px; }
+.hit .ref { display: block; font-size: .8rem; font-weight: 600; color: var(--accent); margin-bottom: 3px; }
+.hit .snip { display: block; font-family: var(--read); font-size: .98rem; line-height: 1.6; }
+mark { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 1px; font-weight: 600; }
+.hint { margin: 18px 20px 0; color: var(--text-2); font-size: .9rem; }
+.btn.more { width: calc(100% - 24px); margin: 12px 12px 0; flex: none; background: var(--surface); }
+.nav button { min-width: 0; }
