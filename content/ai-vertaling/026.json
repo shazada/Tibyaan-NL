@@ -1,0 +1,914 @@
+{
+ "q": 26,
+ "name": "Ash-Shu'ara",
+ "ayahs": [
+  {
+   "n": 1,
+   "nl": "Ṭā Sīn Mīm."
+  },
+  {
+   "n": 2,
+   "nl": "Dit zijn de verzen van het duidelijke Boek."
+  },
+  {
+   "n": 3,
+   "nl": "Wellicht zult u uzelf te gronde richten omdat zij geen gelovigen worden."
+  },
+  {
+   "n": 4,
+   "nl": "Indien Wij het zouden willen, zouden Wij van de hemel een teken op hen neerzenden, zodat hun nekken zich daarvoor zouden buigen."
+  },
+  {
+   "n": 5,
+   "nl": "En er komt hun geen nieuwe vermaning van de Barmhartige of zij keren zich daarvan af."
+  },
+  {
+   "n": 6,
+   "nl": "Zij hebben het reeds verloochend, maar spoedig zullen de tijdingen van wat zij bespotten hen bereiken."
+  },
+  {
+   "n": 7,
+   "nl": "Hebben zij dan de aarde niet beschouwd: hoeveel edele paren Wij daarin hebben doen groeien?"
+  },
+  {
+   "n": 8,
+   "nl": "Voorwaar, daarin is zeker een teken, maar de meesten hunner zijn geen gelovigen."
+  },
+  {
+   "n": 9,
+   "nl": "En voorwaar, uw Heer is zeker de Almachtige, de Barmhartige."
+  },
+  {
+   "n": 10,
+   "nl": "En gedenk toen uw Heer Musa riep: 'Ga tot het onrechtvaardige volk,'"
+  },
+  {
+   "n": 11,
+   "nl": "'het volk van Firawn. Vrezen zij dan niet?'"
+  },
+  {
+   "n": 12,
+   "nl": "Hij zei: 'Mijn Heer, ik vrees dat zij mij zullen verloochenen.'"
+  },
+  {
+   "n": 13,
+   "nl": "'En mijn borst is benauwd, en mijn tong spreekt niet vlot; stuur dan naar Harun.'"
+  },
+  {
+   "n": 14,
+   "nl": "'En zij hebben iets tegen mij, daarom vrees ik dat zij mij zullen doden.'"
+  },
+  {
+   "n": 15,
+   "nl": "Hij zei: 'Geenszins. Gaat u beiden met Onze tekenen; voorwaar, Wij zijn met u, horende.'"
+  },
+  {
+   "n": 16,
+   "nl": "'Ga dan tot Firawn en zeg: Wij zijn boodschappers van de Heer der werelden,'"
+  },
+  {
+   "n": 17,
+   "nl": "'dat u met ons de Kinderen van Israël zendt.'"
+  },
+  {
+   "n": 18,
+   "nl": "Hij zei: 'Hebben wij u niet als kind bij ons grootgebracht, en hebt u niet jarenlang van uw leven bij ons doorgebracht?'"
+  },
+  {
+   "n": 19,
+   "nl": "'En u hebt die daad verricht die u verrichtte, en u behoort tot de ondankbaren.'"
+  },
+  {
+   "n": 20,
+   "nl": "Hij zei: 'Ik deed dat destijds, en ik behoorde tot de dwalenden.'"
+  },
+  {
+   "n": 21,
+   "nl": "'Toen vluchtte ik van u weg, omdat ik u vreesde. Maar mijn Heer schonk mij wijsheid en maakte mij tot een der gezondenen.'"
+  },
+  {
+   "n": 22,
+   "nl": "'En is dat de gunst die u mij bewijst, dat u de Kinderen van Israël tot slaven hebt gemaakt?'"
+  },
+  {
+   "n": 23,
+   "nl": "Firawn zei: 'En wat is de Heer der werelden?'"
+  },
+  {
+   "n": 24,
+   "nl": "Hij zei: 'De Heer van de hemelen en de aarde en wat daartussen is, als u overtuigd bent.'"
+  },
+  {
+   "n": 25,
+   "nl": "Hij zei tot degenen rondom hem: 'Hoort u niet?'"
+  },
+  {
+   "n": 26,
+   "nl": "Hij zei: 'Uw Heer en de Heer van uw vroegere vaderen.'"
+  },
+  {
+   "n": 27,
+   "nl": "Hij zei: 'Voorwaar, uw boodschapper die tot u gezonden is, is zeker een waanzinnige.'"
+  },
+  {
+   "n": 28,
+   "nl": "Hij zei: 'De Heer van het oosten en het westen en wat daartussen is, als u verstand hebt.'"
+  },
+  {
+   "n": 29,
+   "nl": "Hij zei: 'Als u naast mij een andere god neemt, zal ik u zeker tot de gevangenen maken.'"
+  },
+  {
+   "n": 30,
+   "nl": "Hij zei: 'Ook als ik u iets duidelijks breng?'"
+  },
+  {
+   "n": 31,
+   "nl": "Hij zei: 'Breng het dan, als u tot de waarachtigen behoort.'"
+  },
+  {
+   "n": 32,
+   "nl": "Toen wierp hij zijn staf, en zie, zij was een duidelijke slang."
+  },
+  {
+   "n": 33,
+   "nl": "En hij trok zijn hand terug, en zie, zij was wit voor de aanschouwenden."
+  },
+  {
+   "n": 34,
+   "nl": "Hij zei tot de leiders rondom hem: 'Voorwaar, deze is zeker een geleerde tovenaar.'"
+  },
+  {
+   "n": 35,
+   "nl": "'Hij wil u met zijn toverij uit uw land verdrijven. Wat raadt u aan?'"
+  },
+  {
+   "n": 36,
+   "nl": "Zij zeiden: 'Houd hem en zijn broeder op, en zend ronselaars in de steden,'"
+  },
+  {
+   "n": 37,
+   "nl": "'die u elke geleerde tovenaar zullen brengen.'"
+  },
+  {
+   "n": 38,
+   "nl": "Toen werden de tovenaars bijeengeroepen op het vastgestelde tijdstip van een bekende dag."
+  },
+  {
+   "n": 39,
+   "nl": "En tot het volk werd gezegd: 'Bent u ook bijeengekomen?'"
+  },
+  {
+   "n": 40,
+   "nl": "'Wellicht zullen wij de tovenaars volgen als zij de overwinnaars zijn.'"
+  },
+  {
+   "n": 41,
+   "nl": "Toen de tovenaars kwamen, zeiden zij tot Firawn: 'Is er voor ons zeker een beloning als wij de overwinnaars zijn?'"
+  },
+  {
+   "n": 42,
+   "nl": "Hij zei: 'Ja, en dan zult u zeker tot de naasten behoren.'"
+  },
+  {
+   "n": 43,
+   "nl": "Musa zei tot hen: 'Werp wat u wilt werpen.'"
+  },
+  {
+   "n": 44,
+   "nl": "Zij wierpen hun touwen en hun staven en zeiden: 'Bij de eer van Firawn, voorwaar, wij zullen zeker de overwinnaars zijn.'"
+  },
+  {
+   "n": 45,
+   "nl": "Toen wierp Musa zijn staf, en zie, zij verslond wat zij valselijk hadden samengesteld."
+  },
+  {
+   "n": 46,
+   "nl": "En de tovenaars werden neergeworpen, zich neerbuigend in aanbidding."
+  },
+  {
+   "n": 47,
+   "nl": "Zij zeiden: 'Wij geloven in de Heer der werelden,'"
+  },
+  {
+   "n": 48,
+   "nl": "'de Heer van Musa en Harun.'"
+  },
+  {
+   "n": 49,
+   "nl": "Hij zei: 'Hebt u in hem geloofd voordat ik u toestemming gaf? Voorwaar, hij is uw meester die u de toverij heeft geleerd. Spoedig zult u het weten. Ik zal uw handen en voeten beurtelings afkappen en u allen kruisigen.'"
+  },
+  {
+   "n": 50,
+   "nl": "Zij zeiden: 'Dat schaadt niet; voorwaar, wij keren terug tot onze Heer.'"
+  },
+  {
+   "n": 51,
+   "nl": "'Voorwaar, wij hopen dat onze Heer onze zonden zal vergeven, omdat wij de eersten der gelovigen zijn.'"
+  },
+  {
+   "n": 52,
+   "nl": "En Wij openbaarden aan Musa: 'Reis des nachts met Mijn dienaren; voorwaar, u zult worden achtervolgd.'"
+  },
+  {
+   "n": 53,
+   "nl": "Toen zond Firawn ronselaars in de steden:"
+  },
+  {
+   "n": 54,
+   "nl": "'Voorwaar, dezen zijn slechts een kleine bende,'"
+  },
+  {
+   "n": 55,
+   "nl": "'en zij ergeren ons zeker,'"
+  },
+  {
+   "n": 56,
+   "nl": "'en wij zijn allen op onze hoede.'"
+  },
+  {
+   "n": 57,
+   "nl": "Wij deden hen uittreden uit tuinen en bronnen,"
+  },
+  {
+   "n": 58,
+   "nl": "en schatten en een eervolle verblijfplaats."
+  },
+  {
+   "n": 59,
+   "nl": "Aldus was het, en Wij deden de Kinderen van Israël dit erven."
+  },
+  {
+   "n": 60,
+   "nl": "Toen achtervolgden zij hen bij zonsopgang."
+  },
+  {
+   "n": 61,
+   "nl": "Toen de twee groepen elkaar zagen, zeiden de metgezellen van Musa: 'Voorwaar, wij worden ingehaald.'"
+  },
+  {
+   "n": 62,
+   "nl": "Hij zei: 'Geenszins; voorwaar, mijn Heer is met mij, Hij zal mij leiden.'"
+  },
+  {
+   "n": 63,
+   "nl": "Toen openbaarden Wij aan Musa: 'Sla de zee met uw staf.' Zij spleet, en elk deel was als een machtige berg."
+  },
+  {
+   "n": 64,
+   "nl": "En Wij brachten de anderen daarheen naderbij."
+  },
+  {
+   "n": 65,
+   "nl": "En Wij redden Musa en allen die met hem waren."
+  },
+  {
+   "n": 66,
+   "nl": "Daarna verdronken Wij de anderen."
+  },
+  {
+   "n": 67,
+   "nl": "Voorwaar, daarin is zeker een teken, maar de meesten hunner zijn geen gelovigen."
+  },
+  {
+   "n": 68,
+   "nl": "En voorwaar, uw Heer is zeker de Almachtige, de Barmhartige."
+  },
+  {
+   "n": 69,
+   "nl": "En verhaal hun de tijding van Ibrahim,"
+  },
+  {
+   "n": 70,
+   "nl": "toen hij tot zijn vader en zijn volk zei: 'Wat aanbidt u?'"
+  },
+  {
+   "n": 71,
+   "nl": "Zij zeiden: 'Wij aanbidden afgoden en blijven hun toegewijd.'"
+  },
+  {
+   "n": 72,
+   "nl": "Hij zei: 'Horen zij u wanneer u hen aanroept?'"
+  },
+  {
+   "n": 73,
+   "nl": "'Of baten zij u, of schaden zij u?'"
+  },
+  {
+   "n": 74,
+   "nl": "Zij zeiden: 'Neen, maar wij vonden onze vaderen aldus handelen.'"
+  },
+  {
+   "n": 75,
+   "nl": "Hij zei: 'Hebt u dan gezien wat u pleegt te aanbidden,'"
+  },
+  {
+   "n": 76,
+   "nl": "'u en uw vroegste vaderen?'"
+  },
+  {
+   "n": 77,
+   "nl": "'Voorwaar, zij zijn mijn vijanden, behalve de Heer der werelden,'"
+  },
+  {
+   "n": 78,
+   "nl": "'Die mij schiep en mij leidt,'"
+  },
+  {
+   "n": 79,
+   "nl": "'en Die mij spijst en drenkt,'"
+  },
+  {
+   "n": 80,
+   "nl": "'en wanneer ik ziek word, geneest Hij mij,'"
+  },
+  {
+   "n": 81,
+   "nl": "'en Die mij doet sterven en mij daarna doet herleven,'"
+  },
+  {
+   "n": 82,
+   "nl": "'en van Wie ik hoop dat Hij mijn zonde op de Dag des Oordeels zal vergeven.'"
+  },
+  {
+   "n": 83,
+   "nl": "'Mijn Heer, schenk mij wijsheid en voeg mij bij de rechtvaardigen,'"
+  },
+  {
+   "n": 84,
+   "nl": "'en verleen mij een eervolle vermelding onder de nakomelingen,'"
+  },
+  {
+   "n": 85,
+   "nl": "'en maak mij tot een van de erfgenamen van het Paradijs der gelukzaligheid,'"
+  },
+  {
+   "n": 86,
+   "nl": "'en vergeef mijn vader; voorwaar, hij behoorde tot de dwalenden,'"
+  },
+  {
+   "n": 87,
+   "nl": "'en beschaam mij niet op de dag waarop zij worden opgewekt,'"
+  },
+  {
+   "n": 88,
+   "nl": "de dag waarop noch bezit noch kinderen baten,"
+  },
+  {
+   "n": 89,
+   "nl": "behalve hij die tot Allah komt met een onbevlekt hart."
+  },
+  {
+   "n": 90,
+   "nl": "En het Paradijs wordt nabij gebracht voor de godvrezenden,"
+  },
+  {
+   "n": 91,
+   "nl": "en de Hel wordt zichtbaar gemaakt voor de dwalenden."
+  },
+  {
+   "n": 92,
+   "nl": "En tot hen wordt gezegd: 'Waar zijn zij die u aanbad,'"
+  },
+  {
+   "n": 93,
+   "nl": "'naast Allah? Kunnen zij u helpen of zichzelf redden?'"
+  },
+  {
+   "n": 94,
+   "nl": "Zij worden daarin neergestort, zij en de dwalenden,"
+  },
+  {
+   "n": 95,
+   "nl": "en de legers van Iblis allen tezamen."
+  },
+  {
+   "n": 96,
+   "nl": "Zij zeggen terwijl zij daarin twisten:"
+  },
+  {
+   "n": 97,
+   "nl": "'Bij Allah, wij verkeerden waarlijk in een klaarblijkelijke dwaling,'"
+  },
+  {
+   "n": 98,
+   "nl": "'toen wij u gelijkstelden aan de Heer der werelden.'"
+  },
+  {
+   "n": 99,
+   "nl": "'En niemand heeft ons doen dwalen behalve de misdadigers,'"
+  },
+  {
+   "n": 100,
+   "nl": "'zodat wij geen voorsprekers hebben,'"
+  },
+  {
+   "n": 101,
+   "nl": "'noch een trouwe vriend.'"
+  },
+  {
+   "n": 102,
+   "nl": "'Was er maar voor ons een keer terug, zodat wij tot de gelovigen zouden behoren.'"
+  },
+  {
+   "n": 103,
+   "nl": "Voorwaar, daarin is zeker een teken, maar de meesten hunner zijn geen gelovigen."
+  },
+  {
+   "n": 104,
+   "nl": "En voorwaar, uw Heer is zeker de Almachtige, de Barmhartige."
+  },
+  {
+   "n": 105,
+   "nl": "Het volk van Nuh verwierp de gezanten."
+  },
+  {
+   "n": 106,
+   "nl": "Toen hun broeder Nuh tot hen zei: 'Vreest u Allah niet?'"
+  },
+  {
+   "n": 107,
+   "nl": "'Voorwaar, ik ben voor u een betrouwbaar gezant,'"
+  },
+  {
+   "n": 108,
+   "nl": "'vrees derhalve Allah en gehoorzaam mij,'"
+  },
+  {
+   "n": 109,
+   "nl": "'en ik vraag u daarvoor geen beloning; mijn beloning berust slechts bij de Heer der werelden.'"
+  },
+  {
+   "n": 110,
+   "nl": "'Vrees derhalve Allah en gehoorzaam mij.'"
+  },
+  {
+   "n": 111,
+   "nl": "Zij zeiden: 'Zullen wij u geloven, terwijl de laagsten u gevolgd zijn?'"
+  },
+  {
+   "n": 112,
+   "nl": "Hij zei: 'En wat weet ik van wat zij deden?'"
+  },
+  {
+   "n": 113,
+   "nl": "'Hun rekenschap berust slechts bij mijn Heer, indien u het slechts begreep.'"
+  },
+  {
+   "n": 114,
+   "nl": "'En ik ben niet iemand die de gelovigen wegjaagt,'"
+  },
+  {
+   "n": 115,
+   "nl": "'ik ben slechts een duidelijke waarschuwer.'"
+  },
+  {
+   "n": 116,
+   "nl": "Zij zeiden: 'Als u niet ophoudt, o Nuh, zult u zeker tot de gestenigden behoren.'"
+  },
+  {
+   "n": 117,
+   "nl": "Hij zei: 'Mijn Heer, mijn volk heeft mij verloochend.'"
+  },
+  {
+   "n": 118,
+   "nl": "'Geef dan een beslissend oordeel tussen mij en hen, en red mij en de gelovigen die met mij zijn.'"
+  },
+  {
+   "n": 119,
+   "nl": "Wij redden hem en degenen die met hem waren in het beladen schip,"
+  },
+  {
+   "n": 120,
+   "nl": "en daarna verdronken Wij de overigen."
+  },
+  {
+   "n": 121,
+   "nl": "Voorwaar, daarin is zeker een teken, maar de meesten hunner zijn geen gelovigen."
+  },
+  {
+   "n": 122,
+   "nl": "En voorwaar, uw Heer is zeker de Almachtige, de Barmhartige."
+  },
+  {
+   "n": 123,
+   "nl": "'Ad verwierp de gezanten."
+  },
+  {
+   "n": 124,
+   "nl": "Toen hun broeder Hud tot hen zei: 'Vreest u Allah niet?'"
+  },
+  {
+   "n": 125,
+   "nl": "'Voorwaar, ik ben voor u een betrouwbaar gezant,'"
+  },
+  {
+   "n": 126,
+   "nl": "'vrees derhalve Allah en gehoorzaam mij,'"
+  },
+  {
+   "n": 127,
+   "nl": "'en ik vraag u daarvoor geen beloning; mijn beloning berust slechts bij de Heer der werelden.'"
+  },
+  {
+   "n": 128,
+   "nl": "'Bouwt u op elke hoogte een bouwwerk om ijdel te zijn,'"
+  },
+  {
+   "n": 129,
+   "nl": "'en neemt u bouwwerken in gebruik alsof u eeuwig zult leven?'"
+  },
+  {
+   "n": 130,
+   "nl": "'En wanneer u toeslaat, slaat u toe als tirannen.'"
+  },
+  {
+   "n": 131,
+   "nl": "'Vrees derhalve Allah en gehoorzaam mij,'"
+  },
+  {
+   "n": 132,
+   "nl": "'en vrees Hem Die u voorzien heeft van hetgeen u weet:'"
+  },
+  {
+   "n": 133,
+   "nl": "'Hij voorzag u van vee en zonen,'"
+  },
+  {
+   "n": 134,
+   "nl": "'en tuinen en bronnen.'"
+  },
+  {
+   "n": 135,
+   "nl": "'Voorwaar, ik vrees voor u de bestraffing van een geweldige dag.'"
+  },
+  {
+   "n": 136,
+   "nl": "Zij zeiden: 'Het is ons gelijk of u vermaant dan wel niet tot de vermaners behoort;'"
+  },
+  {
+   "n": 137,
+   "nl": "'dit is slechts de gewoonte der ouden,'"
+  },
+  {
+   "n": 138,
+   "nl": "'en wij zullen niet worden gestraft.'"
+  },
+  {
+   "n": 139,
+   "nl": "Zij verwierpen hem en Wij vernietigden hen. Voorwaar, daarin is zeker een teken, maar de meesten hunner zijn geen gelovigen."
+  },
+  {
+   "n": 140,
+   "nl": "En voorwaar, uw Heer is zeker de Almachtige, de Barmhartige."
+  },
+  {
+   "n": 141,
+   "nl": "Thamud verwierp de gezanten."
+  },
+  {
+   "n": 142,
+   "nl": "Toen hun broeder Salih tot hen zei: 'Vreest u Allah niet?'"
+  },
+  {
+   "n": 143,
+   "nl": "'Voorwaar, ik ben voor u een betrouwbaar gezant,'"
+  },
+  {
+   "n": 144,
+   "nl": "'vrees derhalve Allah en gehoorzaam mij,'"
+  },
+  {
+   "n": 145,
+   "nl": "'en ik vraag u daarvoor geen beloning; mijn beloning berust slechts bij de Heer der werelden.'"
+  },
+  {
+   "n": 146,
+   "nl": "'Wordt u hier in veiligheid achtergelaten,'"
+  },
+  {
+   "n": 147,
+   "nl": "'in tuinen en bronnen,'"
+  },
+  {
+   "n": 148,
+   "nl": "'en akkers en palmbomen met delicate bloesems?'"
+  },
+  {
+   "n": 149,
+   "nl": "'En u houwt met bedrevenheid woningen uit de bergen.'"
+  },
+  {
+   "n": 150,
+   "nl": "'Vrees derhalve Allah en gehoorzaam mij.'"
+  },
+  {
+   "n": 151,
+   "nl": "'En gehoorzaam het bevel van de buitensporigen niet.'"
+  },
+  {
+   "n": 152,
+   "nl": "'Zij die verderf zaaien op aarde en geen verbetering brengen.'"
+  },
+  {
+   "n": 153,
+   "nl": "Zij zeiden: 'U bent slechts een betoverde.'"
+  },
+  {
+   "n": 154,
+   "nl": "'U bent slechts een mens zoals wij. Breng dan een teken als u tot de waarachtigen behoort.'"
+  },
+  {
+   "n": 155,
+   "nl": "Hij zei: 'Dit is een zij-kameel; zij heeft een drinkrecht en voor u is er een drinkrecht op een vastgestelde dag.'"
+  },
+  {
+   "n": 156,
+   "nl": "'En raak haar niet met kwaad aan, anders treft u de bestraffing van een geweldige dag.'"
+  },
+  {
+   "n": 157,
+   "nl": "Maar zij slachtten haar en werden berouwvol."
+  },
+  {
+   "n": 158,
+   "nl": "Toen trof hen de bestraffing. Daarin is waarlijk een teken, maar de meesten van hen waren geen gelovigen."
+  },
+  {
+   "n": 159,
+   "nl": "En waarlijk, uw Heer is de Almachtige, de Barmhartige."
+  },
+  {
+   "n": 160,
+   "nl": "Het volk van Lut loochende de gezondenen."
+  },
+  {
+   "n": 161,
+   "nl": "Toen hun broeder Lut tot hen zei: 'Vreest u Allah niet?'"
+  },
+  {
+   "n": 162,
+   "nl": "'Waarlijk, ik ben voor u een betrouwbare gezant.'"
+  },
+  {
+   "n": 163,
+   "nl": "'Vrees derhalve Allah en gehoorzaam mij.'"
+  },
+  {
+   "n": 164,
+   "nl": "'En ik vraag u daarvoor geen beloning. Mijn beloning berust slechts bij de Heer der werelden.'"
+  },
+  {
+   "n": 165,
+   "nl": "'Gaat u tot de mannen van alle schepselen,'"
+  },
+  {
+   "n": 166,
+   "nl": "'En laat u achter wat uw Heer voor u heeft geschapen van uw echtgenoten? Neen, u bent een overtredend volk.'"
+  },
+  {
+   "n": 167,
+   "nl": "Zij zeiden: 'Als u niet ophoudt, o Lut, zult u zeker tot de verbannenen behoren.'"
+  },
+  {
+   "n": 168,
+   "nl": "Hij zei: 'Waarlijk, ik ben een van de verafschuwers van uw daad.'"
+  },
+  {
+   "n": 169,
+   "nl": "'Mijn Heer, red mij en mijn gezin van wat zij doen.'"
+  },
+  {
+   "n": 170,
+   "nl": "Wij redden hem en zijn gehele gezin,"
+  },
+  {
+   "n": 171,
+   "nl": "Behalve een oude vrouw die tot de achterblijvenden behoorde."
+  },
+  {
+   "n": 172,
+   "nl": "Daarna vernietigden Wij de overigen."
+  },
+  {
+   "n": 173,
+   "nl": "En Wij lieten een regen op hen neerdalen; hoe slecht was de regen der gewaarschuwden."
+  },
+  {
+   "n": 174,
+   "nl": "Daarin is waarlijk een teken, maar de meesten van hen waren geen gelovigen."
+  },
+  {
+   "n": 175,
+   "nl": "En waarlijk, uw Heer is de Almachtige, de Barmhartige."
+  },
+  {
+   "n": 176,
+   "nl": "De bewoners van al-Ayka loochenden de gezondenen."
+  },
+  {
+   "n": 177,
+   "nl": "Toen Shuayb tot hen zei: 'Vreest u Allah niet?'"
+  },
+  {
+   "n": 178,
+   "nl": "'Waarlijk, ik ben voor u een betrouwbare gezant.'"
+  },
+  {
+   "n": 179,
+   "nl": "'Vrees derhalve Allah en gehoorzaam mij.'"
+  },
+  {
+   "n": 180,
+   "nl": "'En ik vraag u daarvoor geen beloning. Mijn beloning berust slechts bij de Heer der werelden.'"
+  },
+  {
+   "n": 181,
+   "nl": "'Geef de maat vol en behoor niet tot degenen die te kort geven.'"
+  },
+  {
+   "n": 182,
+   "nl": "'En weeg met een rechte weegschaal.'"
+  },
+  {
+   "n": 183,
+   "nl": "'En breng de mensen niet tekort in hun zaken en bedrijf geen verderf op aarde.'"
+  },
+  {
+   "n": 184,
+   "nl": "'En vrees Hem Die u heeft geschapen en de vorige geslachten.'"
+  },
+  {
+   "n": 185,
+   "nl": "Zij zeiden: 'U bent slechts een betoverde.'"
+  },
+  {
+   "n": 186,
+   "nl": "'En u bent slechts een mens zoals wij, en wij beschouwen u als een van de leugenaars.'"
+  },
+  {
+   "n": 187,
+   "nl": "'Laat dan stukken van de hemel op ons neervallen, als u tot de waarachtigen behoort.'"
+  },
+  {
+   "n": 188,
+   "nl": "Hij zei: 'Mijn Heer weet het best wat u doet.'"
+  },
+  {
+   "n": 189,
+   "nl": "Maar zij logenstraften hem, waarop hen de bestraffing van de Dag der Schaduw trof. Dat was waarlijk de bestraffing van een geweldige dag."
+  },
+  {
+   "n": 190,
+   "nl": "Daarin is waarlijk een teken, maar de meesten van hen waren geen gelovigen."
+  },
+  {
+   "n": 191,
+   "nl": "En waarlijk, uw Heer is de Almachtige, de Barmhartige."
+  },
+  {
+   "n": 192,
+   "nl": "En waarlijk, deze (Koran) is een openbaring van de Heer der werelden."
+  },
+  {
+   "n": 193,
+   "nl": "De Betrouwbare Geest heeft hem neergebracht,"
+  },
+  {
+   "n": 194,
+   "nl": "Op uw hart, opdat u tot de waarschuwers behoort,"
+  },
+  {
+   "n": 195,
+   "nl": "In een duidelijke Arabische taal."
+  },
+  {
+   "n": 196,
+   "nl": "En waarlijk, hij is vermeld in de geschriften der eersten."
+  },
+  {
+   "n": 197,
+   "nl": "Is het voor hen geen teken dat de geleerden van de Kinderen van Israël er kennis van dragen?"
+  },
+  {
+   "n": 198,
+   "nl": "En als Wij hem hadden neergezonden aan een van de niet-Arabieren,"
+  },
+  {
+   "n": 199,
+   "nl": "En hij hem aan hen had voorgelezen, zouden zij er niet in geloofd hebben."
+  },
+  {
+   "n": 200,
+   "nl": "Aldus hebben Wij het (ongeloof) in de harten der misdadigers ingegrift."
+  },
+  {
+   "n": 201,
+   "nl": "Zij zullen er niet in geloven totdat zij de pijnlijke bestraffing aanschouwen."
+  },
+  {
+   "n": 202,
+   "nl": "Dan zal die hen plotseling overvallen terwijl zij het niet beseffen,"
+  },
+  {
+   "n": 203,
+   "nl": "En zij zullen zeggen: 'Wordt ons uitstel verleend?'"
+  },
+  {
+   "n": 204,
+   "nl": "Verlangen zij dan haastig naar Onze bestraffing?"
+  },
+  {
+   "n": 205,
+   "nl": "Hebt u dan overwogen: wanneer Wij hen jarenlang genot lieten smaken,"
+  },
+  {
+   "n": 206,
+   "nl": "En daarna hen trof wat hun beloofd werd,"
+  },
+  {
+   "n": 207,
+   "nl": "Wat baat dan het genot dat hun vergund was?"
+  },
+  {
+   "n": 208,
+   "nl": "En Wij vernietigden geen enkele nederzetting of er waren waarschuwers voor haar,"
+  },
+  {
+   "n": 209,
+   "nl": "Als vermaning. En Wij waren nimmer onrechtvaardig."
+  },
+  {
+   "n": 210,
+   "nl": "En de duivels hebben hem (de Koran) niet neergebracht."
+  },
+  {
+   "n": 211,
+   "nl": "Het betaamt hen niet en zij zijn er niet toe in staat."
+  },
+  {
+   "n": 212,
+   "nl": "Waarlijk, zij zijn van het beluisteren (der hemelse boodschap) afgesloten."
+  },
+  {
+   "n": 213,
+   "nl": "Roep derhalve naast Allah geen andere god aan, anders zult u tot de gestraften behoren."
+  },
+  {
+   "n": 214,
+   "nl": "En waarschuw uw naaste verwanten."
+  },
+  {
+   "n": 215,
+   "nl": "En verlaag uw vleugel voor degenen die u volgen onder de gelovigen."
+  },
+  {
+   "n": 216,
+   "nl": "En als zij u ongehoorzaam zijn, zeg dan: 'Waarlijk, ik ben vrij van wat u doet.'"
+  },
+  {
+   "n": 217,
+   "nl": "En vertrouw op de Almachtige, de Barmhartige,"
+  },
+  {
+   "n": 218,
+   "nl": "Die u ziet wanneer u opstaat (ten gebed),"
+  },
+  {
+   "n": 219,
+   "nl": "En uw bewegingen gadeslaat onder de neerbukkers."
+  },
+  {
+   "n": 220,
+   "nl": "Waarlijk, Hij is de Alhorende, de Alwetende."
+  },
+  {
+   "n": 221,
+   "nl": "Zal ik u berichten op wie de duivels neerdalen?"
+  },
+  {
+   "n": 222,
+   "nl": "Zij dalen neer op elke zondige leugenaar."
+  },
+  {
+   "n": 223,
+   "nl": "Zij geven door wat zij horen, en de meesten van hen zijn leugenaars."
+  },
+  {
+   "n": 224,
+   "nl": "En de dichters – hen volgen slechts de dwalenden."
+  },
+  {
+   "n": 225,
+   "nl": "Ziet u niet dat zij in elk dal ronddolen,"
+  },
+  {
+   "n": 226,
+   "nl": "En dat zij zeggen wat zij niet doen?"
+  },
+  {
+   "n": 227,
+   "nl": "Behalve degenen die geloven en goede daden verrichten en Allah veel gedenken en (zichzelf) verdedigen nadat hun onrecht is aangedaan. En degenen die onrecht begaan zullen weten tot welk keerpunt zij zich zullen keren."
+  }
+ ]
+}

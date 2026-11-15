@@ -7,6 +7,9 @@ const app = $('#app'), nav = $('#nav'), sheet = $('#sheet'), scrim = $('#scrim')
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const pad = q => String(q).padStart(3, '0');
 const byQ = q => SURAHS[q - 1];
+// Vertaaltekst tonen zoals hij is; voetnootverwijzingen als [1] worden klein en hoog gezet.
+const nlHtml = t => esc(t).replace(/\[(\d+)\]/g, '<sup class="fnm">[$1]</sup>');
+const fnHtml = a => (a.fn ? `<div class="fn">${esc(a.fn)}</div>` : '');
 const typeLabel = t => (t === 'mekka' ? 'Mekkaans' : 'Medinaans');
 
 const store = {
@@ -176,10 +179,10 @@ function surahBody(d, s) {
     return `<div class="verses">${d.ayahs.map(a => `<article class="verse" id="v${a.n}" data-n="${a.n}">
       <div class="vh"><span class="vn">${s.q}:${a.n}</span>
         <button class="icon-btn ${marked.has(a.n) ? 'on' : ''}" data-act="mark" data-n="${a.n}" aria-label="Bladwijzer">${marked.has(a.n) ? icon.markOn : icon.mark}</button></div>
-      <div class="a" lang="ar">${a.ar}</div><div class="n">${esc(a.nl)}</div></article>`).join('')}</div>`;
+      <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}</article>`).join('')}</div>`;
   }
   return `<div class="book">${paragraphs(d.ayahs).map(p => `<p>${p.map(a =>
-    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${esc(a.nl)}</span>`).join(' ')}</p>`).join('')}</div>`;
+    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${nlHtml(a.nl)}</span>`).join(' ')}</p>`).join('')}</div>`;
 }
 
 async function viewSurah(q, verse) {
@@ -249,7 +252,7 @@ function topVerse() {
 }
 
 // ── Zoeken in alle verzen ──
-const SUGGEST = ['Isa', 'Musa en Firawn', 'Maryam', 'geduld', 'ouders', 'vasten', 'wees', '"rechte pad"'];
+const SUGGEST = ['Isa', 'Moesa en Farao', 'Maryam', 'Mohammed', 'geduld', 'ouders', 'vasten', 'wezen', '"rechte pad"'];
 function mark(v, terms) {
   let out = '', pos = 0;
   for (const [a, b] of ranges(v, terms)) { out += esc(v.t.slice(pos, a)) + '<mark>' + esc(v.t.slice(a, b)) + '</mark>'; pos = b; }
@@ -261,7 +264,7 @@ async function runSearch(limit = 60) {
   const q = state.searchQ.trim(), run = ++searchRun;
   if (q.length < 2) {
     host.innerHTML = `<div class="group">Probeer bijvoorbeeld</div><div class="row" style="padding:0 20px;flex-wrap:wrap">${SUGGEST.map(x => `<button class="chip" data-act="suggest" data-val="${esc(x)}">${esc(x)}</button>`).join('')}</div>
-      <p class="hint">Zoek op een of meer woorden; alle woorden moeten in het vers staan. Zet een exacte zin tussen dubbele aanhalingstekens. Namen als Jezus, Mozes of Maria vinden ook Isa, Musa en Maryam.</p>`;
+      <p class="hint">Zoek op een of meer woorden; alle woorden moeten in het vers staan. Zet een exacte zin tussen dubbele aanhalingstekens. Namen als Jezus, Mozes of Abraham vinden ook Isa, Moesa en Ibraahiem.</p>`;
     return;
   }
   let res;
@@ -354,18 +357,23 @@ function viewAbout() {
   subPage('Over Tibyaan NL', `
     <h3>De app</h3><p>Tibyaan NL is een Koran-app in het Nederlands die volledig offline werkt: alle 114 soera's met de Arabische tekst, een Nederlandse vertaling en uitleg per soera. In het leesboek lees je de vertaling als doorlopende tekst, zoals een boek.</p>
     <h3>Makers</h3><p>Tahir &amp; Sofiyaan Malik<br><a href="mailto:info@tibyaan.nl">info@tibyaan.nl</a></p>
-    <h3>Over de vertaling</h3><p>De Nederlandse vertaling en de uitleg zijn gemaakt met behulp van AI (Claude, van Anthropic) op basis van de Arabische tekst en klassieke bronnen. Het is geen officiële of door geleerden gecontroleerde vertaling.</p>
-    <p class="note">Zie je een fout of een onduidelijke vertaling? Laat het ons weten, dan verbeteren we het.</p>
+    <h3>Over de vertaling</h3><p>De Nederlandse vertaling is die van het Dutch Islamic Center, ontwikkeld onder toezicht van het Rowwad Translation Center en gepubliceerd op QuranEnc.com. De tekst is ongewijzigd overgenomen, inclusief voetnoten.</p>
+    <h3>Over de uitleg</h3><p>De korte beschrijving en de uitleg per soera zijn geschreven met behulp van AI (Claude, van Anthropic) op basis van klassieke bronnen. Ze zijn niet door een geleerde gecontroleerd.</p>
+    <p class="note">Zie je een fout? Laat het ons weten, dan verbeteren we het of geven we het door aan de bron.</p>
     <h3>Versie</h3><p>${esc(window.APP_VERSION || 'dev')}</p>`);
 }
-function viewSources() {
+async function viewSources() {
+  let v = {};
+  try { v = await (await fetch('data/vertaling.json')).json(); } catch {}
+  if (!location.hash.startsWith('#/bronnen')) return;
   subPage('Bronnen en verantwoording', `
-    <h3>Arabische tekst</h3><ul><li>Uthmani-tekst van de Noble Qur'an Encyclopedia (quranenc.com), via het quran-json-project (CC BY-SA 4.0)</li></ul>
-    <h3>Nederlandse vertaling</h3><ul><li>Eigen vertaling vanuit het Arabisch, gemaakt met behulp van AI (Claude, Anthropic). Geen overname van een bestaande gepubliceerde vertaling.</li></ul>
-    <h3>Uitleg</h3><ul><li>Ibn Kathir — <i>Tafsir al-Qur'an al-Azim</i></li><li>Al-Tabari — <i>Jami' al-Bayan 'an Ta'wil Ay al-Qur'an</i></li><li>Al-Qurtubi — <i>Al-Jami' li-Ahkam al-Qur'an</i></li></ul>
+    <h3>Nederlandse vertaling</h3><ul><li>${esc(v.title || 'Dutch Translation - Rowwad Translation Center')}${v.version ? `, versie ${esc(v.version)}` : ''}${v.updated ? ` (${esc(v.updated)})` : ''}</li>
+      <li>Uitgegeven door het Dutch Islamic Center, ontwikkeld onder toezicht van het Rowwad Translation Center</li>
+      <li>Bron: QuranEnc.com. De tekst en de voetnoten zijn ongewijzigd overgenomen.</li></ul>
+    <h3>Arabische tekst</h3><ul><li>Uthmani-tekst van de Noble Qur'an Encyclopedia (QuranEnc.com), via het quran-json-project (CC BY-SA 4.0)</li></ul>
+    <h3>Uitleg per soera</h3><ul><li>Geschreven met behulp van AI (Claude, Anthropic), op basis van: Ibn Kathir — <i>Tafsir al-Qur'an al-Azim</i>; Al-Tabari — <i>Jami' al-Bayan</i>; Al-Qurtubi — <i>Al-Jami' li-Ahkam al-Qur'an</i></li></ul>
     <h3>Chronologische volgorde</h3><ul><li>Nöldeke &amp; Schwally — <i>Geschichte des Qorans</i></li><li>Klassieke geleerdentraditie</li></ul>
-    <h3>Lettertypen</h3><ul><li>Scheherazade New (SIL), Literata en Inter — SIL Open Font License</li></ul>
-    <p class="note">De uitleg is samengesteld en geschreven met behulp van AI op basis van bovenstaande bronnen.</p>`);
+    <h3>Lettertypen</h3><ul><li>Scheherazade New (SIL), Literata en Inter — SIL Open Font License</li></ul>`);
 }
 
 // ── Paneel ──
@@ -380,7 +388,7 @@ function verseSheet(n) {
   app.querySelectorAll('.sel').forEach(e => e.classList.remove('sel'));
   $('#v' + n)?.classList.add('sel');
   openSheet('verse', `<div class="ref">${esc(current.s.name)} ${q}:${n}</div>
-    <div class="a" lang="ar">${a.ar}</div><div class="n">${esc(a.nl)}</div>
+    <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}
     <div class="actions">
       <button class="btn ${on ? '' : 'primary'}" data-act="mark" data-n="${n}">${on ? icon.markOn : icon.mark}${on ? 'Bladwijzer weg' : 'Bladwijzer'}</button>
       <button class="btn" data-act="copy" data-n="${n}">${icon.copy}Kopieer</button></div>`);

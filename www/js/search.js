@@ -1,14 +1,16 @@
 // Zoeken in alle verzen, volledig offline.
 // Namen in hun Nederlandse of Bijbelse vorm worden ook gevonden onder de Arabische naam die de vertaling gebruikt.
 const ALIASES = [
-  ['isa', 'jezus', 'messias'], ['musa', 'mozes', 'moses', 'moesa'], ['ibrahim', 'abraham'], ['nuh', 'noach', 'noah'],
-  ['yusuf', 'jozef', 'josef'], ['maryam', 'maria'], ['dawud', 'david'], ['sulayman', 'salomo', 'solomon'],
-  ['harun', 'aaron', 'aäron'], ['yaqub', 'jakob', 'jacob'], ['ishaq', 'izaak', 'isaak'], ['ismail', 'ismael'],
-  ['yunus', 'jona', 'jonas'], ['ayyub', 'job'], ['zakariyya', 'zacharias'], ['yahya', 'johannes'], ['lut', 'lot'],
-  ['firawn', 'farao'], ['iblis', 'satan', 'duivel'], ['jibril', 'gabriel', 'gabriël'], ['allah', 'god'],
-  ['muhammad', 'mohammed', 'mohammad'], ['thora', 'tora', 'tawrat'], ['evangelie', 'indjil', 'injil'],
-  ['koran', 'quran', "qur'an"], ['zakat', 'zakaat', 'aalmoes', 'armenbelasting'], ['salat', 'gebed'],
-  ['paradijs', 'djanna', 'jannah'], ['hel', 'hellevuur', 'djahannam'], ['djinn', 'jinn'], ['ramadan', 'vasten'],
+  ['isa', 'jezus', 'messias'], ['moesa', 'musa', 'mozes', 'moses'], ['ibraahiem', 'ibrahiem', 'ibrahim', 'abraham'],
+  ['noeh', 'nuh', 'noach', 'noah'], ['yoesoef', 'yusuf', 'jozef', 'josef'], ['maryam', 'maria'],
+  ['dawoed', 'dawud', 'david'], ['soeleiman', 'soelaymaan', 'sulayman', 'salomo', 'solomon'],
+  ['haaroen', 'harun', 'aaron', 'aäron'], ['yacoeb', 'yaqub', 'jakob', 'jacob'], ['isaac', 'ishaq', 'izaak', 'isaak'],
+  ['ismaël', 'ismael', 'ismaiel', 'ismail'], ['yoenoes', 'yunus', 'jona', 'jonas'], ['ayyoeb', 'ayyub', 'job'],
+  ['zakariyyaa', 'zakariyya', 'zacharias'], ['yahya', 'johannes'], ['loet', 'lut', 'lot'], ['farao', 'firawn'],
+  ['shaytaan', 'iblies', 'iblis', 'satan', 'duivel'], ['jibriël', 'jibriel', 'djibriel', 'djibril', 'jibril', 'gabriel', 'gabriël'],
+  ['allah', 'god'], ['mohammed', 'mohamed', 'muhammad', 'mohammad'], ['thora', 'tora', 'tawrat'],
+  ['indjiel', 'evangelie', 'indjil', 'injil'], ['koran', 'quran', "qur'an"], ['zakat', 'zakaat', 'armenbelasting'],
+  ['paradijs', 'djanna', 'jannah'], ['hel', 'hellevuur', 'djahannam'], ['djinn', 'jinn'], ['ramadan', 'ramadan'],
 ];
 
 // Per teken naar kleine letter zonder accent, zodat posities gelijk blijven voor het markeren.

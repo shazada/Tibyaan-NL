@@ -1,0 +1,402 @@
+{
+ "q": 15,
+ "name": "Al-Hijr",
+ "ayahs": [
+  {
+   "n": 1,
+   "nl": "Alif, Lam, Ra. Dit zijn de verzen van het Boek en een duidelijke Koran."
+  },
+  {
+   "n": 2,
+   "nl": "Wellicht zullen de ongelovigen wensen dat zij moslims waren geweest."
+  },
+  {
+   "n": 3,
+   "nl": "Laat hen eten en genieten en laat de hoop hen afleiden — al snel zullen zij het weten."
+  },
+  {
+   "n": 4,
+   "nl": "En Wij hebben geen gemeenschap vernietigd of zij had een vastgestelde termijn."
+  },
+  {
+   "n": 5,
+   "nl": "Geen gemeenschap kan haar termijn vervroegen noch uitstellen."
+  },
+  {
+   "n": 6,
+   "nl": "En zij zeiden: 'O u op wie de Vermaning is neergezonden, u bent zeker bezeten.'"
+  },
+  {
+   "n": 7,
+   "nl": "'Waarom brengt u ons de engelen niet, als u van de waarachtigen bent?'"
+  },
+  {
+   "n": 8,
+   "nl": "Wij zenden de engelen slechts neer met de waarheid, en zij zouden dan geen uitstel krijgen."
+  },
+  {
+   "n": 9,
+   "nl": "Waarlijk, Wij hebben de Vermaning neergezonden en Wij zijn zeker haar Bewakers."
+  },
+  {
+   "n": 10,
+   "nl": "En waarlijk, Wij hebben vóór u boodschappers gezonden onder de vroegere partijen."
+  },
+  {
+   "n": 11,
+   "nl": "En er kwam geen boodschapper tot hen of zij bespotten hem."
+  },
+  {
+   "n": 12,
+   "nl": "Zo laten Wij het doordringen in de harten van de misdadigers."
+  },
+  {
+   "n": 13,
+   "nl": "Zij geloven er niet in, terwijl de handelwijze van de eersten reeds voorbij is gegaan."
+  },
+  {
+   "n": 14,
+   "nl": "En als Wij voor hen een poort in de hemel hadden geopend zodat zij daarin bleven opstijgen,"
+  },
+  {
+   "n": 15,
+   "nl": "zouden zij zeker zeggen: 'Onze ogen zijn slechts beneveld, wij zijn een betoverd volk.'"
+  },
+  {
+   "n": 16,
+   "nl": "En waarlijk, Wij hebben in de hemel torens gemaakt en haar versierd voor de beschouwers."
+  },
+  {
+   "n": 17,
+   "nl": "En Wij hebben haar bewaard voor elke verworpen duivel."
+  },
+  {
+   "n": 18,
+   "nl": "Behalve degene die stiekem afluistert — een duidelijk schietende ster volgt hem."
+  },
+  {
+   "n": 19,
+   "nl": "En de aarde — Wij hebben haar uitgespreid en er bergen in geworpen en er van alle dingen in laten groeien in een afgewogen maat."
+  },
+  {
+   "n": 20,
+   "nl": "En Wij hebben voor u daarin middelen van bestaan gemaakt en voor hen die u niet onderhoudt."
+  },
+  {
+   "n": 21,
+   "nl": "En er is niets of de schatkamers ervan zijn bij Ons, en Wij zenden het slechts neer in een bekende maat."
+  },
+  {
+   "n": 22,
+   "nl": "En Wij zonden de bevruchtende winden en zonden water neer uit de hemel en gaven het u te drinken. En u bent niet degenen die het bewaren."
+  },
+  {
+   "n": 23,
+   "nl": "En waarlijk, Wij zijn het Die leven geven en doden, en Wij zijn de Erfgenamen."
+  },
+  {
+   "n": 24,
+   "nl": "En waarlijk, Wij kennen degenen onder u die voorop gaan en Wij kennen degenen die achterblijven."
+  },
+  {
+   "n": 25,
+   "nl": "En waarlijk, uw Heer zal hen bijeenbrengen. Waarlijk, Hij is de Alwijze, de Alwetende."
+  },
+  {
+   "n": 26,
+   "nl": "En waarlijk, Wij hebben de mens geschapen van klinkende klei van zwarte modder gevormd."
+  },
+  {
+   "n": 27,
+   "nl": "En de djinn — Wij hebben hem eerder geschapen van de vlammen van het gloeiende vuur."
+  },
+  {
+   "n": 28,
+   "nl": "En toen uw Heer tot de engelen zei: 'Ik ga een mens scheppen van klinkende klei van zwarte modder gevormd.'"
+  },
+  {
+   "n": 29,
+   "nl": "'Wanneer Ik hem dus heb gevormd en in hem van Mijn geest heb geblazen, werp u dan neerbuigend voor hem neer.'"
+  },
+  {
+   "n": 30,
+   "nl": "Toen wierpen de engelen zich allen gezamenlijk neer."
+  },
+  {
+   "n": 31,
+   "nl": "Behalve Iblis — hij weigerde bij de neerbuigers te zijn."
+  },
+  {
+   "n": 32,
+   "nl": "Hij zei: 'O Iblis, wat is er met u dat u niet bij de neerbuigers bent?'"
+  },
+  {
+   "n": 33,
+   "nl": "Hij zei: 'Het past mij niet neer te buigen voor een mens die U hebt geschapen van klinkende klei van zwarte modder gevormd.'"
+  },
+  {
+   "n": 34,
+   "nl": "Hij zei: 'Ga dan hieruit weg, want u bent waarlijk verworpen.'"
+  },
+  {
+   "n": 35,
+   "nl": "'En waarlijk, de vervloeking rust op u tot de Dag van de Godsdienst.'"
+  },
+  {
+   "n": 36,
+   "nl": "Hij zei: 'Mijn Heer, geef mij dan uitstel tot de Dag waarop zij worden opgewekt.'"
+  },
+  {
+   "n": 37,
+   "nl": "Hij zei: 'Dan bent u zeker van degenen met uitstel.'"
+  },
+  {
+   "n": 38,
+   "nl": "'Tot de Dag van de bekende tijd.'"
+  },
+  {
+   "n": 39,
+   "nl": "Hij zei: 'Mijn Heer, omdat U mij hebt verleid, zal ik het hun zeker verfraaien op de aarde en zal ik hen allen verleiden.'"
+  },
+  {
+   "n": 40,
+   "nl": "'Behalve Uw dienaren onder hen die oprecht zijn.'"
+  },
+  {
+   "n": 41,
+   "nl": "Hij zei: 'Dit is een recht pad dat tot Mij leidt.'"
+  },
+  {
+   "n": 42,
+   "nl": "'Waarlijk, over Mijn dienaren heeft u geen macht, behalve over degenen van de dwalenden die u volgen.'"
+  },
+  {
+   "n": 43,
+   "nl": "En waarlijk, Jahannam is de bestemde ontmoetingsplaats voor hen allen."
+  },
+  {
+   "n": 44,
+   "nl": "Het heeft zeven poorten; voor elke poort is er een toegewezen deel van hen."
+  },
+  {
+   "n": 45,
+   "nl": "Waarlijk, de godvrezenden zijn in tuinen en bronnen."
+  },
+  {
+   "n": 46,
+   "nl": "'Treed daarin binnen in vrede, in veiligheid.'"
+  },
+  {
+   "n": 47,
+   "nl": "En Wij hebben weggenomen wat er in hun harten was van wrok — als broeders tegenover elkaar op verhoogde zetels."
+  },
+  {
+   "n": 48,
+   "nl": "Geen vermoeidheid raakt hen daarin, en zij worden er niet uit verwijderd."
+  },
+  {
+   "n": 49,
+   "nl": "Verwittig Mijn dienaren dat Ik waarlijk de Vergevingsgezinde, de Barmhartige ben."
+  },
+  {
+   "n": 50,
+   "nl": "En dat Mijn bestraffing waarlijk de pijnlijke bestraffing is."
+  },
+  {
+   "n": 51,
+   "nl": "En verwittig hen over de gasten van Ibrahim."
+  },
+  {
+   "n": 52,
+   "nl": "Toen zij bij hem binnengingen en zeiden: 'Vrede.' Hij zei: 'Wij zijn bevreesd voor u.'"
+  },
+  {
+   "n": 53,
+   "nl": "Zij zeiden: 'Wees niet bevreesd, wij brengen u de blijde tijding van een weetgierige jongen.'"
+  },
+  {
+   "n": 54,
+   "nl": "Hij zei: 'Brengt u mij een blijde tijding terwijl de ouderdom mij heeft getroffen? Waarover brengt u mij dan de blijde tijding?'"
+  },
+  {
+   "n": 55,
+   "nl": "Zij zeiden: 'Wij brengen u de blijde tijding met de waarheid, wees dan niet van de wanhopigen.'"
+  },
+  {
+   "n": 56,
+   "nl": "Hij zei: 'Wie wanhoopt aan de barmhartigheid van zijn Heer, behalve de dwalenden?'"
+  },
+  {
+   "n": 57,
+   "nl": "Hij zei: 'Wat is dan uw zaak, o gezondenen?'"
+  },
+  {
+   "n": 58,
+   "nl": "Zij zeiden: 'Wij zijn gezonden naar een misdadig volk.'"
+  },
+  {
+   "n": 59,
+   "nl": "'Behalve de familie van Lut — wij zullen hen allen zeker redden.'"
+  },
+  {
+   "n": 60,
+   "nl": "'Behalve zijn vrouw — wij hebben beschikt dat zij van degenen is die achterblijven.'"
+  },
+  {
+   "n": 61,
+   "nl": "Toen de gezondenen tot de familie van Lut kwamen,"
+  },
+  {
+   "n": 62,
+   "nl": "zei hij: 'Waarlijk, u bent een onbekend volk.'"
+  },
+  {
+   "n": 63,
+   "nl": "Zij zeiden: 'Nee, wij zijn tot u gekomen met wat zij betwijfelden.'"
+  },
+  {
+   "n": 64,
+   "nl": "'En wij zijn tot u gekomen met de waarheid, en wij zijn zeker de waarachtigen.'"
+  },
+  {
+   "n": 65,
+   "nl": "'Reis dan 's nachts met uw gezin weg in een deel van de nacht en volg achter hen, en laat niemand van u omkijken. Ga voort waar u wordt bevolen.'"
+  },
+  {
+   "n": 66,
+   "nl": "En Wij deelden hem die zaak mee: dat het achterste van deze mensen in de ochtend zal worden afgesneden."
+  },
+  {
+   "n": 67,
+   "nl": "En de bewoners van de stad kwamen verheugd."
+  },
+  {
+   "n": 68,
+   "nl": "Hij zei: 'Waarlijk, dezen zijn mijn gasten, breng mij dan geen schande.'"
+  },
+  {
+   "n": 69,
+   "nl": "'En vrees Allah en verneder mij niet.'"
+  },
+  {
+   "n": 70,
+   "nl": "Zij zeiden: 'Hebben wij u niet verboden iemand te ontvangen?'"
+  },
+  {
+   "n": 71,
+   "nl": "Hij zei: 'Hier zijn mijn dochters, als u het wilt doen.'"
+  },
+  {
+   "n": 72,
+   "nl": "Bij uw leven, waarlijk zij waren in hun dronkenschap verblind."
+  },
+  {
+   "n": 73,
+   "nl": "Toen trof hen de schreeuw bij het aanbreken van de ochtend."
+  },
+  {
+   "n": 74,
+   "nl": "En Wij keerden het bovenste ervan onderste boven en lieten op hen stenen van gesinterde klei regenen."
+  },
+  {
+   "n": 75,
+   "nl": "Waarlijk, daarin zijn zeker tekenen voor de scherp-observerenden."
+  },
+  {
+   "n": 76,
+   "nl": "En zij ligt op een blijvende weg."
+  },
+  {
+   "n": 77,
+   "nl": "Waarlijk, daarin is zeker een teken voor de gelovigen."
+  },
+  {
+   "n": 78,
+   "nl": "En de bewoners van het bosgebied waren zeker onrechtplegers."
+  },
+  {
+   "n": 79,
+   "nl": "En Wij wreekten Ons op hen. En zij beiden liggen op een duidelijke weg."
+  },
+  {
+   "n": 80,
+   "nl": "En waarlijk, de bewoners van Al-Hijr loochenden de boodschappers."
+  },
+  {
+   "n": 81,
+   "nl": "En Wij gaven hun Onze tekenen maar zij wendden zich ervan af."
+  },
+  {
+   "n": 82,
+   "nl": "En zij hieuwen uit de bergen huizen in veiligheid."
+  },
+  {
+   "n": 83,
+   "nl": "Toen trof hen de schreeuw bij het aanbreken van de ochtend."
+  },
+  {
+   "n": 84,
+   "nl": "En niet baatte hen wat zij verwierven."
+  },
+  {
+   "n": 85,
+   "nl": "En Wij hebben de hemelen en de aarde en wat daartussen is slechts met de waarheid geschapen. En waarlijk, het Uur zal zeker komen. Vergeef dan met een schone vergiffenis."
+  },
+  {
+   "n": 86,
+   "nl": "Waarlijk, uw Heer is de Alschepper, de Alwetende."
+  },
+  {
+   "n": 87,
+   "nl": "En waarlijk, Wij hebben u de zeven herhalingen en de geweldige Koran gegeven."
+  },
+  {
+   "n": 88,
+   "nl": "Sla uw ogen niet op naar wat Wij paren van hen als genot hebben gegeven, en treur niet over hen. En sla uw vleugel neer voor de gelovigen."
+  },
+  {
+   "n": 89,
+   "nl": "En zeg: 'Waarlijk, ik ben de duidelijke waarschuwer.'"
+  },
+  {
+   "n": 90,
+   "nl": "Zoals Wij neerzonden op de verdelers."
+  },
+  {
+   "n": 91,
+   "nl": "Degenen die de Koran in stukken verdeelden."
+  },
+  {
+   "n": 92,
+   "nl": "Bij uw Heer, Wij zullen hen allen zeker ondervragen,"
+  },
+  {
+   "n": 93,
+   "nl": "over wat zij deden."
+  },
+  {
+   "n": 94,
+   "nl": "Verkondig dan openlijk wat u wordt bevolen en wend u af van de veelgodenaanbidders."
+  },
+  {
+   "n": 95,
+   "nl": "Waarlijk, Wij zijn u voldoende tegen de spotters."
+  },
+  {
+   "n": 96,
+   "nl": "Degenen die naast Allah een andere god stellen — al snel zullen zij het weten."
+  },
+  {
+   "n": 97,
+   "nl": "En waarlijk, Wij weten dat uw borst zich vernauwt door wat zij zeggen."
+  },
+  {
+   "n": 98,
+   "nl": "Verheerlijk dan de lof van uw Heer en wees van de neerbuigers."
+  },
+  {
+   "n": 99,
+   "nl": "En aanbid uw Heer totdat de zekerheid tot u komt."
+  }
+ ]
+}

@@ -35,29 +35,40 @@ www/js/app.js         schermen, navigatie (hash-routes), instellingen, bladwijze
 www/js/search.js      zoeken in alle verzen, incl. naamvarianten (Jezus -> Isa)
 www/js/surahs.js      metadata van de 114 soera's
 www/data/NNN.json     één bestand per soera
+www/data/vertaling.json  naam en versie van de Nederlandse vertaling
+content/ai-vertaling/ eerdere AI-vertaling (niet in de app)
 www/fonts/            Inter, Literata, Scheherazade New (offline)
 ```
-Soera-bestand: `{ q, name, desc, ayahs: [{ n, ar, nl }], uitleg: { context, situatie, boodschap, moderne_les } }`.
+Soera-bestand: `{ q, name, desc, ayahs: [{ n, ar, nl, fn? }], uitleg: { context, situatie, boodschap, moderne_les } }`.
 Opslag op het toestel (localStorage): `qfavs`, `marks`, `last`, `theme`, `sizeNl`, `sizeAr`, `showArabic`, `mode`, `order`.
 
 ## Inhoud: bronnen
 - **Arabisch:** Uthmani-tekst uit het quran-json-project (quranenc.com, CC BY-SA 4.0). Nooit zelf Arabische tekst
   genereren of aanpassen; altijd uit deze bron overnemen.
-- **Nederlands:** eigen vertaling vanuit het Arabisch, gemaakt met AI. Geen overname van bestaande gepubliceerde
-  vertalingen. De app vermeldt dit onder "Over" en "Bronnen"; houd die vermelding eerlijk.
+- **Nederlands ("Origineel" in de app):** de vertaling van het Dutch Islamic Center / Rowwad Translation Center van
+  QuranEnc.com (`dutch_center`). Staat in `nl`, voetnoten in `fn`. Voorwaarden van QuranEnc, die altijd gelden:
+  1. **Nooit iets aan deze tekst wijzigen, toevoegen of weglaten**, ook geen tikfouten, haakjes, namen of
+     aanhalingstekens. Fouten meld je bij de bron; je herstelt ze niet zelf.
+  2. Bron (QuranEnc.com), uitgever en versienummer vermelden; dat staat in de app onder "Bronnen" en komt uit
+     `www/data/vertaling.json`.
+  3. Voetnoten horen bij de tekst en blijven zichtbaar.
+  4. Bijwerken naar de nieuwste versie met `node scripts/update-quranenc.mjs` (in een cloudsessie met
+     `NODE_USE_ENV_PROXY=1`; het netwerk moet quranenc.com toestaan).
+  5. Geen ongepaste advertenties bij de vertaling.
+- **Uitleg en korte beschrijving per soera:** met AI geschreven op basis van klassieke tafsir; niet door een geleerde
+  gecontroleerd. De app vermeldt dit onder "Over" en "Bronnen"; houd die vermelding eerlijk.
+- **`content/ai-vertaling/`:** de eerdere eigen AI-vertaling. Zit niet in de app; is werkmateriaal voor de hertellingen.
 
-## Inhoud: huisstijl van de vertaling
-- Klassiek, waardig maar leesbaar Nederlands. Getrouw en volledig: niets weglaten, niets toevoegen.
-- Aanspreekvorm altijd **u/uw**, ook meervoud; kleine letter voor mensen, hoofdletter voor Allah (U, Uw, Hij, Wij).
-  Gebiedende wijs zonder -t ("vrees Allah", "O u die gelooft").
-- **Allah** (niet "God" als eigennaam; "god" als soortnaam blijft). Arabische namen: Musa, Isa, Ibrahim, Nuh, Yusuf,
-  Maryam, Sulayman, Dawud, Harun, Yaqub, Ishaq, Ismail, Lut, Hud, Salih, Shuayb, Yunus, Ayyub, Zakariyya, Yahya,
-  Jibril, Iblis, Firawn. Termen: Thora, Evangelie, Koran, zakat, djinn, Kinderen van Israël, Mensen van het Boek,
-  Vergevingsgezind.
-- Directe rede tussen rechte enkele aanhalingstekens. Elk vers opent en sluit zijn eigen aanhalingstekens, ook als een
-  citaat over meerdere verzen doorloopt. Citaat binnen citaat: na een dubbele punt, zonder eigen tekens. Geen dubbele
-  aanhalingstekens.
-- Geen voetnoten. Nog op te ruimen: uitleg tussen haakjes in oudere verzen (o.a. soera 2, 4, 26, 37, 56).
+## Inhoud: huisstijl voor eigen teksten (hertellingen, uitleg, AI-vertaling)
+Geldt niet voor de QuranEnc-tekst, die blijft zoals hij is.
+- Leesbaar, waardig Nederlands. Getrouw aan de betekenis van het vers.
+- Aanspreekvorm **u/uw**, ook meervoud; kleine letter voor mensen, hoofdletter voor Allah (U, Uw, Hij, Wij).
+  Gebiedende wijs zonder -t ("vrees Allah").
+- **Allah** (niet "God" als eigennaam). Namen en termen volgen de spelling van de QuranEnc-vertaling, zodat zoeken en
+  lezen op elkaar aansluiten: Moesa, Isa, Ibraahiem, Noeh, Yoesoef, Maryam, Soeleiman, Dawoed, Haaroen, Yacoeb, Isaac,
+  Ismaël, Loet, Yoenoes, Ayyoeb, Zakariyya, Yahya, Jibriël, Iblies, Shaytaan, Farao, Mohammed, Thora, Indjiel, Koran,
+  zakat, djinn. (De AI-vertaling in `content/` gebruikt nog de oudere spelling: Musa, Ibrahim, Firawn, ...)
+- Directe rede tussen rechte enkele aanhalingstekens; elk vers opent en sluit zijn eigen aanhalingstekens.
 
 ## Inhoud: principes voor wat nog komt
 - **Leesniveaus** (Origineel, 15 jaar, 9 jaar, Roman): Origineel is de standaard. De andere standen zijn herschrijvingen
@@ -70,13 +81,13 @@ Opslag op het toestel (localStorage): `qfavs`, `marks`, `last`, `theme`, `sizeNl
 - **Zoeken op betekenis:** bouwt voort op de categorieën en een vooraf gemaakte index, zodat het offline blijft.
 
 ## Stand van zaken
-Klaar: Capacitor-build in GitHub Actions; alle verzen compleet; vertaling gelijkgetrokken en één controleronde op
-de oudere verzen; nieuw ontwerp met leesboek, vers voor vers, uitleg, bladwijzers, verder lezen, thema's; zoeken in
+Klaar: Capacitor-build in GitHub Actions; alle verzen compleet met de QuranEnc-vertaling als Origineel (incl.
+voetnoten); nieuw ontwerp met leesboek, vers voor vers, uitleg, bladwijzers, verder lezen, thema's; zoeken in
 alle verzen.
 
 Volgorde hierna:
 1. Categorieën per vers, met bladerpagina's en koppeling aan zoeken.
 2. Leesniveaus: eerst 9 jaar voor enkele soera's ter beoordeling, daarna de rest.
-3. Opruimen: haakjes met uitleg in oudere verzen; controleronde op de nieuw vertaalde verzen.
+3. Uitleg per soera laten nalezen of opnieuw opbouwen uit een betrouwbare bron.
 4. iOS-build (macOS-runner, vraagt een Apple Developer-account) en Play Store-release met een eigen sleutel in
    GitHub Secrets.

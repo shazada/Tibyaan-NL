@@ -254,3 +254,7 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 .hint { margin: 18px 20px 0; color: var(--text-2); font-size: .9rem; }
 .btn.more { width: calc(100% - 24px); margin: 12px 12px 0; flex: none; background: var(--surface); }
 .nav button { min-width: 0; }
+
+/* ── Voetnoten bij de vertaling ── */
+.fnm { font-family: var(--ui); font-size: .6em; color: var(--text-3); vertical-align: .5em; line-height: 0; margin-left: 1px; }
+.fn { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: .86rem; line-height: 1.55; color: var(--text-2); }
