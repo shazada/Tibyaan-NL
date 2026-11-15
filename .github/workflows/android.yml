@@ -41,13 +41,16 @@ jobs:
       - name: Android-project genereren
         run: scripts/prepare-android.sh "${{ github.run_number }}" "$VERSION_NAME"
 
-      # Vaste debug-sleutel, zodat elke nieuwe APK over de vorige heen geinstalleerd kan worden.
-      - name: Vaste test-sleutel gebruiken
-        run: mkdir -p ~/.android && cp ci/debug.keystore ~/.android/debug.keystore
-
       - name: APK bouwen
         working-directory: android
         run: ./gradlew assembleDebug --no-daemon
+
+      # Stopt de build als de APK niet met de vaste test-sleutel is ondertekend.
+      - name: Handtekening controleren
+        run: |
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$APKSIGNER" verify --print-certs android/app/build/outputs/apk/debug/app-debug.apk | tee cert.txt
+          grep -qi 'SHA-256 digest: e95721aedba2d291cb2c9bdcdd6773e45287b87e2b6bf45537edcfd3737909b3' cert.txt
 
       - name: APK hernoemen
         run: cp android/app/build/outputs/apk/debug/app-debug.apk "tibyaan-nl-$VERSION_NAME.apk"

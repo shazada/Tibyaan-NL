@@ -18,6 +18,22 @@ npx cap add android
 # Versienummer
 sed -i "s/versionCode 1\$/versionCode ${VERSION_CODE}/; s/versionName \"1.0\"/versionName \"${VERSION_NAME}\"/" android/app/build.gradle
 
+# Vaste test-sleutel: elke build krijgt dezelfde handtekening, zodat een nieuwe APK
+# over de vorige heen geinstalleerd kan worden.
+cat >> android/app/build.gradle <<'GRADLE'
+
+android {
+    signingConfigs {
+        debug {
+            storeFile rootProject.file('../ci/debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+}
+GRADLE
+
 # App-icoon: eigen logo i.p.v. het standaard Capacitor-icoon
 RES=android/app/src/main/res
 rm -rf "$RES/mipmap-anydpi-v26"
