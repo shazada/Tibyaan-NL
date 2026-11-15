@@ -130,6 +130,7 @@
 <body>
 
 <nav class="top-menu">
+  <button class="top-menu-btn" onclick="openModal('settingsModal')">⚙️ Instellingen</button>
   <button class="top-menu-btn" onclick="openModal('aboutModal')">ℹ️ Over</button>
   <button class="top-menu-btn" onclick="openModal('bronnenModal')">📚 Bronnen</button>
 </nav>
@@ -163,6 +164,45 @@
 
 <div class="container" id="surahList"></div>
 <footer>Volledig offline · Vertaling in klassiek Nederlands · Uitleg op basis van klassieke tafsir</footer>
+
+<!-- Modal: Instellingen -->
+<div class="modal-overlay" id="settingsModal" onclick="closeModal('settingsModal')">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('settingsModal')">✕</button>
+    <h2>Instellingen</h2>
+
+    <h3>Lettergrootte</h3>
+
+    <div class="fs-row">
+      <div class="fs-label">
+        Arabisch
+        <small>Korantekst</small>
+      </div>
+      <div class="fs-controls">
+        <button class="fs-btn" onclick="changeFontSize('ar',-1)" id="fsArMinus">−</button>
+        <span class="fs-val" id="fsArDisplay"></span>
+        <button class="fs-btn" onclick="changeFontSize('ar',+1)" id="fsArPlus">+</button>
+      </div>
+    </div>
+
+    <div class="fs-row">
+      <div class="fs-label">
+        Nederlands
+        <small>Vertaling</small>
+      </div>
+      <div class="fs-controls">
+        <button class="fs-btn" onclick="changeFontSize('nl',-1)" id="fsNlMinus">−</button>
+        <span class="fs-val" id="fsNlDisplay"></span>
+        <button class="fs-btn" onclick="changeFontSize('nl',+1)" id="fsNlPlus">+</button>
+      </div>
+    </div>
+
+    <div class="fs-preview-ar">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <div class="fs-preview-nl">In de naam van Allah, de Barmhartige, de Genadevolle.</div>
+
+    <button class="fs-reset" onclick="resetFontSizes()">↺ Standaard herstellen</button>
+  </div>
+</div>
 
 <!-- Modal: Over -->
 <div class="modal-overlay" id="aboutModal" onclick="closeModal('aboutModal')">
@@ -215,6 +255,47 @@
 </div>
 
 <script>
+// ── Lettergrootte instellingen ──
+const FS_AR_DEFAULT = 1.7, FS_NL_DEFAULT = 0.93, FS_STEP = 0.1;
+const FS_AR_MIN = 1.0,     FS_AR_MAX = 2.8;
+const FS_NL_MIN = 0.7,     FS_NL_MAX = 1.5;
+
+let fsAr = parseFloat(localStorage.getItem('fsAr') || FS_AR_DEFAULT);
+let fsNl = parseFloat(localStorage.getItem('fsNl') || FS_NL_DEFAULT);
+
+function applyFontSizes() {
+  fsAr = Math.round(fsAr * 10) / 10;
+  fsNl = Math.round(fsNl * 10) / 10;
+  document.documentElement.style.setProperty('--fs-arabic', fsAr.toFixed(1) + 'rem');
+  document.documentElement.style.setProperty('--fs-nl',     fsNl.toFixed(1) + 'rem');
+  localStorage.setItem('fsAr', fsAr);
+  localStorage.setItem('fsNl', fsNl);
+  const arDisp = document.getElementById('fsArDisplay');
+  const nlDisp = document.getElementById('fsNlDisplay');
+  if (arDisp) arDisp.textContent = fsAr.toFixed(1);
+  if (nlDisp) nlDisp.textContent = fsNl.toFixed(1);
+  const arMinus = document.getElementById('fsArMinus');
+  const arPlus  = document.getElementById('fsArPlus');
+  const nlMinus = document.getElementById('fsNlMinus');
+  const nlPlus  = document.getElementById('fsNlPlus');
+  if (arMinus) arMinus.disabled = fsAr <= FS_AR_MIN;
+  if (arPlus)  arPlus.disabled  = fsAr >= FS_AR_MAX;
+  if (nlMinus) nlMinus.disabled = fsNl <= FS_NL_MIN;
+  if (nlPlus)  nlPlus.disabled  = fsNl >= FS_NL_MAX;
+}
+
+function changeFontSize(type, dir) {
+  if (type === 'ar') fsAr = Math.max(FS_AR_MIN, Math.min(FS_AR_MAX, fsAr + dir * FS_STEP));
+  else               fsNl = Math.max(FS_NL_MIN, Math.min(FS_NL_MAX, fsNl + dir * FS_STEP));
+  applyFontSizes();
+}
+
+function resetFontSizes() {
+  fsAr = FS_AR_DEFAULT;
+  fsNl = FS_NL_DEFAULT;
+  applyFontSizes();
+}
+
 // ── Index van alle 114 soera's (metadata, geen vertaaldata) ──
 const SURAHS = [
   {q:1,  c:5,  name:"Al-Fatiha",      ar:"الفاتحة",   meaning:"De Opening",              type:"mekka",  ayahs:7,   period:"Vroeg Mekkaans"},
@@ -507,12 +588,13 @@ document.querySelectorAll('.filter-btn').forEach(btn=>{
 });
 
 document.addEventListener('deviceready', () => {
+  applyFontSizes();
   renderList();
   renderFavBar();
 }, false);
 
 // Browser fallback (deviceready vuurt niet buiten Cordova)
-if (!window.cordova) { renderList(); renderFavBar(); }
+if (!window.cordova) { applyFontSizes(); renderList(); renderFavBar(); }
 </script>
 <script src="cordova.js"></script>
 </body>

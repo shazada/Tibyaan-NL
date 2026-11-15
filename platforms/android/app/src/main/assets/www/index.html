@@ -15,6 +15,7 @@
     --gold:#c8972a; --gold-light:#e8c46a; --gold-pale:#f5e4a8;
     --ink:#1a1208; --parchment:#fdf6e3; --mekka:#8b3a1e;
     --medina:#1e4a6b; --text:#2d1f0a; --shadow:rgba(26,18,8,0.15);
+    --fs-arabic:1.7rem; --fs-nl:0.93rem;
   }
   *{margin:0;padding:0;box-sizing:border-box;}
   body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--parchment);color:var(--text);min-height:100vh;overflow-x:hidden;}
@@ -73,8 +74,8 @@
   .retry-btn:hover{background:var(--gold);color:white;}
   .ayah{margin-bottom:1.2rem;padding-bottom:1.2rem;border-bottom:1px dotted var(--gold-pale);}
   .ayah:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
-  .ayah-arabic{font-family:'Scheherazade New',serif;font-size:1.7rem;line-height:2.2;direction:rtl;text-align:right;color:var(--ink);margin-bottom:0.45rem;}
-  .ayah-nl{font-size:0.93rem;line-height:1.75;color:#3a2a12;}
+  .ayah-arabic{font-family:'Scheherazade New',serif;font-size:var(--fs-arabic);line-height:2.2;direction:rtl;text-align:right;color:var(--ink);margin-bottom:0.45rem;}
+  .ayah-nl{font-size:var(--fs-nl);line-height:1.75;color:#3a2a12;}
   .ayah-num{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border:1px solid var(--gold);border-radius:50%;font-size:0.65rem;color:var(--gold);margin-right:0.35rem;flex-shrink:0;vertical-align:middle;}
   .uitleg-content{font-size:0.93rem;line-height:1.85;color:var(--text);}
   .uitleg-content h4{font-size:0.95rem;font-weight:600;color:var(--mekka);margin:0.9rem 0 0.25rem;letter-spacing:0.04em;}
@@ -106,6 +107,19 @@
   .modal-box ul{margin:0 0 0.75rem 1.2rem;}
   .modal-box ul li{font-size:0.9rem;line-height:1.7;color:var(--text);}
   .modal-version{display:inline-block;font-size:0.72rem;letter-spacing:0.1em;border:1px solid var(--gold-light);padding:0.15rem 0.6rem;color:var(--gold);margin-bottom:1rem;}
+  .fs-row{display:flex;align-items:center;justify-content:space-between;padding:0.85rem 0;border-bottom:1px solid var(--gold-pale);}
+  .fs-row:last-of-type{border-bottom:none;}
+  .fs-label{font-size:0.88rem;color:var(--text);}
+  .fs-label small{display:block;font-size:0.75rem;color:#aaa;font-style:italic;margin-top:0.1rem;}
+  .fs-controls{display:flex;align-items:center;gap:0.6rem;}
+  .fs-btn{width:32px;height:32px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-size:1.2rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;flex-shrink:0;}
+  .fs-btn:hover{background:var(--gold);color:white;}
+  .fs-btn:disabled{opacity:0.25;cursor:default;}
+  .fs-val{min-width:42px;text-align:center;font-size:0.9rem;font-weight:600;color:var(--ink);}
+  .fs-preview-ar{font-family:'Scheherazade New',serif;direction:rtl;color:var(--gold);text-align:right;padding:0.6rem 0 0.3rem;font-size:var(--fs-arabic);}
+  .fs-preview-nl{color:var(--text);padding:0.2rem 0 0.6rem;font-size:var(--fs-nl);}
+  .fs-reset{display:block;width:100%;margin-top:1.1rem;padding:0.5rem;background:transparent;border:1px solid var(--gold-light);color:var(--gold);font-family:inherit;font-size:0.82rem;cursor:pointer;letter-spacing:0.05em;transition:all .2s;}
+  .fs-reset:hover{background:var(--gold-pale);}
   @media(max-width:600px){
     header h1{font-size:1.4rem;} .bismillah{font-size:2rem;}
     .controls{padding:0.5rem 0.8rem;} .container{padding:0.9rem 0.6rem 3rem;}
@@ -116,6 +130,7 @@
 <body>
 
 <nav class="top-menu">
+  <button class="top-menu-btn" onclick="openModal('settingsModal')">⚙️ Instellingen</button>
   <button class="top-menu-btn" onclick="openModal('aboutModal')">ℹ️ Over</button>
   <button class="top-menu-btn" onclick="openModal('bronnenModal')">📚 Bronnen</button>
 </nav>
@@ -149,6 +164,45 @@
 
 <div class="container" id="surahList"></div>
 <footer>Volledig offline · Vertaling in klassiek Nederlands · Uitleg op basis van klassieke tafsir</footer>
+
+<!-- Modal: Instellingen -->
+<div class="modal-overlay" id="settingsModal" onclick="closeModal('settingsModal')">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('settingsModal')">✕</button>
+    <h2>Instellingen</h2>
+
+    <h3>Lettergrootte</h3>
+
+    <div class="fs-row">
+      <div class="fs-label">
+        Arabisch
+        <small>Korantekst</small>
+      </div>
+      <div class="fs-controls">
+        <button class="fs-btn" onclick="changeFontSize('ar',-1)" id="fsArMinus">−</button>
+        <span class="fs-val" id="fsArDisplay"></span>
+        <button class="fs-btn" onclick="changeFontSize('ar',+1)" id="fsArPlus">+</button>
+      </div>
+    </div>
+
+    <div class="fs-row">
+      <div class="fs-label">
+        Nederlands
+        <small>Vertaling</small>
+      </div>
+      <div class="fs-controls">
+        <button class="fs-btn" onclick="changeFontSize('nl',-1)" id="fsNlMinus">−</button>
+        <span class="fs-val" id="fsNlDisplay"></span>
+        <button class="fs-btn" onclick="changeFontSize('nl',+1)" id="fsNlPlus">+</button>
+      </div>
+    </div>
+
+    <div class="fs-preview-ar">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <div class="fs-preview-nl">In de naam van Allah, de Barmhartige, de Genadevolle.</div>
+
+    <button class="fs-reset" onclick="resetFontSizes()">↺ Standaard herstellen</button>
+  </div>
+</div>
 
 <!-- Modal: Over -->
 <div class="modal-overlay" id="aboutModal" onclick="closeModal('aboutModal')">
@@ -201,6 +255,47 @@
 </div>
 
 <script>
+// ── Lettergrootte instellingen ──
+const FS_AR_DEFAULT = 1.7, FS_NL_DEFAULT = 0.93, FS_STEP = 0.1;
+const FS_AR_MIN = 1.0,     FS_AR_MAX = 2.8;
+const FS_NL_MIN = 0.7,     FS_NL_MAX = 1.5;
+
+let fsAr = parseFloat(localStorage.getItem('fsAr') || FS_AR_DEFAULT);
+let fsNl = parseFloat(localStorage.getItem('fsNl') || FS_NL_DEFAULT);
+
+function applyFontSizes() {
+  fsAr = Math.round(fsAr * 10) / 10;
+  fsNl = Math.round(fsNl * 10) / 10;
+  document.documentElement.style.setProperty('--fs-arabic', fsAr.toFixed(1) + 'rem');
+  document.documentElement.style.setProperty('--fs-nl',     fsNl.toFixed(1) + 'rem');
+  localStorage.setItem('fsAr', fsAr);
+  localStorage.setItem('fsNl', fsNl);
+  const arDisp = document.getElementById('fsArDisplay');
+  const nlDisp = document.getElementById('fsNlDisplay');
+  if (arDisp) arDisp.textContent = fsAr.toFixed(1);
+  if (nlDisp) nlDisp.textContent = fsNl.toFixed(1);
+  const arMinus = document.getElementById('fsArMinus');
+  const arPlus  = document.getElementById('fsArPlus');
+  const nlMinus = document.getElementById('fsNlMinus');
+  const nlPlus  = document.getElementById('fsNlPlus');
+  if (arMinus) arMinus.disabled = fsAr <= FS_AR_MIN;
+  if (arPlus)  arPlus.disabled  = fsAr >= FS_AR_MAX;
+  if (nlMinus) nlMinus.disabled = fsNl <= FS_NL_MIN;
+  if (nlPlus)  nlPlus.disabled  = fsNl >= FS_NL_MAX;
+}
+
+function changeFontSize(type, dir) {
+  if (type === 'ar') fsAr = Math.max(FS_AR_MIN, Math.min(FS_AR_MAX, fsAr + dir * FS_STEP));
+  else               fsNl = Math.max(FS_NL_MIN, Math.min(FS_NL_MAX, fsNl + dir * FS_STEP));
+  applyFontSizes();
+}
+
+function resetFontSizes() {
+  fsAr = FS_AR_DEFAULT;
+  fsNl = FS_NL_DEFAULT;
+  applyFontSizes();
+}
+
 // ── Index van alle 114 soera's (metadata, geen vertaaldata) ──
 const SURAHS = [
   {q:1,  c:5,  name:"Al-Fatiha",      ar:"الفاتحة",   meaning:"De Opening",              type:"mekka",  ayahs:7,   period:"Vroeg Mekkaans"},
@@ -493,12 +588,13 @@ document.querySelectorAll('.filter-btn').forEach(btn=>{
 });
 
 document.addEventListener('deviceready', () => {
+  applyFontSizes();
   renderList();
   renderFavBar();
 }, false);
 
 // Browser fallback (deviceready vuurt niet buiten Cordova)
-if (!window.cordova) { renderList(); renderFavBar(); }
+if (!window.cordova) { applyFontSizes(); renderList(); renderFavBar(); }
 </script>
 <script src="cordova.js"></script>
 </body>
