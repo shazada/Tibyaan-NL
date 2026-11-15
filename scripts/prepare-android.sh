@@ -9,6 +9,10 @@ VERSION_CODE="${1:-1}"
 VERSION_NAME="${2:-$(node -p "require('./package.json').version")}"
 
 rm -rf android
+
+# Versienummer zichtbaar maken in de app (Instellingen)
+echo "window.APP_VERSION='${VERSION_NAME}';" > www/version.js
+
 npx cap add android
 
 # Versienummer

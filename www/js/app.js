@@ -1,0 +1,389 @@
+import { SURAHS } from './surahs.js';
+
+// ── Hulpjes ──
+const $ = (sel, root = document) => root.querySelector(sel);
+const app = $('#app'), nav = $('#nav'), sheet = $('#sheet'), scrim = $('#scrim');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const pad = q => String(q).padStart(3, '0');
+const byQ = q => SURAHS[q - 1];
+const typeLabel = t => (t === 'mekka' ? 'Mekkaans' : 'Medinaans');
+
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+
+const icon = {
+  book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 5 8 4.5 4 4.5v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-14c-4 0-6.5.5-8 2z"/><path d="M12 6.5v14"/></svg>',
+  mark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h11v16.5L12 16.5l-5.5 4z"/></svg>',
+  markOn: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6.5 4h11v16.5L12 16.5l-5.5 4z"/></svg>',
+  more: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></svg>',
+  search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+  next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.500 15.4 12 20 12 20z"/></svg>',
+  heartOn: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.500 15.4 12 20 12 20z"/></svg>',
+  text: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 18.500L8.500 5.500l5 13M5.300 14h6.400M15.500 18.500l3-8 3 8M16.400 16h4.200"/></svg>',
+  copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8.500" y="8.500" width="11" height="11" rx="2"/><path d="M15.500 5.500v-1a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h1"/></svg>',
+};
+
+// ── Staat ──
+const state = {
+  favs: new Set(store.get('qfavs', [])),
+  marks: store.get('marks', []),          // [{q, n, t}]
+  last: store.get('last', null),          // {q, n}
+  theme: (() => { try { return localStorage.getItem('theme') || 'auto'; } catch { return 'auto'; } })(),
+  sizeNl: store.get('sizeNl', 1.06),
+  sizeAr: store.get('sizeAr', 1.75),
+  arabic: store.get('showArabic', true),
+  mode: store.get('mode', 'boek'),        // boek | vers | uitleg
+  order: store.get('order', 'quran'),     // quran | chrono
+  filter: 'all',
+  query: '',
+  homeScroll: 0,
+};
+const SIZE = { nl: { min: 0.9, max: 1.54, step: 0.08, def: 1.06 }, ar: { min: 1.3, max: 2.65, step: 0.15, def: 1.75 } };
+const cache = {};
+
+function applyDisplay() {
+  const r = document.documentElement;
+  if (state.theme === 'auto') delete r.dataset.theme; else r.dataset.theme = state.theme;
+  r.style.setProperty('--fs-nl', state.sizeNl + 'rem');
+  r.style.setProperty('--fs-ar', state.sizeAr + 'rem');
+  document.body.classList.toggle('no-arabic', !state.arabic);
+}
+
+async function loadSurah(q) {
+  if (!cache[q]) cache[q] = fetch(`data/${pad(q)}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  return cache[q];
+}
+
+// ── Navigatie ──
+const TABS = [
+  { id: '', label: 'Lezen', icon: icon.book },
+  { id: 'bewaard', label: 'Bewaard', icon: icon.mark },
+  { id: 'meer', label: 'Instellingen', icon: icon.more },
+];
+function renderNav(active) {
+  nav.innerHTML = TABS.map(t => `<button class="${t.id === active ? 'on' : ''}" data-go="#/${t.id}">${t.icon}<span>${t.label}</span></button>`).join('');
+}
+function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
+
+let cleanup = null;
+function route() {
+  if (cleanup) { cleanup(); cleanup = null; }
+  closeSheet();
+  const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  const [a, b, c] = parts;
+  document.body.classList.toggle('reading', a === 's' || a === 'over' || a === 'bronnen');
+  if (a === 's' && byQ(+b)) return viewSurah(+b, c ? +c : null);
+  if (a === 'bewaard') return viewSaved();
+  if (a === 'meer') return viewSettings();
+  if (a === 'over') return viewAbout();
+  if (a === 'bronnen') return viewSources();
+  viewHome();
+}
+
+// ── Start: lijst met soera's ──
+function listItems() {
+  const q = state.query.trim().toLowerCase();
+  let items = SURAHS.filter(s => state.filter === 'all' || s.type === state.filter);
+  if (q) items = items.filter(s => s.name.toLowerCase().replace(/[^a-z0-9 ]/g, '').includes(q.replace(/[^a-z0-9 ]/g, '')) && q.replace(/[^a-z0-9 ]/g, '') !== ''
+    || s.meaning.toLowerCase().includes(q) || s.ar.includes(state.query.trim()) || String(s.q) === q);
+  if (state.order === 'chrono') items = [...items].sort((x, y) => x.c - y.c);
+  return items;
+}
+function surahRow(s, n) {
+  const fav = state.favs.has(s.q);
+  return `<div class="item" data-go="#/s/${s.q}" role="button" tabindex="0">
+    <span class="num">${n}</span>
+    <span class="grow"><span class="name">${esc(s.name)}</span>
+      <span class="meta"><span class="cut"><i class="dot ${s.type}"></i>${esc(s.meaning)}</span><span class="keep">&nbsp;· ${s.ayahs} verzen</span></span></span>
+    <span class="ar" lang="ar">${s.ar}</span>
+    <button class="icon-btn ${fav ? 'on' : ''}" data-act="fav" data-q="${s.q}" aria-label="Favoriet">${fav ? icon.heartOn : icon.heart}</button>
+  </div>`;
+}
+function renderList() {
+  const items = listItems(), host = $('#list');
+  if (!host) return;
+  if (!items.length) { host.innerHTML = `<div class="empty"><b>Geen soera gevonden</b>Zoek op naam, betekenis of nummer.</div>`; return; }
+  let html = '', group = null;
+  const flush = () => { if (html.endsWith('>') && group !== null) html += '</div>'; };
+  for (const s of items) {
+    const g = state.order === 'chrono' ? s.period : null;
+    if (g !== group || !html) {
+      if (html) html += '</div>';
+      if (g) html += `<div class="group">${esc(g)}</div>`;
+      html += '<div class="list">';
+      group = g;
+    }
+    html += surahRow(s, state.order === 'chrono' ? s.c : s.q);
+  }
+  host.innerHTML = html + '</div>';
+}
+function viewHome() {
+  renderNav('');
+  const l = state.last && byQ(state.last.q);
+  const chip = (on, act, val, label) => `<button class="chip ${on ? 'on' : ''}" data-act="${act}" data-val="${val}">${label}</button>`;
+  app.innerHTML = `
+    <header class="page-head"><div class="brand"><img src="logo.svg" alt="">
+      <div><h1>Tibyaan</h1><p class="sub">De Koran in het Nederlands</p></div></div></header>
+    ${l ? `<button class="continue" data-go="#/s/${l.q}/${state.last.n}">
+        <span class="grow"><span class="lbl">Verder lezen</span><div class="ttl">${esc(l.name)}</div>
+        <div class="meta">Vers ${state.last.n} van ${l.ayahs}</div>
+        <div class="bar"><i style="width:${Math.round(state.last.n / l.ayahs * 100)}%"></i></div></span>${icon.next}</button>` : ''}
+    <div class="tools">
+      <label class="search">${icon.search}<input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Zoek een soera" value="${esc(state.query)}" aria-label="Zoek een soera"></label>
+      <div class="row">
+        ${chip(state.order === 'quran', 'order', 'quran', 'Koranvolgorde')}${chip(state.order === 'chrono', 'order', 'chrono', 'Openbaringsvolgorde')}
+        <span class="sep"></span>
+        ${chip(state.filter === 'all', 'filter', 'all', 'Alle')}${chip(state.filter === 'mekka', 'filter', 'mekka', 'Mekkaans')}${chip(state.filter === 'medina', 'filter', 'medina', 'Medinaans')}
+      </div>
+    </div>
+    <div id="list"></div>`;
+  renderList();
+  $('#q').addEventListener('input', e => { state.query = e.target.value; renderList(); });
+  window.scrollTo(0, state.homeScroll);
+  cleanup = () => { state.homeScroll = window.scrollY; };
+}
+
+// ── Lezer ──
+function paragraphs(ayahs) {
+  // Verzen aaneenrijgen tot alinea's: een nieuwe alinea na een zinseinde, zodra er genoeg tekst staat.
+  const out = []; let cur = [], len = 0;
+  for (const a of ayahs) {
+    cur.push(a); len += a.nl.length;
+    if (len > 420 && /[.!?…]['’”"]?$/.test(a.nl.trim())) { out.push(cur); cur = []; len = 0; }
+  }
+  if (cur.length) out.push(cur);
+  return out;
+}
+const UITLEG = [['context', 'Context'], ['situatie', 'Situatie'], ['boodschap', 'Boodschap'], ['moderne_les', 'Les voor vandaag']];
+
+function surahBody(d, s) {
+  const marked = new Set(state.marks.filter(m => m.q === s.q).map(m => m.n));
+  if (state.mode === 'uitleg') {
+    const u = d.uitleg || {};
+    return `<div class="uitleg">${UITLEG.filter(([k]) => u[k]).map(([k, t]) => `<div class="card"><h3>${t}</h3><p>${esc(u[k])}</p></div>`).join('')
+      || '<div class="empty">Bij deze soera is nog geen uitleg beschikbaar.</div>'}</div>`;
+  }
+  if (state.mode === 'vers') {
+    return `<div class="verses">${d.ayahs.map(a => `<article class="verse" id="v${a.n}" data-n="${a.n}">
+      <div class="vh"><span class="vn">${s.q}:${a.n}</span>
+        <button class="icon-btn ${marked.has(a.n) ? 'on' : ''}" data-act="mark" data-n="${a.n}" aria-label="Bladwijzer">${marked.has(a.n) ? icon.markOn : icon.mark}</button></div>
+      <div class="a" lang="ar">${a.ar}</div><div class="n">${esc(a.nl)}</div></article>`).join('')}</div>`;
+  }
+  return `<div class="book">${paragraphs(d.ayahs).map(p => `<p>${p.map(a =>
+    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${esc(a.nl)}</span>`).join(' ')}</p>`).join('')}</div>`;
+}
+
+async function viewSurah(q, verse) {
+  const s = byQ(q);
+  renderNav(null);
+  const prev = byQ(q - 1), next = byQ(q + 1);
+  const seg = (m, label) => `<button class="${state.mode === m ? 'on' : ''}" data-act="mode" data-val="${m}">${label}</button>`;
+  app.innerHTML = `
+    <div class="topbar">
+      <button class="icon-btn" data-act="back" aria-label="Terug">${icon.back}</button>
+      <div class="t"><b>${esc(s.name)}</b><span>${esc(s.meaning)}</span></div>
+      <button class="icon-btn" data-act="display" aria-label="Weergave">${icon.text}</button>
+      <button class="icon-btn ${state.favs.has(q) ? 'on' : ''}" data-act="fav" data-q="${q}" aria-label="Favoriet">${state.favs.has(q) ? icon.heartOn : icon.heart}</button>
+    </div>
+    <div class="progress"><i id="prog"></i></div>
+    <div class="seg">${seg('boek', 'Leesboek')}${seg('vers', 'Vers voor vers')}${seg('uitleg', 'Uitleg')}</div>
+    <header class="s-head">
+      <div class="ar" lang="ar">${s.ar}</div><h1>${esc(s.name)}</h1><div class="mean">${esc(s.meaning)}</div>
+      <div class="meta">Soera ${s.q} · ${typeLabel(s.type)} · ${s.ayahs} verzen</div>
+      <p class="desc" id="desc"></p><div class="orn"></div>
+    </header>
+    <div id="body"><div class="empty">Laden…</div></div>
+    <div class="pager">
+      ${prev ? `<button data-go="#/s/${prev.q}"><small>Vorige</small><b>${esc(prev.name)}</b></button>` : '<span></span>'}
+      ${next ? `<button data-go="#/s/${next.q}"><small>Volgende</small><b>${esc(next.name)}</b></button>` : '<span></span>'}
+    </div>`;
+  window.scrollTo(0, 0);
+
+  let d;
+  try { d = await loadSurah(q); } catch { $('#body').innerHTML = '<div class="empty"><b>Kon de soera niet laden</b>Probeer het opnieuw.</div>'; return; }
+  if (!location.hash.startsWith(`#/s/${q}`)) return;   // intussen weggenavigeerd
+  $('#desc').textContent = d.desc || '';
+  current = { q, s, d };
+  drawBody(verse);
+
+  let ticking = false;
+  const onScroll = () => {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(() => {
+      ticking = false;
+      const max = document.documentElement.scrollHeight - innerHeight;
+      $('#prog').style.width = (max > 0 ? Math.min(100, scrollY / max * 100) : 0) + '%';
+      if (state.mode === 'uitleg') return;
+      const els = app.querySelectorAll('[data-n]');
+      let n = 1;
+      for (const el of els) { if (el.getBoundingClientRect().bottom > 70) { n = +el.dataset.n; break; } }
+      if (!state.last || state.last.q !== q || state.last.n !== n) { state.last = { q, n }; store.set('last', state.last); }
+    });
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  cleanup = () => { removeEventListener('scroll', onScroll); current = null; };
+  onScroll();
+}
+let current = null;
+function drawBody(verse) {
+  if (!current) return;
+  $('#body').innerHTML = surahBody(current.d, current.s);
+  app.querySelectorAll('.seg button').forEach(b => b.classList.toggle('on', b.dataset.val === state.mode));
+  if (verse && verse > 1) {
+    const el = $('#v' + verse);
+    if (el) requestAnimationFrame(() => window.scrollTo(0, el.getBoundingClientRect().top + scrollY - 76));
+  }
+}
+function topVerse() {
+  for (const el of app.querySelectorAll('[data-n]')) if (el.getBoundingClientRect().bottom > 70) return +el.dataset.n;
+  return null;
+}
+
+// ── Bladwijzers en favorieten ──
+function toggleFav(q) {
+  state.favs.has(q) ? state.favs.delete(q) : state.favs.add(q);
+  store.set('qfavs', [...state.favs]);
+}
+function isMarked(q, n) { return state.marks.some(m => m.q === q && m.n === n); }
+function toggleMark(q, n, text) {
+  if (isMarked(q, n)) state.marks = state.marks.filter(m => !(m.q === q && m.n === n));
+  else state.marks.unshift({ q, n, t: text.length > 110 ? text.slice(0, 108).trimEnd() + '…' : text });
+  store.set('marks', state.marks);
+}
+
+function viewSaved() {
+  renderNav('bewaard');
+  const favs = [...state.favs].sort((a, b) => a - b).map(byQ).filter(Boolean);
+  app.innerHTML = `<header class="page-head"><h1>Bewaard</h1><p>Je bladwijzers en favoriete soera's</p></header>
+    ${!favs.length && !state.marks.length ? `<div class="empty"><b>Nog niets bewaard</b>Tik op het hartje bij een soera, of tik in het leesboek op een vers om een bladwijzer te zetten.</div>` : ''}
+    ${state.marks.length ? `<div class="group">Bladwijzers</div><div class="list">${state.marks.map(m => `
+      <div class="item" data-go="#/s/${m.q}/${m.n}" role="button" tabindex="0"><span class="grow">
+        <span class="name">${esc(byQ(m.q).name)} ${m.q}:${m.n}</span><span class="meta"><span class="cut">${esc(m.t)}</span></span></span>
+        <button class="icon-btn on" data-act="unmark" data-q="${m.q}" data-n="${m.n}" aria-label="Bladwijzer verwijderen">${icon.markOn}</button></div>`).join('')}</div>` : ''}
+    ${favs.length ? `<div class="group">Favoriete soera's</div><div class="list">${favs.map(s => surahRow(s, s.q)).join('')}</div>` : ''}`;
+  window.scrollTo(0, 0);
+}
+
+// ── Instellingen ──
+const pct = (v, k) => Math.round(v / SIZE[k].def * 100) + '%';
+function displayControls() {
+  const th = (id, label) => `<button class="t-${id} ${state.theme === id ? 'on' : ''}" data-act="theme" data-val="${id}">${label}</button>`;
+  const step = (k, label, sub) => { const v = k === 'nl' ? state.sizeNl : state.sizeAr, c = SIZE[k];
+    return `<div class="set"><span class="grow">${label}<small>${sub}</small></span><span class="stepper">
+      <button data-act="size" data-k="${k}" data-d="-1" ${v <= c.min + 0.001 ? 'disabled' : ''} aria-label="Kleiner">−</button><span>${pct(v, k)}</span>
+      <button data-act="size" data-k="${k}" data-d="1" ${v >= c.max - 0.001 ? 'disabled' : ''} aria-label="Groter">+</button></span></div>`; };
+  return `<div class="set"><span class="grow">Thema</span></div>
+    <div class="themes">${th('auto', 'Auto')}${th('light', 'Licht')}${th('sepia', 'Sepia')}${th('dark', 'Donker')}</div>
+    ${step('nl', 'Nederlandse tekst', 'Lettergrootte')}${step('ar', 'Arabische tekst', 'Lettergrootte')}
+    <button class="set" data-act="arabic"><span class="grow">Arabisch tonen<small>In de weergave vers voor vers</small></span><span class="switch ${state.arabic ? 'on' : ''}"></span></button>`;
+}
+function viewSettings() {
+  renderNav('meer');
+  app.innerHTML = `<header class="page-head"><h1>Instellingen</h1></header>
+    <div class="group">Weergave</div>
+    <div class="set-group" id="display">${displayControls()}</div>
+    <div class="set-group"><div class="preview" style="margin-top:16px">
+      <div class="a" lang="ar" ${state.arabic ? '' : 'hidden'}>بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</div>
+      <div class="n">In de naam van Allah, de Barmhartige, de Genadevolle.</div></div></div>
+    <div class="group">Over de app</div>
+    <div class="set-group">
+      <button class="set" data-go="#/over"><span class="grow">Over Tibyaan NL</span>${icon.next}</button>
+      <button class="set" data-go="#/bronnen"><span class="grow">Bronnen en verantwoording</span>${icon.next}</button>
+    </div>
+    <p class="empty" style="padding:8px">Versie ${esc(window.APP_VERSION || 'dev')}</p>`;
+  window.scrollTo(0, 0);
+}
+function refreshDisplay() {
+  applyDisplay();
+  if ($('#display')) viewSettings();
+  if (sheet.dataset.kind === 'display') sheet.querySelector('#sheet-display').innerHTML = displayControls();
+}
+function subPage(title, html) {
+  renderNav(null);
+  app.innerHTML = `<div class="topbar"><button class="icon-btn" data-act="back" aria-label="Terug">${icon.back}</button><div class="t"><b>${title}</b></div></div><div class="prose">${html}</div>`;
+  window.scrollTo(0, 0);
+}
+function viewAbout() {
+  subPage('Over Tibyaan NL', `
+    <h3>De app</h3><p>Tibyaan NL is een Koran-app in het Nederlands die volledig offline werkt: alle 114 soera's met de Arabische tekst, een Nederlandse vertaling en uitleg per soera. In het leesboek lees je de vertaling als doorlopende tekst, zoals een boek.</p>
+    <h3>Makers</h3><p>Tahir &amp; Sofiyaan Malik<br><a href="mailto:info@tibyaan.nl">info@tibyaan.nl</a></p>
+    <h3>Over de vertaling</h3><p>De Nederlandse vertaling en de uitleg zijn gemaakt met behulp van AI (Claude, van Anthropic) op basis van de Arabische tekst en klassieke bronnen. Het is geen officiële of door geleerden gecontroleerde vertaling.</p>
+    <p class="note">Zie je een fout of een onduidelijke vertaling? Laat het ons weten, dan verbeteren we het.</p>
+    <h3>Versie</h3><p>${esc(window.APP_VERSION || 'dev')}</p>`);
+}
+function viewSources() {
+  subPage('Bronnen en verantwoording', `
+    <h3>Arabische tekst</h3><ul><li>Uthmani-tekst van de Noble Qur'an Encyclopedia (quranenc.com), via het quran-json-project (CC BY-SA 4.0)</li></ul>
+    <h3>Nederlandse vertaling</h3><ul><li>Eigen vertaling vanuit het Arabisch, gemaakt met behulp van AI (Claude, Anthropic). Geen overname van een bestaande gepubliceerde vertaling.</li></ul>
+    <h3>Uitleg</h3><ul><li>Ibn Kathir — <i>Tafsir al-Qur'an al-Azim</i></li><li>Al-Tabari — <i>Jami' al-Bayan 'an Ta'wil Ay al-Qur'an</i></li><li>Al-Qurtubi — <i>Al-Jami' li-Ahkam al-Qur'an</i></li></ul>
+    <h3>Chronologische volgorde</h3><ul><li>Nöldeke &amp; Schwally — <i>Geschichte des Qorans</i></li><li>Klassieke geleerdentraditie</li></ul>
+    <h3>Lettertypen</h3><ul><li>Scheherazade New (SIL), Literata en Inter — SIL Open Font License</li></ul>
+    <p class="note">De uitleg is samengesteld en geschreven met behulp van AI op basis van bovenstaande bronnen.</p>`);
+}
+
+// ── Paneel ──
+function openSheet(kind, html) { sheet.dataset.kind = kind; sheet.innerHTML = `<div class="grip"></div>${html}`; sheet.classList.add('open'); scrim.classList.add('open'); }
+function closeSheet() {
+  sheet.classList.remove('open'); scrim.classList.remove('open'); delete sheet.dataset.kind;
+  app.querySelectorAll('.sel').forEach(e => e.classList.remove('sel'));
+}
+function verseSheet(n) {
+  if (!current) return;
+  const a = current.d.ayahs[n - 1], q = current.q, on = isMarked(q, n);
+  app.querySelectorAll('.sel').forEach(e => e.classList.remove('sel'));
+  $('#v' + n)?.classList.add('sel');
+  openSheet('verse', `<div class="ref">${esc(current.s.name)} ${q}:${n}</div>
+    <div class="a" lang="ar">${a.ar}</div><div class="n">${esc(a.nl)}</div>
+    <div class="actions">
+      <button class="btn ${on ? '' : 'primary'}" data-act="mark" data-n="${n}">${on ? icon.markOn : icon.mark}${on ? 'Bladwijzer weg' : 'Bladwijzer'}</button>
+      <button class="btn" data-act="copy" data-n="${n}">${icon.copy}Kopieer</button></div>`);
+}
+
+// ── Klikken ──
+document.addEventListener('click', e => {
+  const act = e.target.closest('[data-act]');
+  if (act) {
+    const a = act.dataset.act, d = act.dataset;
+    if (a === 'fav') { e.stopPropagation(); toggleFav(+d.q); act.classList.toggle('on'); act.innerHTML = state.favs.has(+d.q) ? icon.heartOn : icon.heart; return; }
+    if (a === 'order') { state.order = d.val; store.set('order', d.val); state.homeScroll = 0; return viewHome(); }
+    if (a === 'filter') { state.filter = d.val; state.homeScroll = 0; return viewHome(); }
+    if (a === 'back') { return history.length > 1 ? history.back() : go('#/'); }
+    if (a === 'mode') { const n = topVerse() || (state.last && state.last.q === current?.q ? state.last.n : null); state.mode = d.val; store.set('mode', d.val); return drawBody(n); }
+    if (a === 'verse') return verseSheet(+d.n);
+    if (a === 'mark' && current) {
+      const n = +d.n; toggleMark(current.q, n, current.d.ayahs[n - 1].nl);
+      if (sheet.classList.contains('open')) closeSheet();
+      if (state.mode === 'vers') { const b = $(`#v${n} [data-act=mark]`); if (b) { b.classList.toggle('on', isMarked(current.q, n)); b.innerHTML = isMarked(current.q, n) ? icon.markOn : icon.mark; } }
+      return;
+    }
+    if (a === 'unmark') { e.stopPropagation(); state.marks = state.marks.filter(m => !(m.q === +d.q && m.n === +d.n)); store.set('marks', state.marks); return viewSaved(); }
+    if (a === 'copy' && current) {
+      const v = current.d.ayahs[+d.n - 1];
+      navigator.clipboard?.writeText(`${v.nl}\n(${current.s.name} ${current.q}:${v.n})`).catch(() => {});
+      return closeSheet();
+    }
+    if (a === 'display') return openSheet('display', `<h2>Weergave</h2><div id="sheet-display" style="margin:0 -16px">${displayControls()}</div>`);
+    if (a === 'theme') { state.theme = d.val; try { localStorage.setItem('theme', d.val); } catch {} return refreshDisplay(); }
+    if (a === 'size') {
+      const k = d.k, c = SIZE[k], key = k === 'nl' ? 'sizeNl' : 'sizeAr';
+      state[key] = Math.round(Math.max(c.min, Math.min(c.max, state[key] + c.step * +d.d)) * 100) / 100;
+      store.set(key, state[key]); return refreshDisplay();
+    }
+    if (a === 'arabic') { state.arabic = !state.arabic; store.set('showArabic', state.arabic); return refreshDisplay(); }
+  }
+  const link = e.target.closest('[data-go]');
+  if (link) return go(link.dataset.go);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeSheet();
+  if (e.key === 'Enter' && e.target.matches?.('.item[data-go]')) go(e.target.dataset.go);
+});
+scrim.addEventListener('click', closeSheet);
+addEventListener('hashchange', route);
+
+applyDisplay();
+route();
