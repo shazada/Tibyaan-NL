@@ -20,6 +20,8 @@ jobs:
       VERSION_NAME: 0.9.${{ github.run_number }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # volledige geschiedenis en tags, voor de release-notities
 
       - uses: actions/setup-node@v4
         with:
@@ -63,6 +65,22 @@ jobs:
           name: tibyaan-nl-${{ env.VERSION_NAME }}
           path: tibyaan-nl-*.apk
 
+      # Samenvatting van wat er nieuw is: de commitberichten sinds de vorige release.
+      - name: Release-notities maken
+        run: |
+          VORIGE=$(git describe --tags --abbrev=0 --match 'v*' 2>/dev/null || true)
+          {
+            echo "## Wat is er nieuw"
+            echo
+            git log ${VORIGE:+"$VORIGE..HEAD"} --no-merges --reverse --pretty='format:### %s%n%n%b%n' \
+              | grep -v -E '^(Co-Authored-By|Claude-Session):'
+            echo
+            echo "---"
+            echo "Testversie van branch \`$GITHUB_REF_NAME\` (commit ${GITHUB_SHA::7})${VORIGE:+, wijzigingen sinds $VORIGE}."
+            echo "Download de .apk hieronder en installeer hem over de vorige versie heen."
+          } > notes.md
+          cat notes.md
+
       - name: Release aanmaken
         env:
           GH_TOKEN: ${{ github.token }}
@@ -70,5 +88,5 @@ jobs:
           gh release create "v$VERSION_NAME" "tibyaan-nl-$VERSION_NAME.apk" \
             --target "$GITHUB_SHA" \
             --title "Tibyaan NL $VERSION_NAME (test)" \
-            --notes "Testversie van branch \`$GITHUB_REF_NAME\` (commit ${GITHUB_SHA::7}). Download de .apk hieronder en installeer hem op je Android-toestel." \
+            --notes-file notes.md \
             --prerelease
