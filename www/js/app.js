@@ -117,13 +117,14 @@ function route() {
 }
 
 // ── Start: lijst met soera's ──
+// De gekozen volgorde (Koran of openbaring); ook 'vorige' en 'volgende' in een soera volgen die.
+const inOrder = items => (state.order === 'chrono' ? [...items].sort((x, y) => x.c - y.c) : items);
 function listItems() {
   const q = state.query.trim().toLowerCase();
   let items = SURAHS.filter(s => state.filter === 'all' || s.type === state.filter || s.also === state.filter);
   if (q) items = items.filter(s => s.name.toLowerCase().replace(/[^a-z0-9 ]/g, '').includes(q.replace(/[^a-z0-9 ]/g, '')) && q.replace(/[^a-z0-9 ]/g, '') !== ''
     || s.meaning.toLowerCase().includes(q) || s.ar.includes(state.query.trim()) || String(s.q) === q);
-  if (state.order === 'chrono') items = [...items].sort((x, y) => x.c - y.c);
-  return items;
+  return inOrder(items);
 }
 function surahRow(s, n) {
   const fav = state.favs.has(s.q);
@@ -229,7 +230,7 @@ function surahBody(d, s, lv) {
 async function viewSurah(q, verse) {
   const s = byQ(q);
   renderNav(null);
-  const prev = byQ(q - 1), next = byQ(q + 1);
+  const seq = inOrder(SURAHS), at = seq.indexOf(s), prev = seq[at - 1], next = seq[at + 1];
   const seg = (m, label) => `<button class="${state.mode === m ? 'on' : ''}" data-act="mode" data-val="${m}">${label}</button>`;
   app.innerHTML = `
     <div class="topbar">
