@@ -8,12 +8,14 @@
     "index": "node scripts/build-index.mjs",
     "serve": "node scripts/build-index.mjs && node scripts/build-themas.mjs && npx --yes serve www",
     "check": "node scripts/check-data.mjs",
-    "android:prepare": "bash scripts/prepare-android.sh"
+    "android:prepare": "bash scripts/prepare-android.sh",
+    "ios:prepare": "bash scripts/prepare-ios.sh"
   },
   "dependencies": {
     "@capacitor/android": "^7.0.0",
     "@capacitor/app": "^7.1.2",
-    "@capacitor/core": "^7.0.0"
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
   },
   "devDependencies": {
     "@capacitor/cli": "^7.0.0"

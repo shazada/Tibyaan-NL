@@ -1,0 +1,231 @@
+name: iOS
+
+# macOS-minuten zijn duur: deze workflow draait niet bij elke inhoudswijziging, alleen
+# als de iOS-build zelf verandert, of met de hand (Actions -> iOS -> Run workflow).
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths:
+      - '.github/workflows/ios.yml'
+      - 'scripts/prepare-ios.sh'
+      - 'capacitor.config.json'
+      - 'package*.json'
+      - 'res/ios/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 45
+    env:
+      VERSION_NAME: 0.9.${{ github.run_number }}
+      BUILD_NUMBER: ${{ github.run_number }}
+      PROJECT: ios/App/App.xcodeproj
+      SCHEME: App
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Koran-data controleren
+        run: node scripts/check-data.mjs
+
+      - name: Zoekindex maken
+        run: node scripts/build-index.mjs
+
+      - name: Thema's samenstellen
+        run: node scripts/build-themas.mjs
+
+      - name: iOS-project genereren
+        run: scripts/prepare-ios.sh "$BUILD_NUMBER" "$VERSION_NAME"
+
+      - name: Xcode-versie tonen
+        run: |
+          xcodebuild -version
+          xcodebuild -list -project "$PROJECT"
+
+      # ── Pad A: altijd ────────────────────────────────────────────────────────────
+      # Bouwt voor de simulator, zonder ondertekening. Laat zien dat het project compileert.
+      - name: Bouwen voor de simulator (zonder ondertekening)
+        run: |
+          xcodebuild build \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/sim \
+            -quiet \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Simulator-app inpakken
+        run: |
+          APP="build/sim/Build/Products/Debug-iphonesimulator/App.app"
+          if [ ! -d "$APP" ]; then
+            echo "::error::De simulator-app is niet gevonden op $APP"
+            find build/sim/Build/Products -maxdepth 2 || true
+            exit 1
+          fi
+          test -f "$APP/public/index.html" || { echo "::error::De webbestanden zitten niet in de app"; exit 1; }
+          test -f "$APP/public/data/nl.json" || { echo "::error::De zoekindex zit niet in de app"; exit 1; }
+          ditto -c -k --keepParent "$APP" "tibyaan-nl-ios-simulator-$VERSION_NAME.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tibyaan-nl-ios-simulator-${{ env.VERSION_NAME }}
+          path: tibyaan-nl-ios-simulator-*.zip
+          if-no-files-found: error
+
+      # ── Pad B: alleen met Apple-geheimen ─────────────────────────────────────────
+      # 'secrets' mag niet rechtstreeks in een if-voorwaarde; daarom zet deze stap een uitvoer.
+      - name: Apple-geheimen controleren
+        id: apple
+        env:
+          APPSTORE_ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
+          APPSTORE_KEY_ID: ${{ secrets.APPSTORE_KEY_ID }}
+          APPSTORE_PRIVATE_KEY: ${{ secrets.APPSTORE_PRIVATE_KEY }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          ONTBREEKT=""
+          for NAAM in APPSTORE_ISSUER_ID APPSTORE_KEY_ID APPSTORE_PRIVATE_KEY APPLE_TEAM_ID; do
+            if [ -z "${!NAAM}" ]; then ONTBREEKT="$ONTBREEKT $NAAM"; fi
+          done
+          # Naar TestFlight alleen vanaf main of bij een handmatige start, niet vanaf werkbranches.
+          if [ -z "$ONTBREEKT" ] && [ "$GITHUB_REF" != "refs/heads/main" ] && [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then
+            echo "aanwezig=false" >> "$GITHUB_OUTPUT"
+            echo "## iOS: gebouwd voor de simulator; uploaden naar TestFlight gebeurt alleen vanaf main of handmatig" >> "$GITHUB_STEP_SUMMARY"
+          elif [ -z "$ONTBREEKT" ]; then
+            echo "aanwezig=true" >> "$GITHUB_OUTPUT"
+            echo "Alle vier de Apple-geheimen zijn aanwezig: de app gaat naar TestFlight."
+          else
+            echo "aanwezig=false" >> "$GITHUB_OUTPUT"
+            {
+              echo "## iOS: gebouwd voor de simulator, niet naar TestFlight gestuurd"
+              echo
+              echo "De app compileert voor iOS (versie $VERSION_NAME). Uploaden naar TestFlight is **overgeslagen**,"
+              echo "omdat deze geheimen nog niet in GitHub staan:"
+              echo
+              for NAAM in $ONTBREEKT; do echo "- \`$NAAM\`"; done
+              echo
+              echo "Zonder Apple Developer-account kan de app niet op een iPhone worden gezet."
+              echo "Wat je daarvoor moet doen staat in \`docs/ios.md\`."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: API-sleutel klaarzetten
+        if: steps.apple.outputs.aanwezig == 'true'
+        env:
+          APPSTORE_KEY_ID: ${{ secrets.APPSTORE_KEY_ID }}
+          APPSTORE_PRIVATE_KEY: ${{ secrets.APPSTORE_PRIVATE_KEY }}
+        run: |
+          KEY_DIR="$RUNNER_TEMP/appstore-key"
+          mkdir -p "$KEY_DIR"
+          KEY_PATH="$KEY_DIR/AuthKey_${APPSTORE_KEY_ID}.p8"
+          printf '%s\n' "$APPSTORE_PRIVATE_KEY" > "$KEY_PATH"
+          chmod 600 "$KEY_PATH"
+          if ! grep -q 'BEGIN PRIVATE KEY' "$KEY_PATH" || ! grep -q 'END PRIVATE KEY' "$KEY_PATH"; then
+            echo "::error::Het geheim APPSTORE_PRIVATE_KEY is geen volledig .p8-bestand. Plak de hele inhoud, inclusief de regels BEGIN PRIVATE KEY en END PRIVATE KEY."
+            exit 1
+          fi
+          if [ "$(wc -l < "$KEY_PATH")" -lt 3 ]; then
+            echo "::error::Het geheim APPSTORE_PRIVATE_KEY staat op één regel. Plak het .p8-bestand met de regeleinden erin."
+            exit 1
+          fi
+          echo "KEY_PATH=$KEY_PATH" >> "$GITHUB_ENV"
+
+      # Het archief wordt zonder ondertekening gebouwd; ondertekenen gebeurt bij het
+      # exporteren, met een certificaat dat Apple zelf beheert ("cloud signing"). Zo is er
+      # geen Mac, certificaat of profiel van de eigenaar nodig.
+      - name: Archief bouwen
+        if: steps.apple.outputs.aanwezig == 'true'
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          xcodebuild archive \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/App.xcarchive \
+            -derivedDataPath build/archive \
+            -quiet \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+          test -d build/App.xcarchive/Products/Applications/App.app || { echo "::error::Het archief bevat geen app"; exit 1; }
+
+      - name: Ondertekenen en uploaden naar TestFlight
+        if: steps.apple.outputs.aanwezig == 'true'
+        env:
+          APPSTORE_ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
+          APPSTORE_KEY_ID: ${{ secrets.APPSTORE_KEY_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key>
+            <string>app-store-connect</string>
+            <key>destination</key>
+            <string>upload</string>
+            <key>signingStyle</key>
+            <string>automatic</string>
+            <key>teamID</key>
+            <string>${APPLE_TEAM_ID}</string>
+            <key>manageAppVersionAndBuildNumber</key>
+            <false/>
+            <key>uploadSymbols</key>
+            <true/>
+          </dict>
+          </plist>
+          PLIST
+          plutil -lint "$RUNNER_TEMP/ExportOptions.plist"
+          xcodebuild -exportArchive \
+            -archivePath build/App.xcarchive \
+            -exportPath build/export \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$KEY_PATH" \
+            -authenticationKeyID "$APPSTORE_KEY_ID" \
+            -authenticationKeyIssuerID "$APPSTORE_ISSUER_ID"
+          {
+            echo "## iOS: versie $VERSION_NAME ($BUILD_NUMBER) is naar TestFlight gestuurd"
+            echo
+            echo "Apple verwerkt de build nu; dat duurt meestal 5 tot 30 minuten. Daarna staat hij in"
+            echo "App Store Connect onder TestFlight en in de TestFlight-app van de testers."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Uitleg bij een mislukte upload
+        if: failure() && steps.apple.outputs.aanwezig == 'true'
+        run: |
+          {
+            echo "## iOS: uploaden naar TestFlight is mislukt"
+            echo
+            echo "Kijk in het logboek van de mislukte stap. Veelvoorkomende oorzaken:"
+            echo
+            echo "- de API-sleutel heeft niet de rol **Admin** (nodig om Apple te laten ondertekenen);"
+            echo "- de app met bundle-ID \`nl.malik.tibyaan\` bestaat nog niet in App Store Connect;"
+            echo "- \`APPLE_TEAM_ID\`, \`APPSTORE_KEY_ID\` of \`APPSTORE_ISSUER_ID\` is verkeerd overgenomen;"
+            echo "- er ligt een nieuwe overeenkomst van Apple klaar die eerst geaccepteerd moet worden."
+            echo
+            echo "Zie \`docs/ios.md\`."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: API-sleutel opruimen
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/appstore-key"

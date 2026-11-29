@@ -22,6 +22,9 @@ Makers: Tahir & Sofiyaan Malik. App-ID: `nl.malik.tibyaan`.
 - `.github/workflows/android.yml`: controleert de data, maakt de zoekindex, genereert `android/`, bouwt de debug-APK,
   controleert de handtekening en maakt de release.
 - `scripts/prepare-android.sh`: genereert `android/` (staat niet in git). Native aanpassingen horen in dit script.
+- `.github/workflows/ios.yml` + `scripts/prepare-ios.sh`: iOS-build op een macOS-runner (alleen bij wijzigingen aan de
+  iOS-build of handmatig). Zonder Apple-geheimen alleen een simulator-build; met geheimen vanaf main naar TestFlight.
+  Stappen voor de eigenaar: `docs/ios.md`.
 - `scripts/check-data.mjs`: stopt de build als een soera niet het juiste aantal verzen heeft of tekst mist.
 - `scripts/build-index.mjs`: maakt `www/data/nl.json` (zoekindex, staat niet in git).
 - Lokaal bekijken: `npm run serve`. Controleer wijzigingen aan de interface in een browser op telefoonformaat
