@@ -35,6 +35,16 @@ Gemaakt door Tahir & Sofiyaan Malik — info@tibyaan.nl
 Een nieuwe versie installeer je gewoon over de vorige heen; je bladwijzers en instellingen blijven bewaard. Het
 versienummer staat onderaan Instellingen.
 
+## Op een iPhone (webversie)
+
+Zolang de app niet in de App Store of TestFlight staat, is er een webversie:
+
+1. Open <https://shazada.github.io/Tibyaan-NL/> in Safari.
+2. Tik op Deel en kies "Zet op beginscherm".
+3. Open de app één keer met internet; daarna werkt hij ook zonder.
+
+Bladwijzers en instellingen staan op het toestel. De webversie werkt ook in andere browsers.
+
 ## Verantwoording
 
 | Onderdeel | Herkomst |

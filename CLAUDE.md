@@ -25,6 +25,9 @@ Makers: Tahir & Sofiyaan Malik. App-ID: `nl.malik.tibyaan`.
 - `.github/workflows/ios.yml` + `scripts/prepare-ios.sh`: iOS-build op een macOS-runner (alleen bij wijzigingen aan de
   iOS-build of handmatig). Zonder Apple-geheimen alleen een simulator-build; met geheimen vanaf main naar TestFlight.
   Stappen voor de eigenaar: `docs/ios.md`.
+- `.github/workflows/pages.yml` + `scripts/build-web.mjs`: webversie op GitHub Pages bij elke push naar main
+  (https://shazada.github.io/Tibyaan-NL/), met een gegenereerde service worker (`sw.js`, niet in `www/`) zodat hij
+  offline werkt; bedoeld voor iPhone zolang er geen Apple Developer-account is. Paden in `www/` moeten relatief blijven.
 - `scripts/check-data.mjs`: stopt de build als een soera niet het juiste aantal verzen heeft of tekst mist.
 - `scripts/build-index.mjs`: maakt `www/data/nl.json` (zoekindex, staat niet in git).
 - Lokaal bekijken: `npm run serve`. Controleer wijzigingen aan de interface in een browser op telefoonformaat

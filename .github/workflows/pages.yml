@@ -1,0 +1,46 @@
+name: Webversie
+
+# Zet de app als webpagina op GitHub Pages. Op een iPhone: open de pagina in Safari,
+# kies Deel -> Zet op beginscherm. Daarna werkt hij ook zonder internet.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Koran-data controleren
+        run: node scripts/check-data.mjs
+      - name: Zoekindex maken
+        run: node scripts/build-index.mjs
+      - name: Thema's samenstellen
+        run: node scripts/build-themas.mjs
+      - name: Webversie maken
+        run: node scripts/build-web.mjs _site "web-${{ github.run_number }}"
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
