@@ -81,6 +81,18 @@ Geen van de met AI gemaakte onderdelen is door een geleerde gecontroleerd. Zie j
 De vertaling van QuranEnc wordt gebruikt onder de voorwaarden van QuranEnc: geen wijzigingen, bron- en versievermelding,
 bijwerken naar nieuwe versies en geen ongepaste advertenties.
 
+## Licentie
+
+De **programmacode** van Tibyaan (de app in `www/js`, `www/css`, `www/index.html`, de scripts en de workflows) valt
+onder de [MIT-licentie](LICENSE). De inhoud valt daar niet onder en heeft eigen voorwaarden:
+
+| Onderdeel | Voorwaarden |
+|---|---|
+| Arabische tekst | CC BY-SA 4.0 (QuranEnc.com, via quran-json) |
+| Nederlandse vertaling en voetnoten | Voorwaarden van [QuranEnc.com](https://quranenc.com): ongewijzigd overnemen, met vermelding van bron, uitgever en versie. Dit is geen vrije licentie; de tekst mag niet worden aangepast. |
+| Lettertypen (Inter, Literata, Scheherazade New) | SIL Open Font License 1.1 |
+| Eigen teksten (uitleg, hertellingen, verbindende tekst, thema's, weetjes, opmerkingen) | © Tahir & Sofiyaan Malik. Hiervoor is nog geen licentie gekozen. |
+
 ## Voor ontwikkelaars
 
 De app is gewone HTML, CSS en JavaScript in `www/`, zonder framework en zonder bundelstap. [Capacitor](https://capacitorjs.com)
