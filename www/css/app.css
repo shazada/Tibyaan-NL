@@ -285,3 +285,13 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 
 /* Bewaard vers in het leesboek */
 .book .v.liked::after { content: " \2665"; color: var(--accent); font-size: .72em; }
+
+/* Weetjes */
+.fact { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 15px 18px; margin: 0 16px 12px; cursor: pointer; }
+.fact.home { background: var(--surface-2); margin: 12px 20px 4px; }
+.fact .k { font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 650; }
+.fact .t { font-family: var(--read); font-size: 1.06rem; line-height: 1.55; margin-top: 6px; color: var(--text); }
+.fact .go { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: .88rem; color: var(--text-2); }
+.fact .go svg { width: 18px; height: 18px; flex: none; }
+.fact .lnk { color: var(--accent); font-weight: 600; font-size: .88rem; padding: 6px 0 6px 12px; }
+.facts { padding-top: 14px; }

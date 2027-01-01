@@ -1,0 +1,14 @@
+[
+ { "kop": "Kortste soera", "tekst": "Al-Kawthar is de kortste soera: drie verzen, samen tien Arabische woorden.", "knop": "Lees Al-Kawthar", "go": "#/s/108", "tel": { "woordenInSoera": 108, "n": 10 } },
+ { "kop": "Langste soera", "tekst": "Al-Baqara is de langste soera, met 286 verzen. Dat is bijna één op de twintig verzen van de hele Koran.", "knop": "Lees Al-Baqara", "go": "#/s/2", "tel": { "verzenInSoera": 2, "n": 286 } },
+ { "kop": "Langste vers", "tekst": "Het langste vers van de Koran is 2:282. Het gaat over het opschrijven van een schuld en telt 128 Arabische woorden.", "knop": "Naar 2:282", "go": "#/s/2/282", "tel": { "langsteVers": "2:282", "n": 128 } },
+ { "kop": "Drie verzen", "tekst": "Drie soera's hebben maar drie verzen: Al-'Asr, Al-Kawthar en An-Nasr.", "knop": "Lees Al-'Asr", "go": "#/s/103", "tel": { "soerasMetVerzen": 3, "soeras": [103, 108, 110] } },
+ { "kop": "Namen", "tekst": "Moesa wordt 136 keer bij naam genoemd, in 34 verschillende soera's.", "knop": "Thema Moesa", "go": "#/thema/moesa", "tel": { "naam": "موسى", "n": 136, "soeras": 34 } },
+ { "kop": "Namen", "tekst": "Farao wordt 74 keer genoemd, in 27 soera's.", "knop": "Thema Farao", "go": "#/thema/farao", "tel": { "naam": "فرعون", "n": 74, "soeras": 27 } },
+ { "kop": "Namen", "tekst": "De naam Maryam komt 34 keer voor. Soera 19 draagt haar naam.", "knop": "Lees Maryam", "go": "#/s/19", "tel": { "naam": "مريم", "n": 34 } },
+ { "kop": "Namen", "tekst": "De naam Isa staat 25 keer in de Koran, in 11 soera's.", "knop": "Thema Isa", "go": "#/thema/isa", "tel": { "naam": "عيسى", "n": 25, "soeras": 11 } },
+ { "kop": "Namen", "tekst": "De naam Yoesoef staat 27 keer in de Koran. 25 daarvan staan in de soera die naar hem heet.", "knop": "Lees Yusuf", "go": "#/s/12", "tel": { "naam": "يوسف", "n": 27, "inSoera": [12, 25] } },
+ { "kop": "Namen", "tekst": "De naam Mohammed staat vier keer in de Koran, in vier verschillende soera's.", "knop": "Zoek Mohammed", "zoek": "Mohammed", "tel": { "naam": "محمد", "n": 4, "soeras": 4 } },
+ { "kop": "Soera's", "tekst": "Zes soera's dragen de naam van een profeet: Yunus, Hud, Yusuf, Ibrahim, Muhammad en Nuh.", "knop": "Lees Yunus", "go": "#/s/10" },
+ { "kop": "Volgorde", "tekst": "In de openbaringsvolgorde die deze app gebruikt is Al-'Alaq de eerste soera en An-Nasr de laatste.", "knop": "Lees in openbaringsvolgorde", "volgorde": "chrono" }
+]

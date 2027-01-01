@@ -25,6 +25,30 @@ VERZEN.forEach((verwacht, i) => {
 // Hertellingen per leesniveau: elk niveau moet voor elke opgegeven soera precies evenveel verzen hebben.
 let index = {};
 try { index = JSON.parse(readFileSync('www/data/niveaus/index.json', 'utf8')); } catch {}
+// Weetjes: de getallen natellen in de Arabische tekst, zodat een weetje nooit iets anders zegt dan de tekst.
+try {
+  const kaal = t => t.normalize('NFD').replace(/\p{M}/gu, '');
+  const AR = [];
+  for (let q = 1; q <= 114; q++) for (const a of JSON.parse(readFileSync(`www/data/${String(q).padStart(3, '0')}.json`, 'utf8')).ayahs) AR.push([q, a.n, kaal(a.ar)]);
+  const woorden = t => t.split(/\s+/).filter(Boolean).length;
+  for (const w of JSON.parse(readFileSync('www/data/weetjes.json', 'utf8'))) {
+    const t = w.tel, mis = m => fouten.push(`www/data/weetjes.json: "${w.tekst.slice(0, 40)}…" klopt niet (${m})`);
+    if (!w.tekst?.trim() || !w.knop?.trim() || !(w.go || w.zoek || w.volgorde)) fouten.push('www/data/weetjes.json: weetje mist tekst, knop of doel');
+    if (!t) continue;
+    if (t.naam) {
+      const raak = AR.map(([q, , x]) => [q, x.split(t.naam).length - 1]).filter(([, n]) => n);
+      const n = raak.reduce((s, [, k]) => s + k, 0), so = new Set(raak.map(([q]) => q)).size;
+      if (n !== t.n) mis(`geteld ${n}, verwacht ${t.n}`);
+      if (t.soeras && so !== t.soeras) mis(`${so} soera's, verwacht ${t.soeras}`);
+      if (t.inSoera && raak.filter(([q]) => q === t.inSoera[0]).reduce((s, [, k]) => s + k, 0) !== t.inSoera[1]) mis(`aantal in soera ${t.inSoera[0]}`);
+    }
+    if (t.woordenInSoera && AR.filter(([q]) => q === t.woordenInSoera).reduce((s, [, , x]) => s + woorden(x), 0) !== t.n) mis('woorden in soera');
+    if (t.verzenInSoera && VERZEN[t.verzenInSoera - 1] !== t.n) mis('verzen in soera');
+    if (t.soerasMetVerzen && JSON.stringify(VERZEN.map((v, k) => (v === t.soerasMetVerzen ? k + 1 : 0)).filter(Boolean)) !== JSON.stringify(t.soeras)) mis("soera's met dat aantal verzen");
+    if (t.langsteVers) { const top = AR.map(([q, n, x]) => [woorden(x), `${q}:${n}`]).sort((a, b) => b[0] - a[0])[0]; if (top[1] !== t.langsteVers || top[0] !== t.n) mis(`langste vers is ${top[1]} met ${top[0]} woorden`); }
+  }
+} catch (e) { fouten.push(`www/data/weetjes.json: ${e.message}`); }
+
 // Eenvoudiger uitleg per leesniveau (optioneel): niveaus/NNN.json -> uitleg: { "15": {...}, "9": {...} }
 for (let q = 1; q <= 114; q++) {
   const pad = `www/data/niveaus/${String(q).padStart(3, '0')}.json`;

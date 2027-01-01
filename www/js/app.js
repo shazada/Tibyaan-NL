@@ -104,7 +104,7 @@ function route() {
   closeSheet();
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   const [a, b, c] = parts;
-  document.body.classList.toggle('reading', a === 's' || a === 'over' || a === 'bronnen' || a === 'thema');
+  document.body.classList.toggle('reading', a === 's' || a === 'over' || a === 'bronnen' || a === 'thema' || a === 'weetjes');
   if (a === 's' && byQ(+b)) return viewSurah(+b, c ? +c : null);
   if (a === 'zoek') return viewSearch();
   if (a === 'themas') return viewThemes();
@@ -113,7 +113,27 @@ function route() {
   if (a === 'meer') return viewSettings();
   if (a === 'over') return viewAbout();
   if (a === 'bronnen') return viewSources();
+  if (a === 'weetjes') return viewFacts();
   viewHome();
+}
+
+// ── Weetjes ──
+// data/weetjes.json: [{ kop, tekst, knop, go | zoek | volgorde }]. Alleen feiten die in de tekst zelf te tellen zijn;
+// scripts/check-data.mjs telt de getallen na.
+let facts = [];
+function factCard(i, home) {
+  const f = facts[i];
+  return `<div class="fact ${home ? 'home' : ''}" data-act="fact" data-i="${i}" role="button" tabindex="0">
+    <div class="k">${home ? 'Wist je dat' : esc(f.kop)}</div><div class="t">${esc(f.tekst)}</div>
+    <div class="go"><span>${esc(f.knop)}</span>${home ? '<button class="lnk" data-go="#/weetjes">Alle weetjes</button>' : icon.next}</div></div>`;
+}
+function viewFacts() {
+  renderNav(null);
+  app.innerHTML = `<div class="topbar"><button class="icon-btn" data-act="back" aria-label="Terug">${icon.back}</button>
+      <div class="t"><b>Weetjes</b><span>Geteld in de tekst van de Koran zelf</span></div></div>
+    <div class="facts">${facts.map((f, i) => factCard(i)).join('')}</div>
+    <p class="hint">De getallen zijn geteld in de Arabische tekst in deze app. Er staan geen overleveringen of uitleg in.</p>`;
+  window.scrollTo(0, 0);
 }
 
 // ── Start: lijst met soera's ──
@@ -165,6 +185,7 @@ function viewHome() {
         <span class="grow"><span class="lbl">Verder lezen</span><div class="ttl">${esc(l.name)}</div>
         <div class="meta">Vers ${state.last.n} van ${l.ayahs}</div>
         <div class="bar"><i style="width:${Math.round(state.last.n / l.ayahs * 100)}%"></i></div></span>${icon.next}</button>` : ''}
+    ${facts.length ? factCard(Math.floor(Date.now() / 864e5) % facts.length, true) : ''}
     <div class="tools">
       <label class="search">${icon.search}<input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Zoek een soera" value="${esc(state.query)}" aria-label="Zoek een soera"></label>
       <div class="row">
@@ -513,6 +534,13 @@ document.addEventListener('click', e => {
     if (a === 'fav') { e.stopPropagation(); toggleFav(+d.q); act.classList.toggle('on'); act.innerHTML = state.favs.has(+d.q) ? icon.heartOn : icon.heart; return; }
     if (a === 'order') { state.order = d.val; store.set('order', d.val); state.homeScroll = 0; return viewHome(); }
     if (a === 'filter') { state.filter = d.val; state.homeScroll = 0; return viewHome(); }
+    if (a === 'fact') {
+      if (e.target.closest('[data-go]')) return go(e.target.closest('[data-go]').dataset.go);
+      const f = facts[+d.i];
+      if (f.zoek) { state.searchQ = f.zoek; return go('#/zoek'); }
+      if (f.volgorde) { state.order = f.volgorde; store.set('order', f.volgorde); state.homeScroll = 0; return location.hash.replace(/^#\/?/, '') ? go('#/') : viewHome(); }
+      return go(f.go);
+    }
     if (a === 'suggest') { state.searchQ = d.val; return viewSearch(); }
     if (a === 'more') return runSearch(+d.val);
     if (a === 'back') { return history.length > 1 ? history.back() : go('#/'); }
@@ -563,6 +591,7 @@ addEventListener('hashchange', route);
 
 applyDisplay();
 const getJson = (url, leeg) => fetch(url).then(r => (r.ok ? r.json() : leeg)).catch(() => leeg);
-Promise.all([getJson('data/niveaus/index.json', {}), getJson('data/themas.json', null), getJson('data/correcties.json', {})]).then(([ix, th, co]) => {
+Promise.all([getJson('data/niveaus/index.json', {}), getJson('data/themas.json', null), getJson('data/correcties.json', {}), getJson('data/weetjes.json', [])]).then(([ix, th, co, fa]) => {
+  facts = Array.isArray(fa) ? fa : [];
   levelIndex = ix || {}; if (th) themes = th; corrections = co || {}; route();
 });

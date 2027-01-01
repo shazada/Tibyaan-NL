@@ -14,6 +14,8 @@ Gemaakt door Tahir & Sofiyaan Malik — info@tibyaan.nl
 - **Leesboek:** de vertaling als doorlopende tekst zonder Arabisch. Tik op een vers voor het Arabische origineel, een
   bladwijzer of om het te kopiëren.
 - **Vers voor vers:** Arabisch en Nederlands onder elkaar, met voetnoten.
+- **Weetjes:** elke dag een weetje op het startscherm, zoals hoe vaak een naam voorkomt. Alle getallen zijn geteld in
+  de tekst zelf en worden bij elke build nageteld.
 - **Uitleg per soera:** context, situatie, boodschap en een les voor vandaag. Bij leesniveau 15 jaar en 9 jaar is de
   uitleg eenvoudiger geschreven.
 - **Leesniveaus:** Origineel (standaard), Roman, 15 jaar en 9 jaar. Roman is de originele vertaling met korte,
