@@ -76,7 +76,8 @@ jobs:
             echo "## Wat is er nieuw"
             echo
             git log ${VORIGE:+"$VORIGE..HEAD"} --no-merges --reverse --pretty='format:### %s%n%n%b%n' \
-              | grep -v -E '^(Co-Authored-By|Claude-Session):'
+              | grep -v -E '^(Co-Authored-By|Claude-Session):' > log.md || true
+            if [ -s log.md ]; then cat log.md; else echo "Geen wijzigingen sinds ${VORIGE:-de vorige versie}; dezelfde inhoud, opnieuw gebouwd."; fi
             echo
             echo "---"
             echo "Testversie van branch \`$GITHUB_REF_NAME\` (commit ${GITHUB_SHA::7})${VORIGE:+, wijzigingen sinds $VORIGE}."
