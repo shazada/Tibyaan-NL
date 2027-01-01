@@ -296,4 +296,4 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 .fact .lnk { color: var(--accent); font-weight: 600; font-size: .88rem; padding: 6px 0 6px 12px; }
 .facts { padding-top: 14px; }
 
-.book .corr { margin: -.2em 0 1.2em; }
+.book .corr { margin: -.5em 0 1.1em; }

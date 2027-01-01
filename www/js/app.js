@@ -245,8 +245,14 @@ function surahBody(d, s, lv) {
   // In de roman begint bij elke overgang een nieuw stuk; daarbinnen lopen de verzen door in alinea's.
   const parts = [[]];
   for (const a of d.ayahs) { if (roman && roman.bruggen[a.n] && parts[parts.length - 1].length) parts.push([]); parts[parts.length - 1].push(a); }
-  const para = list => paragraphs(list, text).map(p => `<p>${p.map(a =>
-    `<span class="v${marked.has(a.n) ? ' liked' : ''}" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`).join(' ')}</p>${retold ? '' : p.map(a => corrHtml(s.q, a.n, true)).join('')}`).join('');
+  const span = a => `<span class="v${marked.has(a.n) ? ' liked' : ''}" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`;
+  // Een opmerking van Tibyaan staat direct onder het vers waar ze bij hoort; de alinea loopt daarna verder.
+  const para = list => paragraphs(list, text).map(p => {
+    let out = '', run = [];
+    const flush = () => { if (run.length) out += `<p>${run.join(' ')}</p>`; run = []; };
+    for (const a of p) { run.push(span(a)); const c = retold ? '' : corrHtml(s.q, a.n, true); if (c) { flush(); out += c; } }
+    flush(); return out;
+  }).join('');
   return `${note}<div class="book">${intro}${parts.map(list => bridge(list[0].n) + para(list)).join('')}</div>`;
 }
 
