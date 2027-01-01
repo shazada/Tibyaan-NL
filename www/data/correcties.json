@@ -1389,6 +1389,11 @@
   "probleem": "De woorden niet gezien ontbreken, waardoor de zin geen werkwoord heeft en onbegrijpelijk is. Het Arabisch heeft bovendien olifant in het enkelvoud.",
   "correctie": "Heb jij niet gezien hoe jouw Heer de metgezellen van de olifant behandelde?"
  },
+ "105:5": {
+  "soort": "taal",
+  "probleem": "Hij staat met een kleine letter, terwijl het naar Allah verwijst; elders in deze soera en in de hele vertaling krijgt Hij een hoofdletter. Met een kleine letter lijkt het om iemand anders te gaan.",
+  "correctie": "En Hij maakte hen als opgegeten graan."
+ },
  "112:3": {
   "soort": "taal",
   "probleem": "Tikfout: er staat verwerkt in plaats van verwekt, waardoor de zin iets anders zegt dan het Arabisch (lam yalid).",

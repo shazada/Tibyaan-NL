@@ -2,14 +2,14 @@
 
 *Notes on the Dutch translation "Dutch Translation - Rowwad Translation Center" (key `dutch_center`, version 2.0.10) on QuranEnc.com, submitted in line with term 5 of the QuranEnc terms (notifying the source of any note on the translation). Each entry gives the verse, the current text, what is wrong compared with the Arabic, and a proposed correction. The notes are written in Dutch.*
 
-Deze lijst bevat 280 verzen waar de Nederlandse vertaling op QuranEnc.com een fout lijkt te bevatten. De lijst is gemaakt door de vertaling vers voor vers te vergelijken met het Arabisch en met twee andere vertalingen; elke melding is tegen de Arabische tekst nagekeken. De controle is met AI uitgevoerd en niet door een geleerde nagelezen, dus elk voorstel verdient een eigen beoordeling.
+Deze lijst bevat 281 verzen waar de Nederlandse vertaling op QuranEnc.com een fout lijkt te bevatten. De lijst is gemaakt door de vertaling vers voor vers te vergelijken met het Arabisch en met twee andere vertalingen; elke melding is tegen de Arabische tekst nagekeken. De controle is met AI uitgevoerd en niet door een geleerde nagelezen, dus elk voorstel verdient een eigen beoordeling.
 
 | Soort | Aantal |
 |---|---|
 | Tekst van een ander vers | 1 |
 | Onjuiste betekenis | 139 |
 | Onvolledig | 64 |
-| Taalfout die de betekenis raakt | 76 |
+| Taalfout die de betekenis raakt | 77 |
 
 ## Soera 2 — Al-Baqara
 
@@ -1818,6 +1818,12 @@ Deze lijst bevat 280 verzen waar de Nederlandse vertaling op QuranEnc.com een fo
 - **Huidige tekst:** Heb jij (o Mohammed) hoe jouw Heer de metgezellen van de olifanten behandelde?
 - **Probleem:** De woorden niet gezien ontbreken, waardoor de zin geen werkwoord heeft en onbegrijpelijk is. Het Arabisch heeft bovendien olifant in het enkelvoud.
 - **Voorstel:** Heb jij niet gezien hoe jouw Heer de metgezellen van de olifant behandelde?
+
+### 105:5 — Taalfout die de betekenis raakt
+
+- **Huidige tekst:** En hij maakte hen als opgegeten graan.
+- **Probleem:** Hij staat met een kleine letter, terwijl het naar Allah verwijst; elders in deze soera en in de hele vertaling krijgt Hij een hoofdletter. Met een kleine letter lijkt het om iemand anders te gaan.
+- **Voorstel:** En Hij maakte hen als opgegeten graan.
 
 ## Soera 112 — Al-Ikhlas
 

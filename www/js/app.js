@@ -12,7 +12,7 @@ const nlHtml = t => esc(t).replace(/\[(\d+)\]/g, '<sup class="fnm">[$1]</sup>');
 const fnHtml = a => (a.fn ? `<div class="fn">${esc(a.fn)}</div>` : '');
 // Correcties van Tibyaan op de bronvertaling. De vertaling zelf blijft ongewijzigd; de correctie staat er los onder.
 let corrections = {};
-const corrHtml = (q, n) => { const c = corrections[`${q}:${n}`]; return c ? `<div class="corr"><span>Opmerking van Tibyaan bij deze vertaling</span>${esc(c.probleem)}<em>Volgens het Arabisch: ${esc(c.correctie)}</em></div>` : ''; };
+const corrHtml = (q, n, inBook) => { const c = corrections[`${q}:${n}`]; return c ? `<div class="corr"><span>Opmerking van Tibyaan bij ${inBook ? 'vers ' + n : 'deze vertaling'}</span>${esc(c.probleem)}<em>Volgens het Arabisch: ${esc(c.correctie)}</em></div>` : ''; };
 const typeLabel = s => (s.also ? 'Mekkaans of Medinaans' : s.type === 'mekka' ? 'Mekkaans' : 'Medinaans');
 
 const store = {
@@ -246,7 +246,7 @@ function surahBody(d, s, lv) {
   const parts = [[]];
   for (const a of d.ayahs) { if (roman && roman.bruggen[a.n] && parts[parts.length - 1].length) parts.push([]); parts[parts.length - 1].push(a); }
   const para = list => paragraphs(list, text).map(p => `<p>${p.map(a =>
-    `<span class="v${marked.has(a.n) ? ' liked' : ''}" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`).join(' ')}</p>`).join('');
+    `<span class="v${marked.has(a.n) ? ' liked' : ''}" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`).join(' ')}</p>${retold ? '' : p.map(a => corrHtml(s.q, a.n, true)).join('')}`).join('');
   return `${note}<div class="book">${intro}${parts.map(list => bridge(list[0].n) + para(list)).join('')}</div>`;
 }
 
