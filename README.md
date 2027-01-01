@@ -38,6 +38,20 @@ Gemaakt door Tahir & Sofiyaan Malik — info@tibyaan.nl
 Een nieuwe versie installeer je gewoon over de vorige heen; je bladwijzers en instellingen blijven bewaard. Het
 versienummer staat onderaan Instellingen.
 
+### Automatisch bijwerken met Obtainium
+[Obtainium](https://github.com/ImranR98/Obtainium) is een gratis app die Tibyaan rechtstreeks vanaf deze pagina
+installeert en je een seintje geeft als er een nieuwe versie is. Je hoeft dan niet meer zelf een APK te downloaden.
+
+1. Installeer Obtainium.
+2. Tik op je telefoon op [Tibyaan toevoegen aan Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22nl.malik.tibyaan%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fshazada%2FTibyaan-NL%22%2C%22author%22%3A%22shazada%22%2C%22name%22%3A%22Tibyaan%20NL%22%7D), of kies in Obtainium "App toevoegen" en plak
+   `https://github.com/shazada/Tibyaan-NL`.
+3. Zet de optie **Pre-releases meenemen** aan. Alle versies van Tibyaan zijn op dit moment testversies; zonder die
+   optie vindt Obtainium niets.
+4. Tik op "Toevoegen" en daarna op "Installeren".
+
+Heb je Tibyaan al geïnstalleerd vanaf deze pagina, dan werkt Obtainium de bestaande app bij; je bladwijzers blijven
+staan.
+
 ## Op een iPhone (webversie)
 
 Zolang de app niet in de App Store of TestFlight staat, is er een webversie:
