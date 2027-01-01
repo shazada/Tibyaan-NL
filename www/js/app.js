@@ -207,14 +207,16 @@ function surahBody(d, s, lv) {
     ? `<div class="lvl-note"><b>Hertelling · ${levelLabel()}</b>Eenvoudiger naverteld, geen vertaling. ${state.mode === 'vers' ? 'De hertelling staat onder elk vers.' : 'Tik op een vers voor de originele vertaling en het Arabisch.'}</div>`
     : `<div class="lvl-note"><b>Nog geen hertelling voor ${levelLabel()}</b>Voor deze soera lees je de originele vertaling.</div>`;
   if (state.mode === 'uitleg') {
-    const u = d.uitleg || {};
-    return `<div class="uitleg">${UITLEG.filter(([k]) => u[k]).map(([k, t]) => `<div class="card"><h3>${t}</h3><p>${esc(u[k])}</p></div>`).join('')
+    // Bij 15 jaar en 9 jaar een eenvoudiger geschreven uitleg, als die er voor deze soera is (niveaus/NNN.json: uitleg).
+    const simple = lv?.uitleg?.[state.level];
+    const u = simple || d.uitleg || {};
+    return `<div class="uitleg">${simple ? `<div class="lvl-note"><b>Uitleg · ${levelLabel()}</b>Dezelfde uitleg, eenvoudiger geschreven.</div>` : ''}${UITLEG.filter(([k]) => u[k]).map(([k, t]) => `<div class="card"><h3>${t}</h3><p>${esc(u[k])}</p></div>`).join('')
       || '<div class="empty">Bij deze soera is nog geen uitleg beschikbaar.</div>'}</div>`;
   }
   if (state.mode === 'vers') {
     return `${note}<div class="verses">${intro}${d.ayahs.map(a => `${bridge(a.n)}<article class="verse" id="v${a.n}" data-n="${a.n}">
       <div class="vh"><span class="vn">${s.q}:${a.n}</span>
-        <button class="icon-btn ${marked.has(a.n) ? 'on' : ''}" data-act="mark" data-n="${a.n}" aria-label="Bladwijzer">${marked.has(a.n) ? icon.markOn : icon.mark}</button></div>
+        <button class="icon-btn ${marked.has(a.n) ? 'on' : ''}" data-act="mark" data-n="${a.n}" aria-label="Vers bewaren">${marked.has(a.n) ? icon.heartOn : icon.heart}</button></div>
       <div class="a" lang="ar">${a.ar}</div><div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}${corrHtml(s.q, a.n)}
       ${retold ? `<div class="retell"><span>Hertelling · ${levelLabel()}</span>${esc(retold[a.n - 1])}</div>` : ''}</article>`).join('')}</div>`;
   }
@@ -223,7 +225,7 @@ function surahBody(d, s, lv) {
   const parts = [[]];
   for (const a of d.ayahs) { if (roman && roman.bruggen[a.n] && parts[parts.length - 1].length) parts.push([]); parts[parts.length - 1].push(a); }
   const para = list => paragraphs(list, text).map(p => `<p>${p.map(a =>
-    `<span class="v" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`).join(' ')}</p>`).join('');
+    `<span class="v${marked.has(a.n) ? ' liked' : ''}" id="v${a.n}" data-n="${a.n}" data-act="verse"><sup>${a.n}</sup>${retold ? esc(text(a)) : nlHtml(a.nl) + (corrections[`${s.q}:${a.n}`] ? '<sup class="fnm">※</sup>' : '')}</span>`).join(' ')}</p>`).join('');
   return `${note}<div class="book">${intro}${parts.map(list => bridge(list[0].n) + para(list)).join('')}</div>`;
 }
 
@@ -348,12 +350,21 @@ function themeChips(terms) {
 }
 function viewThemes() {
   renderNav('themas');
+  const row = t => `<div class="item" data-go="#/thema/${t.id}" role="button" tabindex="0"><span class="grow"><span class="name">${esc(t.naam)}</span></span>
+        <span class="count">${t.n}</span>${icon.next}</div>`;
+  const list = () => {
+    const words = foldText(state.themeQ || '').split(/[^a-z0-9]+/).filter(Boolean);
+    const hit = t => { const name = foldText(t.naam); return words.every(w => name.includes(w)); };
+    const groups = themes.groepen.map(g => ({ naam: g.naam, themas: g.themas.filter(hit) })).filter(g => g.themas.length);
+    return groups.length ? groups.map(g => `<div class="group">${esc(g.naam)}</div><div class="list">${g.themas.map(row).join('')}</div>`).join('')
+      : `<div class="empty"><b>Geen thema gevonden</b>Probeer een ander woord, of zoek in alle verzen onder Zoeken.</div>`;
+  };
   app.innerHTML = `<header class="page-head"><h1>Thema's</h1><p>Verzen per onderwerp</p></header>
-    ${themes.groepen.length ? themes.groepen.map(g => `<div class="group">${esc(g.naam)}</div><div class="list">${g.themas.map(t =>
-      `<div class="item" data-go="#/thema/${t.id}" role="button" tabindex="0"><span class="grow"><span class="name">${esc(t.naam)}</span></span>
-        <span class="count">${t.n}</span>${icon.next}</div>`).join('')}</div>`).join('')
+    ${themes.groepen.length ? `<div class="tools"><label class="search">${icon.search}<input id="tq" type="search" inputmode="search" autocomplete="off" placeholder="Zoek een thema" value="${esc(state.themeQ || '')}" aria-label="Zoek een thema"></label></div>
+    <div id="tlist">${list()}</div>`
       : '<div class="empty"><b>Nog geen thema\'s</b>De thema-indeling kon niet worden geladen.</div>'}
     <p class="hint">Een vers staat bij een thema als de tekst van het vers er zelf uitdrukkelijk over gaat. De indeling is met AI gemaakt en niet door een geleerde gecontroleerd.</p>`;
+  $('#tq')?.addEventListener('input', e => { state.themeQ = e.target.value; state.themeScroll = 0; $('#tlist').innerHTML = list(); });
   window.scrollTo(0, state.themeScroll || 0);
   cleanup = () => { state.themeScroll = window.scrollY; };
 }
@@ -397,12 +408,12 @@ function toggleMark(q, n, text) {
 function viewSaved() {
   renderNav('bewaard');
   const favs = [...state.favs].sort((a, b) => a - b).map(byQ).filter(Boolean);
-  app.innerHTML = `<header class="page-head"><h1>Bewaard</h1><p>Je bladwijzers en favoriete soera's</p></header>
-    ${!favs.length && !state.marks.length ? `<div class="empty"><b>Nog niets bewaard</b>Tik op het hartje bij een soera, of tik in het leesboek op een vers om een bladwijzer te zetten.</div>` : ''}
-    ${state.marks.length ? `<div class="group">Bladwijzers</div><div class="list">${state.marks.map(m => `
+  app.innerHTML = `<header class="page-head"><h1>Bewaard</h1><p>Je bewaarde verzen en favoriete soera's</p></header>
+    ${!favs.length && !state.marks.length ? `<div class="empty"><b>Nog niets bewaard</b>Tik op het hartje bij een soera, of tik in het leesboek op een vers en kies Bewaar vers.</div>` : ''}
+    ${state.marks.length ? `<div class="group">Bewaarde verzen</div><div class="list">${state.marks.map(m => `
       <div class="item" data-go="#/s/${m.q}/${m.n}" role="button" tabindex="0"><span class="grow">
         <span class="name">${esc(byQ(m.q).name)} ${m.q}:${m.n}</span><span class="meta"><span class="cut">${esc(m.t)}</span></span></span>
-        <button class="icon-btn on" data-act="unmark" data-q="${m.q}" data-n="${m.n}" aria-label="Bladwijzer verwijderen">${icon.markOn}</button></div>`).join('')}</div>` : ''}
+        <button class="icon-btn on" data-act="unmark" data-q="${m.q}" data-n="${m.n}" aria-label="Niet meer bewaren">${icon.heartOn}</button></div>`).join('')}</div>` : ''}
     ${favs.length ? `<div class="group">Favoriete soera's</div><div class="list">${favs.map(s => surahRow(s, s.q)).join('')}</div>` : ''}`;
   window.scrollTo(0, 0);
 }
@@ -490,7 +501,7 @@ function verseSheet(n) {
     <div class="a" lang="ar">${a.ar}</div>
     ${hasLevel(q) && current.lv ? '<div class="lbl">Originele vertaling</div>' : ''}<div class="n">${nlHtml(a.nl)}</div>${fnHtml(a)}${corrHtml(q, n)}
     <div class="actions">
-      <button class="btn ${on ? '' : 'primary'}" data-act="mark" data-n="${n}">${on ? icon.markOn : icon.mark}${on ? 'Bladwijzer weg' : 'Bladwijzer'}</button>
+      <button class="btn ${on ? '' : 'primary'}" data-act="mark" data-n="${n}">${on ? icon.heartOn : icon.heart}${on ? 'Bewaard' : 'Bewaar vers'}</button>
       <button class="btn" data-act="copy" data-n="${n}">${icon.copy}Kopieer</button></div>`);
 }
 
@@ -510,7 +521,8 @@ document.addEventListener('click', e => {
     if (a === 'mark' && current) {
       const n = +d.n; toggleMark(current.q, n, current.d.ayahs[n - 1].nl);
       if (sheet.classList.contains('open')) closeSheet();
-      if (state.mode === 'vers') { const b = $(`#v${n} [data-act=mark]`); if (b) { b.classList.toggle('on', isMarked(current.q, n)); b.innerHTML = isMarked(current.q, n) ? icon.markOn : icon.mark; } }
+      if (state.mode === 'vers') { const b = $(`#v${n} [data-act=mark]`); if (b) { b.classList.toggle('on', isMarked(current.q, n)); b.innerHTML = isMarked(current.q, n) ? icon.heartOn : icon.heart; } }
+      else $('#v' + n)?.classList.toggle('liked', isMarked(current.q, n));
       return;
     }
     if (a === 'unmark') { e.stopPropagation(); state.marks = state.marks.filter(m => !(m.q === +d.q && m.n === +d.n)); store.set('marks', state.marks); return viewSaved(); }

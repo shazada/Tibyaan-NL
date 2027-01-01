@@ -282,3 +282,6 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 .verses .bridge { margin: 14px 8px 14px; font-size: var(--fs-nl); }
 .book .bridge:first-child { margin-top: .2em; }
 .levels { flex-wrap: wrap; } .levels button { flex: 1 1 40%; }
+
+/* Bewaard vers in het leesboek */
+.book .v.liked::after { content: " \2665"; color: var(--accent); font-size: .72em; }

@@ -25,6 +25,15 @@ VERZEN.forEach((verwacht, i) => {
 // Hertellingen per leesniveau: elk niveau moet voor elke opgegeven soera precies evenveel verzen hebben.
 let index = {};
 try { index = JSON.parse(readFileSync('www/data/niveaus/index.json', 'utf8')); } catch {}
+// Eenvoudiger uitleg per leesniveau (optioneel): niveaus/NNN.json -> uitleg: { "15": {...}, "9": {...} }
+for (let q = 1; q <= 114; q++) {
+  const pad = `www/data/niveaus/${String(q).padStart(3, '0')}.json`;
+  let u; try { u = JSON.parse(readFileSync(pad, 'utf8')).uitleg; } catch { continue; }
+  if (!u) continue;
+  for (const [niveau, velden] of Object.entries(u))
+    for (const k of ['context', 'situatie', 'boodschap', 'moderne_les'])
+      if (!String(velden?.[k] ?? '').trim()) fouten.push(`${pad}: uitleg ${niveau} mist ${k}`);
+}
 for (const [niveau, soeras] of Object.entries(index)) {
   for (const q of soeras) {
     const pad = `www/data/niveaus/${String(q).padStart(3, '0')}.json`;

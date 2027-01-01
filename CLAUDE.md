@@ -44,6 +44,8 @@ www/data/NNN.json     één bestand per soera
 www/data/vertaling.json  naam en versie van de Nederlandse vertaling
 www/data/niveaus/     hertellingen per soera: NNN.json = { q, "15": [tekst per vers], "9": [...],
                       roman: { intro, bruggen: { "<versnr>": overgang vóór dat vers } } };
+                      optioneel uitleg: { "15": {context, situatie, boodschap, moderne_les}, "9": {...} } = de uitleg
+                      eenvoudiger herschreven (zelfde inhoud, niets toegevoegd); proef voor soera 1, 68, 73, 96;
                       index.json zegt welke soera's per niveau beschikbaar zijn
 www/data/correcties.json  opmerkingen van Tibyaan bij fouten in de bronvertaling: { "29:5": { soort, probleem, correctie } }
 content/themas/       taxonomie.json (thema-indeling) en labels.json (thema's per vers); scripts/build-themas.mjs
