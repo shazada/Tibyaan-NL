@@ -14,7 +14,8 @@ Gemaakt door Tahir & Sofiyaan Malik — info@tibyaan.nl
 - **Leesboek:** de vertaling als doorlopende tekst zonder Arabisch. Tik op een vers voor het Arabische origineel, een
   bladwijzer of om het te kopiëren.
 - **Vers voor vers:** Arabisch en Nederlands onder elkaar, met voetnoten.
-- **Uitleg per soera:** context, situatie, boodschap en een les voor vandaag.
+- **Uitleg per soera:** context, situatie, boodschap en een les voor vandaag. Bij leesniveau 15 jaar en 9 jaar is de
+  uitleg eenvoudiger geschreven.
 - **Leesniveaus:** Origineel (standaard), Roman, 15 jaar en 9 jaar. Roman is de originele vertaling met korte,
   schuingedrukte verbindende tekst van Tibyaan ertussen, zodat een soera als doorlopend verhaal leest. 15 jaar en
   9 jaar zijn hertellingen in eenvoudiger Nederlands en staan in de app als "Hertelling"; het originele vers is

@@ -45,7 +45,8 @@ www/data/vertaling.json  naam en versie van de Nederlandse vertaling
 www/data/niveaus/     hertellingen per soera: NNN.json = { q, "15": [tekst per vers], "9": [...],
                       roman: { intro, bruggen: { "<versnr>": overgang vóór dat vers } } };
                       optioneel uitleg: { "15": {context, situatie, boodschap, moderne_les}, "9": {...} } = de uitleg
-                      eenvoudiger herschreven (zelfde inhoud, niets toegevoegd); proef voor soera 1, 68, 73, 96;
+                      eenvoudiger herschreven (zelfde inhoud, niets toegevoegd), voor alle 114 soera's; pas je de
+                      uitleg in NNN.json aan, werk dan ook deze twee versies bij;
                       index.json zegt welke soera's per niveau beschikbaar zijn
 www/data/correcties.json  opmerkingen van Tibyaan bij fouten in de bronvertaling: { "29:5": { soort, probleem, correctie } }
 content/themas/       taxonomie.json (thema-indeling) en labels.json (thema's per vers); scripts/build-themas.mjs
@@ -106,7 +107,8 @@ Geldt niet voor de QuranEnc-tekst, die blijft zoals hij is.
 Klaar: Capacitor-build in GitHub Actions; alle verzen compleet met de QuranEnc-vertaling als Origineel (incl.
 voetnoten); nieuw ontwerp met leesboek, vers voor vers, uitleg, bladwijzers, verder lezen, thema's; zoeken in
 alle verzen; hertellingen voor 9 en 15 jaar; leesniveau Roman (originele vertaling met verbindende tekst) voor
-alle 114 soera's; terugknop van Android; tabblad Thema's (75 thema's, labels per
+alle 114 soera's; uitleg ook eenvoudiger geschreven voor 15 en 9 jaar; zoeken in thema's; verzen bewaren
+met een hartje; terugknop van Android; tabblad Thema's (75 thema's, labels per
 vers); correcties van Tibyaan onder verzen waar de bronvertaling een fout bevat.
 
 Volgorde hierna:
